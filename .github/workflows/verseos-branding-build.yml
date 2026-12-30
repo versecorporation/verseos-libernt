@@ -85,14 +85,10 @@ jobs:
     # tools/branding/WINDOWS11-ICONS.md), so the build fetches and applies it here.
     # The shell and desktop icons come from the set extracted from real Windows 11
     # (imageres_<id>.ico); applications come from the fan pack.
-    - name: Apply the Windows 11 icon packs
+    - name: Apply the Molta Bella icon set
       run: |
-        curl -fsSL -o /tmp/win11.zip https://codeload.github.com/HaydenReeve/WindowsIcons/zip/refs/heads/main
-        unzip -q /tmp/win11.zip -d /tmp/win11
-        curl -fsSL -o /tmp/real11.zip https://codeload.github.com/arnav-kr/windows-11-icons/zip/refs/heads/main
-        unzip -q /tmp/real11.zip -d /tmp/real11
-        python3 -m pip install --quiet --user pillow
-        python3 tools/branding/apply-win11-icons.py --pack /tmp/win11 --real /tmp/real11 --apply
+        unzip -q media/graphics/molta-bella/molta-bella-build-ready.zip -d /tmp/molta
+        python3 tools/branding/apply-molta-bella.py --pack /tmp/molta --apply
 
     # Firefox is not in this repository either: the build downloads Mozilla's own win32
     # release, unpacks it, and the image installs the unpacked tree into Program Files.
