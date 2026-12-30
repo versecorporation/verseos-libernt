@@ -860,6 +860,13 @@ ThemeDrawCaptionButton(PDRAW_CONTEXT pcontext,
             prcCurrent->right = min(prcCurrent->right, ButtonRect->left);
     }
 
+    /* VerseOS: the Windows 11 caption is flat. win32k has already painted the flat button
+       area and the glyph in UserDrawCaptionButton, so drawing the style's button art here
+       would only put a frame back around it. Hover and pressed feedback is still drawn by
+       the style, everything else is left alone. */
+    if (iStateId == BUTTON_NORMAL || iStateId == BUTTON_INACTIVE)
+        return;
+
     if (pcontext->DarkMode)
         lstrcpynW(decoration, pcontext->Active || UXTHEME_HasStableDarkFrame(pcontext->hWnd) ?
                   L"dark-caption" : L"dark-caption-inactive", ARRAYSIZE(decoration));
@@ -1080,6 +1087,11 @@ ThemeDwmDrawCaptionButton(HDC hDC, const RECT *prc, UINT Button, ULONG State, BO
         iState = Active ? BUTTON_HOT : BUTTON_INACTIVE_HOT;
     else
         iState = Active ? BUTTON_NORMAL : BUTTON_INACTIVE;
+
+    /* VerseOS: flat Windows 11 caption buttons. win32k draws the face and glyph; only the
+       interactive states get the style's treatment. */
+    if (iState == BUTTON_NORMAL || iState == BUTTON_INACTIVE)
+        return TRUE;
 
     OldContext = SetThreadDpiAwarenessContext(DPI_AWARENESS_CONTEXT_SYSTEM_AWARE);
     hTheme = UXTHEME_OpenNcThemeData(NULL, L"WINDOW", OTD_NONCLIENT);
