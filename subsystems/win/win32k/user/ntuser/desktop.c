@@ -515,11 +515,10 @@ GetSystemVersionString(OUT PWSTR pwszzVersion,
     PWCHAR EndBuffer;
 
     /* Safe Mode has one line to show it on, the desktop has two */
+    /* Verse Corporation, 2026-12-30: VerseOS draws no build watermark on the desktop. */
     Status = RtlStringCchCopyW(pwszzVersion,
                                cchDest,
-                               InSafeMode
-                                   ? LIBERNT_BUILD_HEADING L" " LIBERNT_BUILD_STAMP_W L"\n"
-                                   : LIBERNT_BUILD_HEADING L"\n" LIBERNT_BUILD_STAMP_W L"\n");
+                               L"");
     if (!NT_SUCCESS(Status))
     {
         /* General failure, NULL-terminate the string */
