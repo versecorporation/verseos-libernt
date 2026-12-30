@@ -1374,6 +1374,9 @@ public:
 
     RECT m_rcLeft, m_rcRight, m_rcList, m_rcSearch, m_rcBottomRow;
     RECT m_rcShut, m_rcShutArrow, m_rcUser, m_rcSlide;
+    RECT m_rcRail, m_rcRailUser, m_rcRailPower, m_rcRailTools[3];
+    int m_RailW;
+    int m_iRailHot;
     RECT m_rcLock, m_rcRestart, m_rcCapApps, m_rcCapFiles, m_rcCapPlaces;
     RECT m_rcScroll, m_rcThumb;
     BOOL m_bScrollVis, m_bDragScroll;
@@ -1445,6 +1448,12 @@ public:
         ZeroMemory(&m_size, sizeof(m_size));
         ZeroMemory(&m_ptFinal, sizeof(m_ptFinal));
         ZeroMemory(&m_BufferSize, sizeof(m_BufferSize));
+        ZeroMemory(&m_rcRail, sizeof(m_rcRail));
+        ZeroMemory(&m_rcRailUser, sizeof(m_rcRailUser));
+        ZeroMemory(&m_rcRailPower, sizeof(m_rcRailPower));
+        ZeroMemory(m_rcRailTools, sizeof(m_rcRailTools));
+        m_RailW = 0;
+        m_iRailHot = -1;
         m_szUser[0] = 0;
     }
 
@@ -2370,6 +2379,32 @@ public:
         }
         SetRect(&m_rcUser, Pad() - Sc(6), pillY - Sc(3), x, pillY + pillH + Sc(3));
 
+        /* Windows 10 style: a narrow rail down the far left edge carries the user at the top and the
+           places and the power control at the bottom, and the rest of the menu starts to its right. */
+        m_RailW = Sc(48);
+        SetRect(&m_rcRail, 1, 1, 1 + m_RailW, h - 1);
+        m_rcLeft.left += m_RailW;
+        m_rcSearch.left += m_RailW;
+        m_rcSearch.right += m_RailW;
+        m_rcSlide.left += m_RailW;
+        m_rcSlide.right += m_RailW;
+        m_rcBottomRow.left += m_RailW;
+        m_rcBottomRow.right += m_RailW;
+        m_rcList.left += m_RailW;
+        m_rcList.right += m_RailW;
+        {
+            int icon = Sc(22), pad = (m_RailW - icon) / 2, ry;
+
+            SetRect(&m_rcRailUser, 1 + pad, Sc(14), 1 + pad + icon, Sc(14) + icon);
+            SetRect(&m_rcRailPower, 1 + pad, h - 1 - Sc(14) - icon, 1 + pad + icon, h - 1 - Sc(14));
+            ry = m_rcRailPower.top - Sc(8);
+            for (int i = 2; i >= 0; i--)
+            {
+                SetRect(&m_rcRailTools[i], 1 + pad, ry - icon, 1 + pad + icon, ry);
+                ry -= icon + Sc(8);
+            }
+        }
+
         if (m_hwndEdit)
         {
             int editH = Sc(18);
@@ -3267,6 +3302,76 @@ public:
         RestoreDC(hdc, -1);
     }
 
+    VOID DrawRail(HDC hdc)
+    {
+        static const PCWSTR Glyphs[3] = { L"folder_20_regular", L"image_20_regular", L"settings_20_regular" };
+        HBRUSH hbr;
+        int icon = Sc(22), i;
+        RECT rc;
+        COLORREF clrHot = SM2_CLR_RIGHT_TEXT;
+
+        if (m_bEarzu || m_RailW <= 0)
+            return;
+        hbr = CreateSolidBrush(SM2_CLR_LEFT_BG);
+        FillRect(hdc, &m_rcRail, hbr);
+        DeleteObject(hbr);
+        hbr = CreateSolidBrush(SM2_CLR_BORDER);
+        rc = m_rcRail;
+        rc.left = rc.right - 1;
+        FillRect(hdc, &rc, hbr);
+        DeleteObject(hbr);
+
+        for (i = 0; i < 5; i++)
+        {
+            const RECT *prc = i == 0 ? &m_rcRailUser : i == 4 ? &m_rcRailPower : &m_rcRailTools[i - 1];
+
+            if (m_iRailHot == i)
+            {
+                RECT rcHot = *prc;
+                InflateRect(&rcHot, Sc(4), Sc(4));
+                hbr = CreateSolidBrush(SM2_CLR_BORDER);
+                FillRect(hdc, &rcHot, hbr);
+                DeleteObject(hbr);
+            }
+        }
+        EzGlyph(hdc, L"person_20_regular", m_rcRailUser.left, m_rcRailUser.top, icon, clrHot);
+        for (i = 0; i < 3; i++)
+            EzGlyph(hdc, Glyphs[i], m_rcRailTools[i].left, m_rcRailTools[i].top, icon, clrHot);
+        EzGlyph(hdc, L"power_20_regular", m_rcRailPower.left, m_rcRailPower.top, icon, clrHot);
+    }
+
+    int RailHitTest(POINT pt) const
+    {
+        int i;
+
+        if (m_bEarzu || m_RailW <= 0 || !PtInRect(&m_rcRail, pt))
+            return -1;
+        if (PtInRect(&m_rcRailUser, pt))
+            return 0;
+        for (i = 0; i < 3; i++)
+        {
+            if (PtInRect(&m_rcRailTools[i], pt))
+                return i + 1;
+        }
+        if (PtInRect(&m_rcRailPower, pt))
+            return 4;
+        return -1;
+    }
+
+    VOID RailClick(int i)
+    {
+        switch (i)
+        {
+            case 0: SM2ExecRightCmd(SM2C_PROFILE); break;
+            case 1: SM2ExecRightCmd(SM2C_DOCUMENTS); break;
+            case 2: SM2ExecRightCmd(SM2C_PICTURES); break;
+            case 3: SM2ExecRightCmd(SM2C_CONTROL); break;
+            case 4: ShowFlyout(); return;
+            default: return;
+        }
+        Hide();
+    }
+
     VOID DrawLayers(HDC hdc, ULONGLONG now)
     {
         RECT rcAll = { 0, 0, m_size.cx, m_size.cy };
@@ -3282,7 +3387,10 @@ public:
         else
             DrawLeftPanel(hdc, now, FALSE);
         if (m_nPass != SM2P_ACTIVE)
+        {
             DrawSearchBox(hdc);
+            DrawRail(hdc);
+        }
         DrawRightPanel(hdc, now);
         if (m_nPass != SM2P_ACTIVE && m_bClassic)
         {
@@ -4476,6 +4584,15 @@ public:
             return 0;
         }
 
+        {
+            int rail = RailHitTest(pt);
+
+            if (rail != m_iRailHot)
+            {
+                m_iRailHot = rail;
+                InvalidateRect(&m_rcRail, FALSE);
+            }
+        }
         UpdateHot(HitTest(pt));
 
         if (!m_bTracking)
@@ -4532,6 +4649,16 @@ public:
             return 0;
         }
 
+        {
+            int rail = RailHitTest(pt);
+
+            if (rail >= 0)
+            {
+                RailClick(rail);
+                m_iPressed = -1;
+                return 0;
+            }
+        }
         int i = HitTest(pt);
         if (i >= 0 && i == m_iPressed)
             ActivateRow(i);
