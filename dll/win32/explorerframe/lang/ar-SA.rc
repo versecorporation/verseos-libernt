@@ -90,7 +90,7 @@ BEGIN
     END
     POPUP "&تعليمات", FCIDM_MENU_HELP
     BEGIN
-        MENUITEM "&حول LiberNT", IDM_HELP_ABOUT
+        MENUITEM "&حول VerseOS", IDM_HELP_ABOUT
     END
 END
 
@@ -344,7 +344,7 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_PARSE_ADDR_ERR_TITLE "مستكشف LiberNT"
+    IDS_PARSE_ADDR_ERR_TITLE "مستكشف VerseOS"
     IDS_PARSE_ADDR_ERR_TEXT "لا يستطيع مستكشف LiberNT العثور على '%1'. تحقق من الإملاء وحاول مرة أخرى."
 END
 

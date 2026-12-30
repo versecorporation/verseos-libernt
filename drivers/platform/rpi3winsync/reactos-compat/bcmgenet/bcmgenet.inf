@@ -68,6 +68,6 @@ KmdfService = bcmgenet, Genet_WdfSection
 KmdfLibraryVersion = 1.33
 
 [Strings]
-LiberNT = "LiberNT Project"
-DiskName = "LiberNT BCM2711 Ethernet"
+LiberNT = "VerseOS Project"
+DiskName = "VerseOS BCM2711 Ethernet"
 DeviceDesc = "Broadcom BCM2711 GENET Ethernet"

@@ -48,7 +48,7 @@ MIDIERR_STILLPLAYING, 		"Não é possível executar esta operação enquanto os 
 MIDIERR_NOMAP, 			"O mapa MIDI não foi encontrado. Talvez seja um problema com o driver, ou o arquivo MIDIMAP.CFG pode estar corrompido ou faltando."
 MIDIERR_NOTREADY, 		"A porta está transmitindo dados para o dispositivo. Aguarde até os dados terminarem de ser transmitidos, e então tente novamente."
 MIDIERR_NODEVICE, 		"A configuração atual do MIDI Mapper refere-se a um dispositivo MIDI que não está instalado no sistema. Use MIDI Mapper para editar a configuração."
-MIDIERR_INVALIDSETUP, 		"A configuração atual do MIDI está corrompida. Copie o arquivo original MIDIMAP.CFG para o diretório LiberNT SYSTEM, e então tente novamente."
+MIDIERR_INVALIDSETUP, 		"A configuração atual do MIDI está corrompida. Copie o arquivo original MIDIMAP.CFG para o diretório VerseOS SYSTEM, e então tente novamente."
 
 /* MCI errors */
 MCIERR_INVALID_DEVICE_ID, 	"ID inválido do dispositivo MCI. Use o ID retornado para abrir o dispositivo MCI."

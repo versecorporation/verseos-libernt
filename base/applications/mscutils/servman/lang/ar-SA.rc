@@ -269,10 +269,10 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_PROGRESS_INFO_START "يحاول LiberNT بدء الخدمة التالية"
-    IDS_PROGRESS_INFO_STOP "يحاول LiberNT إيقاف الخدمة التالية"
-    IDS_PROGRESS_INFO_PAUSE "يحاول LiberNT إيقاف الخدمة التالية مؤقتًا"
-    IDS_PROGRESS_INFO_RESUME "يحاول LiberNT استئناف الخدمة التالية"
+    IDS_PROGRESS_INFO_START "يحاول VerseOS بدء الخدمة التالية"
+    IDS_PROGRESS_INFO_STOP "يحاول VerseOS إيقاف الخدمة التالية"
+    IDS_PROGRESS_INFO_PAUSE "يحاول VerseOS إيقاف الخدمة التالية مؤقتًا"
+    IDS_PROGRESS_INFO_RESUME "يحاول VerseOS استئناف الخدمة التالية"
     IDS_CREATE_SUCCESS "تم إنشاء الخدمة بنجاح"
     IDS_DELETE_SUCCESS "تم حذف الخدمة بنجاح"
     IDS_CREATE_REQ "الحقول المميزة بعلامة\nالنجمة إلزامية"
@@ -319,7 +319,7 @@ END
 /* Application title */
 STRINGTABLE
 BEGIN
-    IDS_APPNAME "إدارة خدمات LiberNT"
+    IDS_APPNAME "إدارة خدمات VerseOS"
     IDS_APPAUTHORS "Copyright (C) 2005-2007 by Ged Murphy (gedmurphy@reactos.org)"
 END
 

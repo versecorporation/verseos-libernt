@@ -40,5 +40,5 @@ STRINGTABLE
 BEGIN
     IDS_COMPAT_TITLE "Uyumluluk"
     IDS_FAILED_NETWORK "Bir ağ sürücüsü üzerinde olduğundan bu programda uyumluluk modları ayarlanamaz."
-    IDS_FAILED_PROTECTED "LiberNT'un bir parçası olduğundan bu programda uyumluluk modları ayarlanamaz."
+    IDS_FAILED_PROTECTED "VerseOS'un bir parçası olduğundan bu programda uyumluluk modları ayarlanamaz."
 END

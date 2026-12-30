@@ -34,7 +34,7 @@ HELP [commande]\n\n\
     IDS_ERASE "Supprime un ou plusieurs fichiers."
     IDS_EXIT "Quitte le programme CMD.EXE (interpréteur de commandes)."
     IDS_FOR "Lance une commande spécifique pour chaque fichier d'un ensemble de fichiers."
-    IDS_GOTO "Dirige l'interpréteur de commandes de LiberNT vers une ligne nommée dans un script batch."
+    IDS_GOTO "Dirige l'interpréteur de commandes de VerseOS vers une ligne nommée dans un script batch."
     IDS_HELP "Fournit des informations d'aide pour les commandes de LiberNT."
     IDS_IF "Exécute un traitement conditionnel dans des programmes batch."
     IDS_LABEL "Crée, change, ou supprime le nom de volume d'un disque."
@@ -60,6 +60,6 @@ HELP [commande]\n\n\
     IDS_TITLE "Définit le titre de la fenêtre pour une session de CMD.EXE."
     IDS_TYPE "Affiche le contenu d'un fichier texte."
     IDS_VER "Affiche la version de LiberNT."
-    IDS_VERIFY "Spécifie à LiberNT s'il faut vérifier que les fichiers sont correctement écrit sur un disque."
+    IDS_VERIFY "Spécifie à VerseOS s'il faut vérifier que les fichiers sont correctement écrit sur un disque."
     IDS_VOL "Affiche le nom de volume d'un disque et son numéro de série."
 END

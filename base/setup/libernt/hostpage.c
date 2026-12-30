@@ -1507,7 +1507,7 @@ RunAutomatic(
     {
         if (Host.LiberNTCount == 0)
         {
-            HostLog(L"No LiberNT installation to upgrade");
+            HostLog(L"No VerseOS installation to upgrade");
             return ERROR_NOT_FOUND;
         }
         Host.Selected = 0;

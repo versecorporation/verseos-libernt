@@ -83,7 +83,7 @@ ServiceBinary = %12%\xinputhid.sys
 LoadOrderGroup = Base
 
 [Strings]
-LiberNT = "LiberNT Project"
+LiberNT = "VerseOS Project"
 StdMfg = "(Standard system devices)"
 Classic.DeviceDesc = "Bluetooth XInput compatible input device"
 LowEnergy.DeviceDesc = "Bluetooth LE XInput compatible input device"

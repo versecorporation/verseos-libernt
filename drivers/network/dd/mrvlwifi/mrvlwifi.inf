@@ -73,7 +73,7 @@ HKR, , TypesSupported,   0x00010001, 7
 mrvlwifi.sys = 1
 
 [Strings]
-LiberNT             = "LiberNT Team"
+LiberNT             = "VerseOS Team"
 mrvl8797.DeviceDesc = "Marvell Avastar 88W8797 SDIO WiFi Adapter"
-mrvl.ServiceDesc    = "LiberNT Marvell 88W8797 WiFi Driver"
-DiskName            = "LiberNT Marvell 88W8797 WiFi Driver Installation Disk"
+mrvl.ServiceDesc    = "VerseOS Marvell 88W8797 WiFi Driver"
+DiskName            = "VerseOS Marvell 88W8797 WiFi Driver Installation Disk"

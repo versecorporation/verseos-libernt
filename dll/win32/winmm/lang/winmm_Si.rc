@@ -48,7 +48,7 @@ MIDIERR_STILLPLAYING, 		"Predvajanje še traja. Ponastavite napravo ali pa poča
 MIDIERR_NOMAP, 			"Razporeditve MIDI ni mogo1e najti. To je lahko posledica težav z gonilnikom, ali pa manjkajoč ali poškodovane datoteke MIDIMAP.CFG."
 MIDIERR_NOTREADY, 		"Prek vrat poteka prenos podatkov do naprave. Počakajte, da se prenos konča in poskusite znova."
 MIDIERR_NODEVICE, 		"Trenutna nastavitev MIDI se sklicuje na MIDI napravo, ki ni prisotna. Uporabite MIDI Mapper in spremenite nastavitve."
-MIDIERR_INVALIDSETUP, 		"Trenutna nastavitev MIDI je pošodovana. Namestite originalno datoteko MIDIMAP.CFG v sistemsko mapo LiberNT (System) in poskusite znova."
+MIDIERR_INVALIDSETUP, 		"Trenutna nastavitev MIDI je pošodovana. Namestite originalno datoteko MIDIMAP.CFG v sistemsko mapo VerseOS (System) in poskusite znova."
 
 /* MCI errors */
 MCIERR_INVALID_DEVICE_ID, 	"Neveljavna identifikacijska oznaka MCI naprave. Uporabite oznako, ki jo vrne odpiranje MCI naprave."

@@ -269,10 +269,10 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_PROGRESS_INFO_START "Το LiberNT προσπαθεί να εκκινήσει την παρακάτω υπηρεσία"
-    IDS_PROGRESS_INFO_STOP "Το LiberNT προσπαθεί να σταματήσει την παρακάτω υπηρεσία"
-    IDS_PROGRESS_INFO_PAUSE "Το LiberNT προσπαθεί να παύσει την παρακάτω υπηρεσία"
-    IDS_PROGRESS_INFO_RESUME "Το LiberNT προσπαθεί να συνεχίσει την παρακάτω υπηρεσία"
+    IDS_PROGRESS_INFO_START "Το VerseOS προσπαθεί να εκκινήσει την παρακάτω υπηρεσία"
+    IDS_PROGRESS_INFO_STOP "Το VerseOS προσπαθεί να σταματήσει την παρακάτω υπηρεσία"
+    IDS_PROGRESS_INFO_PAUSE "Το VerseOS προσπαθεί να παύσει την παρακάτω υπηρεσία"
+    IDS_PROGRESS_INFO_RESUME "Το VerseOS προσπαθεί να συνεχίσει την παρακάτω υπηρεσία"
     IDS_CREATE_SUCCESS "Η υπηρεσία δημιουργήθηκε επιτυχώς"
     IDS_DELETE_SUCCESS "Η υπηρεσία διαγράφηκε επιτυχώς"
     IDS_CREATE_REQ "Τα πεδία με έναν\nαστερίσκο είναι υποχρεωτικά"
@@ -319,7 +319,7 @@ END
 /* Application title */
 STRINGTABLE
 BEGIN
-    IDS_APPNAME "Διαχειριστής Υπηρεσιών του LiberNT"
+    IDS_APPNAME "Διαχειριστής Υπηρεσιών του VerseOS"
     IDS_APPAUTHORS "Copyright (C) 2005-2007 by Ged Murphy (gedmurphy@reactos.org)"
 END
 

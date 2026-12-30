@@ -1926,6 +1926,6 @@ static void __exit nk_exit(void)
 
 module_init(nk_init);
 module_exit(nk_exit);
-MODULE_DESCRIPTION("NTFS through the LiberNT NTFS library");
+MODULE_DESCRIPTION("NTFS through the VerseOS NTFS library");
 MODULE_LICENSE("Dual MIT/GPL");
 MODULE_ALIAS_FS("ntfslib");

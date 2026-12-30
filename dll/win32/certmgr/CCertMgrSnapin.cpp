@@ -9,7 +9,7 @@
 #include <atlstr.h>
 
 #define CERTMGR_COLUMN_COUNT 5
-#define CERTMGR_PRIVATE_FORMAT L"LiberNT Certificates Snap-in Cookie"
+#define CERTMGR_PRIVATE_FORMAT L"VerseOS Certificates Snap-in Cookie"
 
 static const BYTE CertMgrDefaultState[36] =
 {

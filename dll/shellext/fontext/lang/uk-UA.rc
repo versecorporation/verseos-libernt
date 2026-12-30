@@ -12,7 +12,7 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_REACTOS_FONTS_FOLDER "Папка шрифтів LiberNT"
+    IDS_REACTOS_FONTS_FOLDER "Папка шрифтів VerseOS"
     IDS_INSTALL_OK "Шрифти успішно інстальовано."
     IDS_INSTALL_FAILED "Не вдалося інсталювати шрифти."
     IDS_CONFIRM_DELETE_FONT "Видалити ці шрифти?"

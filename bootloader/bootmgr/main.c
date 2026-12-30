@@ -663,7 +663,7 @@ BmStartSelectedApplication(
         Startup->Profile != BM_PROFILE_SAFE_MODE_NETWORK && !FwDebugEnabled)
     {
         FwDebugEnable();
-        FwDebugAnnounce("LiberNT Boot Manager", TRUE);
+        FwDebugAnnounce("VerseOS Boot Manager", TRUE);
     }
 
     if (FwDebugEnabled && Startup->Profile != 0)
@@ -1085,7 +1085,7 @@ BlMain(VOID)
     ULONG Size, Default = 0, DefaultTool = MAXULONG, Sequence, i;
     LONG Timeout;
 
-    FwDebugAnnounce("LiberNT Boot Manager", TRUE);
+    FwDebugAnnounce("VerseOS Boot Manager", TRUE);
     Store = BmReadStore(BmStorePath, RTL_NUMBER_OF(BmStorePath), &Size);
 
     RtlStringCchCopyW(BmTitle, RTL_NUMBER_OF(BmTitle), BM_DEFAULT_TITLE);
@@ -1100,7 +1100,7 @@ BlMain(VOID)
             BcdGetBoolean(&BootMgr, BcdLibraryBoolean_DebuggerEnabled, &Debug) && Debug)
         {
             FwDebugEnable();
-            FwDebugAnnounce("LiberNT Boot Manager", TRUE);
+            FwDebugAnnounce("VerseOS Boot Manager", TRUE);
         }
 
         BmStore = Store;

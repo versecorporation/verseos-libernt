@@ -46,5 +46,5 @@ STRINGTABLE
 BEGIN
     IDS_COMPAT_TITLE "相容性"
     IDS_FAILED_NETWORK "相容模式無法在這個應用程式執行，因為程式位於網絡磁碟機內。"
-    IDS_FAILED_PROTECTED "相容模式無法在這個應用程式執行，因為程式是 LiberNT 的一部分。"
+    IDS_FAILED_PROTECTED "相容模式無法在這個應用程式執行，因為程式是 VerseOS 的一部分。"
 END

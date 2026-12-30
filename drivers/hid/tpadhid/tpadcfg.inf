@@ -45,7 +45,7 @@ ServiceBinary = %12%\kbdclass.sys
 LoadOrderGroup = Keyboard Class
 
 [Strings]
-LiberNT = "LiberNT Project"
+LiberNT = "VerseOS Project"
 StdMfg = "(Standard keyboards)"
 TpadCfg.DeviceDesc = "HID Touchpad Gesture Keys"
-TpadHid.ServiceDesc = "LiberNT HID Precision Touchpad Driver"
+TpadHid.ServiceDesc = "VerseOS HID Precision Touchpad Driver"

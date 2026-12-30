@@ -209,7 +209,7 @@ static AGENT *StartNewSession(const BYTE *sid, const WCHAR *user, BOOL question)
     info.pszzCompatibleIds = hardwareIds;
     info.CapabilityFlags = SWDeviceCapabilitiesRemovable | SWDeviceCapabilitiesSilentInstall |
                            SWDeviceCapabilitiesDriverRequired;
-    info.pszDeviceDescription = L"LiberNT Remote Display Adapter";
+    info.pszDeviceDescription = L"VerseOS Remote Display Adapter";
     creation = HeapAlloc(GetProcessHeap(), HEAP_ZERO_MEMORY, sizeof(*creation));
     if (!creation || !(creation->Ready = CreateEventW(NULL, TRUE, FALSE, NULL)))
     {

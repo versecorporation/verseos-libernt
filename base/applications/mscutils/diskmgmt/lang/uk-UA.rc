@@ -108,7 +108,7 @@ BEGIN
     IDS_SCHEME_GPT "Таблиця розділів GUID"
     IDS_SCHEME_MBR "Головний завантажувальний запис"
     IDS_SCHEME_RAW "Не ініціалізовано"
-    IDS_SYSTEM_VOLUME "Системний том LiberNT"
+    IDS_SYSTEM_VOLUME "Системний том VerseOS"
     IDS_BOOT_PARTITION "Використовується диспетчером завантаження"
     IDS_CAPTION_PARTITIONS "Розділів: %lu"
     IDS_LOCATION "Диск %lu, розділ %lu"

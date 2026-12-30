@@ -108,7 +108,7 @@ BEGIN
     IDS_SCHEME_GPT "جدول أقسام GUID"
     IDS_SCHEME_MBR "سجل الإقلاع الرئيسي"
     IDS_SCHEME_RAW "غير مهيأ"
-    IDS_SYSTEM_VOLUME "وحدة تخزين نظام LiberNT"
+    IDS_SYSTEM_VOLUME "وحدة تخزين نظام VerseOS"
     IDS_BOOT_PARTITION "يستخدمها مدير الإقلاع"
     IDS_CAPTION_PARTITIONS "%lu أقسام"
     IDS_LOCATION "القرص %lu، القسم %lu"

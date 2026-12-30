@@ -187,5 +187,5 @@ BEGIN
     IDS_EVENT_FIRST + 28 "Log Off"
     IDS_EVENT_FIRST + 29 "Log On"
     IDS_EVENT_FIRST + 30 "File Explorer"
-    IDS_EVENT_FIRST + 32 "LiberNT"
+    IDS_EVENT_FIRST + 32 "VerseOS"
 END

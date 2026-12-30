@@ -80,7 +80,7 @@ LoadOrderGroup = Extended Base
 
 [Strings]
 ; Non-localizable
-ReactOS="LiberNT Project"
+ReactOS="VerseOS Project"
 
 MSMice="Microsoft"
 
@@ -108,7 +108,7 @@ HID.ClassName="人性化介面裝置"
 StdMfg="（標準人性化介面裝置）"
 HID.DeviceDesc="USB 人性化介面裝置"
 HID_DEVICE="HID 相容裝置"
-ReactOS = "LiberNT 專案"
+ReactOS = "VerseOS 專案"
 HID_DEVICE_SYSTEM_GAME = "符合 HID 標準的遊戲控制器"
 USB\VID_045E&PID_0009.DeviceDesc = "Microsoft IntelliMouse (USB)"
 USB\VID_045E&PID_001E.DeviceDesc = "Microsoft IntelliMouse Explorer (USB)"
@@ -171,7 +171,7 @@ HID.ClassName="人体学接口设备"
 StdMfg="(标准人体学接口设备)"
 HID.DeviceDesc="USB 人体学接口设备"
 HID_DEVICE="HID 兼容设备"
-ReactOS = "LiberNT 项目"
+ReactOS = "VerseOS 项目"
 HID_DEVICE_SYSTEM_GAME = "符合 HID 标准的游戏控制器"
 USB\VID_045E&PID_0009.DeviceDesc = "Microsoft IntelliMouse (USB)"
 USB\VID_045E&PID_001E.DeviceDesc = "Microsoft IntelliMouse Explorer (USB)"

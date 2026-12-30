@@ -4,7 +4,7 @@ LANGUAGE LANG_FRENCH, SUBLANG_NEUTRAL
 
 IDD_SETUPFRAME DIALOGEX 0, 0, 420, 240
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_MINIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "Installation de LiberNT"
+CAPTION "Installation de VerseOS"
 FONT 8, "MS Shell Dlg"
 BEGIN
     LTEXT "", IDC_FRAME_TITLE, 120, 10, 290, 14, SS_NOPREFIX
@@ -96,7 +96,7 @@ BEGIN
     LTEXT "&Fuseau horaire :", IDC_STATIC, 0, 96, 95, 9
     COMBOBOX IDC_TIMEZONELIST, 100, 94, 190, 120, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
     AUTOCHECKBOX "Passer automatiquement à l'&heure d'été", IDC_AUTODAYLIGHT, 100, 111, 190, 10, WS_TABSTOP
-    LTEXT "Ce compte est membre du groupe Administrateurs. Si vous laissez le mot de passe vide, LiberNT ouvre automatiquement une session sur ce compte.", IDC_STATIC, 0, 130, 290, 26
+    LTEXT "Ce compte est membre du groupe Administrateurs. Si vous laissez le mot de passe vide, VerseOS ouvre automatiquement une session sur ce compte.", IDC_STATIC, 0, 130, 290, 26
 END
 
 IDD_READYPAGE DIALOGEX 0, 0, 290, 160
@@ -104,7 +104,7 @@ STYLE DS_SHELLFONT | DS_CONTROL | WS_CHILD
 FONT 8, "MS Shell Dlg"
 BEGIN
     EDITTEXT IDC_READY_SUMMARY, 0, 0, 290, 90, ES_MULTILINE | ES_READONLY | WS_VSCROLL | NOT WS_TABSTOP
-    LTEXT "LiberNT est en cours de développement. Utilisez-le pour l'évaluation et les tests, pas comme système d'exploitation principal. Il peut corrompre vos données ou endommager votre matériel.", IDC_READY_WARNING, 0, 97, 290, 32
+    LTEXT "VerseOS est en cours de développement. Utilisez-le pour l'évaluation et les tests, pas comme système d'exploitation principal. Il peut corrompre vos données ou endommager votre matériel.", IDC_READY_WARNING, 0, 97, 290, 32
     AUTOCHECKBOX "J'ai &compris, et j'ai sauvegardé les données que je veux conserver.", IDC_CONFIRM_INSTALL, 0, 136, 290, 20, BS_MULTILINE | BS_TOP | WS_TABSTOP
 END
 
@@ -164,11 +164,11 @@ BEGIN
     IDS_EXTEND_BUTTON "É&tendre"
     IDS_RESIZE_PENDING "Des modifications de partitions sont en attente. La réduction et l'extension prennent effet immédiatement : faites-les avant de créer, supprimer ou formater des partitions."
     IDS_RESIZE_FAILED "La partition n'a pas pu être redimensionnée."
-    IDS_CAPTION "Installation de LiberNT"
-    IDS_DRIVETITLE "Où voulez-vous installer LiberNT ?"
-    IDS_PROCESSTITLE "Installation de LiberNT"
-    IDS_PROCESSSUBTITLE "Préparation du disque, copie des fichiers, configuration de LiberNT et du chargeur de démarrage. Cela peut prendre quelques minutes."
-    IDS_ABORTSETUP "LiberNT n'est pas complètement installé sur votre ordinateur. Si vous quittez l'installation maintenant, vous devrez la relancer pour installer LiberNT. Voulez-vous vraiment quitter ?"
+    IDS_CAPTION "Installation de VerseOS"
+    IDS_DRIVETITLE "Où voulez-vous installer VerseOS ?"
+    IDS_PROCESSTITLE "Installation de VerseOS"
+    IDS_PROCESSSUBTITLE "Préparation du disque, copie des fichiers, configuration de VerseOS et du chargeur de démarrage. Cela peut prendre quelques minutes."
+    IDS_ABORTSETUP "VerseOS n'est pas complètement installé sur votre ordinateur. Si vous quittez l'installation maintenant, vous devrez la relancer pour installer LiberNT. Voulez-vous vraiment quitter ?"
     IDS_ABORTSETUP2 "Abandonner l'installation ?"
     IDS_NO_TXTSETUP_SIF "Impossible de trouver 'txtsetup.sif'.\nL'installation ne peut pas continuer."
     IDS_FINISH_NO_REBOOT "Redémarrez votre ordinateur pour démarrer LiberNT. Ne démarrez plus à partir du support d'installation.\n\nCliquez sur Redémarrer pour redémarrer votre ordinateur immédiatement.\nCliquez sur Différer pour quitter l'installation et redémarrer votre ordinateur plus tard."
@@ -183,11 +183,11 @@ END
 STRINGTABLE
 BEGIN
     IDS_DISKSUBTITLE "Sélectionnez une partition ou un espace non alloué. Hormis Réduire et Étendre, rien n'est modifié avant le clic sur Installer."
-    IDS_ACCOUNTZONESUBTITLE "Vous vous connectez à LiberNT avec ce compte. LiberNT affiche l'heure du fuseau que vous sélectionnez."
+    IDS_ACCOUNTZONESUBTITLE "Vous vous connectez à VerseOS avec ce compte. VerseOS affiche l'heure du fuseau que vous sélectionnez."
     IDS_READYTITLE "Prêt à installer"
     IDS_READYSUBTITLE "Vérifiez vos choix. L'installation commence à modifier vos disques lorsque vous cliquez sur Installer."
-    IDS_DONETITLE "LiberNT est installé"
-    IDS_ABORTTITLE "LiberNT n'a pas été installé"
+    IDS_DONETITLE "VerseOS est installé"
+    IDS_ABORTTITLE "VerseOS n'a pas été installé"
     IDS_DONE_REBOOT "Votre ordinateur redémarre dans quelques secondes pour démarrer LiberNT. Ne démarrez plus à partir du support d'installation.\n\nCliquez sur Redémarrer pour redémarrer maintenant."
     IDS_ABORT_REBOOT "L'installation ne s'est pas terminée. Votre ordinateur redémarre dans quelques secondes.\n\nCliquez sur Redémarrer pour redémarrer maintenant."
     IDS_BACKBTN "&Précédent"
@@ -222,14 +222,14 @@ STRINGTABLE
 BEGIN
     IDS_DISK_SELECT "Sélectionnez l'emplacement où installer LiberNT."
     IDS_DISK_NO_REGION "Cet espace est trop petit pour contenir une nouvelle partition."
-    IDS_DISK_NOT_BASIC "LiberNT ne peut pas être installé sur cette partition. Sélectionnez une partition principale ou un espace non alloué."
+    IDS_DISK_NOT_BASIC "VerseOS ne peut pas être installé sur cette partition. Sélectionnez une partition principale ou un espace non alloué."
     IDS_DISK_TOO_SMALL "Cette partition est trop petite pour installer LiberNT."
-    IDS_DISK_MBR_ON_UEFI "LiberNT ne peut pas être installé sur ce disque. Le disque sélectionné possède une table de partitions MBR. Sur les systèmes EFI, LiberNT ne peut être installé que sur des disques GPT."
-    IDS_DISK_GPT_ON_BIOS "LiberNT ne peut pas être installé sur ce disque. Le disque sélectionné utilise le style de partition GPT."
+    IDS_DISK_MBR_ON_UEFI "VerseOS ne peut pas être installé sur ce disque. Le disque sélectionné possède une table de partitions MBR. Sur les systèmes EFI, VerseOS ne peut être installé que sur des disques GPT."
+    IDS_DISK_GPT_ON_BIOS "VerseOS ne peut pas être installé sur ce disque. Le disque sélectionné utilise le style de partition GPT."
     IDS_DISK_NOT_FIRMWARE "Le microprogramme de cet ordinateur ne voit pas le disque sélectionné : LiberNT risque de ne pas pouvoir démarrer à partir de celui-ci.\n\nCliquez sur OK pour l'utiliser quand même."
-    IDS_DISK_NEW_SYSTEM "Pour que toutes les fonctionnalités de LiberNT fonctionnent correctement, l'installation crée aussi des partitions pour les fichiers système."
+    IDS_DISK_NEW_SYSTEM "Pour que toutes les fonctionnalités de VerseOS fonctionnent correctement, l'installation crée aussi des partitions pour les fichiers système."
     IDS_DISK_FORMAT_WARN "Si vous formatez cette partition, toutes les données qu'elle contient seront perdues. Sauvegardez d'abord les fichiers que vous voulez conserver."
-    IDS_DISK_FORMAT_NTFS "LiberNT s'installe sur NTFS. L'installation formate cette partition, et toutes les données qu'elle contient seront perdues."
+    IDS_DISK_FORMAT_NTFS "VerseOS s'installe sur NTFS. L'installation formate cette partition, et toutes les données qu'elle contient seront perdues."
     IDS_DISK_FORMAT_EXISTING "Cette partition contient déjà une installation de Windows ou de LiberNT. L'installation la formate, et toutes les données qu'elle contient seront perdues. Sélectionnez une autre partition pour la conserver."
     IDS_DISK_ERASE_WARN "Toutes les partitions du disque %lu, ainsi que toutes leurs données, sont supprimées au début de l'installation."
     IDS_NEWPART_RANGE "&Taille en Mo (jusqu'à %I64u) :"
@@ -249,25 +249,25 @@ BEGIN
     IDS_READY_LANGUAGE "Langue et région : %s"
     IDS_READY_KEYBOARD "Clavier : %s"
     IDS_LANGUAGETITLE "Choisissez votre langue et votre clavier"
-    IDS_LANGUAGESUBTITLE "L'installation et LiberNT utilisent cette langue et son format de date, d'heure, de nombre et de monnaie."
+    IDS_LANGUAGESUBTITLE "L'installation et VerseOS utilisent cette langue et son format de date, d'heure, de nombre et de monnaie."
 END
 
 STRINGTABLE
 BEGIN
-    IDS_INSTALL_FAILED "LiberNT n'a pas pu être installé"
+    IDS_INSTALL_FAILED "VerseOS n'a pas pu être installé"
     IDS_INSTALL_STEP_FAILED "%s\nL'étape a échoué avec l'état 0x%08lx."
     IDS_FORMAT_FAILED "L'installation n'a pas pu formater %s en %s.\n%s"
     IDS_CHECK_FAILED "L'installation a trouvé sur %s des erreurs qu'elle n'a pas pu réparer (état 0x%08lx). L'installation continue."
     IDS_SETUPLIB_MISSING "L'installation ne peut pas charger %s. Lancez libernt.exe depuis le dossier qui contient son dossier system32 et txtsetup.sif."
-    IDS_SETUP_ON_LIBERNT "LiberNT is running on this computer. To install LiberNT, start the computer from the LiberNT image. To upgrade this installation, use LiberNT Update."
+    IDS_SETUP_ON_LIBERNT "VerseOS is running on this computer. To install VerseOS, start the computer from the VerseOS image. To upgrade this installation, use VerseOS Update."
 END
 
 STRINGTABLE
 BEGIN
     IDS_OOBE_REGIONTITLE "Choisissez votre langue et votre clavier"
-    IDS_OOBE_REGIONSUBTITLE "LiberNT utilise cette langue, son format de date, d'heure, de nombre et de monnaie, et ce clavier pour la saisie."
+    IDS_OOBE_REGIONSUBTITLE "VerseOS utilise cette langue, son format de date, d'heure, de nombre et de monnaie, et ce clavier pour la saisie."
     IDS_APPSTITLE "Composants nécessaires à vos programmes"
-    IDS_APPSSUBTITLE "LiberNT les télécharge auprès de leurs éditeurs et les installe pour tous les comptes."
+    IDS_APPSSUBTITLE "VerseOS les télécharge auprès de leurs éditeurs et les installe pour tous les comptes."
     IDS_APPS_COL_NAME "Composant"
     IDS_APPS_COL_SOURCE "Téléchargé depuis"
     IDS_APPS_INSTALLED "%s (installé)"
@@ -281,7 +281,7 @@ BEGIN
     IDS_PKGQ_CANCELLED "Skipped"
     IDS_PKGQ_SUMMARY "%lu of %lu installed"
     IDS_PKGQ_ACTIVE "%lu in progress"
-    IDS_OOBE_FINISHTITLE "Préparation de LiberNT"
+    IDS_OOBE_FINISHTITLE "Préparation de VerseOS"
     IDS_OOBE_FINISHSUBTITLE "Cela peut prendre quelques minutes. Laissez votre ordinateur allumé."
     IDS_OOBE_APPLY_REGION "Application de votre langue et de votre clavier..."
     IDS_OOBE_APPLY_TIMEZONE "Réglage du fuseau horaire..."
@@ -294,7 +294,7 @@ BEGIN
     IDS_OOBE_ACCOUNT_FAILED "LiberNT n'a pas pu créer votre compte (erreur %lu). LiberNT ouvre une session sur le compte Utilisateur intégré à la place."
     IDS_OOBE_UNKNOWN_ERROR "Erreur inconnue"
     IDS_OOBE_STORAGETITLE "Utiliser tout votre espace de stockage"
-    IDS_OOBE_STORAGESUBTITLE "LiberNT peut agrandir le lecteur C: jusqu'à remplir le périphérique de stockage d'où il s'exécute."
+    IDS_OOBE_STORAGESUBTITLE "VerseOS peut agrandir le lecteur C: jusqu'à remplir le périphérique de stockage d'où il s'exécute."
     IDS_OOBE_STORAGE_INFO "Le lecteur C: fait %I64u Mo, dont %I64u Mo libres. Le reste du périphérique de stockage n'est pas encore utilisé."
     IDS_OOBE_EXPAND_FAILED "LiberNT n'a pas pu agrandir le lecteur C: (code de sortie de lntexpandstorage : %lu). La configuration continue ; vous pourrez réessayer plus tard avec lntexpandstorage dans l'invite de commandes."
     IDS_OOBE_APPS_SPACE "Les composants sélectionnés nécessitent environ %lu Mo ; %I64u Mo libres sur C:."
@@ -395,7 +395,7 @@ BEGIN
     LTEXT "", IDC_TYPE_WINSIZE, 12, 57, 136, 9, SS_NOPREFIX
     RTEXT "", IDC_TYPE_LNTSIZE, 148, 57, 136, 9, SS_NOPREFIX
     LTEXT "Démarrer par défaut :", IDC_TYPE_DEFAULT_LABEL, 12, 73, 62, 9
-    AUTORADIOBUTTON "&LiberNT", IDC_TYPE_DEFAULT_LIBERNT, 76, 72, 70, 10, WS_GROUP | WS_TABSTOP
+    AUTORADIOBUTTON "&VerseOS", IDC_TYPE_DEFAULT_LIBERNT, 76, 72, 70, 10, WS_GROUP | WS_TABSTOP
     AUTORADIOBUTTON "", IDC_TYPE_DEFAULT_WINDOWS, 150, 72, 120, 10
     ICON "", IDC_TYPE_WARNICON, 12, 87, 10, 10, SS_ICON | SS_REALSIZEIMAGE
     LTEXT "", IDC_TYPE_WARNING, 28, 87, 262, 36, SS_NOPREFIX
@@ -405,7 +405,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_TYPETITLE "Type d'installation"
-    IDS_TYPESUBTITLE "Choisissez comment LiberNT partage cet ordinateur."
+    IDS_TYPESUBTITLE "Choisissez comment VerseOS partage cet ordinateur."
     IDS_TYPE_FOUND "Cet ordinateur contient %s sur %s."
     IDS_TYPE_ALONGSIDE "Installer LiberNT &à côté de %s"
     IDS_TYPE_SPLITSIZE "%s: %s"
@@ -421,7 +421,7 @@ BEGIN
     IDS_TYPE_WINDOWS10 "Windows 10"
     IDS_TYPE_WINDOWS "Windows"
     IDS_READY_DEFAULTOS "Démarre par défaut : %s"
-    IDS_TYPE_LIBERNT "LiberNT"
+    IDS_TYPE_LIBERNT "VerseOS"
 END
 
 IDD_UPGRADEPAGE DIALOGEX 0, 0, 290, 160
@@ -433,29 +433,29 @@ BEGIN
     AUTORADIOBUTTON "", IDC_UPGRADE_NEW, 0, 36, 290, 10, WS_GROUP | WS_TABSTOP
     LTEXT "", IDC_UPGRADE_NOTE, 0, 56, 290, 44, SS_NOPREFIX
     LTEXT "Démarrer par défaut :", IDC_UPGRADE_DEFAULT_LABEL, 0, 105, 74, 9
-    AUTORADIOBUTTON "&LiberNT", IDC_UPGRADE_DEFAULT_LIBERNT, 76, 104, 70, 10, WS_GROUP | WS_TABSTOP
+    AUTORADIOBUTTON "&VerseOS", IDC_UPGRADE_DEFAULT_LIBERNT, 76, 104, 70, 10, WS_GROUP | WS_TABSTOP
     AUTORADIOBUTTON "", IDC_UPGRADE_DEFAULT_WINDOWS, 150, 104, 140, 10
     LTEXT "", IDC_UPGRADE_WARNING, 0, 118, 290, 40, SS_NOPREFIX
 END
 
 STRINGTABLE
 BEGIN
-    IDS_UPGRADETITLE "Mettre à niveau LiberNT"
-    IDS_UPGRADESUBTITLE "LiberNT est déjà installé sur cet ordinateur."
-    IDS_UPGRADE_NEW_INSTALL "&Nouvelle installation de LiberNT (avancée)"
-    IDS_UPGRADE_NEW_COPY "&Ne pas mettre à niveau : configurer cette copie de LiberNT"
+    IDS_UPGRADETITLE "Mettre à niveau VerseOS"
+    IDS_UPGRADESUBTITLE "VerseOS est déjà installé sur cet ordinateur."
+    IDS_UPGRADE_NEW_INSTALL "&Nouvelle installation de VerseOS (avancée)"
+    IDS_UPGRADE_NEW_COPY "&Ne pas mettre à niveau : configurer cette copie de VerseOS"
     IDS_UPGRADE_ENTRY "%s - %s"
-    IDS_UPGRADE_EARLIER "une version antérieure de LiberNT"
+    IDS_UPGRADE_EARLIER "une version antérieure de VerseOS"
     IDS_UPGRADE_NOTE "La mise à niveau remplace les fichiers système de LiberNT par cette version et conserve vos fichiers, les applications que vous avez installées, les comptes d'utilisateurs et les paramètres.\n\nCette version : %s"
     IDS_UPGRADE_HIBERNATED "LiberNT sur %s est en veille prolongée : il ne peut pas être mis à niveau sans risque. Démarrez-le, arrêtez-le complètement, puis relancez l'installation."
     IDS_UPGRADE_READYTITLE "Prêt pour la mise à niveau"
-    IDS_UPGRADE_READYSUBTITLE "Vérifiez votre choix. L'installation commence la mise à niveau de LiberNT lorsque vous cliquez sur Mise à niveau."
+    IDS_UPGRADE_READYSUBTITLE "Vérifiez votre choix. L'installation commence la mise à niveau de VerseOS lorsque vous cliquez sur Mise à niveau."
     IDS_UPGRADEBTN "&Mise à niveau"
     IDS_READY_UPGRADE "LiberNT sur %s passe de %s à %s."
-    IDS_READY_UPGRADE_KEEP "Vos fichiers, applications, comptes d'utilisateurs et paramètres sont conservés. Les fichiers système de LiberNT, les entrées de registre du système et le chargeur de démarrage sont remplacés. Aucune partition n'est créée, supprimée ou formatée."
-    IDS_UPGRADE_PROCESSTITLE "Mise à niveau de LiberNT"
+    IDS_READY_UPGRADE_KEEP "Vos fichiers, applications, comptes d'utilisateurs et paramètres sont conservés. Les fichiers système de VerseOS, les entrées de registre du système et le chargeur de démarrage sont remplacés. Aucune partition n'est créée, supprimée ou formatée."
+    IDS_UPGRADE_PROCESSTITLE "Mise à niveau de VerseOS"
     IDS_UPGRADE_PROCESSSUBTITLE "L'installation remplace les fichiers système, met à jour le registre et installe le chargeur de démarrage. Vos fichiers, applications et paramètres sont conservés. Cela peut prendre quelques minutes."
-    IDS_UPGRADE_DONETITLE "LiberNT est mis à niveau"
+    IDS_UPGRADE_DONETITLE "VerseOS est mis à niveau"
 END
 
 IDD_UPDATECHECKPAGE DIALOGEX 0, 0, 290, 160
@@ -485,19 +485,19 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_UPDATE_CHECKTITLE "LiberNT Update"
-    IDS_UPDATE_CHECKSUBTITLE "LiberNT recherche une version plus récente."
+    IDS_UPDATE_CHECKTITLE "VerseOS Update"
+    IDS_UPDATE_CHECKSUBTITLE "VerseOS recherche une version plus récente."
     IDS_UPDATE_CHECKING "Recherche de mises à jour..."
-    IDS_UPDATE_UNKNOWNBUILD "LiberNT ne peut pas rechercher de mises à jour car le numéro de build installé est inconnu."
+    IDS_UPDATE_UNKNOWNBUILD "VerseOS ne peut pas rechercher de mises à jour car le numéro de build installé est inconnu."
     IDS_UPDATE_UPTODATE "LiberNT est à jour (build %lu)."
     IDS_UPDATE_CHECKFAILED "LiberNT n'a pas pu rechercher de mises à jour (erreur 0x%08lx). Vérifiez la connexion réseau et réessayez plus tard."
-    IDS_UPDATE_TITLE "Une mise à jour de LiberNT est disponible"
+    IDS_UPDATE_TITLE "Une mise à jour de VerseOS est disponible"
     IDS_UPDATE_SUBTITLE "%s (mise à jour %lu)"
     IDS_UPDATE_SIZE "Taille du téléchargement : %s"
     IDS_UPDATE_DOWNLOADBTN "&Télécharger"
     IDS_UPDATE_LATERBTN "Plus &tard"
     IDS_UPDATE_DOWNLOADTITLE "Préparation de la mise à jour"
-    IDS_UPDATE_DOWNLOADSUBTITLE "Vous pouvez continuer à utiliser votre ordinateur pendant que LiberNT télécharge et prépare la mise à jour."
+    IDS_UPDATE_DOWNLOADSUBTITLE "Vous pouvez continuer à utiliser votre ordinateur pendant que VerseOS télécharge et prépare la mise à jour."
     IDS_UPDATE_DOWNLOADING "Téléchargement de %s"
     IDS_UPDATE_DOWNLOADED "%s sur %s"
     IDS_UPDATE_VERIFYING "Vérification du téléchargement de %s"
@@ -505,12 +505,12 @@ BEGIN
     IDS_UPDATE_PREPARING "Préparation du redémarrage vers l'installation de %s"
     IDS_UPDATE_STAGEFAILED "La mise à jour n'a pas pu être préparée (erreur 0x%08lx)."
     IDS_UPDATE_READYTITLE "Redémarrez pour installer la mise à jour"
-    IDS_UPDATE_READYSUBTITLE "LiberNT installe la mise à jour pendant le redémarrage."
+    IDS_UPDATE_READYSUBTITLE "VerseOS installe la mise à jour pendant le redémarrage."
     IDS_UPDATE_READYTEXT "%s est prête. Au redémarrage de votre ordinateur, LiberNT l'installe avant de démarrer, conserve vos fichiers, applications et paramètres, puis redémarre une nouvelle fois pour terminer. Cela prend quelques minutes.\n\nEnregistrez votre travail avant de redémarrer."
-    IDS_UPDATE_NOTIFYTITLE "Mise à jour de LiberNT disponible"
+    IDS_UPDATE_NOTIFYTITLE "Mise à jour de VerseOS disponible"
     IDS_UPDATE_NOTIFYTEXT "%s est disponible. Sélectionnez cette notification pour voir les nouveautés et la télécharger."
     IDS_UPDATE_NOTIFYSTAGED "%s est prête à être installée. Redémarrez votre ordinateur pour l'installer."
-    IDS_UPDATE_COMPLETETITLE "Finalisation de la mise à jour de LiberNT"
+    IDS_UPDATE_COMPLETETITLE "Finalisation de la mise à jour de VerseOS"
     IDS_UPDATE_COMPLETESUBTITLE "Vos fichiers, applications et paramètres sont conservés. Votre ordinateur redémarre une fois l'opération terminée."
     IDS_UPDATE_COMPLETE_REGISTRY "Mise à jour des paramètres système"
     IDS_UPDATE_COMPLETE_COMPONENTS "Configuration des composants système"
@@ -524,8 +524,8 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_HOST_STARTTITLE "Installer ou mettre à niveau LiberNT"
-    IDS_HOST_STARTSUBTITLE "LiberNT est déjà installé sur cet ordinateur."
+    IDS_HOST_STARTTITLE "Installer ou mettre à niveau VerseOS"
+    IDS_HOST_STARTSUBTITLE "VerseOS est déjà installé sur cet ordinateur."
     IDS_HOST_INSTALLNEW "&Installer une nouvelle copie de LiberNT à côté de %s"
     IDS_HOST_UPGRADENOTE "La mise à niveau remplace les fichiers système de LiberNT par cette version et conserve vos fichiers, les applications que vous avez installées, les comptes d'utilisateurs et les paramètres. L'ordinateur redémarre et LiberNT installe la mise à niveau pendant son démarrage.\n\nCette version : %s"
     IDS_HOST_INSTALLNOTE "%s cède une partie de son espace à une nouvelle partition, puis l'ordinateur redémarre sur l'installation de LiberNT, qui installe LiberNT dans cette partition.\n\nCette version : %s"
@@ -538,33 +538,33 @@ BEGIN
     IDS_HOST_READY_PREPARED "LiberNT est installé dans la partition de %s que l'installation a préparée précédemment."
     IDS_HOST_READY_RESTART "L'installation copie l'image de LiberNT (%s) dans cette partition, puis redémarre l'ordinateur sur l'installation de LiberNT, qui installe LiberNT dans cette partition. D'ici là, rien d'autre n'est modifié."
     IDS_HOST_READY_UPGRADE "L'installation copie l'image de LiberNT (%s) dans la partition de LiberNT et redémarre l'ordinateur. LiberNT installe la mise à niveau pendant son démarrage et la termine à la connexion d'un administrateur."
-    IDS_HOST_PROCESSTITLE "Préparation de l'installation de LiberNT"
+    IDS_HOST_PROCESSTITLE "Préparation de l'installation de VerseOS"
     IDS_HOST_PROCESSSUBTITLE "L'installation prépare le disque et le menu de démarrage. L'ordinateur redémarre une fois l'opération terminée."
     IDS_HOST_STEP_SHRINK "Réduction de %s..."
     IDS_HOST_STEP_CREATE "Création de la partition de LiberNT..."
     IDS_HOST_STEP_FORMAT "Formatage de la partition de LiberNT..."
     IDS_HOST_STEP_COPY "Copie de l'image de LiberNT..."
     IDS_HOST_STEP_CHECK "Vérification de l'image copiée..."
-    IDS_HOST_STEP_BOOT "Ajout de l'installation de LiberNT au menu de démarrage..."
+    IDS_HOST_STEP_BOOT "Ajout de l'installation de VerseOS au menu de démarrage..."
     IDS_HOST_STEP_STAGE "Préparation de la mise à niveau..."
     IDS_HOST_PROGRESS "%I64u Mo sur %I64u Mo"
-    IDS_HOST_DONETITLE "L'installation de LiberNT est prête"
-    IDS_HOST_DONE "L'installation est préparée. L'ordinateur redémarre sur l'installation de LiberNT dans quelques secondes. Enregistrez d'abord votre travail dans les autres applications, ou sélectionnez Différer : l'installation de LiberNT démarrera alors au prochain redémarrage de l'ordinateur."
+    IDS_HOST_DONETITLE "L'installation de VerseOS est prête"
+    IDS_HOST_DONE "L'installation est préparée. L'ordinateur redémarre sur l'installation de VerseOS dans quelques secondes. Enregistrez d'abord votre travail dans les autres applications, ou sélectionnez Différer : l'installation de VerseOS démarrera alors au prochain redémarrage de l'ordinateur."
     IDS_HOST_UPGRADEDONETITLE "La mise à niveau est prête"
-    IDS_HOST_UPGRADEDONE "La mise à niveau est préparée. L'ordinateur redémarre dans quelques secondes et LiberNT installe la mise à niveau pendant son démarrage. Enregistrez d'abord votre travail dans les autres applications, ou sélectionnez Différer : la mise à niveau démarrera alors au prochain redémarrage de l'ordinateur."
-    IDS_HOST_FAILEDTITLE "L'installation n'a pas pu préparer LiberNT"
+    IDS_HOST_UPGRADEDONE "La mise à niveau est préparée. L'ordinateur redémarre dans quelques secondes et VerseOS installe la mise à niveau pendant son démarrage. Enregistrez d'abord votre travail dans les autres applications, ou sélectionnez Différer : la mise à niveau démarrera alors au prochain redémarrage de l'ordinateur."
+    IDS_HOST_FAILEDTITLE "L'installation n'a pas pu préparer VerseOS"
     IDS_HOST_FAILED "L'installation s'est arrêtée à cette étape : %s\n\nErreur %lu (0x%08lx)."
-    IDS_HOST_CANNOTTITLE "LiberNT ne peut pas être installé depuis Windows"
+    IDS_HOST_CANNOTTITLE "VerseOS ne peut pas être installé depuis Windows"
     IDS_HOST_NOTMEDIA "Lancez l'installation depuis l'image de LiberNT : ouvrez le fichier .iso de LiberNT dans l'Explorateur de fichiers, puis exécutez setup.exe depuis le lecteur qui s'ouvre."
-    IDS_HOST_WRONGARCH "Cette image de LiberNT est conçue pour une autre architecture de processeur que celle de cet ordinateur. Téléchargez l'image de LiberNT conçue pour cet ordinateur."
-    IDS_HOST_NOUEFI "Windows a démarré cet ordinateur en mode BIOS hérité. L'installation ne peut installer LiberNT depuis Windows que sur les ordinateurs qui démarrent en mode UEFI. Démarrez plutôt l'ordinateur à partir de l'image de LiberNT."
-    IDS_HOST_NOGPT "Windows se trouve sur un disque qui n'utilise pas le style de partition GPT. L'installation ne peut installer LiberNT depuis Windows que sur des disques GPT. Démarrez plutôt l'ordinateur à partir de l'image de LiberNT."
+    IDS_HOST_WRONGARCH "Cette image de VerseOS est conçue pour une autre architecture de processeur que celle de cet ordinateur. Téléchargez l'image de VerseOS conçue pour cet ordinateur."
+    IDS_HOST_NOUEFI "Windows a démarré cet ordinateur en mode BIOS hérité. L'installation ne peut installer VerseOS depuis Windows que sur les ordinateurs qui démarrent en mode UEFI. Démarrez plutôt l'ordinateur à partir de l'image de LiberNT."
+    IDS_HOST_NOGPT "Windows se trouve sur un disque qui n'utilise pas le style de partition GPT. L'installation ne peut installer VerseOS depuis Windows que sur des disques GPT. Démarrez plutôt l'ordinateur à partir de l'image de LiberNT."
     IDS_HOST_NOESP "L'installation ne trouve pas la partition système EFI qui démarre Windows (erreur %lu)."
     IDS_HOST_ESPFULL "La partition système EFI a besoin de %s d'espace libre pour les fichiers de démarrage de l'installation de LiberNT."
     IDS_HOST_SECUREBOOT_TITLE "Désactivez d'abord le démarrage sécurisé"
-    IDS_HOST_SECUREBOOT "Le démarrage sécurisé est activé. Le chargeur de démarrage de LiberNT n'est pas signé pour le démarrage sécurisé : cet ordinateur refuserait de le lancer. Désactivez le démarrage sécurisé dans les paramètres du microprogramme, démarrez Windows, puis relancez l'installation."
+    IDS_HOST_SECUREBOOT "Le démarrage sécurisé est activé. Le chargeur de démarrage de VerseOS n'est pas signé pour le démarrage sécurisé : cet ordinateur refuserait de le lancer. Désactivez le démarrage sécurisé dans les paramètres du microprogramme, démarrez Windows, puis relancez l'installation."
     IDS_HOST_FIRMWAREBTN "Redémarrer vers les paramètres du microprogramme"
-    IDS_HOST_PENDING_TITLE "L'installation de LiberNT est prête à continuer"
+    IDS_HOST_PENDING_TITLE "L'installation de VerseOS est prête à continuer"
     IDS_HOST_PENDING "L'installation a déjà préparé une partition de %s pour LiberNT sur cet ordinateur. Continuez pour copier de nouveau l'image et redémarrer sur l'installation de LiberNT, ou annulez la préparation pour rendre l'espace à %s."
     IDS_HOST_CONTINUEBTN "Continuer l'installation"
     IDS_HOST_UNDOBTN "Annuler la préparation"
@@ -578,8 +578,8 @@ BEGIN
     IDS_HOST_CHECKINGSIZE "Windows calcule l'espace que %s peut céder à LiberNT..."
     IDS_HOST_IMAGENOTE "%s cède une partie de son espace à une nouvelle partition, et l'installation y installe LiberNT à partir de cette image. L'ordinateur redémarre ensuite sur LiberNT.\n\nCette version : %s"
     IDS_HOST_READY_IMAGE "L'installation installe LiberNT à partir de l'image (%s) dans cette partition et l'ajoute au menu de démarrage, puis redémarre l'ordinateur sur LiberNT."
-    IDS_HOST_IMAGEPROCESSTITLE "Installation de LiberNT"
-    IDS_HOST_STEP_INSTALLBOOT "Ajout de LiberNT au menu de démarrage..."
-    IDS_HOST_INSTALLEDTITLE "LiberNT est installé"
-    IDS_HOST_INSTALLED "LiberNT est installé. L'ordinateur redémarre sur LiberNT dans quelques secondes. Enregistrez d'abord votre travail dans les autres applications, ou sélectionnez Différer : LiberNT démarrera alors au prochain redémarrage de l'ordinateur."
+    IDS_HOST_IMAGEPROCESSTITLE "Installation de VerseOS"
+    IDS_HOST_STEP_INSTALLBOOT "Ajout de VerseOS au menu de démarrage..."
+    IDS_HOST_INSTALLEDTITLE "VerseOS est installé"
+    IDS_HOST_INSTALLED "VerseOS est installé. L'ordinateur redémarre sur VerseOS dans quelques secondes. Enregistrez d'abord votre travail dans les autres applications, ou sélectionnez Différer : VerseOS démarrera alors au prochain redémarrage de l'ordinateur."
 END

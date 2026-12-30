@@ -22,7 +22,7 @@ HKR, , IconPath, 0x00010000, "%%SystemRoot%%\System32\setupapi.dll,-70"
 
 [Strings]
 ; Non-localizable
-LiberNT = "LiberNT Project"
+LiberNT = "VerseOS Project"
 
 ; Localizable
 ExtensionClassName = "Extensions"

@@ -86,17 +86,17 @@ END
 
 IDD_NETWORKINITPAGE DIALOGEX 0, 0, 317, 143
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "LiberNT Setup"
+CAPTION "VerseOS Setup"
 FONT 8, "MS Shell Dlg"
 BEGIN
     ICON IDI_NET_SETUP, IDC_STATIC, 21, 10, 20, 20
-    LTEXT "Please wait while LiberNT installs networking components.", IDC_STATIC, 53, 7, 240, 20
+    LTEXT "Please wait while VerseOS installs networking components.", IDC_STATIC, 53, 7, 240, 20
     CONTROL "", IDC_INSTALL_PROGRESS, "msctls_progress32", PBS_SMOOTH | WS_CHILD | WS_VISIBLE | WS_BORDER, 21, 58, 275, 11
 END
 
 IDD_NETWORKSETTINGSPAGE DIALOGEX 0, 0, 317, 143
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "Instalador de LiberNT"
+CAPTION "Instalador de VerseOS"
 FONT 8, "MS Shell Dlg"
 BEGIN
     ICON IDI_NET_SETUP, IDC_STATIC, 21, 10, 20, 20
@@ -109,7 +109,7 @@ END
 
 IDD_NETWORKCOMPONENTPAGE DIALOGEX 0, 0, 317, 143
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "Instalador de LiberNT"
+CAPTION "Instalador de VerseOS"
 FONT 8, "MS Shell Dlg"
 BEGIN
     LTEXT "Dispositivo:", IDC_STATIC, 33, 2, 100, 20
@@ -124,7 +124,7 @@ END
 
 IDD_NETWORKDOMAINPAGE DIALOGEX 0, 0, 317, 143
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "Instalador de LiberNT"
+CAPTION "Instalador de VerseOS"
 FONT 8, "MS Shell Dlg"
 BEGIN
     LTEXT "¿Desea que este equipo sea miembro de un dominio?\n\
@@ -192,6 +192,6 @@ BEGIN
     IDS_NETWORKCOMPONENTSUBTITLE "Determina cuáles componentes de red se usarán en su equipo. Para añadir nuevos componentes, haga click en Instalar."
     IDS_NETWORKDOMAINTITLE "Grupo de trabajo o dominio del equipo"
     IDS_NETWORKDOMAINSUBTITLE "Un dominio es un grupo de equipos definido por un administrador de red. Un grupo de trabajo es un grupo de equipos que comparten el mismo nombre."
-    IDS_REACTOS_SETUP "Instalador de LiberNT"
+    IDS_REACTOS_SETUP "Instalador de VerseOS"
     IDS_WZD_DOMAIN_NAME "La instalación no puede continuar\nhasta que ingrese el nombre de\nsu dominio o grupo de trabajo."
 END

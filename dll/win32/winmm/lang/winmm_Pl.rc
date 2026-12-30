@@ -47,7 +47,7 @@ MIDIERR_STILLPLAYING, 		"Nie można wykonać tej operacji w czasie, gdy dane mul
 MIDIERR_NOMAP, 			"Nie można odnaleźć mapowania urządzenia MIDI. Może to być spowodowane problemem ze sterownikiem albo brakiem lub uszkodzeniem pliku MIDIMAP.CFG."
 MIDIERR_NOTREADY, 		"Port przesyła dane do urządzenia. Poczekaj, aż dane zostaną przesłane i spróbuj ponownie."
 MIDIERR_NODEVICE, 		"Bieżące ustawienia mapowania MIDI odwołują się do urządzenia MIDI, które nie jest zainstalowane w systemie. Użyj Mapowania MIDI do edycji ustawień."
-MIDIERR_INVALIDSETUP, 		"Bieżące ustawienia MIDI są uszkodzone. Skopiuj oryginalny plik MIDIMAP.CFG do katalogu LiberNT SYSTEM, a następnie spróbuj ponownie."
+MIDIERR_INVALIDSETUP, 		"Bieżące ustawienia MIDI są uszkodzone. Skopiuj oryginalny plik MIDIMAP.CFG do katalogu VerseOS SYSTEM, a następnie spróbuj ponownie."
 
 /* MCI errors */
 MCIERR_INVALID_DEVICE_ID, 	"Nieprawidłowy identyfikator urządzenia MCI. Użyj identyfikatora zwróconego podczas otwierania urządzenia MCI."

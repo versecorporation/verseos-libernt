@@ -73,7 +73,7 @@ HKR, , TypesSupported,   0x00010001, 7
 vwifi.sys = 1
 
 [Strings]
-LiberNT          = "LiberNT Team"
-vwifi.DeviceDesc = "LiberNT Virtual Native 802.11 Adapter"
-vwifi.ServiceDesc = "LiberNT Virtual WiFi Driver"
-DiskName         = "LiberNT Virtual WiFi Driver Installation Disk"
+LiberNT          = "VerseOS Team"
+vwifi.DeviceDesc = "VerseOS Virtual Native 802.11 Adapter"
+vwifi.ServiceDesc = "VerseOS Virtual WiFi Driver"
+DiskName         = "VerseOS Virtual WiFi Driver Installation Disk"

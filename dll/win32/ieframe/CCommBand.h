@@ -32,7 +32,7 @@ class CCommBand :
     HRESULT GetBrowserUrl(BSTR *pUrl);
 
 public:
-    DECLARE_WND_CLASS_EX(L"LiberNT CommBand", 0, COLOR_WINDOW)
+    DECLARE_WND_CLASS_EX(L"VerseOS CommBand", 0, COLOR_WINDOW)
 
     void FinalRelease()
     {

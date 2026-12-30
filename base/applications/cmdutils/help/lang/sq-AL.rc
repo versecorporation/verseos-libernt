@@ -32,7 +32,7 @@ HELP [command]\n\n\
     IDS_ERASE "Fshin një ose më shumë dokumenta."
     IDS_EXIT "Del nga programi CMD.EXE (interpretuesi i komandave)."
     IDS_FOR "Ekzekuton një komandë të specifikuar për secilin dokument në një grup dokumentësh."
-    IDS_GOTO "Drejton përkthyesin e komandave te LiberNT në një linjë të emërtuar të programit batch."
+    IDS_GOTO "Drejton përkthyesin e komandave te VerseOS në një linjë të emërtuar të programit batch."
     IDS_HELP "Ofron informacione Ndihmë për komandat e LiberNT."
     IDS_IF "Kryen përpunimin e kushtëzuar në programet batch."
     IDS_LABEL "Krijon, ndryshon, apo fshin etiketën e vëllimit te një hardisdisku."
@@ -58,6 +58,6 @@ HELP [command]\n\n\
     IDS_TITLE "Vendos titullin e dritares për një seancë CMD.EXE."
     IDS_TYPE "Shfaq përmbajtjen e një tekst skedari."
     IDS_VER "Shfaq versionin e LiberNT."
-    IDS_VERIFY "Thuai LiberNT-it për të verifikuar që dosjet tuaja janë të shkruara saktesisht ne harddisk."
+    IDS_VERIFY "Thuai VerseOS-it për të verifikuar që dosjet tuaja janë të shkruara saktesisht ne harddisk."
     IDS_VOL "Paraqet një emërtim te vëllimit ne hardddisk dhe numrin serial."
 END

@@ -47,7 +47,7 @@ MIDIERR_STILLPLAYING, 		"Nuk mund të ktheni këtë operacion, ndërsa të dhën
 MIDIERR_NOMAP, 			"Një hartë MIDI nuk u gjet. Nuk mund të jetë një problem me të shoferit, ose fotografi MIDIMAP.CFG mund të jenë të korruptuar ose të humbur."
 MIDIERR_NOTREADY, 		"Porti është duke transmetuar të dhënat për pajisjen. Prisni derisa të dhënat janë transmetuar, dhe pastaj provoni përsëri."
 MIDIERR_NODEVICE, 		"Ndërtuesi aktual MIDI Mapper i referohet një pajisje MIDI që nuk është i instaluar në sistemin. Përdorimi MIDI Mapper për të redaktuar ndërtuesin."
-MIDIERR_INVALIDSETUP, 		"Skema aktuale MIDI është i dëmtuar. Kopjoni origjinal MIDIMAP.CFG dokument e skedarëve të SISTEMIT LiberNT, dhe pastaj provoni përsëri."
+MIDIERR_INVALIDSETUP, 		"Skema aktuale MIDI është i dëmtuar. Kopjoni origjinal MIDIMAP.CFG dokument e skedarëve të SISTEMIT VerseOS, dhe pastaj provoni përsëri."
 
 /* MCI errors */
 MCIERR_INVALID_DEVICE_ID, 	"ID MCI pajisje pavlefshme. Përdorimi ID kthyer kur hapni pajisjen MCI."

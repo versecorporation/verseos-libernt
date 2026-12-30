@@ -601,7 +601,7 @@ BEGIN
     IDS_FILTER_OPEN "图片|*.lpaint;*.psd;*.png;*.jpg;*.jpeg;*.jpe;*.jfif;*.bmp;*.dib;*.gif;*.tif;*.tiff;*.ico;*.emf;*.wmf|所有文件|*.*|"
     IDS_FILTER_SAVE "带图层的画图文件 (*.lpaint)|*.lpaint|PNG (*.png)|*.png|JPEG (*.jpg)|*.jpg|BMP (*.bmp)|*.bmp|GIF (*.gif)|*.gif|TIFF (*.tif)|*.tif|Photoshop (*.psd)|*.psd|"
     IDS_FILTER_EXPORT "PNG (*.png)|*.png|JPEG (*.jpg)|*.jpg|BMP (*.bmp)|*.bmp|GIF (*.gif)|*.gif|TIFF (*.tif)|*.tif|Photoshop (*.psd)|*.psd|"
-    IDS_ABOUT "LiberNT 画图"
+    IDS_ABOUT "VerseOS 画图"
     IDS_REPLACE "“%s”已存在。是否替换？"
     IDS_TOOL_ELLIPSE "椭圆选择 (M)"
     IDS_TOOL_POLYGON "多边形选择 (L)"

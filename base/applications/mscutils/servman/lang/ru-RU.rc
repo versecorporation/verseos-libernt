@@ -269,10 +269,10 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_PROGRESS_INFO_START "LiberNT запускает службу"
-    IDS_PROGRESS_INFO_STOP "LiberNT останавливает службу"
-    IDS_PROGRESS_INFO_PAUSE "LiberNT приостанавливает службу"
-    IDS_PROGRESS_INFO_RESUME "LiberNT возобновляет службу"
+    IDS_PROGRESS_INFO_START "VerseOS запускает службу"
+    IDS_PROGRESS_INFO_STOP "VerseOS останавливает службу"
+    IDS_PROGRESS_INFO_PAUSE "VerseOS приостанавливает службу"
+    IDS_PROGRESS_INFO_RESUME "VerseOS возобновляет службу"
     IDS_CREATE_SUCCESS "Создание службы успешно завершено"
     IDS_DELETE_SUCCESS "Удаление службы успешно завершено"
     IDS_CREATE_REQ "* = обязательные поля"
@@ -319,7 +319,7 @@ END
 /* Application title */
 STRINGTABLE
 BEGIN
-    IDS_APPNAME "Диспетчер служб LiberNT"
+    IDS_APPNAME "Диспетчер служб VerseOS"
     IDS_APPAUTHORS "Copyright (C) 2005-2007 by Ged Murphy (gedmurphy@reactos.org)"
 END
 

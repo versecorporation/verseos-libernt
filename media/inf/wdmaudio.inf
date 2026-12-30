@@ -36,4 +36,4 @@ portcls.sys,,,0x0100
 ; TODO: drmkaud, the filter that removes the protection from audio data
 
 [Strings]
-LiberNT = "LiberNT Project"
+LiberNT = "VerseOS Project"

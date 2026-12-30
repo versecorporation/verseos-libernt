@@ -47,7 +47,7 @@ MIDIERR_STILLPLAYING, 		"Tidak bisa melakukan operasi ini sementara data media m
 MIDIERR_NOMAP, 			"Peta MIDI tidak ditemukan. Mungkin ada masalah dengan driver, atau file MIDIMAP.CFG rusak atau hilang."
 MIDIERR_NOTREADY, 		"Gerbang sedang mengirimkan data ke device. Tunggu sampai data selesai dikirim, dan kemudian coba lagi."
 MIDIERR_NODEVICE, 		"Setup MIDI Mapper saat ini merujuk ke MIDI device yang tidak terinstalasi pada sistem. Gunakan MIDI Mapper untuk mengedit setup."
-MIDIERR_INVALIDSETUP, 		"Setup MIDI saat ini rusak. Copy file original MIDIMAP.CFG ke direktori LiberNT SYSTEM, dan kemudian coba lagi."
+MIDIERR_INVALIDSETUP, 		"Setup MIDI saat ini rusak. Copy file original MIDIMAP.CFG ke direktori VerseOS SYSTEM, dan kemudian coba lagi."
 
 /* MCI errors */
 MCIERR_INVALID_DEVICE_ID, 	"MCI device ID tidak benar. Gunakan ID yang dihasilkan saat membuka MCI device."

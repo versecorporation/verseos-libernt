@@ -14,7 +14,7 @@ CAPTION "電腦名稱"
 FONT 9, "新細明體"
 BEGIN
     ICON IDI_COMPNAME, IDC_STATIC, 4, 3, 26, 24, SS_ICON
-    LTEXT "LiberNT 使用以下資訊來標識您在網絡上的電腦。", IDC_STATIC, 40, 5, 204, 20
+    LTEXT "VerseOS 使用以下資訊來標識您在網絡上的電腦。", IDC_STATIC, 40, 5, 204, 20
     LTEXT "電腦描述：", IDC_STATIC, 7, 40, 90, 9
     EDITTEXT IDC_COMPDESC, 98, 38, 146, 13, WS_CHILD | WS_VISIBLE | WS_TABSTOP
     LTEXT "完整的電腦名稱：", IDC_STATIC, 7, 68, 85, 9

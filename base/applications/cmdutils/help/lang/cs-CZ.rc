@@ -35,7 +35,7 @@ HELP [command]\n\n\
     IDS_ERASE "Odstraní jeden nebo vícero souborů."
     IDS_EXIT "Ukončí program CMD.EXE (interpreter příkazů)."
     IDS_FOR "Spustí určitý příkaz pro každý soubor v množině souborů."
-    IDS_GOTO "Navede interpreter příkazového řádku LiberNT na označený řádek v dávkovém souboru."
+    IDS_GOTO "Navede interpreter příkazového řádku VerseOS na označený řádek v dávkovém souboru."
     IDS_HELP "Poskytuje informace nápovědy pro příkazy LiberNT."
     IDS_IF "Provede podmíněné vyhodnocení v dávkovém souboru."
     IDS_LABEL "Vytvoří, změní nebo smaže název svazku disku."
@@ -61,6 +61,6 @@ HELP [command]\n\n\
     IDS_TITLE "Nastaví titulek okna pro sezení CMD.EXE."
     IDS_TYPE "Zobrazí obsah textového souboru."
     IDS_VER "Zobrazí verzi LiberNT."
-    IDS_VERIFY "Určí LiberNT jestli má ověřit, že vaše soubory byly zapsány na disk správně."
+    IDS_VERIFY "Určí VerseOS jestli má ověřit, že vaše soubory byly zapsány na disk správně."
     IDS_VOL "Zobrazí název a sériové číslo svazku disku."
 END

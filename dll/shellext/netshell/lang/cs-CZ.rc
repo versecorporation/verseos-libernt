@@ -78,17 +78,17 @@ END
 
 IDD_NETWORKINITPAGE DIALOGEX 0, 0, 317, 143
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "LiberNT Setup"
+CAPTION "VerseOS Setup"
 FONT 8, "MS Shell Dlg"
 BEGIN
     ICON IDI_NET_SETUP, IDC_STATIC, 21, 10, 20, 20
-    LTEXT "Please wait while LiberNT installs networking components.", IDC_STATIC, 53, 7, 240, 20
+    LTEXT "Please wait while VerseOS installs networking components.", IDC_STATIC, 53, 7, 240, 20
     CONTROL "", IDC_INSTALL_PROGRESS, "msctls_progress32", PBS_SMOOTH | WS_CHILD | WS_VISIBLE | WS_BORDER, 21, 58, 275, 11
 END
 
 IDD_NETWORKSETTINGSPAGE DIALOGEX 0, 0, 317, 143
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "Instalátor LiberNT"
+CAPTION "Instalátor VerseOS"
 FONT 8, "MS Shell Dlg"
 BEGIN
     ICON IDI_NET_SETUP, IDC_STATIC, 21, 10, 20, 20
@@ -101,7 +101,7 @@ END
 
 IDD_NETWORKCOMPONENTPAGE DIALOGEX 0, 0, 317, 143
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "Instalátor LiberNT"
+CAPTION "Instalátor VerseOS"
 FONT 8, "MS Shell Dlg"
 BEGIN
     LTEXT "Pro zařízení:", IDC_STATIC, 33, 2, 100, 20
@@ -116,7 +116,7 @@ END
 
 IDD_NETWORKDOMAINPAGE DIALOGEX 0, 0, 317, 143
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "Instalátor LiberNT"
+CAPTION "Instalátor VerseOS"
 FONT 8, "MS Shell Dlg"
 BEGIN
     LTEXT "Má být tento počítač součástí domény?\n\
@@ -184,6 +184,6 @@ BEGIN
     IDS_NETWORKCOMPONENTSUBTITLE "Určete, které síťové součásti jsou používány. Přidání nové součásti provedete kliknutím na Instalovat."
     IDS_NETWORKDOMAINTITLE "Doména nebo pracovní skupina"
     IDS_NETWORKDOMAINSUBTITLE "Doména je skupina počítaču definovaná správcem sítě. Pracovní skupina je skupina počítačů sdilející název pracovní skupiny."
-    IDS_REACTOS_SETUP "Instalátor LiberNT"
+    IDS_REACTOS_SETUP "Instalátor VerseOS"
     IDS_WZD_DOMAIN_NAME "Instalátor nemůže pokračovat dokud\nnezadáte jméno domény\nnebo pracovní skupiny."
 END

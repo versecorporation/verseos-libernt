@@ -40,7 +40,7 @@ AddService = , 0x00000002
 
 [Strings]
 ; Non-localizable
-LiberNT = "LiberNT Project"
+LiberNT = "VerseOS Project"
 
 ; Localizable
 SoftwareComponentClassName = "Software components"

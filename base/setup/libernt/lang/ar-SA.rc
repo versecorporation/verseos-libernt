@@ -4,7 +4,7 @@ LANGUAGE LANG_ARABIC, SUBLANG_NEUTRAL
 
 IDD_SETUPFRAME DIALOGEX 0, 0, 420, 240
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_MINIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "إعداد LiberNT"
+CAPTION "إعداد VerseOS"
 FONT 8, "MS Shell Dlg"
 BEGIN
     LTEXT "", IDC_FRAME_TITLE, 120, 10, 290, 14, SS_NOPREFIX
@@ -96,7 +96,7 @@ BEGIN
     LTEXT "المنطقة ال&زمنية:", IDC_STATIC, 0, 96, 95, 9
     COMBOBOX IDC_TIMEZONELIST, 100, 94, 190, 120, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
     AUTOCHECKBOX "الضبط التلقائي لل&توقيت الصيفي", IDC_AUTODAYLIGHT, 100, 111, 190, 10, WS_TABSTOP
-    LTEXT "هذا الحساب عضو في مجموعة Administrators. إذا تركت كلمة المرور فارغة، يسجّل LiberNT الدخول إليه تلقائيًا.", IDC_STATIC, 0, 130, 290, 26
+    LTEXT "هذا الحساب عضو في مجموعة Administrators. إذا تركت كلمة المرور فارغة، يسجّل VerseOS الدخول إليه تلقائيًا.", IDC_STATIC, 0, 130, 290, 26
 END
 
 IDD_READYPAGE DIALOGEX 0, 0, 290, 160
@@ -104,7 +104,7 @@ STYLE DS_SHELLFONT | DS_CONTROL | WS_CHILD
 FONT 8, "MS Shell Dlg"
 BEGIN
     EDITTEXT IDC_READY_SUMMARY, 0, 0, 290, 90, ES_MULTILINE | ES_READONLY | WS_VSCROLL | NOT WS_TABSTOP
-    LTEXT "LiberNT قيد التطوير النشط. استخدمه للتقييم والاختبار، وليس كنظام التشغيل الرئيسي لديك. قد يؤدي إلى تلف بياناتك أو إتلاف أجهزتك.", IDC_READY_WARNING, 0, 97, 290, 28
+    LTEXT "VerseOS قيد التطوير النشط. استخدمه للتقييم والاختبار، وليس كنظام التشغيل الرئيسي لديك. قد يؤدي إلى تلف بياناتك أو إتلاف أجهزتك.", IDC_READY_WARNING, 0, 97, 290, 28
     AUTOCHECKBOX "أ&فهم ذلك، وقد نسخت احتياطيًا البيانات التي أريد الاحتفاظ بها.", IDC_CONFIRM_INSTALL, 0, 132, 290, 20, BS_MULTILINE | BS_TOP | WS_TABSTOP
 END
 
@@ -164,11 +164,11 @@ BEGIN
     IDS_EXTEND_BUTTON "&توسيع"
     IDS_RESIZE_PENDING "هناك تغييرات على الأقسام بانتظار التطبيق. يسري التقليص والتوسيع فورًا، لذا قم بهما قبل إنشاء الأقسام أو حذفها أو تهيئتها."
     IDS_RESIZE_FAILED "تعذّر تغيير حجم القسم."
-    IDS_CAPTION "إعداد LiberNT"
-    IDS_DRIVETITLE "أين تريد تثبيت LiberNT؟"
-    IDS_PROCESSTITLE "جارٍ تثبيت LiberNT"
-    IDS_PROCESSSUBTITLE "يجهّز برنامج الإعداد القرص وينسخ الملفات ويكوّن LiberNT ويثبّت محمّل الإقلاع. قد يستغرق ذلك بضع دقائق."
-    IDS_ABORTSETUP "لم يتم تثبيت LiberNT بالكامل على الكمبيوتر. إذا أنهيت الإعداد الآن، فستحتاج إلى تشغيله مرة أخرى لتثبيت LiberNT. هل تريد الإنهاء فعلاً؟"
+    IDS_CAPTION "إعداد VerseOS"
+    IDS_DRIVETITLE "أين تريد تثبيت VerseOS؟"
+    IDS_PROCESSTITLE "جارٍ تثبيت VerseOS"
+    IDS_PROCESSSUBTITLE "يجهّز برنامج الإعداد القرص وينسخ الملفات ويكوّن VerseOS ويثبّت محمّل الإقلاع. قد يستغرق ذلك بضع دقائق."
+    IDS_ABORTSETUP "لم يتم تثبيت VerseOS بالكامل على الكمبيوتر. إذا أنهيت الإعداد الآن، فستحتاج إلى تشغيله مرة أخرى لتثبيت LiberNT. هل تريد الإنهاء فعلاً؟"
     IDS_ABORTSETUP2 "إلغاء التثبيت؟"
     IDS_NO_TXTSETUP_SIF "تعذّر العثور على 'txtsetup.sif'.\nلا يمكن لبرنامج الإعداد المتابعة."
     IDS_FINISH_NO_REBOOT "أعد تشغيل الكمبيوتر لبدء LiberNT. لا تقم بالإقلاع من وسائط التثبيت مرة أخرى.\n\nانقر فوق إعادة التشغيل لإعادة تشغيل الكمبيوتر الآن.\nانقر فوق تأجيل لإنهاء برنامج التثبيت وإعادة تشغيل الكمبيوتر لاحقًا."
@@ -183,11 +183,11 @@ END
 STRINGTABLE
 BEGIN
     IDS_DISKSUBTITLE "حدد قسمًا أو مساحة غير مخصصة. باستثناء التقليص والتوسيع، لا يغيّر الإعداد أقراصك إلا بعد النقر فوق تثبيت."
-    IDS_ACCOUNTZONESUBTITLE "تسجّل الدخول إلى LiberNT بهذا الحساب. يعرض LiberNT وقت المنطقة الزمنية التي تحددها."
+    IDS_ACCOUNTZONESUBTITLE "تسجّل الدخول إلى VerseOS بهذا الحساب. يعرض VerseOS وقت المنطقة الزمنية التي تحددها."
     IDS_READYTITLE "جاهز للتثبيت"
     IDS_READYSUBTITLE "راجع اختياراتك. يبدأ الإعداد في تغيير أقراصك عند النقر فوق تثبيت."
-    IDS_DONETITLE "تم تثبيت LiberNT"
-    IDS_ABORTTITLE "لم يتم تثبيت LiberNT"
+    IDS_DONETITLE "تم تثبيت VerseOS"
+    IDS_ABORTTITLE "لم يتم تثبيت VerseOS"
     IDS_DONE_REBOOT "ستتم إعادة تشغيل الكمبيوتر خلال ثوانٍ لبدء LiberNT. لا تقم بالإقلاع من وسائط التثبيت مرة أخرى.\n\nانقر فوق إعادة التشغيل لإعادة التشغيل الآن."
     IDS_ABORT_REBOOT "لم يكتمل الإعداد. ستتم إعادة تشغيل الكمبيوتر خلال ثوانٍ.\n\nانقر فوق إعادة التشغيل لإعادة التشغيل الآن."
     IDS_BACKBTN "&السابق"
@@ -222,14 +222,14 @@ STRINGTABLE
 BEGIN
     IDS_DISK_SELECT "حدد مكان تثبيت LiberNT."
     IDS_DISK_NO_REGION "هذه المساحة صغيرة جدًا لاستيعاب قسم جديد."
-    IDS_DISK_NOT_BASIC "لا يمكن تثبيت LiberNT على هذا القسم. حدد قسمًا أساسيًا أو مساحة غير مخصصة."
+    IDS_DISK_NOT_BASIC "لا يمكن تثبيت VerseOS على هذا القسم. حدد قسمًا أساسيًا أو مساحة غير مخصصة."
     IDS_DISK_TOO_SMALL "هذا القسم صغير جدًا لتثبيت LiberNT."
-    IDS_DISK_MBR_ON_UEFI "لا يمكن تثبيت LiberNT على محرك الأقراص هذا. يحتوي محرك الأقراص المحدد على جدول أقسام MBR. على أنظمة EFI، لا يمكن تثبيت LiberNT إلا على محركات أقراص GPT."
-    IDS_DISK_GPT_ON_BIOS "لا يمكن تثبيت LiberNT على محرك الأقراص هذا. يستخدم محرك الأقراص المحدد نمط أقسام GPT."
+    IDS_DISK_MBR_ON_UEFI "لا يمكن تثبيت VerseOS على محرك الأقراص هذا. يحتوي محرك الأقراص المحدد على جدول أقسام MBR. على أنظمة EFI، لا يمكن تثبيت VerseOS إلا على محركات أقراص GPT."
+    IDS_DISK_GPT_ON_BIOS "لا يمكن تثبيت VerseOS على محرك الأقراص هذا. يستخدم محرك الأقراص المحدد نمط أقسام GPT."
     IDS_DISK_NOT_FIRMWARE "لا يرى البرنامج الثابت لهذا الكمبيوتر محرك الأقراص المحدد، لذا قد لا يبدأ LiberNT منه.\n\nانقر فوق موافق لاستخدامه على أي حال."
-    IDS_DISK_NEW_SYSTEM "للتأكد من عمل جميع ميزات LiberNT بشكل صحيح، ينشئ برنامج الإعداد أيضًا أقسامًا لملفات النظام."
+    IDS_DISK_NEW_SYSTEM "للتأكد من عمل جميع ميزات VerseOS بشكل صحيح، ينشئ برنامج الإعداد أيضًا أقسامًا لملفات النظام."
     IDS_DISK_FORMAT_WARN "إذا قمت بتهيئة هذا القسم، فستُفقد كل البيانات المخزنة عليه. انسخ احتياطيًا أولاً أي ملفات تريد الاحتفاظ بها."
-    IDS_DISK_FORMAT_NTFS "يُثبَّت LiberNT على NTFS. يهيّئ برنامج الإعداد هذا القسم، وستُفقد كل البيانات المخزنة عليه."
+    IDS_DISK_FORMAT_NTFS "يُثبَّت VerseOS على NTFS. يهيّئ برنامج الإعداد هذا القسم، وستُفقد كل البيانات المخزنة عليه."
     IDS_DISK_FORMAT_EXISTING "يحتوي هذا القسم بالفعل على تثبيت Windows أو LiberNT. يهيّئه برنامج الإعداد، وستُفقد كل البيانات المخزنة عليه. حدد قسمًا آخر للاحتفاظ به."
     IDS_DISK_ERASE_WARN "تُحذف كل الأقسام على محرك الأقراص %lu، وكل البيانات المخزنة عليها، عند بدء التثبيت."
     IDS_NEWPART_RANGE "ال&حجم بالميغابايت (حتى %I64u):"
@@ -249,25 +249,25 @@ BEGIN
     IDS_READY_LANGUAGE "اللغة والمنطقة: %s"
     IDS_READY_KEYBOARD "لوحة المفاتيح: %s"
     IDS_LANGUAGETITLE "اختر اللغة ولوحة المفاتيح"
-    IDS_LANGUAGESUBTITLE "يستخدم برنامج الإعداد وLiberNT هذه اللغة وتنسيقها للتواريخ والأوقات والأرقام والعملة."
+    IDS_LANGUAGESUBTITLE "يستخدم برنامج الإعداد وVerseOS هذه اللغة وتنسيقها للتواريخ والأوقات والأرقام والعملة."
 END
 
 STRINGTABLE
 BEGIN
-    IDS_INSTALL_FAILED "تعذّر تثبيت LiberNT"
+    IDS_INSTALL_FAILED "تعذّر تثبيت VerseOS"
     IDS_INSTALL_STEP_FAILED "%s\nفشلت الخطوة بالحالة 0x%08lx."
     IDS_FORMAT_FAILED "تعذّر على برنامج الإعداد تهيئة %s بنظام %s.\n%s"
     IDS_CHECK_FAILED "عثر برنامج الإعداد على أخطاء في %s تعذّر إصلاحها (الحالة 0x%08lx). يستمر الإعداد."
     IDS_SETUPLIB_MISSING "لا يستطيع برنامج الإعداد تحميل %s. شغّل libernt.exe من المجلد الذي يحتوي على مجلد system32 الخاص به وعلى txtsetup.sif."
-    IDS_SETUP_ON_LIBERNT "LiberNT is running on this computer. To install LiberNT, start the computer from the LiberNT image. To upgrade this installation, use LiberNT Update."
+    IDS_SETUP_ON_LIBERNT "VerseOS is running on this computer. To install VerseOS, start the computer from the VerseOS image. To upgrade this installation, use VerseOS Update."
 END
 
 STRINGTABLE
 BEGIN
     IDS_OOBE_REGIONTITLE "اختر اللغة ولوحة المفاتيح"
-    IDS_OOBE_REGIONSUBTITLE "يستخدم LiberNT هذه اللغة وتنسيقها للتواريخ والأوقات والأرقام والعملة، ولوحة المفاتيح هذه للكتابة."
+    IDS_OOBE_REGIONSUBTITLE "يستخدم VerseOS هذه اللغة وتنسيقها للتواريخ والأوقات والأرقام والعملة، ولوحة المفاتيح هذه للكتابة."
     IDS_APPSTITLE "احصل على المكونات التي تحتاجها معظم البرامج"
-    IDS_APPSSUBTITLE "ينزّلها LiberNT من ناشريها ويثبّتها لكل الحسابات."
+    IDS_APPSSUBTITLE "ينزّلها VerseOS من ناشريها ويثبّتها لكل الحسابات."
     IDS_APPS_COL_NAME "المكوّن"
     IDS_APPS_COL_SOURCE "مصدر التنزيل"
     IDS_APPS_INSTALLED "%s (مثبت)"
@@ -281,7 +281,7 @@ BEGIN
     IDS_PKGQ_CANCELLED "Skipped"
     IDS_PKGQ_SUMMARY "%lu of %lu installed"
     IDS_PKGQ_ACTIVE "%lu in progress"
-    IDS_OOBE_FINISHTITLE "جارٍ تجهيز LiberNT"
+    IDS_OOBE_FINISHTITLE "جارٍ تجهيز VerseOS"
     IDS_OOBE_FINISHSUBTITLE "قد يستغرق ذلك بضع دقائق. أبقِ الكمبيوتر قيد التشغيل."
     IDS_OOBE_APPLY_REGION "جارٍ تطبيق اللغة ولوحة المفاتيح..."
     IDS_OOBE_APPLY_TIMEZONE "جارٍ تعيين المنطقة الزمنية..."
@@ -294,7 +294,7 @@ BEGIN
     IDS_OOBE_ACCOUNT_FAILED "تعذّر على LiberNT إنشاء حسابك (الخطأ %lu). يسجّل LiberNT الدخول إلى حساب User المضمّن بدلاً من ذلك."
     IDS_OOBE_UNKNOWN_ERROR "خطأ غير معروف"
     IDS_OOBE_STORAGETITLE "استخدم كل مساحة التخزين"
-    IDS_OOBE_STORAGESUBTITLE "يمكن لـ LiberNT توسيع محرك الأقراص C: ليملأ جهاز التخزين الذي يعمل منه."
+    IDS_OOBE_STORAGESUBTITLE "يمكن لـ VerseOS توسيع محرك الأقراص C: ليملأ جهاز التخزين الذي يعمل منه."
     IDS_OOBE_STORAGE_INFO "حجم محرك الأقراص C: هو %I64u ميغابايت منها %I64u ميغابايت حرة. بقية جهاز التخزين غير مستخدمة بعد."
     IDS_OOBE_EXPAND_FAILED "تعذّر على LiberNT توسيع محرك الأقراص C: (رمز خروج lntexpandstorage هو %lu). يستمر الإعداد؛ يمكنك المحاولة لاحقًا باستخدام lntexpandstorage في موجه الأوامر."
     IDS_OOBE_APPS_SPACE "تحتاج المكونات المحددة إلى نحو %lu ميغابايت. يحتوي محرك الأقراص C: على %I64u ميغابايت حرة."
@@ -395,7 +395,7 @@ BEGIN
     LTEXT "", IDC_TYPE_WINSIZE, 12, 57, 136, 9, SS_NOPREFIX
     RTEXT "", IDC_TYPE_LNTSIZE, 148, 57, 136, 9, SS_NOPREFIX
     LTEXT "البدء افتراضيًا:", IDC_TYPE_DEFAULT_LABEL, 12, 73, 62, 9
-    AUTORADIOBUTTON "&LiberNT", IDC_TYPE_DEFAULT_LIBERNT, 76, 72, 70, 10, WS_GROUP | WS_TABSTOP
+    AUTORADIOBUTTON "&VerseOS", IDC_TYPE_DEFAULT_LIBERNT, 76, 72, 70, 10, WS_GROUP | WS_TABSTOP
     AUTORADIOBUTTON "", IDC_TYPE_DEFAULT_WINDOWS, 150, 72, 120, 10
     ICON "", IDC_TYPE_WARNICON, 12, 87, 10, 10, SS_ICON | SS_REALSIZEIMAGE
     LTEXT "", IDC_TYPE_WARNING, 28, 87, 262, 36, SS_NOPREFIX
@@ -405,7 +405,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_TYPETITLE "نوع التثبيت"
-    IDS_TYPESUBTITLE "اختر كيف يتشارك LiberNT هذا الكمبيوتر."
+    IDS_TYPESUBTITLE "اختر كيف يتشارك VerseOS هذا الكمبيوتر."
     IDS_TYPE_FOUND "يحتوي هذا الكمبيوتر على %s في %s."
     IDS_TYPE_ALONGSIDE "تثبيت LiberNT &بجانب %s"
     IDS_TYPE_SPLITSIZE "%s: %s"
@@ -421,7 +421,7 @@ BEGIN
     IDS_TYPE_WINDOWS10 "Windows 10"
     IDS_TYPE_WINDOWS "Windows"
     IDS_READY_DEFAULTOS "يبدأ افتراضيًا: %s"
-    IDS_TYPE_LIBERNT "LiberNT"
+    IDS_TYPE_LIBERNT "VerseOS"
 END
 
 IDD_UPGRADEPAGE DIALOGEX 0, 0, 290, 160
@@ -433,29 +433,29 @@ BEGIN
     AUTORADIOBUTTON "", IDC_UPGRADE_NEW, 0, 36, 290, 10, WS_GROUP | WS_TABSTOP
     LTEXT "", IDC_UPGRADE_NOTE, 0, 56, 290, 44, SS_NOPREFIX
     LTEXT "البدء افتراضيًا:", IDC_UPGRADE_DEFAULT_LABEL, 0, 105, 74, 9
-    AUTORADIOBUTTON "&LiberNT", IDC_UPGRADE_DEFAULT_LIBERNT, 76, 104, 70, 10, WS_GROUP | WS_TABSTOP
+    AUTORADIOBUTTON "&VerseOS", IDC_UPGRADE_DEFAULT_LIBERNT, 76, 104, 70, 10, WS_GROUP | WS_TABSTOP
     AUTORADIOBUTTON "", IDC_UPGRADE_DEFAULT_WINDOWS, 150, 104, 140, 10
     LTEXT "", IDC_UPGRADE_WARNING, 0, 118, 290, 40, SS_NOPREFIX
 END
 
 STRINGTABLE
 BEGIN
-    IDS_UPGRADETITLE "ترقية LiberNT"
-    IDS_UPGRADESUBTITLE "LiberNT مثبّت بالفعل على هذا الكمبيوتر."
-    IDS_UPGRADE_NEW_INSTALL "&مخصص: ثبّت نسخة جديدة من LiberNT (متقدم)"
-    IDS_UPGRADE_NEW_COPY "&عدم الترقية: قم بإعداد هذه النسخة من LiberNT بدلاً من ذلك"
+    IDS_UPGRADETITLE "ترقية VerseOS"
+    IDS_UPGRADESUBTITLE "VerseOS مثبّت بالفعل على هذا الكمبيوتر."
+    IDS_UPGRADE_NEW_INSTALL "&مخصص: ثبّت نسخة جديدة من VerseOS (متقدم)"
+    IDS_UPGRADE_NEW_COPY "&عدم الترقية: قم بإعداد هذه النسخة من VerseOS بدلاً من ذلك"
     IDS_UPGRADE_ENTRY "%s - %s"
-    IDS_UPGRADE_EARLIER "إصدار سابق من LiberNT"
+    IDS_UPGRADE_EARLIER "إصدار سابق من VerseOS"
     IDS_UPGRADE_NOTE "تستبدل الترقية ملفات نظام LiberNT بهذا الإصدار، وتحتفظ بملفاتك والتطبيقات التي ثبّتها وحسابات المستخدمين والإعدادات.\n\nهذا الإصدار: %s"
     IDS_UPGRADE_HIBERNATED "LiberNT على %s في وضع الإسبات، لذا لا يمكن ترقيته بأمان. ابدأ تشغيله، ثم أوقف تشغيله بالكامل، ثم ابدأ الإعداد مرة أخرى."
     IDS_UPGRADE_READYTITLE "جاهز للترقية"
-    IDS_UPGRADE_READYSUBTITLE "راجع اختيارك. يبدأ الإعداد في ترقية LiberNT عند النقر فوق ترقية."
+    IDS_UPGRADE_READYSUBTITLE "راجع اختيارك. يبدأ الإعداد في ترقية VerseOS عند النقر فوق ترقية."
     IDS_UPGRADEBTN "&ترقية"
     IDS_READY_UPGRADE "تتم ترقية LiberNT على %s من %s إلى %s."
-    IDS_READY_UPGRADE_KEEP "يتم الاحتفاظ بملفاتك وتطبيقاتك وحسابات المستخدمين والإعدادات. يتم استبدال ملفات نظام LiberNT وإدخالات السجل الخاصة بالنظام ومحمّل الإقلاع. لا يتم إنشاء أي قسم أو حذفه أو تهيئته."
-    IDS_UPGRADE_PROCESSTITLE "جارٍ ترقية LiberNT"
+    IDS_READY_UPGRADE_KEEP "يتم الاحتفاظ بملفاتك وتطبيقاتك وحسابات المستخدمين والإعدادات. يتم استبدال ملفات نظام VerseOS وإدخالات السجل الخاصة بالنظام ومحمّل الإقلاع. لا يتم إنشاء أي قسم أو حذفه أو تهيئته."
+    IDS_UPGRADE_PROCESSTITLE "جارٍ ترقية VerseOS"
     IDS_UPGRADE_PROCESSSUBTITLE "يستبدل الإعداد ملفات النظام، ويحدّث السجل، ويثبّت محمّل الإقلاع. يتم الاحتفاظ بملفاتك وتطبيقاتك وإعداداتك. قد يستغرق ذلك بضع دقائق."
-    IDS_UPGRADE_DONETITLE "تمت ترقية LiberNT"
+    IDS_UPGRADE_DONETITLE "تمت ترقية VerseOS"
 END
 
 IDD_UPDATECHECKPAGE DIALOGEX 0, 0, 290, 160
@@ -485,19 +485,19 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_UPDATE_CHECKTITLE "تحديث LiberNT"
-    IDS_UPDATE_CHECKSUBTITLE "يبحث LiberNT عن إصدار أحدث."
+    IDS_UPDATE_CHECKTITLE "تحديث VerseOS"
+    IDS_UPDATE_CHECKSUBTITLE "يبحث VerseOS عن إصدار أحدث."
     IDS_UPDATE_CHECKING "جارٍ البحث عن تحديثات..."
-    IDS_UPDATE_UNKNOWNBUILD "يتعذر على LiberNT البحث عن تحديثات لأن رقم الإصدار المثبّت غير معروف."
+    IDS_UPDATE_UNKNOWNBUILD "يتعذر على VerseOS البحث عن تحديثات لأن رقم الإصدار المثبّت غير معروف."
     IDS_UPDATE_UPTODATE "LiberNT محدّث (الإصدار %lu)."
     IDS_UPDATE_CHECKFAILED "تعذّر على LiberNT البحث عن تحديثات (الخطأ 0x%08lx). تحقق من الاتصال بالشبكة وحاول مرة أخرى لاحقًا."
-    IDS_UPDATE_TITLE "يتوفر تحديث لـ LiberNT"
+    IDS_UPDATE_TITLE "يتوفر تحديث لـ VerseOS"
     IDS_UPDATE_SUBTITLE "%s (التحديث %lu)"
     IDS_UPDATE_SIZE "حجم التنزيل: %s"
     IDS_UPDATE_DOWNLOADBTN "&تنزيل"
     IDS_UPDATE_LATERBTN "إعادة التشغيل &لاحقًا"
     IDS_UPDATE_DOWNLOADTITLE "جارٍ تجهيز التحديث"
-    IDS_UPDATE_DOWNLOADSUBTITLE "يمكنك متابعة استخدام الكمبيوتر بينما ينزّل LiberNT التحديث ويجهّزه."
+    IDS_UPDATE_DOWNLOADSUBTITLE "يمكنك متابعة استخدام الكمبيوتر بينما ينزّل VerseOS التحديث ويجهّزه."
     IDS_UPDATE_DOWNLOADING "جارٍ تنزيل %s"
     IDS_UPDATE_DOWNLOADED "%s من %s"
     IDS_UPDATE_VERIFYING "جارٍ التحقق من تنزيل %s"
@@ -505,12 +505,12 @@ BEGIN
     IDS_UPDATE_PREPARING "جارٍ التحضير لإعادة التشغيل إلى الإعداد من أجل %s"
     IDS_UPDATE_STAGEFAILED "تعذّر تجهيز التحديث (الخطأ 0x%08lx)."
     IDS_UPDATE_READYTITLE "أعد التشغيل لتثبيت التحديث"
-    IDS_UPDATE_READYSUBTITLE "يثبّت LiberNT التحديث أثناء إعادة التشغيل."
+    IDS_UPDATE_READYSUBTITLE "يثبّت VerseOS التحديث أثناء إعادة التشغيل."
     IDS_UPDATE_READYTEXT "%s جاهز. عند إعادة تشغيل الكمبيوتر، يثبّته LiberNT قبل أن يبدأ، ويحتفظ بملفاتك وتطبيقاتك وإعداداتك، ثم يعيد التشغيل مرة أخرى للإنهاء. يستغرق ذلك بضع دقائق.\n\nاحفظ عملك قبل إعادة التشغيل."
-    IDS_UPDATE_NOTIFYTITLE "يتوفر تحديث لـ LiberNT"
+    IDS_UPDATE_NOTIFYTITLE "يتوفر تحديث لـ VerseOS"
     IDS_UPDATE_NOTIFYTEXT "%s متوفر. حدد هذا الإشعار لمعرفة الجديد وتنزيله."
     IDS_UPDATE_NOTIFYSTAGED "%s جاهز للتثبيت. أعد تشغيل الكمبيوتر لتثبيته."
-    IDS_UPDATE_COMPLETETITLE "جارٍ إنهاء تحديث LiberNT"
+    IDS_UPDATE_COMPLETETITLE "جارٍ إنهاء تحديث VerseOS"
     IDS_UPDATE_COMPLETESUBTITLE "يتم الاحتفاظ بملفاتك وتطبيقاتك وإعداداتك. ستتم إعادة تشغيل الكمبيوتر عند الانتهاء."
     IDS_UPDATE_COMPLETE_REGISTRY "جارٍ تحديث إعدادات النظام"
     IDS_UPDATE_COMPLETE_COMPONENTS "جارٍ تكوين مكونات النظام"
@@ -524,8 +524,8 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_HOST_STARTTITLE "تثبيت LiberNT أو ترقيته"
-    IDS_HOST_STARTSUBTITLE "LiberNT مثبّت بالفعل على هذا الكمبيوتر."
+    IDS_HOST_STARTTITLE "تثبيت VerseOS أو ترقيته"
+    IDS_HOST_STARTSUBTITLE "VerseOS مثبّت بالفعل على هذا الكمبيوتر."
     IDS_HOST_INSTALLNEW "&تثبيت نسخة جديدة من LiberNT بجانب %s"
     IDS_HOST_UPGRADENOTE "تستبدل الترقية ملفات نظام LiberNT بهذا الإصدار، وتحتفظ بملفاتك والتطبيقات التي ثبّتها وحسابات المستخدمين والإعدادات. تتم إعادة تشغيل الكمبيوتر، ويثبّت LiberNT الترقية أثناء بدء التشغيل.\n\nهذا الإصدار: %s"
     IDS_HOST_INSTALLNOTE "يمنح %s جزءًا من مساحته لقسم جديد، وتتم إعادة تشغيل الكمبيوتر إلى إعداد LiberNT، الذي يثبّت LiberNT هناك.\n\nهذا الإصدار: %s"
@@ -538,33 +538,33 @@ BEGIN
     IDS_HOST_READY_PREPARED "يتم تثبيت LiberNT في القسم بحجم %s الذي جهّزه الإعداد سابقًا."
     IDS_HOST_READY_RESTART "ينسخ الإعداد صورة LiberNT ‏(%s) إلى ذلك القسم، ثم يعيد تشغيل الكمبيوتر إلى إعداد LiberNT، الذي يثبّت LiberNT هناك. حتى ذلك الحين، لا يتغير أي شيء آخر."
     IDS_HOST_READY_UPGRADE "ينسخ الإعداد صورة LiberNT ‏(%s) إلى قسم LiberNT ويعيد تشغيل الكمبيوتر. يثبّت LiberNT الترقية أثناء بدء التشغيل، وينهيها عندما يسجّل أحد المسؤولين الدخول."
-    IDS_HOST_PROCESSTITLE "جارٍ تجهيز إعداد LiberNT"
+    IDS_HOST_PROCESSTITLE "جارٍ تجهيز إعداد VerseOS"
     IDS_HOST_PROCESSSUBTITLE "يجهّز الإعداد القرص وقائمة الإقلاع. ستتم إعادة تشغيل الكمبيوتر عند الانتهاء."
     IDS_HOST_STEP_SHRINK "جارٍ تقليص %s..."
     IDS_HOST_STEP_CREATE "جارٍ إنشاء قسم LiberNT..."
     IDS_HOST_STEP_FORMAT "جارٍ تهيئة قسم LiberNT..."
     IDS_HOST_STEP_COPY "جارٍ نسخ صورة LiberNT..."
     IDS_HOST_STEP_CHECK "جارٍ التحقق من الصورة المنسوخة..."
-    IDS_HOST_STEP_BOOT "جارٍ إضافة إعداد LiberNT إلى قائمة الإقلاع..."
+    IDS_HOST_STEP_BOOT "جارٍ إضافة إعداد VerseOS إلى قائمة الإقلاع..."
     IDS_HOST_STEP_STAGE "جارٍ تجهيز الترقية..."
     IDS_HOST_PROGRESS "%I64u ميغابايت من %I64u ميغابايت"
-    IDS_HOST_DONETITLE "إعداد LiberNT جاهز"
-    IDS_HOST_DONE "جهّز الإعداد التثبيت. ستتم إعادة تشغيل الكمبيوتر إلى إعداد LiberNT خلال ثوانٍ. احفظ عملك في التطبيقات الأخرى أولاً، أو حدد تأجيل: عندها يبدأ إعداد LiberNT في المرة التالية التي تتم فيها إعادة تشغيل الكمبيوتر."
+    IDS_HOST_DONETITLE "إعداد VerseOS جاهز"
+    IDS_HOST_DONE "جهّز الإعداد التثبيت. ستتم إعادة تشغيل الكمبيوتر إلى إعداد VerseOS خلال ثوانٍ. احفظ عملك في التطبيقات الأخرى أولاً، أو حدد تأجيل: عندها يبدأ إعداد VerseOS في المرة التالية التي تتم فيها إعادة تشغيل الكمبيوتر."
     IDS_HOST_UPGRADEDONETITLE "الترقية جاهزة"
-    IDS_HOST_UPGRADEDONE "جهّز الإعداد الترقية. ستتم إعادة تشغيل الكمبيوتر خلال ثوانٍ، ويثبّت LiberNT الترقية أثناء بدء التشغيل. احفظ عملك في التطبيقات الأخرى أولاً، أو حدد تأجيل: عندها تبدأ الترقية في المرة التالية التي تتم فيها إعادة تشغيل الكمبيوتر."
-    IDS_HOST_FAILEDTITLE "تعذّر على الإعداد تجهيز LiberNT"
+    IDS_HOST_UPGRADEDONE "جهّز الإعداد الترقية. ستتم إعادة تشغيل الكمبيوتر خلال ثوانٍ، ويثبّت VerseOS الترقية أثناء بدء التشغيل. احفظ عملك في التطبيقات الأخرى أولاً، أو حدد تأجيل: عندها تبدأ الترقية في المرة التالية التي تتم فيها إعادة تشغيل الكمبيوتر."
+    IDS_HOST_FAILEDTITLE "تعذّر على الإعداد تجهيز VerseOS"
     IDS_HOST_FAILED "توقف الإعداد عند هذه الخطوة: %s\n\nالخطأ %lu ‏(0x%08lx)."
-    IDS_HOST_CANNOTTITLE "لا يمكن تثبيت LiberNT من Windows"
+    IDS_HOST_CANNOTTITLE "لا يمكن تثبيت VerseOS من Windows"
     IDS_HOST_NOTMEDIA "ابدأ الإعداد من صورة LiberNT: افتح ملف LiberNT بصيغة ‎.iso في مستكشف الملفات، ثم شغّل setup.exe من محرك الأقراص الذي يفتح."
-    IDS_HOST_WRONGARCH "صورة LiberNT هذه مصممة لبنية معالج غير بنية هذا الكمبيوتر. نزّل صورة LiberNT المصممة لهذا الكمبيوتر."
-    IDS_HOST_NOUEFI "بدأ Windows تشغيل هذا الكمبيوتر في وضع BIOS القديم. يمكن للإعداد تثبيت LiberNT من Windows فقط على أجهزة الكمبيوتر التي تبدأ في وضع UEFI. ابدأ تشغيل الكمبيوتر من صورة LiberNT بدلاً من ذلك."
-    IDS_HOST_NOGPT "يوجد Windows على قرص لا يستخدم نمط أقسام GPT. يمكن للإعداد تثبيت LiberNT من Windows فقط على أقراص GPT. ابدأ تشغيل الكمبيوتر من صورة LiberNT بدلاً من ذلك."
+    IDS_HOST_WRONGARCH "صورة VerseOS هذه مصممة لبنية معالج غير بنية هذا الكمبيوتر. نزّل صورة VerseOS المصممة لهذا الكمبيوتر."
+    IDS_HOST_NOUEFI "بدأ Windows تشغيل هذا الكمبيوتر في وضع BIOS القديم. يمكن للإعداد تثبيت VerseOS من Windows فقط على أجهزة الكمبيوتر التي تبدأ في وضع UEFI. ابدأ تشغيل الكمبيوتر من صورة VerseOS بدلاً من ذلك."
+    IDS_HOST_NOGPT "يوجد Windows على قرص لا يستخدم نمط أقسام GPT. يمكن للإعداد تثبيت VerseOS من Windows فقط على أقراص GPT. ابدأ تشغيل الكمبيوتر من صورة VerseOS بدلاً من ذلك."
     IDS_HOST_NOESP "لا يستطيع الإعداد العثور على قسم نظام EFI الذي يبدأ تشغيل Windows (الخطأ %lu)."
     IDS_HOST_ESPFULL "يحتاج قسم نظام EFI إلى %s من المساحة الحرة لملفات إقلاع إعداد LiberNT."
     IDS_HOST_SECUREBOOT_TITLE "أوقف تشغيل التمهيد الآمن أولاً"
-    IDS_HOST_SECUREBOOT "التمهيد الآمن قيد التشغيل. محمّل إقلاع LiberNT غير موقّع للتمهيد الآمن، لذا سيرفض هذا الكمبيوتر تشغيله. أوقف تشغيل التمهيد الآمن في إعدادات البرنامج الثابت، وابدأ Windows، ثم ابدأ الإعداد مرة أخرى."
+    IDS_HOST_SECUREBOOT "التمهيد الآمن قيد التشغيل. محمّل إقلاع VerseOS غير موقّع للتمهيد الآمن، لذا سيرفض هذا الكمبيوتر تشغيله. أوقف تشغيل التمهيد الآمن في إعدادات البرنامج الثابت، وابدأ Windows، ثم ابدأ الإعداد مرة أخرى."
     IDS_HOST_FIRMWAREBTN "إعادة التشغيل إلى إعدادات البرنامج الثابت"
-    IDS_HOST_PENDING_TITLE "إعداد LiberNT جاهز للمتابعة"
+    IDS_HOST_PENDING_TITLE "إعداد VerseOS جاهز للمتابعة"
     IDS_HOST_PENDING "جهّز الإعداد بالفعل قسمًا بحجم %s لـ LiberNT على هذا الكمبيوتر. تابع لنسخ الصورة مرة أخرى وإعادة التشغيل إلى إعداد LiberNT، أو تراجع عن التجهيز لإعادة المساحة إلى %s."
     IDS_HOST_CONTINUEBTN "متابعة التثبيت"
     IDS_HOST_UNDOBTN "التراجع عن التجهيز"
@@ -578,8 +578,8 @@ BEGIN
     IDS_HOST_CHECKINGSIZE "يتحقق Windows من مقدار المساحة التي يمكن أن يمنحها %s لـ LiberNT..."
     IDS_HOST_IMAGENOTE "يمنح %s جزءًا من مساحته لقسم جديد، ويثبّت الإعداد LiberNT هناك من هذه الصورة. ثم تتم إعادة تشغيل الكمبيوتر إلى LiberNT.\n\nهذا الإصدار: %s"
     IDS_HOST_READY_IMAGE "يثبّت الإعداد LiberNT من الصورة (%s) في ذلك القسم ويضيفه إلى قائمة الإقلاع، ثم يعيد تشغيل الكمبيوتر إلى LiberNT."
-    IDS_HOST_IMAGEPROCESSTITLE "جارٍ تثبيت LiberNT"
-    IDS_HOST_STEP_INSTALLBOOT "جارٍ إضافة LiberNT إلى قائمة الإقلاع..."
-    IDS_HOST_INSTALLEDTITLE "تم تثبيت LiberNT"
-    IDS_HOST_INSTALLED "ثبّت الإعداد LiberNT. ستتم إعادة تشغيل الكمبيوتر إلى LiberNT خلال ثوانٍ. احفظ عملك في التطبيقات الأخرى أولاً، أو حدد تأجيل: عندها يبدأ LiberNT في المرة التالية التي تتم فيها إعادة تشغيل الكمبيوتر."
+    IDS_HOST_IMAGEPROCESSTITLE "جارٍ تثبيت VerseOS"
+    IDS_HOST_STEP_INSTALLBOOT "جارٍ إضافة VerseOS إلى قائمة الإقلاع..."
+    IDS_HOST_INSTALLEDTITLE "تم تثبيت VerseOS"
+    IDS_HOST_INSTALLED "ثبّت الإعداد LiberNT. ستتم إعادة تشغيل الكمبيوتر إلى VerseOS خلال ثوانٍ. احفظ عملك في التطبيقات الأخرى أولاً، أو حدد تأجيل: عندها يبدأ VerseOS في المرة التالية التي تتم فيها إعادة تشغيل الكمبيوتر."
 END

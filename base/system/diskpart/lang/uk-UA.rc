@@ -3,7 +3,7 @@ LANGUAGE LANG_UKRAINIAN, SUBLANG_DEFAULT
 /* Basic application information */
 STRINGTABLE
 BEGIN
-    IDS_APP_HEADER "LiberNT DiskPart"
+    IDS_APP_HEADER "VerseOS DiskPart"
     IDS_APP_USAGE "\nІнтерпретатор керування розділами диска.\n\n\
 Використання: DISKPART [/S ім'я_файлу] [/T тайм-аут] [/?]\n\n\
 /S ім'я_файлу\tВиконує вказаний сценарій.\n\

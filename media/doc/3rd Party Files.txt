@@ -528,3 +528,6 @@ Used Version: git commit b9d852d0c2
 License: MIT (https://spdx.org/licenses/MIT.html)
 URL: https://github.com/microsoft/fluentui-system-icons
 Modifications: media/fonts/segmdl2.py puts the icons listed in media/fonts/segmdl2.map at the codes of the Windows symbol font, without the padding around them
+Title: Selawik
+Path: media/fonts
+License: media/fonts/doc/Selawik/LICENSE.txt

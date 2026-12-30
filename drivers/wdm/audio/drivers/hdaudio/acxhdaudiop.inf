@@ -81,7 +81,7 @@ HKR,,DeviceType,0x00010001,0x0000001D
 HKR,,Security,,"D:P(A;;GA;;;SY)(A;;GRGWGX;;;BA)(A;;GRGWGX;;;WD)(A;;GRGWGX;;;RC)"
 
 [Strings]
-LiberNT = "LiberNT"
-Disk = "LiberNT Installation Media"
+LiberNT = "VerseOS"
+Disk = "VerseOS Installation Media"
 Audio_Device.DeviceDesc = "High Definition Audio Device"
 Audio_Device.ServiceDesc = "High Definition Audio Function Driver"

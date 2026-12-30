@@ -72,7 +72,7 @@ CopyFiles = VWiFiBus.CopyFilesInternal
 vwifibus.sys = 1
 
 [Strings]
-LiberNT               = "LiberNT Team"
+LiberNT               = "VerseOS Team"
 vwifibus.DeviceDesc   = "Virtual WiFi Bus Device"
-vwifibus.ServiceDesc  = "LiberNT Virtual WiFi Bus Driver"
-DiskName              = "LiberNT Virtual WiFi Bus Driver Installation Disk"
+vwifibus.ServiceDesc  = "VerseOS Virtual WiFi Bus Driver"
+DiskName              = "VerseOS Virtual WiFi Bus Driver Installation Disk"

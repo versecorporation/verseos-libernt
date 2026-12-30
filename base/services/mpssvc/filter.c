@@ -63,7 +63,7 @@ MpsApplyFirewallRule(
 
     ZeroMemory(&Filter, sizeof(Filter));
     ZeroMemory(Conditions, sizeof(Conditions));
-    Filter.displayData.name = L"LiberNT firewall rule";
+    Filter.displayData.name = L"VerseOS firewall rule";
     Filter.layerKey = Rule->Inbound ? FWPM_LAYER_ALE_AUTH_RECV_ACCEPT_V4 :
                                       FWPM_LAYER_ALE_AUTH_CONNECT_V4;
     Filter.subLayerKey = *SubLayerKey;
@@ -227,7 +227,7 @@ MpsAddLoopbackPermit(
     Condition.conditionValue.uint32 = FWP_CONDITION_FLAG_IS_LOOPBACK;
 
     ZeroMemory(&Filter, sizeof(Filter));
-    Filter.displayData.name = L"LiberNT firewall loopback";
+    Filter.displayData.name = L"VerseOS firewall loopback";
     Filter.layerKey = FWPM_LAYER_ALE_AUTH_CONNECT_V4;
     Filter.subLayerKey = *SubLayerKey;
     Filter.action.type = FWP_ACTION_PERMIT;

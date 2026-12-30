@@ -14,7 +14,7 @@ LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_TRADITIONAL
 
 IDD_SETUPFRAME DIALOGEX 0, 0, 420, 240
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_MINIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "LiberNT 安裝程式"
+CAPTION "VerseOS 安裝程式"
 FONT 8, "MS Shell Dlg"
 BEGIN
     LTEXT "", IDC_FRAME_TITLE, 120, 10, 290, 14, SS_NOPREFIX
@@ -106,7 +106,7 @@ BEGIN
     LTEXT "時區(&T):", IDC_STATIC, 0, 96, 95, 9
     COMBOBOX IDC_TIMEZONELIST, 100, 94, 190, 120, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
     AUTOCHECKBOX "自動調整日光節約時間(&D)", IDC_AUTODAYLIGHT, 100, 111, 190, 10, WS_TABSTOP
-    LTEXT "此帳戶屬於 Administrators 群組。若將密碼留白，LiberNT 將自動登入此帳戶。", IDC_STATIC, 0, 130, 290, 26
+    LTEXT "此帳戶屬於 Administrators 群組。若將密碼留白，VerseOS 將自動登入此帳戶。", IDC_STATIC, 0, 130, 290, 26
 END
 
 IDD_READYPAGE DIALOGEX 0, 0, 290, 160
@@ -114,7 +114,7 @@ STYLE DS_SHELLFONT | DS_CONTROL | WS_CHILD
 FONT 8, "MS Shell Dlg"
 BEGIN
     EDITTEXT IDC_READY_SUMMARY, 0, 0, 290, 90, ES_MULTILINE | ES_READONLY | WS_VSCROLL | NOT WS_TABSTOP
-    LTEXT "LiberNT 仍在積極開發中，請僅用於評估與測試，切勿作為主要作業系統使用。它可能會損毀您的資料或硬體。", IDC_READY_WARNING, 0, 97, 290, 28
+    LTEXT "VerseOS 仍在積極開發中，請僅用於評估與測試，切勿作為主要作業系統使用。它可能會損毀您的資料或硬體。", IDC_READY_WARNING, 0, 97, 290, 28
     AUTOCHECKBOX "我已瞭解，並已備份需要保留的資料(&U)。", IDC_CONFIRM_INSTALL, 0, 132, 290, 20, BS_MULTILINE | BS_TOP | WS_TABSTOP
 END
 
@@ -174,11 +174,11 @@ BEGIN
     IDS_EXTEND_BUTTON "延伸(&X)"
     IDS_RESIZE_PENDING "尚有等待套用的分割區變更。壓縮與延伸會立即生效，因此請在建立、刪除或格式化分割區之前執行。"
     IDS_RESIZE_FAILED "無法調整分割區大小。"
-    IDS_CAPTION "LiberNT 安裝程式"
-    IDS_DRIVETITLE "您要將 LiberNT 安裝在哪裡？"
-    IDS_PROCESSTITLE "正在安裝 LiberNT"
-    IDS_PROCESSSUBTITLE "安裝程式正在準備磁碟、複製檔案、設定 LiberNT 並安裝開機載入程式。這可能需要幾分鐘的時間。"
-    IDS_ABORTSETUP "LiberNT 尚未完全安裝在您的電腦上。如果現在結束安裝程式，您將需要重新執行安裝程式才能安裝 LiberNT。您確定要結束嗎？"
+    IDS_CAPTION "VerseOS 安裝程式"
+    IDS_DRIVETITLE "您要將 VerseOS 安裝在哪裡？"
+    IDS_PROCESSTITLE "正在安裝 VerseOS"
+    IDS_PROCESSSUBTITLE "安裝程式正在準備磁碟、複製檔案、設定 VerseOS 並安裝開機載入程式。這可能需要幾分鐘的時間。"
+    IDS_ABORTSETUP "VerseOS 尚未完全安裝在您的電腦上。如果現在結束安裝程式，您將需要重新執行安裝程式才能安裝 VerseOS。您確定要結束嗎？"
     IDS_ABORTSETUP2 "中止安裝？"
     IDS_NO_TXTSETUP_SIF "無法找到「txtsetup.sif」。\n安裝程式無法繼續。"
     IDS_FINISH_NO_REBOOT "請重新啟動電腦以啟動 LiberNT，請勿再次從安裝媒體開機。\n\n按一下「重新啟動」立即重新啟動電腦。\n按一下「延後」結束安裝程式，稍後再重新啟動電腦。"
@@ -193,11 +193,11 @@ END
 STRINGTABLE
 BEGIN
     IDS_DISKSUBTITLE "請選取一個分割區或未配置空間。除了壓縮與延伸之外，安裝程式只會在您按一下「安裝」後變更磁碟。"
-    IDS_ACCOUNTZONESUBTITLE "您將使用此帳戶登入 LiberNT。LiberNT 會顯示所選時區的時間。"
+    IDS_ACCOUNTZONESUBTITLE "您將使用此帳戶登入 VerseOS。VerseOS 會顯示所選時區的時間。"
     IDS_READYTITLE "準備安裝"
     IDS_READYSUBTITLE "請檢視您的選擇。按一下「安裝」後，安裝程式就會開始變更您的磁碟。"
-    IDS_DONETITLE "LiberNT 已安裝完成"
-    IDS_ABORTTITLE "LiberNT 未安裝"
+    IDS_DONETITLE "VerseOS 已安裝完成"
+    IDS_ABORTTITLE "VerseOS 未安裝"
     IDS_DONE_REBOOT "您的電腦將在幾秒鐘後重新啟動以進入 LiberNT，請勿再次從安裝媒體開機。\n\n按一下「重新啟動」立即重新啟動。"
     IDS_ABORT_REBOOT "安裝未完成。您的電腦將在幾秒鐘後重新啟動。\n\n按一下「重新啟動」立即重新啟動。"
     IDS_BACKBTN "上一步(&B)"
@@ -230,17 +230,17 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_DISK_SELECT "請選取安裝 LiberNT 的位置。"
+    IDS_DISK_SELECT "請選取安裝 VerseOS 的位置。"
     IDS_DISK_NO_REGION "此空間太小，無法容納新分割區。"
-    IDS_DISK_NOT_BASIC "無法將 LiberNT 安裝到此分割區。請選取主要分割區或未配置空間。"
-    IDS_DISK_TOO_SMALL "此分割區太小，無法安裝 LiberNT。"
-    IDS_DISK_MBR_ON_UEFI "無法將 LiberNT 安裝到此磁碟。所選磁碟使用 MBR 分割表；在 EFI 系統上，LiberNT 只能安裝至 GPT 磁碟。"
-    IDS_DISK_GPT_ON_BIOS "無法將 LiberNT 安裝到此磁碟。所選磁碟為 GPT 分割樣式。"
+    IDS_DISK_NOT_BASIC "無法將 VerseOS 安裝到此分割區。請選取主要分割區或未配置空間。"
+    IDS_DISK_TOO_SMALL "此分割區太小，無法安裝 VerseOS。"
+    IDS_DISK_MBR_ON_UEFI "無法將 VerseOS 安裝到此磁碟。所選磁碟使用 MBR 分割表；在 EFI 系統上，VerseOS 只能安裝至 GPT 磁碟。"
+    IDS_DISK_GPT_ON_BIOS "無法將 VerseOS 安裝到此磁碟。所選磁碟為 GPT 分割樣式。"
     IDS_DISK_NOT_FIRMWARE "此電腦的韌體無法辨識所選磁碟機，因此 LiberNT 可能無法從該磁碟機啟動。\n\n按一下「確定」仍要使用此磁碟機。"
-    IDS_DISK_NEW_SYSTEM "為確保所有 LiberNT 功能正常運作，安裝程式也會為系統檔案建立分割區。"
+    IDS_DISK_NEW_SYSTEM "為確保所有 VerseOS 功能正常運作，安裝程式也會為系統檔案建立分割區。"
     IDS_DISK_FORMAT_WARN "若格式化此分割區，儲存在其中的所有資料都將遺失。請先備份您要保留的檔案。"
-    IDS_DISK_FORMAT_NTFS "LiberNT 將安裝於 NTFS。安裝程式會格式化此分割區，儲存在其中的所有資料都將遺失。"
-    IDS_DISK_FORMAT_EXISTING "此分割區已包含 Windows 或 LiberNT 安裝。安裝程式會將其格式化，儲存在其中的所有資料都將遺失。若要保留，請選取其他分割區。"
+    IDS_DISK_FORMAT_NTFS "VerseOS 將安裝於 NTFS。安裝程式會格式化此分割區，儲存在其中的所有資料都將遺失。"
+    IDS_DISK_FORMAT_EXISTING "此分割區已包含 Windows 或 VerseOS 安裝。安裝程式會將其格式化，儲存在其中的所有資料都將遺失。若要保留，請選取其他分割區。"
     IDS_DISK_ERASE_WARN "開始安裝時，磁碟機 %lu 上的所有分割區及儲存在其中的所有資料都將被刪除。"
     IDS_NEWPART_RANGE "大小 (MB，上限 %I64u)(&S):"
 END
@@ -259,25 +259,25 @@ BEGIN
     IDS_READY_LANGUAGE "語言與地區: %s"
     IDS_READY_KEYBOARD "鍵盤和輸入法: %s"
     IDS_LANGUAGETITLE "選擇您的語言、鍵盤和輸入法"
-    IDS_LANGUAGESUBTITLE "安裝程式與 LiberNT 會使用此語言，以及其日期、時間、數字和貨幣格式。"
+    IDS_LANGUAGESUBTITLE "安裝程式與 VerseOS 會使用此語言，以及其日期、時間、數字和貨幣格式。"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_INSTALL_FAILED "無法安裝 LiberNT"
+    IDS_INSTALL_FAILED "無法安裝 VerseOS"
     IDS_INSTALL_STEP_FAILED "%s\n此步驟失敗，狀態碼為 0x%08lx。"
     IDS_FORMAT_FAILED "安裝程式無法將 %s 格式化為 %s。\n%s"
     IDS_CHECK_FAILED "安裝程式在 %s 上發現無法修復的錯誤 (狀態碼 0x%08lx)。安裝將繼續進行。"
     IDS_SETUPLIB_MISSING "安裝程式無法載入 %s。請從包含 system32 資料夾與 txtsetup.sif 的資料夾執行 libernt.exe。"
-    IDS_SETUP_ON_LIBERNT "LiberNT is running on this computer. To install LiberNT, start the computer from the LiberNT image. To upgrade this installation, use LiberNT Update."
+    IDS_SETUP_ON_LIBERNT "VerseOS is running on this computer. To install VerseOS, start the computer from the VerseOS image. To upgrade this installation, use VerseOS Update."
 END
 
 STRINGTABLE
 BEGIN
     IDS_OOBE_REGIONTITLE "選擇您的語言、鍵盤和輸入法"
-    IDS_OOBE_REGIONSUBTITLE "LiberNT 會使用此語言及其日期、時間、數字和貨幣格式，並使用所選鍵盤和輸入法進行輸入。"
+    IDS_OOBE_REGIONSUBTITLE "VerseOS 會使用此語言及其日期、時間、數字和貨幣格式，並使用所選鍵盤和輸入法進行輸入。"
     IDS_APPSTITLE "取得多數程式所需的元件"
-    IDS_APPSSUBTITLE "LiberNT 會從發行者處下載這些元件，並為所有帳戶安裝。"
+    IDS_APPSSUBTITLE "VerseOS 會從發行者處下載這些元件，並為所有帳戶安裝。"
     IDS_APPS_COL_NAME "元件"
     IDS_APPS_COL_SOURCE "下載來源"
     IDS_APPS_INSTALLED "%s (已安裝)"
@@ -291,7 +291,7 @@ BEGIN
     IDS_PKGQ_CANCELLED "Skipped"
     IDS_PKGQ_SUMMARY "%lu of %lu installed"
     IDS_PKGQ_ACTIVE "%lu in progress"
-    IDS_OOBE_FINISHTITLE "正在準備 LiberNT"
+    IDS_OOBE_FINISHTITLE "正在準備 VerseOS"
     IDS_OOBE_FINISHSUBTITLE "這可能需要幾分鐘的時間，請保持電腦開機。"
     IDS_OOBE_APPLY_REGION "正在套用您的語言、鍵盤和輸入法..."
     IDS_OOBE_APPLY_TIMEZONE "正在設定時區..."
@@ -304,7 +304,7 @@ BEGIN
     IDS_OOBE_ACCOUNT_FAILED "LiberNT 無法建立您的帳戶 (錯誤 %lu)。LiberNT 將改為登入內建的 User 帳戶。"
     IDS_OOBE_UNKNOWN_ERROR "未知的錯誤"
     IDS_OOBE_STORAGETITLE "使用全部儲存空間"
-    IDS_OOBE_STORAGESUBTITLE "LiberNT 可以擴大磁碟機 C:，使其填滿執行所在的儲存裝置。"
+    IDS_OOBE_STORAGESUBTITLE "VerseOS 可以擴大磁碟機 C:，使其填滿執行所在的儲存裝置。"
     IDS_OOBE_STORAGE_INFO "磁碟機 C: 目前為 %I64u MB，可用空間為 %I64u MB。儲存裝置的其餘空間尚未配置。"
     IDS_OOBE_EXPAND_FAILED "LiberNT 無法延伸磁碟機 C: (lntexpandstorage 結束代碼 %lu)。安裝將繼續進行；您稍後可在「命令提示字元」中執行 lntexpandstorage 重試。"
     IDS_OOBE_APPS_SPACE "所選元件約需 %lu MB。磁碟機 C: 有 %I64u MB 可用空間。"
@@ -405,7 +405,7 @@ BEGIN
     LTEXT "", IDC_TYPE_WINSIZE, 12, 57, 136, 9, SS_NOPREFIX
     RTEXT "", IDC_TYPE_LNTSIZE, 148, 57, 136, 9, SS_NOPREFIX
     LTEXT "預設啟動:", IDC_TYPE_DEFAULT_LABEL, 12, 73, 62, 9
-    AUTORADIOBUTTON "LiberNT(&L)", IDC_TYPE_DEFAULT_LIBERNT, 76, 72, 70, 10, WS_GROUP | WS_TABSTOP
+    AUTORADIOBUTTON "VerseOS(&L)", IDC_TYPE_DEFAULT_LIBERNT, 76, 72, 70, 10, WS_GROUP | WS_TABSTOP
     AUTORADIOBUTTON "", IDC_TYPE_DEFAULT_WINDOWS, 150, 72, 120, 10
     ICON "", IDC_TYPE_WARNICON, 12, 87, 10, 10, SS_ICON | SS_REALSIZEIMAGE
     LTEXT "", IDC_TYPE_WARNING, 28, 87, 262, 36, SS_NOPREFIX
@@ -415,7 +415,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_TYPETITLE "安裝類型"
-    IDS_TYPESUBTITLE "選擇 LiberNT 與這台電腦共用空間的方式。"
+    IDS_TYPESUBTITLE "選擇 VerseOS 與這台電腦共用空間的方式。"
     IDS_TYPE_FOUND "這台電腦的 %s 上已安裝 %s。"
     IDS_TYPE_ALONGSIDE "與 %s 並存安裝 LiberNT(&A)"
     IDS_TYPE_SPLITSIZE "%s: %s"
@@ -431,7 +431,7 @@ BEGIN
     IDS_TYPE_WINDOWS10 "Windows 10"
     IDS_TYPE_WINDOWS "Windows"
     IDS_READY_DEFAULTOS "預設啟動: %s"
-    IDS_TYPE_LIBERNT "LiberNT"
+    IDS_TYPE_LIBERNT "VerseOS"
 END
 
 IDD_UPGRADEPAGE DIALOGEX 0, 0, 290, 160
@@ -443,29 +443,29 @@ BEGIN
     AUTORADIOBUTTON "", IDC_UPGRADE_NEW, 0, 36, 290, 10, WS_GROUP | WS_TABSTOP
     LTEXT "", IDC_UPGRADE_NOTE, 0, 56, 290, 44, SS_NOPREFIX
     LTEXT "預設啟動:", IDC_UPGRADE_DEFAULT_LABEL, 0, 105, 74, 9
-    AUTORADIOBUTTON "LiberNT(&L)", IDC_UPGRADE_DEFAULT_LIBERNT, 76, 104, 70, 10, WS_GROUP | WS_TABSTOP
+    AUTORADIOBUTTON "VerseOS(&L)", IDC_UPGRADE_DEFAULT_LIBERNT, 76, 104, 70, 10, WS_GROUP | WS_TABSTOP
     AUTORADIOBUTTON "", IDC_UPGRADE_DEFAULT_WINDOWS, 150, 104, 140, 10
     LTEXT "", IDC_UPGRADE_WARNING, 0, 118, 290, 40, SS_NOPREFIX
 END
 
 STRINGTABLE
 BEGIN
-    IDS_UPGRADETITLE "升級 LiberNT"
-    IDS_UPGRADESUBTITLE "這台電腦上已安裝 LiberNT。"
-    IDS_UPGRADE_NEW_INSTALL "自訂：安裝新的 LiberNT 複本 (進階)(&C)"
-    IDS_UPGRADE_NEW_COPY "不升級：改為設定此 LiberNT 複本(&D)"
+    IDS_UPGRADETITLE "升級 VerseOS"
+    IDS_UPGRADESUBTITLE "這台電腦上已安裝 VerseOS。"
+    IDS_UPGRADE_NEW_INSTALL "自訂：安裝新的 VerseOS 複本 (進階)(&C)"
+    IDS_UPGRADE_NEW_COPY "不升級：改為設定此 VerseOS 複本(&D)"
     IDS_UPGRADE_ENTRY "%s - %s"
-    IDS_UPGRADE_EARLIER "較舊的 LiberNT 組建"
+    IDS_UPGRADE_EARLIER "較舊的 VerseOS 組建"
     IDS_UPGRADE_NOTE "升級會將 LiberNT 系統檔案替換為此版本，並保留您的檔案、已安裝的應用程式、使用者帳戶與設定。\n\n此版本: %s"
     IDS_UPGRADE_HIBERNATED "%s 上的 LiberNT 處於休眠狀態，無法安全升級。請先啟動並完全關機，再重新啟動安裝程式。"
     IDS_UPGRADE_READYTITLE "準備升級"
-    IDS_UPGRADE_READYSUBTITLE "請檢視您的選擇。按一下「升級」後，安裝程式就會開始升級 LiberNT。"
+    IDS_UPGRADE_READYSUBTITLE "請檢視您的選擇。按一下「升級」後，安裝程式就會開始升級 VerseOS。"
     IDS_UPGRADEBTN "升級(&U)"
     IDS_READY_UPGRADE "將 %s 上的 LiberNT 從 %s 升級至 %s。"
-    IDS_READY_UPGRADE_KEEP "保留您的檔案、應用程式、使用者帳戶與設定。替換 LiberNT 系統檔案、系統登錄項目與開機載入程式。不會建立、刪除或格式化任何分割區。"
-    IDS_UPGRADE_PROCESSTITLE "正在升級 LiberNT"
+    IDS_READY_UPGRADE_KEEP "保留您的檔案、應用程式、使用者帳戶與設定。替換 VerseOS 系統檔案、系統登錄項目與開機載入程式。不會建立、刪除或格式化任何分割區。"
+    IDS_UPGRADE_PROCESSTITLE "正在升級 VerseOS"
     IDS_UPGRADE_PROCESSSUBTITLE "安裝程式正在替換系統檔案、更新登錄檔並安裝開機載入程式。您的檔案、應用程式與設定將予以保留。這可能需要幾分鐘的時間。"
-    IDS_UPGRADE_DONETITLE "LiberNT 已升級完成"
+    IDS_UPGRADE_DONETITLE "VerseOS 已升級完成"
 END
 
 IDD_UPDATECHECKPAGE DIALOGEX 0, 0, 290, 160
@@ -495,19 +495,19 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_UPDATE_CHECKTITLE "LiberNT 更新"
-    IDS_UPDATE_CHECKSUBTITLE "LiberNT 正在尋找較新的版本。"
+    IDS_UPDATE_CHECKTITLE "VerseOS 更新"
+    IDS_UPDATE_CHECKSUBTITLE "VerseOS 正在尋找較新的版本。"
     IDS_UPDATE_CHECKING "正在檢查更新..."
-    IDS_UPDATE_UNKNOWNBUILD "由於已安裝的組建編號不明，LiberNT 無法檢查更新。"
+    IDS_UPDATE_UNKNOWNBUILD "由於已安裝的組建編號不明，VerseOS 無法檢查更新。"
     IDS_UPDATE_UPTODATE "LiberNT 已是最新版本 (組建 %lu)。"
     IDS_UPDATE_CHECKFAILED "LiberNT 無法檢查更新 (錯誤 0x%08lx)。請檢查網路連線，稍後再試。"
-    IDS_UPDATE_TITLE "有可用的 LiberNT 更新"
+    IDS_UPDATE_TITLE "有可用的 VerseOS 更新"
     IDS_UPDATE_SUBTITLE "%s (更新 %lu)"
     IDS_UPDATE_SIZE "下載大小: %s"
     IDS_UPDATE_DOWNLOADBTN "下載(&D)"
     IDS_UPDATE_LATERBTN "稍後重新啟動(&L)"
     IDS_UPDATE_DOWNLOADTITLE "正在準備更新"
-    IDS_UPDATE_DOWNLOADSUBTITLE "在 LiberNT 下載及準備更新期間，您可以繼續使用電腦。"
+    IDS_UPDATE_DOWNLOADSUBTITLE "在 VerseOS 下載及準備更新期間，您可以繼續使用電腦。"
     IDS_UPDATE_DOWNLOADING "正在下載 %s"
     IDS_UPDATE_DOWNLOADED "%s / %s"
     IDS_UPDATE_VERIFYING "正在驗證下載的 %s"
@@ -515,12 +515,12 @@ BEGIN
     IDS_UPDATE_PREPARING "正在準備重新啟動進入 %s 的安裝程式"
     IDS_UPDATE_STAGEFAILED "無法準備更新 (錯誤 0x%08lx)。"
     IDS_UPDATE_READYTITLE "重新啟動以安裝更新"
-    IDS_UPDATE_READYSUBTITLE "LiberNT 會在重新啟動期間安裝更新。"
+    IDS_UPDATE_READYSUBTITLE "VerseOS 會在重新啟動期間安裝更新。"
     IDS_UPDATE_READYTEXT "%s 已準備就緒。當電腦重新啟動時，LiberNT 會在啟動前安裝更新，保留您的檔案、應用程式與設定，並再重新啟動一次以完成更新。這需要幾分鐘的時間。\n\n請在重新啟動前儲存您的工作。"
-    IDS_UPDATE_NOTIFYTITLE "有可用的 LiberNT 更新"
+    IDS_UPDATE_NOTIFYTITLE "有可用的 VerseOS 更新"
     IDS_UPDATE_NOTIFYTEXT "%s 已推出。選取此通知以查看新增內容並進行下載。"
     IDS_UPDATE_NOTIFYSTAGED "%s 已準備好安裝。重新啟動電腦即可安裝。"
-    IDS_UPDATE_COMPLETETITLE "正在完成 LiberNT 更新"
+    IDS_UPDATE_COMPLETETITLE "正在完成 VerseOS 更新"
     IDS_UPDATE_COMPLETESUBTITLE "您的檔案、應用程式與設定將予以保留。完成後電腦將重新啟動。"
     IDS_UPDATE_COMPLETE_REGISTRY "正在更新系統設定"
     IDS_UPDATE_COMPLETE_COMPONENTS "正在設定系統元件"
@@ -534,8 +534,8 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_HOST_STARTTITLE "安裝或升級 LiberNT"
-    IDS_HOST_STARTSUBTITLE "這台電腦上已安裝 LiberNT。"
+    IDS_HOST_STARTTITLE "安裝或升級 VerseOS"
+    IDS_HOST_STARTSUBTITLE "這台電腦上已安裝 VerseOS。"
     IDS_HOST_INSTALLNEW "與 %s 並存安裝新的 LiberNT 複本(&I)"
     IDS_HOST_UPGRADENOTE "升級會將 LiberNT 系統檔案替換為此版本，並保留您的檔案、已安裝的應用程式、使用者帳戶與設定。電腦將重新啟動，LiberNT 會在啟動期間安裝升級。\n\n此版本: %s"
     IDS_HOST_INSTALLNOTE "%s 會撥出一部分空間建立新分割區，隨後電腦重新啟動進入 LiberNT 安裝程式，並於該處安裝 LiberNT。\n\n此版本: %s"
@@ -548,33 +548,33 @@ BEGIN
     IDS_HOST_READY_PREPARED "LiberNT 將安裝於安裝程式先前準備好的 %s 分割區。"
     IDS_HOST_READY_RESTART "安裝程式會將 LiberNT 映像 (%s) 複製到該分割區，然後重新啟動電腦進入 LiberNT 安裝程式以完成安裝。在此之前不會變更其他項目。"
     IDS_HOST_READY_UPGRADE "安裝程式會將 LiberNT 映像 (%s) 複製到 LiberNT 分割區並重新啟動電腦。LiberNT 會在啟動期間安裝升級，並在系統管理員登入時完成後續設定。"
-    IDS_HOST_PROCESSTITLE "正在準備 LiberNT 安裝程式"
+    IDS_HOST_PROCESSTITLE "正在準備 VerseOS 安裝程式"
     IDS_HOST_PROCESSSUBTITLE "安裝程式正在準備磁碟與開機功能表。完成後電腦將重新啟動。"
     IDS_HOST_STEP_SHRINK "正在壓縮 %s..."
-    IDS_HOST_STEP_CREATE "正在建立 LiberNT 分割區..."
-    IDS_HOST_STEP_FORMAT "正在格式化 LiberNT 分割區..."
-    IDS_HOST_STEP_COPY "正在複製 LiberNT 映像..."
+    IDS_HOST_STEP_CREATE "正在建立 VerseOS 分割區..."
+    IDS_HOST_STEP_FORMAT "正在格式化 VerseOS 分割區..."
+    IDS_HOST_STEP_COPY "正在複製 VerseOS 映像..."
     IDS_HOST_STEP_CHECK "正在驗證已複製的映像..."
-    IDS_HOST_STEP_BOOT "正在將 LiberNT 安裝程式新增至開機功能表..."
+    IDS_HOST_STEP_BOOT "正在將 VerseOS 安裝程式新增至開機功能表..."
     IDS_HOST_STEP_STAGE "正在準備升級..."
     IDS_HOST_PROGRESS "%I64u MB / %I64u MB"
-    IDS_HOST_DONETITLE "LiberNT 安裝程式已準備就緒"
-    IDS_HOST_DONE "安裝程式已完成安裝準備。電腦將在幾秒鐘後重新啟動進入 LiberNT 安裝程式。請先儲存其他應用程式中的工作，或選擇「延後」以便在下次重新啟動電腦時再進入 LiberNT 安裝程式。"
+    IDS_HOST_DONETITLE "VerseOS 安裝程式已準備就緒"
+    IDS_HOST_DONE "安裝程式已完成安裝準備。電腦將在幾秒鐘後重新啟動進入 VerseOS 安裝程式。請先儲存其他應用程式中的工作，或選擇「延後」以便在下次重新啟動電腦時再進入 VerseOS 安裝程式。"
     IDS_HOST_UPGRADEDONETITLE "升級已準備就緒"
-    IDS_HOST_UPGRADEDONE "安裝程式已完成升級準備。電腦將在幾秒鐘後重新啟動，LiberNT 會在啟動期間安裝升級。請先儲存其他應用程式中的工作，或選擇「延後」以便在下次重新啟動電腦時再開始升級。"
-    IDS_HOST_FAILEDTITLE "安裝程式無法準備 LiberNT"
+    IDS_HOST_UPGRADEDONE "安裝程式已完成升級準備。電腦將在幾秒鐘後重新啟動，VerseOS 會在啟動期間安裝升級。請先儲存其他應用程式中的工作，或選擇「延後」以便在下次重新啟動電腦時再開始升級。"
+    IDS_HOST_FAILEDTITLE "安裝程式無法準備 VerseOS"
     IDS_HOST_FAILED "安裝程式在此步驟停止: %s\n\n錯誤 %lu (0x%08lx)。"
-    IDS_HOST_CANNOTTITLE "無法從 Windows 安裝 LiberNT"
+    IDS_HOST_CANNOTTITLE "無法從 Windows 安裝 VerseOS"
     IDS_HOST_NOTMEDIA "請從 LiberNT 映像啟動安裝程式：在「檔案總管」中開啟 LiberNT .iso 檔案，再從開啟的磁碟機執行 setup.exe。"
-    IDS_HOST_WRONGARCH "此 LiberNT 映像適用於其他處理器架構，與這台電腦不相容。請下載適用於這台電腦的 LiberNT 映像。"
-    IDS_HOST_NOUEFI "Windows 是以傳統 BIOS 模式啟動這台電腦。安裝程式只能在以 UEFI 模式啟動的電腦上從 Windows 安裝 LiberNT。請改為直接從 LiberNT 映像啟動電腦。"
-    IDS_HOST_NOGPT "Windows 所在的磁碟未使用 GPT 分割樣式。安裝程式只能在 GPT 磁碟上從 Windows 安裝 LiberNT。請改為直接從 LiberNT 映像啟動電腦。"
+    IDS_HOST_WRONGARCH "此 VerseOS 映像適用於其他處理器架構，與這台電腦不相容。請下載適用於這台電腦的 VerseOS 映像。"
+    IDS_HOST_NOUEFI "Windows 是以傳統 BIOS 模式啟動這台電腦。安裝程式只能在以 UEFI 模式啟動的電腦上從 Windows 安裝 VerseOS。請改為直接從 VerseOS 映像啟動電腦。"
+    IDS_HOST_NOGPT "Windows 所在的磁碟未使用 GPT 分割樣式。安裝程式只能在 GPT 磁碟上從 Windows 安裝 VerseOS。請改為直接從 VerseOS 映像啟動電腦。"
     IDS_HOST_NOESP "安裝程式找不到啟動 Windows 的 EFI 系統分割區 (錯誤 %lu)。"
     IDS_HOST_ESPFULL "EFI 系統分割區需要 %s 的可用空間，才能存放 LiberNT 安裝程式開機檔案。"
     IDS_HOST_SECUREBOOT_TITLE "請先關閉安全開機 (Secure Boot)"
-    IDS_HOST_SECUREBOOT "安全開機 (Secure Boot) 目前為開啟狀態。LiberNT 開機載入程式未針對安全開機簽署，因此這台電腦會拒絕啟動它。請在韌體設定中關閉安全開機，啟動 Windows 後再重新執行安裝程式。"
+    IDS_HOST_SECUREBOOT "安全開機 (Secure Boot) 目前為開啟狀態。VerseOS 開機載入程式未針對安全開機簽署，因此這台電腦會拒絕啟動它。請在韌體設定中關閉安全開機，啟動 Windows 後再重新執行安裝程式。"
     IDS_HOST_FIRMWAREBTN "重新啟動進入韌體設定"
-    IDS_HOST_PENDING_TITLE "LiberNT 安裝程式已可繼續執行"
+    IDS_HOST_PENDING_TITLE "VerseOS 安裝程式已可繼續執行"
     IDS_HOST_PENDING "安裝程式先前已在這台電腦上為 LiberNT 準備好 %s 分割區。您可以繼續重新複製映像並重新啟動進入 LiberNT 安裝程式，或復原準備作業以將空間歸還給 %s。"
     IDS_HOST_CONTINUEBTN "繼續安裝"
     IDS_HOST_UNDOBTN "復原準備作業"
@@ -588,8 +588,8 @@ BEGIN
     IDS_HOST_CHECKINGSIZE "Windows 正在檢查 %s 可騰出多少空間給 LiberNT..."
     IDS_HOST_IMAGENOTE "%s 會撥出一部分空間建立新分割區，安裝程式會從此映像將 LiberNT 安裝至該處，隨後電腦重新啟動進入 LiberNT。\n\n此版本: %s"
     IDS_HOST_READY_IMAGE "安裝程式會將映像 (%s) 中的 LiberNT 安裝至該分割區並新增至開機功能表，接著重新啟動電腦進入 LiberNT。"
-    IDS_HOST_IMAGEPROCESSTITLE "正在安裝 LiberNT"
-    IDS_HOST_STEP_INSTALLBOOT "正在將 LiberNT 新增至開機功能表..."
-    IDS_HOST_INSTALLEDTITLE "LiberNT 已安裝完成"
-    IDS_HOST_INSTALLED "安裝程式已安裝 LiberNT。電腦將在幾秒鐘後重新啟動進入 LiberNT。請先儲存其他應用程式中的工作，或選擇「延後」以便在下次重新啟動電腦時再進入 LiberNT。"
+    IDS_HOST_IMAGEPROCESSTITLE "正在安裝 VerseOS"
+    IDS_HOST_STEP_INSTALLBOOT "正在將 VerseOS 新增至開機功能表..."
+    IDS_HOST_INSTALLEDTITLE "VerseOS 已安裝完成"
+    IDS_HOST_INSTALLED "安裝程式已安裝 VerseOS。電腦將在幾秒鐘後重新啟動進入 VerseOS。請先儲存其他應用程式中的工作，或選擇「延後」以便在下次重新啟動電腦時再進入 VerseOS。"
 END

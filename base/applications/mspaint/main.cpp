@@ -819,7 +819,7 @@ void Shell::SetWallpaper()
 
     m_Studio->FinishPending();
     if (FAILED(SHGetFolderPathW(NULL, CSIDL_APPDATA | CSIDL_FLAG_CREATE, NULL, SHGFP_TYPE_CURRENT, path)) ||
-        !PathAppendW(path, L"LiberNT Paint") ||
+        !PathAppendW(path, L"VerseOS Paint") ||
         (!CreateDirectoryW(path, NULL) && GetLastError() != ERROR_ALREADY_EXISTS) ||
         !PathAppendW(path, L"Wallpaper.bmp") || !SaveImage(m_Studio->Doc()->Flat(), path) ||
         !SystemParametersInfoW(SPI_SETDESKWALLPAPER, 0, path, SPIF_UPDATEINIFILE | SPIF_SENDCHANGE))
@@ -963,7 +963,7 @@ void Shell::Recover()
     wchar_t path[MAX_PATH], format[64];
 
     if (FAILED(SHGetFolderPathW(NULL, CSIDL_APPDATA | CSIDL_FLAG_CREATE, NULL, SHGFP_TYPE_CURRENT, path)) ||
-        !PathAppendW(path, L"LiberNT Paint") ||
+        !PathAppendW(path, L"VerseOS Paint") ||
         (!CreateDirectoryW(path, NULL) && GetLastError() != ERROR_ALREADY_EXISTS) ||
         !PathAppendW(path, L"Recovery") || !m_Recovery.Open(path))
         return;

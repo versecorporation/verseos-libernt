@@ -41,6 +41,6 @@ ServiceBinary = %12%\rhproxy.sys
 LoadOrderGroup = Extended Base
 
 [Strings]
-LiberNT = "LiberNT Project"
+LiberNT = "VerseOS Project"
 RhProxy.DeviceDesc = "Resource Hub proxy device"
 RhProxy.ServiceDesc = "Resource Hub proxy driver"

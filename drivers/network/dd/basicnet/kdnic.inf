@@ -48,5 +48,5 @@ ServiceBinary  = %12%\kdnic.sys
 LoadOrderGroup = NDIS
 
 [Strings]
-LiberNT = "LiberNT Project"
-KdNic.DeviceDesc = "LiberNT Kernel Debug Network Adapter"
+LiberNT = "VerseOS Project"
+KdNic.DeviceDesc = "VerseOS Kernel Debug Network Adapter"

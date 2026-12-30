@@ -278,10 +278,10 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_PROGRESS_INFO_START "LiberNT încearcă să pornească următorul serviciu"
-    IDS_PROGRESS_INFO_STOP "LiberNT încearcă să oprească următorul serviciu"
-    IDS_PROGRESS_INFO_PAUSE "LiberNT încearcă să întrerupă următorul serviciu"
-    IDS_PROGRESS_INFO_RESUME "LiberNT încearcă să reia următorului serviciu"
+    IDS_PROGRESS_INFO_START "VerseOS încearcă să pornească următorul serviciu"
+    IDS_PROGRESS_INFO_STOP "VerseOS încearcă să oprească următorul serviciu"
+    IDS_PROGRESS_INFO_PAUSE "VerseOS încearcă să întrerupă următorul serviciu"
+    IDS_PROGRESS_INFO_RESUME "VerseOS încearcă să reia următorului serviciu"
     IDS_CREATE_SUCCESS "Serviciul a fost creat cu succes"
     IDS_DELETE_SUCCESS "Serviciul a fost eliminat cu succes"
     IDS_CREATE_REQ "Câmpurile marcate cu un\nasterisc sunt obligatorii"
@@ -328,7 +328,7 @@ END
 /* Application title */
 STRINGTABLE
 BEGIN
-    IDS_APPNAME "Managerul de servicii LiberNT"
+    IDS_APPNAME "Managerul de servicii VerseOS"
     IDS_APPAUTHORS "Drepturi de autor (C) 2005-2007 de Ged Murphy (gedmurphy@reactos.org)"
 END
 

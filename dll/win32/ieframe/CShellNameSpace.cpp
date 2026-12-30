@@ -221,7 +221,7 @@ public:
 
     CShellNameSpaceWnd() : m_pOwner(NULL) {}
 
-    DECLARE_WND_CLASS_EX(L"LiberNT ShellNameSpace", CS_DBLCLKS, COLOR_WINDOW)
+    DECLARE_WND_CLASS_EX(L"VerseOS ShellNameSpace", CS_DBLCLKS, COLOR_WINDOW)
 
     LRESULT OnSize(UINT uMsg, WPARAM wParam, LPARAM lParam, BOOL &bHandled);
     LRESULT OnSetFocus(UINT uMsg, WPARAM wParam, LPARAM lParam, BOOL &bHandled);

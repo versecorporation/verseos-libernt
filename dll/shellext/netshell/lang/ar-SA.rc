@@ -78,17 +78,17 @@ END
 
 IDD_NETWORKINITPAGE DIALOGEX 0, 0, 317, 143
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "إعداد LiberNT"
+CAPTION "إعداد VerseOS"
 FONT 8, "MS Shell Dlg"
 BEGIN
     ICON IDI_NET_SETUP, IDC_STATIC, 21, 10, 20, 20
-    LTEXT "يرجى الانتظار بينما يثبّت LiberNT مكونات الشبكة.", IDC_STATIC, 53, 7, 240, 20
+    LTEXT "يرجى الانتظار بينما يثبّت VerseOS مكونات الشبكة.", IDC_STATIC, 53, 7, 240, 20
     CONTROL "", IDC_INSTALL_PROGRESS, "msctls_progress32", PBS_SMOOTH | WS_CHILD | WS_VISIBLE | WS_BORDER, 21, 58, 275, 11
 END
 
 IDD_NETWORKSETTINGSPAGE DIALOGEX 0, 0, 317, 143
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "إعداد LiberNT"
+CAPTION "إعداد VerseOS"
 FONT 8, "MS Shell Dlg"
 BEGIN
     ICON IDI_NET_SETUP, IDC_STATIC, 21, 10, 20, 20
@@ -101,7 +101,7 @@ END
 
 IDD_NETWORKCOMPONENTPAGE DIALOGEX 0, 0, 317, 143
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "إعداد LiberNT"
+CAPTION "إعداد VerseOS"
 FONT 8, "MS Shell Dlg"
 BEGIN
     LTEXT "للجهاز:", IDC_STATIC, 33, 2, 100, 20
@@ -116,7 +116,7 @@ END
 
 IDD_NETWORKDOMAINPAGE DIALOGEX 0, 0, 317, 143
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "إعداد LiberNT"
+CAPTION "إعداد VerseOS"
 FONT 8, "MS Shell Dlg"
 BEGIN
     LTEXT "هل تريد أن يكون هذا الكمبيوتر عضوًا في مجال؟\n\
@@ -184,6 +184,6 @@ BEGIN
     IDS_NETWORKCOMPONENTSUBTITLE "حدد مكونات الشبكة المستخدمة على الكمبيوتر. لإضافة مكونات جديدة، انقر فوق تثبيت."
     IDS_NETWORKDOMAINTITLE "مجموعة العمل أو مجال الشبكة"
     IDS_NETWORKDOMAINSUBTITLE "حدد طريقة استخدام الكمبيوتر - كجزء من مجموعة عمل أو كجزء من مجال شبكة."
-    IDS_REACTOS_SETUP "إعداد LiberNT"
+    IDS_REACTOS_SETUP "إعداد VerseOS"
     IDS_WZD_DOMAIN_NAME "لا يمكن متابعة الإعداد حتى\nتُدخل اسم المجال\nأو مجموعة العمل."
 END

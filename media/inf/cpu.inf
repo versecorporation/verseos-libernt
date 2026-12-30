@@ -53,7 +53,7 @@ LoadOrderGroup = Extended Base
 {6a3433f4-5626-40e8-a9b9-dbd9ecd2884b},6,0x11,,1
 
 [Strings]
-LiberNT = "LiberNT Team"
+LiberNT = "VerseOS Team"
 ProcessorClassName = "Processors"
 StdMfg = "(Standard processor types)"
 processor.DeviceDesc = "Processor"

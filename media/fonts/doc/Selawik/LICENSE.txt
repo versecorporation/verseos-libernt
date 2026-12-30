@@ -1,0 +1,16 @@
+Selawik
+Copyright (c) Microsoft Corporation.
+
+Selawik is licensed under the SIL Open Font License, Version 1.1.
+The full license text is available at:
+  https://scripts.sil.org/OFL
+  https://github.com/microsoft/Selawik
+
+Selawik is a metric-compatible substitute for Segoe UI, released by Microsoft
+as open source. The font files here (selawk.ttf, selawkb.ttf, selawkl.ttf,
+selawksb.ttf, selawksl.ttf) are unmodified copies from the official release
+Selawik_Release.zip, version 1.01:
+  https://github.com/microsoft/Selawik/releases/download/1.01/Selawik_Release.zip
+
+Added to this image by Verse Corporation as the default UI font, in place of
+Segoe UI, which is not redistributable.

@@ -42,7 +42,7 @@ LoadOrderGroup = Boot Bus Extender
 
 [Strings]
 ; Non-localizable
-ReactOS = "LiberNT Project"
+ReactOS = "VerseOS Project"
 
 ; Localizable
 GenericMfg = "(Generic system devices)"
@@ -54,7 +54,7 @@ GenericMfg = "(Generická systémová zařízení)"
 [Strings.0404]
 GenericMfg = "（標準系統裝置）"
 *PNP0C08.DeviceDesc = "ACPI 硬體"
-ReactOS = "LiberNT 專案"
+ReactOS = "VerseOS 專案"
 
 [Strings.0407]
 GenericMfg = "(Generische Systemgeräte)"
@@ -105,7 +105,7 @@ GenericMfg = "(Standartiniai sisteminiai įrenginiai)"
 [Strings.0804]
 GenericMfg = "（通用系统设备）"
 *PNP0C08.DeviceDesc = "ACPI 硬件"
-ReactOS = "LiberNT 项目"
+ReactOS = "VerseOS 项目"
 
 [Strings.0c04]
 GenericMfg = "（標準系統裝置）"

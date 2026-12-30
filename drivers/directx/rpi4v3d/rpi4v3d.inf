@@ -61,9 +61,9 @@ ServiceBinary=%12%\rpi4v3d.sys
 LoadOrderGroup=Video
 
 [Strings]
-LiberNT="LiberNT"
+LiberNT="VerseOS"
 Rpi4V3d.DeviceDesc="Raspberry Pi 4 V3D (WDDM)"
-Rpi4V3d.ServiceDesc="LiberNT Raspberry Pi 4 V3D WDDM Driver"
+Rpi4V3d.ServiceDesc="VerseOS Raspberry Pi 4 V3D WDDM Driver"
 REG_MULTI_SZ=0x00010000
 REG_DWORD=0x00010001
 REG_SZ=0x00000000

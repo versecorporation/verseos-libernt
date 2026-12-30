@@ -38,6 +38,6 @@ ServiceBinary = %12%\acpipagr.sys
 LoadOrderGroup = Extended Base
 
 [Strings]
-LiberNT = "LiberNT Project"
+LiberNT = "VerseOS Project"
 AcpiPagr.DeviceDesc = "ACPI Processor Aggregator"
-AcpiPagr.ServiceDesc = "LiberNT ACPI Processor Aggregator Driver"
+AcpiPagr.ServiceDesc = "VerseOS ACPI Processor Aggregator Driver"

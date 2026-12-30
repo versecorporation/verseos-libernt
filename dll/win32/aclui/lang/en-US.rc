@@ -38,7 +38,7 @@ END
 
 IDD_REORDER DIALOGEX 0, 0, 260, 112
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
-CAPTION "LiberNT Security"
+CAPTION "VerseOS Security"
 FONT 8, "MS Shell Dlg", 0, 0, 0x0
 BEGIN
     ICON "", IDC_WARNING, 7, 7, 20, 20
@@ -51,7 +51,7 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_MESSAGE_TITLE "LiberNT Security"
+    IDS_MESSAGE_TITLE "VerseOS Security"
     IDS_ACCOUNT_UNKNOWN "Account Unknown(%1)"
     IDS_NO_DACL "No permissions have been assigned for this object.\r\n\r\nWarning: this is a potential security risk because anyone who can access this object can take ownership of it. The object's owner should assign permissions as soon as possible."
     IDS_EMPTY_DACL "No groups or users have permission to access this object. However, the owner of this object can assign permissions."

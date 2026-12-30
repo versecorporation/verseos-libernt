@@ -334,7 +334,7 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_PARSE_ADDR_ERR_TITLE "Navigatorul LiberNT"
+    IDS_PARSE_ADDR_ERR_TITLE "Navigatorul VerseOS"
     IDS_PARSE_ADDR_ERR_TEXT "Navigatorul LiberNT nu poate găsi '%1'. Verificați ortografia și încercați din nou."
 END
 

@@ -12,16 +12,16 @@ BEGIN
     IDS_NODEPENDENCY "Не вдається завантажити файл залежності %1."
     IDS_SETUPERROR "Сталася помилка під час налаштування %1. Цю помилку записано до журналу, інсталяцію буде продовжено."
     IDS_INCOMPLETE "Попередню інсталяцію програми не завершено.\n\nУвійдіть з обліковим записом адміністратора, щоб завершити інсталяцію."
-    IDS_SETUP "Інсталяція LiberNT"
+    IDS_SETUP "Інсталяція VerseOS"
     IDS_SERVICEERROR "Деякі служби не вдалося запустити. Програмі інсталяції потрібно перезавантажити систему, щоб запустити ці служби."
 END
 
 IDD_DIALOG DIALOGEX 0, 0, 206, 166
 STYLE DS_MODALFRAME | DS_NOIDLEMSG | WS_POPUP | WS_VISIBLE | WS_CAPTION
-CAPTION "Інсталяція LiberNT"
+CAPTION "Інсталяція VerseOS"
 FONT 8, "MS Shell Dlg"
 BEGIN
-    LTEXT "LiberNT зараз налаштовує такі елементи:", -1, 36, 13, 163, 11
+    LTEXT "VerseOS зараз налаштовує такі елементи:", -1, 36, 13, 163, 11
     LISTBOX IDC_LB_ITEMS, 36, 32, 163, 127, LBS_NOTIFY | LBS_OWNERDRAWVARIABLE | LBS_HASSTRINGS | LBS_NOINTEGRALHEIGHT | WS_CHILD | WS_VISIBLE | WS_DISABLED | WS_VSCROLL | WS_TABSTOP
     ICON IDI_ICON, -1, 7, 7, 20, 20
 END

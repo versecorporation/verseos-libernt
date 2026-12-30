@@ -54,6 +54,6 @@ HELP [command]\n\n\
     IDS_TITLE "Imposta il titolo della finestra per una sessione di CMD.EXE."
     IDS_TYPE "Visualizza il contenuto di un file di testo."
     IDS_VER "Visualizza la versione di LiberNT."
-    IDS_VERIFY "Richiede che LiberNT verifichi che i file siano scritti correttamente su disco."
+    IDS_VERIFY "Richiede che VerseOS verifichi che i file siano scritti correttamente su disco."
     IDS_VOL "Visualizza l'etichetta del volume e il numero di serie del disco."
 END

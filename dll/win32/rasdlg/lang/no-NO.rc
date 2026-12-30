@@ -67,7 +67,7 @@ BEGIN
     AUTOCHECKBOX "Godta eldre MS-CHAP versjon for &Win 95 servere", 200, 46, 162, 198, 10, BS_TOP | BS_MULTILINE
     AUTOCHECKBOX "M&icrosoft CHAP Versjon 2 (MS-CHAP v2)", 1492, 28, 176, 200, 10, BS_TOP | BS_MULTILINE
     CONTROL "", -1, "STATIC", SS_LEFTNOWORDWRAP | SS_SUNKEN | WS_GROUP, 28, 189, 208, 1
-    AUTOCHECKBOX "&For MS-CHAP basert protokoller, automatisk bruk min LiberNT pålogging navn og passord (og domene)", 1549, 28, 195, 213, 24, BS_TOP | BS_MULTILINE
+    AUTOCHECKBOX "&For MS-CHAP basert protokoller, automatisk bruk min VerseOS pålogging navn og passord (og domene)", 1549, 28, 195, 213, 24, BS_TOP | BS_MULTILINE
     DEFPUSHBUTTON "OK", 1, 127, 232, 60, 14
     PUSHBUTTON "Avbryt", 2, 192, 232, 60, 14
 END
@@ -161,7 +161,7 @@ STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUPWINDOW | WS_VISIBLE | WS_CAPTION
 CAPTION "Automatisk nummerslåing og samtaleavslutting"
 FONT 8, "MS Shell Dlg"
 BEGIN
-    LTEXT "LiberNT kan automatisk ringe og avslutte enheter kommer an på hvor mye informasjon som har blitt sendt og motatt.", 1085, 9, 7, 253, 30
+    LTEXT "VerseOS kan automatisk ringe og avslutte enheter kommer an på hvor mye informasjon som har blitt sendt og motatt.", 1085, 9, 7, 253, 30
     GROUPBOX "Automatic dialing", -1, 6, 38, 249, 71
     LTEXT "Ring andre linjer når denne tilkoblingen møter begge av disse betingelsene:", 1083, 16, 51, 237, 16, NOT WS_GROUP
     LTEXT "Aktivitet brukte &minst:", -1, 16, 73, 100, 8
@@ -624,7 +624,7 @@ BEGIN
     AUTORADIOBUTTON "A&vansert (tilpasset innstillinger)", 1541, 14, 102, 198, 8, BS_NOTIFY
     LTEXT "&Godkjenne min identitet som følgende:", 1537, 26, 29, 187, 8, NOT WS_GROUP
     COMBOBOX 1178, 26, 40, 184, 78, CBS_DROPDOWNLIST | CBS_AUTOHSCROLL | WS_VSCROLL | NOT WS_TABSTOP
-    AUTOCHECKBOX "A&utomatisk bruk min LiberNT pålogging navn og passord (og domene)", 1174, 26, 58, 184, 20, BS_TOP | BS_MULTILINE
+    AUTOCHECKBOX "A&utomatisk bruk min VerseOS pålogging navn og passord (og domene)", 1174, 26, 58, 184, 20, BS_TOP | BS_MULTILINE
     AUTOCHECKBOX "&Krever data kryptering (frakopling hvis ingen)", 1169, 26, 82, 183, 10, BS_TOP | BS_MULTILINE
     LTEXT "Bruk disse innstillingene som trenger en erfaring av sikkerhet protokoller.", 1539, 15, 114, 134, 20
     PUSHBUTTON "&Innstillinger...", 1180, 151, 115, 60, 14
@@ -681,7 +681,7 @@ BEGIN
     GROUPBOX "Ringing valg", 1289, 7, 2, 213, 64
     AUTOCHECKBOX "&Vis progressen mens tilkobling", 1284, 16, 14, 201, 10
     AUTOCHECKBOX "&Påminnelse for navn og passord, sertifikat, osv.", 1554, 16, 27, 201, 10
-    AUTOCHECKBOX "Inkluder &LiberNT pålogging domene", 1555, 16, 39, 201, 10
+    AUTOCHECKBOX "Inkluder &VerseOS pålogging domene", 1555, 16, 39, 201, 10
     AUTOCHECKBOX "Påminnelse for telefon&nummer", 1285, 16, 52, 200, 10, BS_TOP | BS_MULTILINE
     GROUPBOX "Gjenringing valg", 1290, 6, 72, 213, 79
     LTEXT "&Gjenringing forsøk:", 1300, 16, 87, 123, 8
@@ -879,7 +879,7 @@ STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUPWINDOW | WS_CAPTION
 CAPTION "Koble til %1"
 FONT 8, "MS Shell Dlg"
 BEGIN
-    LTEXT "LiberNT klarte ikke å koble til nettverk med brukernavn og passord som du brukte. Vennligst skriv inn brukernavnet og passordet på nytt.", 1396, 7, 6, 206, 36
+    LTEXT "VerseOS klarte ikke å koble til nettverk med brukernavn og passord som du brukte. Vennligst skriv inn brukernavnet og passordet på nytt.", 1396, 7, 6, 206, 36
     LTEXT "&Brukernavn:", 1399, 8, 51, 49, 8
     EDITTEXT 1394, 66, 46, 143, 14, ES_AUTOHSCROLL
     LTEXT "&Passord:", 1397, 8, 70, 49, 8, NOT WS_GROUP
@@ -895,7 +895,7 @@ STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUPWINDOW | WS_CAPTION
 CAPTION "Koble til %1"
 FONT 8, "MS Shell Dlg"
 BEGIN
-    LTEXT "LiberNT klarte ikke å koble til nettverk med brukernavn og passord som du brukte. Vennligst skriv inn brukernavnet og passordet på nytt.", 1396, 7, 6, 209, 26
+    LTEXT "VerseOS klarte ikke å koble til nettverk med brukernavn og passord som du brukte. Vennligst skriv inn brukernavnet og passordet på nytt.", 1396, 7, 6, 209, 26
     LTEXT "&Brukernavn:", 1399, 7, 72, 44, 8
     EDITTEXT 1394, 97, 69, 115, 14, ES_AUTOHSCROLL
     LTEXT "&Passord:", 1397, 7, 90, 45, 8, NOT WS_GROUP
@@ -1272,7 +1272,7 @@ STYLE DS_SHELLFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
 CAPTION "Ny tilkobling veiviser"
 FONT 8, "MS Shell Dlg"
 BEGIN
-    LTEXT "Skriv inn navnet på din tjeneste i følgende tekstboks. Hvis du lar tekstboksen stå tom, LiberNT vil automatisk oppdage og konfigurere din tjeneste når du kobler til.", -1, 10, 7, 301, 25
+    LTEXT "Skriv inn navnet på din tjeneste i følgende tekstboks. Hvis du lar tekstboksen stå tom, VerseOS vil automatisk oppdage og konfigurere din tjeneste når du kobler til.", -1, 10, 7, 301, 25
     LTEXT "&Tjeneste navn (valgfri):", -1, 22, 32, 229, 8
     EDITTEXT 1593, 22, 44, 275, 14, ES_AUTOHSCROLL
 END
@@ -1297,7 +1297,7 @@ BEGIN
     AUTORADIOBUTTON "A&vansert (tilpasset innstillinger)", 1541, 14, 100, 197, 8, BS_NOTIFY
     LTEXT "&Godkjenne min identitet som følgende:", 1537, 26, 29, 183, 8, NOT WS_GROUP
     COMBOBOX 1178, 26, 40, 184, 78, CBS_DROPDOWNLIST | CBS_AUTOHSCROLL | WS_VSCROLL | NOT WS_TABSTOP
-    AUTOCHECKBOX "A&utomatisk bruk mitt LiberNT pålogging navn og passord (og domene)", 1174, 26, 59, 182, 20, BS_TOP | BS_MULTILINE
+    AUTOCHECKBOX "A&utomatisk bruk mitt VerseOS pålogging navn og passord (og domene)", 1174, 26, 59, 182, 20, BS_TOP | BS_MULTILINE
     AUTOCHECKBOX "kre&ver data kryptering (frakoplet hvis ingen)", 1169, 26, 83, 182, 10, BS_TOP | BS_MULTILINE
     LTEXT "Bruk disse innstillingene kreves en erfaring av sikkerhet protokoller.", 1539, 26, 111, 136, 20
     PUSHBUTTON "&Innstillinger...", 1180, 151, 134, 60, 14
@@ -1456,7 +1456,7 @@ BEGIN
     LTEXT "&Host navn eller IP addressen for plasseringen (som libernt.com eller 145.52.0.1):", 1430, 7, 5, 217, 18
     EDITTEXT 1427, 7, 25, 215, 14, ES_AUTOHSCROLL
     GROUPBOX "Første tilkoblingen", 1431, 9, 48, 213, 78
-    LTEXT "LiberNT kan først koble til offentlig nettverk, sånn som internett, før du prøver å opprette denne virtuelle tilkoblingen.", 1432, 17, 63, 199, 24
+    LTEXT "VerseOS kan først koble til offentlig nettverk, sånn som internett, før du prøver å opprette denne virtuelle tilkoblingen.", 1432, 17, 63, 199, 24
     AUTOCHECKBOX "&Ring en annen tilkobling først:", 1428, 19, 89, 183, 10
     COMBOBOX 1429, 29, 103, 182, 87, CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | NOT WS_TABSTOP
     AUTOCHECKBOX "Vi&s ikon i notification area når tilkoblet", 1120, 10, 192, 213, 13
@@ -1470,7 +1470,7 @@ BEGIN
     GROUPBOX "Ringing valg", 1289, 8, 7, 214, 56
     AUTOCHECKBOX "&Vis prosessen når tilkobling", 1284, 16, 17, 199, 10
     AUTOCHECKBOX "&Påminnelse for navn og passord, sertifikat, osv.", 1554, 16, 32, 199, 10
-    AUTOCHECKBOX "Inkluder &LiberNT pålogging domene", 1555, 16, 47, 178, 10
+    AUTOCHECKBOX "Inkluder &VerseOS pålogging domene", 1555, 16, 47, 178, 10
     GROUPBOX "Gjenringing valg", 1290, 8, 68, 214, 89
     LTEXT "&Gjenringing forsøk:", 1300, 16, 81, 121, 8
     EDITTEXT 1287, 140, 77, 70, 14, ES_AUTOHSCROLL | ES_NUMBER
@@ -1495,7 +1495,7 @@ STYLE DS_SHELLFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
 CAPTION "Ny tilkobling veiviser"
 FONT 8, "MS Shell Dlg"
 BEGIN
-    LTEXT "LiberNT kan automatisk ringe innledende tilkobling til internett eller andre offentlige nettverk, før du oppretter virtuelt tilkobling.", -1, 10, 6, 275, 24
+    LTEXT "VerseOS kan automatisk ringe innledende tilkobling til internett eller andre offentlige nettverk, før du oppretter virtuelt tilkobling.", -1, 10, 6, 275, 24
     AUTORADIOBUTTON "&Ikke ring innledende tilkoblingen.", 1509, 32, 31, 271, 10, BS_TOP | BS_MULTILINE | NOT WS_TABSTOP
     AUTORADIOBUTTON "&Automatisk ring denne innledende tilkoblingen:", 1510, 32, 45, 269, 10, BS_TOP | BS_MULTILINE | NOT WS_TABSTOP
     COMBOBOX 1435, 43, 62, 253, 87, CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | NOT WS_TABSTOP
@@ -1797,7 +1797,7 @@ BEGIN
     AUTORADIOBUTTON "&Godta virtuelt privat tilkoblinger", 7053, 29, 63, 265, 10, BS_TOP | BS_MULTILINE | WS_GROUP
     AUTORADIOBUTTON "&Ikke godta virtuelle privat tilkoblinger", 7054, 29, 78, 265, 10, BS_TOP | BS_MULTILINE | NOT WS_TABSTOP
     LTEXT "Ønsker du å godta virtuelle privat tilkoblinger til denne datamaskinen?", -1, 17, 49, 275, 8
-    LTEXT " Hvis du godtar VPN tilkobling, LiberNT vil modifisere Internett tilkobling brannmur for å godta din datamaskin å sende og motta VPN pakker.", -1, 10, 25, 293, 25
+    LTEXT " Hvis du godtar VPN tilkobling, VerseOS vil modifisere Internett tilkobling brannmur for å godta din datamaskin å sende og motta VPN pakker.", -1, 10, 25, 293, 25
 END
 
 7055 DIALOGEX 0, 0, 317, 143

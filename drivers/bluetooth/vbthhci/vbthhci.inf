@@ -41,5 +41,5 @@ ServiceBinary  = %12%\vbthhci.sys
 vbthhci.sys
 
 [Strings]
-LiberNT = "LiberNT Project"
-VBthHci.DeviceDesc = "LiberNT Virtual Bluetooth Controller"
+LiberNT = "VerseOS Project"
+VBthHci.DeviceDesc = "VerseOS Virtual Bluetooth Controller"

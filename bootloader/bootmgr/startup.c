@@ -27,17 +27,17 @@ static PCSTR BmStartupNames[] =
 
 static PCSTR BmStartupDescriptions[] =
 {
-    "Starts LiberNT with only the drivers it needs to reach the desktop. Use it when LiberNT "
+    "Starts VerseOS with only the drivers it needs to reach the desktop. Use it when VerseOS "
     "stops starting after a driver was installed, then remove or disable that driver.",
     "Like Safe mode, with the network drivers and services as well.",
-    "Starts LiberNT with the kernel debugger. The log shows on the screen and goes to a log file, "
+    "Starts VerseOS with the kernel debugger. The log shows on the screen and goes to a log file, "
     "the serial port and the network cable without encryption. A debugger at the other end can "
-    "read it and break in. LiberNT maintainers have one.",
-    "Like Debugging but LiberNT only opens the disk it starts from. Other disks stay offline and "
+    "read it and break in. VerseOS maintainers have one.",
+    "Like Debugging but VerseOS only opens the disk it starts from. Other disks stay offline and "
     "read-only even if you plug them in later. Nothing on them can be read or changed. When "
-    "LiberNT runs from memory it opens no disk at all.",
+    "VerseOS runs from memory it opens no disk at all.",
 #ifdef REMOTE_ASSISTANCE
-    "Lets a LiberNT maintainer connect to this computer to help you. The debugger joins the "
+    "Lets a VerseOS maintainer connect to this computer to help you. The debugger joins the "
     "network and opens an encrypted session. The key to join it shows on the screen. Anyone "
     "with the key controls this PC. Give it only to a maintainer."
 #endif

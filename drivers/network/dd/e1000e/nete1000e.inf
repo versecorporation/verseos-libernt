@@ -154,7 +154,7 @@ LoadOrderGroup = NDIS
 
 [Strings]
 ; Non-localizable
-LiberNT = "LiberNT Project"
+LiberNT = "VerseOS Project"
 
 IntelMfg = "Intel"
 
@@ -330,7 +330,7 @@ IntelE1000_1099.DeviceDesc = "Adaptador de Ethernet 82546GB Quad Copper PCI"
 IntelE1000_10B5.DeviceDesc = "Adaptador de Ethernet 82546GB Quad Copper KSP3 PCI-X"
 
 [Strings.0804]
-LiberNT = "LiberNT 项目"
+LiberNT = "VerseOS 项目"
 IntelE1000_1000.DeviceDesc = "基于 Intel 82542 的 PCI 以太网适配器"
 IntelE1000_1001.DeviceDesc = "Intel 82543GC 光纤 PCI 以太网适配器"
 IntelE1000_1004.DeviceDesc = "Intel 82543GC 铜缆 PCI 以太网适配器"
@@ -422,7 +422,7 @@ IntelE1000E_5502.DeviceDesc = "Intel 以太网控制器 I225-LMvP"
 IntelE1000E_5503.DeviceDesc = "Intel 以太网控制器 I226-LMvP"
 
 [Strings.0404]
-LiberNT = "LiberNT 專案"
+LiberNT = "VerseOS 專案"
 IntelE1000_1000.DeviceDesc = "基於 Intel 82542 的 PCI 乙太網路配接器"
 IntelE1000_1001.DeviceDesc = "Intel 82543GC 光纖 PCI 乙太網路配接器"
 IntelE1000_1004.DeviceDesc = "Intel 82543GC 銅線 PCI 乙太網路配接器"

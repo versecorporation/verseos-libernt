@@ -81,7 +81,7 @@ BEGIN
     END
     POPUP "&Справка", FCIDM_MENU_HELP
     BEGIN
-        MENUITEM "&О LiberNT", IDM_HELP_ABOUT
+        MENUITEM "&О VerseOS", IDM_HELP_ABOUT
     END
 END
 
@@ -335,7 +335,7 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_PARSE_ADDR_ERR_TITLE "Проводник LiberNT"
+    IDS_PARSE_ADDR_ERR_TITLE "Проводник VerseOS"
     IDS_PARSE_ADDR_ERR_TEXT "Проводник LiberNT не может найти '%1'. Проверьте правильность написания и попробуйте снова."
 END
 

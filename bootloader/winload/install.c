@@ -1636,7 +1636,7 @@ OslUndoInstall(
 
     FwPrint(L"INSTALL: the update did not finish; restoring the %lu files it changed.\r\n", Install->Backups.Count);
     Install->Stage = "rollback";
-    Install->Activity = L"Restoring the previous LiberNT";
+    Install->Activity = L"Restoring the previous VerseOS";
     Install->TotalBytes = Install->Backups.Count;
     OslRestoreFiles(Install);
 
@@ -2055,7 +2055,7 @@ OslInstallImage(
     if (Name)
         RtlStringCbCopyNA(Install->StageRoot, sizeof(Install->StageRoot), ImagePath, Name + 1 - ImagePath);
     Install->Percent = MAXULONG;
-    Install->Activity = L"Installing LiberNT";
+    Install->Activity = L"Installing VerseOS";
     Install->Buffer = FwAllocatePages(OSL_INSTALL_CHUNK);
 
     Status = NtfsBlMount(OsDevice);
