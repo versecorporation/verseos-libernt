@@ -329,19 +329,16 @@ jobs:
         path: ${{steps.configure.outputs.outdir}}/LiberNT-${{steps.images.outputs.tag}}.iso
         archive: false
 
-    - name: Publish the CD image as a release asset
+    # The image carries third-party icon artwork that may not be redistributed, so it is
+    # never published as a release asset: it is uploaded as a workflow artifact and
+    # delivered to the user privately.
+    - name: Upload the VerseOS image
       if: ${{ matrix.arch == 'amd64' && env.LIVE_CD == 'true' && env.BUILD_TYPE != 'debug' }}
-      env:
-        GH_TOKEN: ${{ github.token }}
-      run: |
-        TAG="verseos-$(date -u +%Y%m%d)-${GITHUB_SHA::11}"
-        if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-          gh release upload "$TAG" "${{steps.configure.outputs.outdir}}/LiberNT-${{steps.images.outputs.tag}}.iso" --clobber --repo "$GITHUB_REPOSITORY"
-        else
-          gh release create "$TAG" "${{steps.configure.outputs.outdir}}/LiberNT-${{steps.images.outputs.tag}}.iso" \
-            --repo "$GITHUB_REPOSITORY" --title "VerseOS $TAG" \
-            --notes "VerseOS build from branch verseos-branding. Unsigned. Based on LiberNT, GPL-3.0-or-later."
-        fi
+      uses: actions/upload-artifact@v7
+      with:
+        name: verseos-iso-${{ steps.images.outputs.tag }}
+        path: ${{ steps.configure.outputs.outdir }}/LiberNT-${{ steps.images.outputs.tag }}.iso
+        archive: false
 
     # The CI server tests the Debug disk image of every architecture; the website's browser demo runs the i386 Release one
     - name: Upload LiberNT.img
