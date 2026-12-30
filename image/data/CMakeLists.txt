@@ -148,6 +148,22 @@ add_livecd_shortcut("Finish Setup"
     DESTINATION "${dir_startmenu_programs}"
     FOR preinstall)
 
+# VerseOS pointer scheme: jepriCreations' Windows 11 Cursors Concept, both themes.
+# The artwork is committed under media/cursors with the author's terms in its README;
+# the licence allows sharing the pack with credit. The files are installed as
+# <theme>-<role>.<ext> so both themes can live in one directory.
+foreach(_theme light dark)
+    foreach(_c arrow help appstarting wait crosshair ibeam nwpen no sizens sizewe sizenwse sizenesw sizeall uparrow hand person pin)
+        foreach(_ext cur ani)
+            if(EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/../../media/cursors/${_theme}/${_c}.${_ext}")
+                add_cd_file(FILE "${CMAKE_CURRENT_SOURCE_DIR}/../../media/cursors/${_theme}/${_c}.${_ext}"
+                            NAME_ON_CD "${_theme}-${_c}.${_ext}"
+                            DESTINATION "reactos/Cursors" FOR all)
+            endif()
+        endforeach()
+    endforeach()
+endforeach()
+
 add_livecd_shortcut("Firefox"
     "shell:program files\\firefox\\firefox.exe"
     ICON "${envvar_systemdrive}\\Program Files\\Firefox\\firefox.exe" ICON_INDEX 0
