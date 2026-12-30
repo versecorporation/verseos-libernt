@@ -789,6 +789,50 @@ plain:
     DrawThemeBackground(hTheme, hDC, iPartId, iStateId, prc, NULL);
 }
 
+/* VerseOS: the caption buttons are flat, like Windows 11. The style's own button art frames
+   each glyph, so for the normal and inactive states we draw the glyph ourselves on the caption
+   and let the style handle only hover and pressed. */
+static const USHORT g_FlatMinGlyph[10]     = { 0x000, 0x000, 0x000, 0x000, 0x000, 0x000, 0x1FE, 0x000, 0x000, 0x000 };
+static const USHORT g_FlatMaxGlyph[10]     = { 0x000, 0x1FE, 0x102, 0x102, 0x102, 0x102, 0x102, 0x102, 0x1FE, 0x000 };
+static const USHORT g_FlatRestoreGlyph[10] = { 0x1FC, 0x104, 0x104, 0x17F, 0x145, 0x145, 0x1FD, 0x041, 0x041, 0x07F };
+static const USHORT g_FlatCloseGlyph[10]   = { 0x201, 0x102, 0x084, 0x048, 0x030, 0x030, 0x048, 0x084, 0x102, 0x201 };
+
+static BOOL
+ThemeDrawFlatCaptionGlyph(HDC hDC, const RECT *prc, INT iPartId)
+{
+    const USHORT *Glyph;
+    COLORREF Colour;
+    LONG x0, y0;
+    INT row, col;
+
+    if (!hDC || !prc)
+        return FALSE;
+    switch (iPartId)
+    {
+        case WP_MINBUTTON:      Glyph = g_FlatMinGlyph; break;
+        case WP_MAXBUTTON:      Glyph = g_FlatMaxGlyph; break;
+        case WP_RESTOREBUTTON:  Glyph = g_FlatRestoreGlyph; break;
+        case WP_CLOSEBUTTON:
+        case WP_SMALLCLOSEBUTTON: Glyph = g_FlatCloseGlyph; break;
+        default: return FALSE;
+    }
+    if (prc->right - prc->left < 8 || prc->bottom - prc->top < 8)
+        return FALSE;
+
+    x0 = prc->left + (prc->right - prc->left - 10) / 2;
+    y0 = prc->top + (prc->bottom - prc->top - 10) / 2;
+    Colour = GetSysColor(COLOR_CAPTIONTEXT);
+    for (row = 0; row < 10; row++)
+    {
+        for (col = 0; col < 10; col++)
+        {
+            if (Glyph[row] & (1 << col))
+                SetPixelV(hDC, x0 + col, y0 + row, Colour);
+        }
+    }
+    return TRUE;
+}
+
 static void
 ThemeDrawCaptionButton(PDRAW_CONTEXT pcontext,
                        RECT* prcCurrent,
@@ -860,12 +904,11 @@ ThemeDrawCaptionButton(PDRAW_CONTEXT pcontext,
             prcCurrent->right = min(prcCurrent->right, ButtonRect->left);
     }
 
-    /* VerseOS: the Windows 11 caption is flat. win32k has already painted the flat button
-       area and the glyph in UserDrawCaptionButton, so drawing the style's button art here
-       would only put a frame back around it. Hover and pressed feedback is still drawn by
-       the style, everything else is left alone. */
     if (iStateId == BUTTON_NORMAL || iStateId == BUTTON_INACTIVE)
+    {
+        ThemeDrawFlatCaptionGlyph(pcontext->hDC, &pwndData->rcCaptionButtons[buttonId], iPartId);
         return;
+    }
 
     if (pcontext->DarkMode)
         lstrcpynW(decoration, pcontext->Active || UXTHEME_HasStableDarkFrame(pcontext->hWnd) ?
@@ -1088,15 +1131,6 @@ ThemeDwmDrawCaptionButton(HDC hDC, const RECT *prc, UINT Button, ULONG State, BO
     else
         iState = Active ? BUTTON_NORMAL : BUTTON_INACTIVE;
 
-    /* VerseOS: flat Windows 11 caption buttons. win32k draws the face and glyph; only the
-       interactive states get the style's treatment. */
-    if (iState == BUTTON_NORMAL || iState == BUTTON_INACTIVE)
-        return TRUE;
-
-    OldContext = SetThreadDpiAwarenessContext(DPI_AWARENESS_CONTEXT_SYSTEM_AWARE);
-    hTheme = UXTHEME_OpenNcThemeData(NULL, L"WINDOW", OTD_NONCLIENT);
-    if (OldContext)
-        SetThreadDpiAwarenessContext(OldContext);
     switch (Buttons[Button])
     {
     case CLOSEBUTTON:
@@ -1109,6 +1143,14 @@ ThemeDwmDrawCaptionButton(HDC hDC, const RECT *prc, UINT Button, ULONG State, BO
         iPart = WP_MINBUTTON;
         break;
     }
+
+    if (iState == BUTTON_NORMAL || iState == BUTTON_INACTIVE)
+        return ThemeDrawFlatCaptionGlyph(hDC, prc, iPart);
+
+    OldContext = SetThreadDpiAwarenessContext(DPI_AWARENESS_CONTEXT_SYSTEM_AWARE);
+    hTheme = UXTHEME_OpenNcThemeData(NULL, L"WINDOW", OTD_NONCLIENT);
+    if (OldContext)
+        SetThreadDpiAwarenessContext(OldContext);
 
     if (!hTheme)
         return FALSE;
