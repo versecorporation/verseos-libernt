@@ -956,9 +956,20 @@ static const USHORT g_Win11RestoreGlyph[10] = { 0x1FC, 0x104, 0x104, 0x17F, 0x14
 static const USHORT g_Win11CloseGlyph[10] = { 0x201, 0x102, 0x084, 0x048, 0x030, 0x030, 0x048, 0x084, 0x102, 0x201 };
 
 static VOID
-NcDrawWin11Glyph(HDC hDC, const RECT *Button, const USHORT *Glyph, BOOL bDisabled)
+NcDrawWin11Glyph(HDC hDC, const RECT *Button, const USHORT *Glyph, BOOL bDisabled, COLORREF Back)
 {
-   HBRUSH hbrOld = NtGdiSelectBrush(hDC, IntGetSysColorBrush(bDisabled ? COLOR_GRAYTEXT : COLOR_CAPTIONTEXT));
+   HBRUSH hbrFill, hbrOld;
+
+   /* Paint the button area flat first: the style draws raised boxes there and Windows 11 has none. */
+   hbrFill = NtGdiCreateSolidBrush(Back, BS_SOLID);
+   if (hbrFill)
+   {
+      hbrOld = NtGdiSelectBrush(hDC, hbrFill);
+      NtGdiPatBlt(hDC, Button->left, Button->top, Button->right - Button->left, Button->bottom - Button->top, PATCOPY);
+      NtGdiSelectBrush(hDC, hbrOld);
+      NtGdiDeleteObjectApp(hbrFill);
+   }
+   hbrOld = NtGdiSelectBrush(hDC, IntGetSysColorBrush(bDisabled ? COLOR_GRAYTEXT : COLOR_CAPTIONTEXT));
    LONG cx = Button->right - Button->left, cy = Button->bottom - Button->top;
    LONG x0 = Button->left + (cx - 10) / 2, y0 = Button->top + (cy - 10) / 2;
    INT row, col;
@@ -979,6 +990,7 @@ UserDrawCaptionButton(PWND pWnd, LPRECT Rect, DWORD Style, DWORD ExStyle, HDC hD
 {
    RECT TempRect;
    LONG Margin, BtnSize;
+   COLORREF CapBack;
 
    if (!(Style & WS_SYSMENU))
    {
@@ -988,6 +1000,12 @@ UserDrawCaptionButton(PWND pWnd, LPRECT Rect, DWORD Style, DWORD ExStyle, HDC hD
    ASSERT(Rect != NULL);
 
    UNREFERENCED_PARAMETER(bDown);
+
+   /* The caption colour the frame was painted with, sampled above the buttons so the flat button
+      areas match the caption instead of keeping the style's raised boxes. */
+   CapBack = NtGdiGetPixel(hDC, Rect->left + (Rect->right - Rect->left) / 2, Rect->top + 1);
+   if (CapBack == CLR_INVALID)
+      CapBack = IntGetSysColor(COLOR_ACTIVECAPTION);
 
    if (IS_CLASSIC_MODE())
    {
@@ -1024,7 +1042,7 @@ UserDrawCaptionButton(PWND pWnd, LPRECT Rect, DWORD Style, DWORD ExStyle, HDC hD
 
          NcDrawWin11Glyph(hDC, &TempRect,
                           (Style & WS_MINIMIZE) ? g_Win11RestoreGlyph : g_Win11MinGlyph,
-                          !(Style & WS_MINIMIZEBOX));
+                          !(Style & WS_MINIMIZEBOX), CapBack);
          break;
       }
       case DFCS_CAPTIONMAX:
@@ -1037,7 +1055,7 @@ UserDrawCaptionButton(PWND pWnd, LPRECT Rect, DWORD Style, DWORD ExStyle, HDC hD
 
          NcDrawWin11Glyph(hDC, &TempRect,
                           (Style & WS_MAXIMIZE) ? g_Win11RestoreGlyph : g_Win11MaxGlyph,
-                          !(Style & WS_MAXIMIZEBOX));
+                          !(Style & WS_MAXIMIZEBOX), CapBack);
          break;
       }
       case DFCS_CAPTIONCLOSE:
@@ -1048,7 +1066,7 @@ UserDrawCaptionButton(PWND pWnd, LPRECT Rect, DWORD Style, DWORD ExStyle, HDC hD
          TempRect.left = TempRect.right - BtnSize;
 
          NcDrawWin11Glyph(hDC, &TempRect, g_Win11CloseGlyph,
-                          !(!(MenuState & (MF_GRAYED|MF_DISABLED)) && !(pWnd->pcls->style & CS_NOCLOSE)));
+                          !(!(MenuState & (MF_GRAYED|MF_DISABLED)) && !(pWnd->pcls->style & CS_NOCLOSE)), CapBack);
          break;
       }
    }
