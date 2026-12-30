@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT user32
+ * PROJECT:     CompuVerse user32
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Touch hit testing proximity evaluation
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

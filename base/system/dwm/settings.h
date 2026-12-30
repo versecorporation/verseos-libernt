@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Desktop Window Manager
+ * PROJECT:     CompuVerse Desktop Window Manager
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Private live settings contract with the desktop settings panel
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif193@gmail.com>
@@ -11,7 +11,7 @@
 #include <libernt/dwmsettings.h>
 
 #define DWM_SETTINGS_KEY REACTOS_DWM_SETTINGS_KEY
-#define DWM_SETTINGS_CLASS L"LiberNT.Dwm.Settings"
+#define DWM_SETTINGS_CLASS L"CompuVerse.Dwm.Settings"
 #define DWM_PERSONALIZE_KEY L"Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize"
 #define DWM_SETTINGS_QUERY (WM_USER + 1)
 

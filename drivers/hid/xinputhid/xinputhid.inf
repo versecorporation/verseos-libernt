@@ -1,4 +1,4 @@
-; PROJECT:     LiberNT XInput HID filter
+; PROJECT:     CompuVerse XInput HID filter
 ; LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 ; PURPOSE:     Bluetooth gamepads that XInput reads
 ; COPYRIGHT:   Copyright 2026 LiberNT
@@ -7,7 +7,7 @@
 Signature = "$Windows NT$"
 Class = HIDClass
 ClassGUID = {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
-Provider = %LiberNT%
+Provider = %CompuVerse%
 DriverVer = 12/27/2026,1.0.0.0
 
 [DestinationDirs]
@@ -83,7 +83,7 @@ ServiceBinary = %12%\xinputhid.sys
 LoadOrderGroup = Base
 
 [Strings]
-LiberNT = "CompuVerse Project"
+CompuVerse = "CompuVerse Project"
 StdMfg = "(Standard system devices)"
 Classic.DeviceDesc = "Bluetooth XInput compatible input device"
 LowEnergy.DeviceDesc = "Bluetooth LE XInput compatible input device"

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT zstd decompression library
+ * PROJECT:     CompuVerse zstd decompression library
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Kernel-mode build of the zstd decompressor: memory only comes from the caller's static workspace
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Windows Media reader
+ * PROJECT:     CompuVerse Windows Media reader
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Advanced Systems Format container parser
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Explorer
+ * PROJECT:     CompuVerse Explorer
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Explorer process entry: runs the shell, or opens a folder window when a shell already runs
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Universal C Runtime
+ * PROJECT:     CompuVerse Universal C Runtime
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     C99 complex arithmetic of <complex.h>
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

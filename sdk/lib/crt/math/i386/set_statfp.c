@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT CRT
+ * PROJECT:     CompuVerse CRT
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     32-bit _set_statfp raising the x87 status word as well
  * COPYRIGHT:   Copyright 2026 LiberNT Contributors

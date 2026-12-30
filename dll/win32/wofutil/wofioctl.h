@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Windows Overlay Filter utilities
+ * PROJECT:     CompuVerse Windows Overlay Filter utilities
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     WOF file system control structures of the Windows SDK winioctl.h
  * COPYRIGHT:   Copyright 2026 LiberNT

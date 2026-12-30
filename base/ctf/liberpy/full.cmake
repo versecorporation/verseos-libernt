@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT Simplified Chinese Pinyin IME
+# PROJECT:     CompuVerse Simplified Chinese Pinyin IME
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Package an explicitly selected offline LiberPy dictionary
 # COPYRIGHT:   Copyright 2026 LiberNT

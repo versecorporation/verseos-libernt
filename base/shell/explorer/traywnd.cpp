@@ -4895,7 +4895,7 @@ ChangePos:
 
     INT DockGap()
     {
-        /* FIXME: the floating gap is the LiberNT Design Spec one; KDE keeps it in the panel configuration */
+        /* FIXME: the floating gap is the CompuVerse Design Spec one; KDE keeps it in the panel configuration */
         return DockScale(8);
     }
 

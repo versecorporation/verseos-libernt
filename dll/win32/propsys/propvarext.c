@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Property System
+ * PROJECT:     CompuVerse Property System
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     PROPVARIANT and VARIANT element, default and array helpers
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

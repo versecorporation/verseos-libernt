@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Network Kernel Debugger
+ * PROJECT:     CompuVerse Network Kernel Debugger
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Authenticated WinDbg KDNET transport
  */

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HAL
+ * PROJECT:     CompuVerse HAL
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     System counter and processor clocks: the generic timer, or the timer an extension registers
  * COPYRIGHT:   Copyright 2026 LiberNT

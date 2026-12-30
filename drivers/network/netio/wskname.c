@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NetIO driver
+ * PROJECT:     CompuVerse NetIO driver
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     WSK name resolution: WskGetAddressInfo, WskFreeAddressInfo and WskGetNameInfo
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

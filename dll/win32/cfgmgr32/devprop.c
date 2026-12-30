@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Configuration Manager
+ * PROJECT:     CompuVerse Configuration Manager
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Read live device properties from the PnP manager
  * COPYRIGHT:   Copyright 2026 LiberNT

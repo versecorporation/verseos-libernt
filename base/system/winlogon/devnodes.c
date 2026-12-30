@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Winlogon
+ * PROJECT:     CompuVerse Winlogon
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Delivery of the device tree changes of the Plug and Play manager to the windows of the session
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

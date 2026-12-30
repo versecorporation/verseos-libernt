@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Paint
+ * PROJECT:     CompuVerse Paint
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Studio window: input and commands
  * COPYRIGHT:   Copyright 2026 LiberNT

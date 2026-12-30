@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT UDF file system driver
+ * PROJECT:     CompuVerse UDF file system driver
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     File information queries and the changes a read-only volume refuses
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Direct3D 12 runtime
+ * PROJECT:     CompuVerse Direct3D 12 runtime
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Entry point of the Direct3D 12 on Vulkan bridge loaded by d3d12.dll
  * COPYRIGHT:   Copyright 2026 Earzu Chan <contact@earzuchan.me>

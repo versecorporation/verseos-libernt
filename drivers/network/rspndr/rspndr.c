@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT LLTD
+ * PROJECT:     CompuVerse LLTD
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     LLTD responder: QoS sink and cross-traffic responder ([MS-LLTD] 3.7, 3.8)
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

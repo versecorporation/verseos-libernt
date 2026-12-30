@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Direct2D
+ * PROJECT:     CompuVerse Direct2D
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     Interfaces Direct2D shares with the compositor of the Windows App SDK
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

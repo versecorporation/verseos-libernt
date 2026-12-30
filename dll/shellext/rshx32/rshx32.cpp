@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Security Shell Extension
+ * PROJECT:     CompuVerse Security Shell Extension
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The Security page in the properties of files, folders and drives
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

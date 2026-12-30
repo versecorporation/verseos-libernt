@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT File Compare Utility
+ * PROJECT:     CompuVerse File Compare Utility
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Compare two files or sets of files and show where they differ
  * COPYRIGHT:   Copyright 2026 LiberNT

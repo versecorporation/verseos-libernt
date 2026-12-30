@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Media Foundation H.264 encoder
+ * PROJECT:     CompuVerse Media Foundation H.264 encoder
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Variable length codes of ITU-T H.264 clause 9.2, stored as (length - 1) << 12 | code
  * COPYRIGHT:   Copyright 2026 LiberNT

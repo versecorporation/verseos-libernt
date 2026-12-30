@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Windows Overlay Filter utilities
+ * PROJECT:     CompuVerse Windows Overlay Filter utilities
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     WOF-backed file and WIM overlay management API
  * COPYRIGHT:   Copyright 2026 LiberNT
@@ -112,7 +112,7 @@ WofShouldCompressBinaries(
 {
     UNREFERENCED_PARAMETER(Volume);
 
-    /* TODO: report the Compact OS state of the volume once LiberNT has a WOF file provider */
+    /* TODO: report the Compact OS state of the volume once CompuVerse has a WOF file provider */
     *Algorithm = FILE_PROVIDER_COMPRESSION_XPRESS4K;
     return FALSE;
 }

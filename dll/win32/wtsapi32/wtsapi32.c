@@ -666,7 +666,7 @@ static BOOL wts_rdp_listening(void)
     manager = OpenSCManagerW(NULL, NULL, SC_MANAGER_CONNECT);
     if (!manager)
         return FALSE;
-    service = OpenServiceW(manager, L"LiberNTRDPServer", SERVICE_QUERY_STATUS);
+    service = OpenServiceW(manager, L"CompuVerseRDPServer", SERVICE_QUERY_STATUS);
     if (service)
     {
         QueryServiceStatus(service, &status);

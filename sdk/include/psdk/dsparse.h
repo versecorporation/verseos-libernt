@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT PSDK Headers
+ * PROJECT:     CompuVerse PSDK Headers
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Directory service name parsing
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

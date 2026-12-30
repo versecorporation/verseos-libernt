@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT win32k
+ * PROJECT:     CompuVerse win32k
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     What the video port and the graphics kernel tell win32k about the display
  * COPYRIGHT:   Copyright 2026 LiberNT

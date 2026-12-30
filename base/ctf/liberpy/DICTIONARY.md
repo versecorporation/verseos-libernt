@@ -52,7 +52,7 @@ Use Python 3.11 or newer, a C++17 compiler and the Debian 13 packages
 `libime-bin`, `libime-data`, `libime-data-language-model`, `libimecore-dev`
 and `libfcitx5utils-dev`. The reference host uses Debian amd64 and libime
 1.1.10+dict20250327-1. Generate once on the host for all target architectures.
-Run these commands at the root of the LiberNT checkout.
+Run these commands at the root of the CompuVerse checkout.
 
 ```sh
 out=$(mktemp -d)
@@ -68,7 +68,7 @@ sha256sum "$out/liberpy.dat"
 
 The tool checks both source hashes and the output hash and refuses to
 overwrite an existing file. Keep the result outside the source tree.
-Pass `-DLIBERPY_FULL_DICTIONARY:FILEPATH="$out/liberpy.dat"` to the LiberNT
+Pass `-DLIBERPY_FULL_DICTIONARY:FILEPATH="$out/liberpy.dat"` to the CompuVerse
 configuration to package it as `system32/liberpy.dat`. To return to the
 built-in vocabulary, clear the option with `-DLIBERPY_FULL_DICTIONARY:FILEPATH=`.
 

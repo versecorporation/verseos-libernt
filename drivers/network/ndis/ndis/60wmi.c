@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NDIS library
+ * PROJECT:     CompuVerse NDIS library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The power switches of an NDIS 6 adapter, which Windows offers through WMI
  * COPYRIGHT:   Copyright 2026 LiberNT

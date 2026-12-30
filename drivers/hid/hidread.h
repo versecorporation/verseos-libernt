@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HID input drivers
+ * PROJECT:     CompuVerse HID input drivers
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Lifetime and cancellation of a reusable HID report request
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

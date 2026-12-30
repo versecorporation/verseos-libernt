@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Direct3D 12 runtime
+ * PROJECT:     CompuVerse Direct3D 12 runtime
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Primary heap requests and the driver's allocation response
  * COPYRIGHT:   Copyright 2026 LiberNT

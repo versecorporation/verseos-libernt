@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Core Audio
+ * PROJECT:     CompuVerse Core Audio
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Cross-process Core Audio session registry
  * COPYRIGHT:   Copyright 2026 Ahmed Arif <arif.ing@outlook.com>
@@ -148,7 +148,7 @@ static BOOL WINAPI initialize_registry(INIT_ONCE *once, void *parameter,
     /* The audio service runs at low integrity.  Keep the registry local to
      * the logon session, but make its mutex and mapping writable by both the
      * sandboxed producer and the medium-integrity volume mixer. */
-    swprintf(registry_name, ARRAYSIZE(registry_name), L"%sLiberNT.CoreAudio.SessionRegistry.v3", reactos_audio_namespace());
+    swprintf(registry_name, ARRAYSIZE(registry_name), L"%sCompuVerse.CoreAudio.SessionRegistry.v3", reactos_audio_namespace());
     swprintf(mutex_name, ARRAYSIZE(mutex_name), L"%s.Lock", registry_name);
     registry_mutex = CreateMutexW(&attributes, FALSE, mutex_name);
     if (!registry_mutex)

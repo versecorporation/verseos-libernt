@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Audio Services
+ * PROJECT:     CompuVerse Audio Services
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Requests a program sends the audio service to have a shared render endpoint played for it
  * COPYRIGHT:   Copyright 2026 LiberNT

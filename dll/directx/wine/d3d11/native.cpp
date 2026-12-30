@@ -251,7 +251,7 @@ enum NativeStateKind { NativeSamplerKind, NativeBlendKind, NativeDepthKind, Nati
 class NativeD3D10Device;
 
 class NativeDevice final : public ID3D11Device5, public IDXGIDevice4, public ID3D11Multithread,
-        public IWineDXGISwapChainFactory, public ID3D11VideoDevice2, public ILiberNTGuardedDevice, public NativeAllocation
+        public IWineDXGISwapChainFactory, public ID3D11VideoDevice2, public ICompuVerseGuardedDevice, public NativeAllocation
 {
 public:
     NativeD3D10Device *d3d10 = NULL;
@@ -3211,8 +3211,8 @@ HRESULT STDMETHODCALLTYPE NativeDevice::QueryInterface(REFIID iid, void **out)
         *out = static_cast<IWineDXGISwapChainFactory *>(this);
     else if (IsEqualGUID(iid, IID_ID3D11Multithread))
         *out = static_cast<ID3D11Multithread *>(this);
-    else if (IsEqualGUID(iid, IID_ILiberNTGuardedDevice))
-        *out = static_cast<ILiberNTGuardedDevice *>(this);
+    else if (IsEqualGUID(iid, IID_ICompuVerseGuardedDevice))
+        *out = static_cast<ICompuVerseGuardedDevice *>(this);
     else if (video && !on12 && (IsEqualGUID(iid, IID_ID3D11VideoDevice) || IsEqualGUID(iid, IID_ID3D11VideoDevice1)
             || IsEqualGUID(iid, IID_ID3D11VideoDevice2)))
         *out = static_cast<ID3D11VideoDevice2 *>(this);
@@ -8936,7 +8936,7 @@ public:
     HRESULT STDMETHODCALLTYPE GetPrivateData(REFGUID guid, UINT *size, void *data) override
     {
         NativeLock guard(device);
-        if (IsEqualGUID(guid, GUID_LiberNTDCompSurfaceToken))
+        if (IsEqualGUID(guid, GUID_CompuVerseDCompSurfaceToken))
         {
             if (!composition) return DXGI_ERROR_NOT_FOUND;
             if (!size) return E_INVALIDARG;

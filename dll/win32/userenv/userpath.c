@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT User Environment
+ * PROJECT:     CompuVerse User Environment
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Appending the user Path to the system Path
  * COPYRIGHT:   Copyright 2026 LiberNT

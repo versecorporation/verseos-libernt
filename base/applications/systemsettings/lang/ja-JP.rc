@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Settings
+ * PROJECT:     CompuVerse Settings
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Japanese resource file
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -834,8 +834,8 @@ BEGIN
     IDS_BOOT_ADD_DRIVE_DESC "このデバイスの別のドライブにある CompuVerse のインストール"
     IDS_BOOT_COPY_NAME "%s (コピー)"
     IDS_BOOT_NAME "ブート メニューでの名前"
-    IDS_BOOT_DRIVE_ITEM "%c: 上の LiberNT"
-    IDS_BOOT_DRIVE_NAME "LiberNT (%c:)"
+    IDS_BOOT_DRIVE_ITEM "%c: 上の CompuVerse"
+    IDS_BOOT_DRIVE_NAME "CompuVerse (%c:)"
     IDS_BOOT_BACKUP_GROUP "バックアップ"
     IDS_BOOT_EXPORT "ブート構成をバックアップする"
     IDS_BOOT_EXPORT_DESC "すべてのシステムと設定をファイルに保存します"

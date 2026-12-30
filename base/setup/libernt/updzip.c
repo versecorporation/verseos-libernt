@@ -1,7 +1,7 @@
 /*
- * PROJECT:     LiberNT Setup
+ * PROJECT:     CompuVerse Setup
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
- * PURPOSE:     Extraction of the LiberNT image from a downloaded update
+ * PURPOSE:     Extraction of the CompuVerse image from a downloaded update
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
  */
 

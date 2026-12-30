@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Capture
+ * PROJECT:     CompuVerse Capture
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Colors, controls and the window they live in
  * COPYRIGHT:   Copyright 2026 LiberNT
@@ -363,10 +363,10 @@ bool Window::Create(const wchar_t *title, DWORD style, DWORD extended, const REC
         info.hIconSm = (HICON)LoadImageW(instance, MAKEINTRESOURCEW(IDI_CAPTURE), IMAGE_ICON,
                                          GetSystemMetrics(SM_CXSMICON), GetSystemMetrics(SM_CYSMICON), 0);
         info.hCursor = LoadCursorW(NULL, (LPCWSTR)IDC_ARROW);
-        info.lpszClassName = L"LiberNTCapture";
+        info.lpszClassName = L"CompuVerseCapture";
         frame = RegisterClassExW(&info);
         info.style |= CS_DROPSHADOW;
-        info.lpszClassName = L"LiberNTCapturePopup";
+        info.lpszClassName = L"CompuVerseCapturePopup";
         popup = RegisterClassExW(&info);
     }
     if (!CreateWindowExW(extended, (LPCWSTR)(ULONG_PTR)((style & WS_POPUP) && !(style & WS_CAPTION) ? popup : frame), title,

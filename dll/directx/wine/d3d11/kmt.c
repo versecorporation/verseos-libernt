@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Direct3D 11
+ * PROJECT:     CompuVerse Direct3D 11
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Legacy D3DKMT entry points of d3d11
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Explorer
+ * PROJECT:     CompuVerse Explorer
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Power and Battery page of the Plasma system tray pop-up
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

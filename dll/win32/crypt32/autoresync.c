@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT crypt32
+ * PROJECT:     CompuVerse crypt32
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Automatic registry store refresh on a new enumeration or search
  * COPYRIGHT:   Copyright 2026 LiberNT

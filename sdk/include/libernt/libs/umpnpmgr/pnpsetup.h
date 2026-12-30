@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT User-Mode PnP Manager
+ * PROJECT:     CompuVerse User-Mode PnP Manager
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Service control setup sends the PnP manager once devices may be installed
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

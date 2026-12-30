@@ -5,7 +5,7 @@ Signature="$Windows NT$"
 LayoutFile=layout.inf
 Class=Display
 ClassGUID={4D36E968-E325-11CE-BFC1-08002BE10318}
-Provider=%LiberNT%
+Provider=%CompuVerse%
 DriverVer=07/02/2026,2.0.0.0
 
 [DestinationDirs]
@@ -13,9 +13,9 @@ DefaultDestDir=12
 Rpi5Vc4.Miniport_CopyFiles=12
 
 [Manufacturer]
-%LiberNT%=LiberNT,NTarm64
+%CompuVerse%=CompuVerse,NTarm64
 
-[LiberNT.NTarm64]
+[CompuVerse.NTarm64]
 %Rpi5Vc4.DeviceDesc%=Rpi5Vc4_Install,ACPI\BCM2712
 
 [Rpi5Vc4_Install]
@@ -46,7 +46,7 @@ ServiceBinary=%12%\rpi5vc4.sys
 LoadOrderGroup=Video
 
 [Strings]
-LiberNT="CompuVerse"
+CompuVerse="CompuVerse"
 Rpi5Vc4.DeviceDesc="Raspberry Pi 5 VC4 Display (WDDM)"
 Rpi5Vc4.ServiceDesc="CompuVerse Raspberry Pi 5 VC4 WDDM Display Only Driver"
 REG_MULTI_SZ=0x00010000

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NTFS File System Driver
+ * PROJECT:     CompuVerse NTFS File System Driver
  * LICENSE:     MIT (https://spdx.org/licenses/MIT)
  * PURPOSE:     Volume-open transfers and synchronous requests to the storage device
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Audio Services
+ * PROJECT:     CompuVerse Audio Services
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Keeps the registry entries of the audio endpoints up to date
  * COPYRIGHT:   Copyright 2026 LiberNT

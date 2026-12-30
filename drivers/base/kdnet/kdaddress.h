@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT network debugger
+ * PROJECT:     CompuVerse network debugger
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Which board a cable debugger input packet is for
  * COPYRIGHT:   Copyright 2026 LiberNT

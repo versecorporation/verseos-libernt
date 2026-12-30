@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Explorer
+ * PROJECT:     CompuVerse Explorer
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Taskbar preferences the Settings app writes and the taskbar placement
  * COPYRIGHT:   Copyright 2026 LiberNT

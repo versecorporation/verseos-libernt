@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Local Session Manager
+ * PROJECT:     CompuVerse Local Session Manager
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Service that keeps the user and the connection of each session for every build
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif193@gmail.com>

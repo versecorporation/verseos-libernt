@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT qWAVE
+ * PROJECT:     CompuVerse qWAVE
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     QoS2 API (qos2.h) over the qWAVE flow driver
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

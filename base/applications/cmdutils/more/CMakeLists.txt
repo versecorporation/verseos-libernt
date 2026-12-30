@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT More Command
+# PROJECT:     CompuVerse More Command
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Build the more command
 # COPYRIGHT:   Copyright 2026 LiberNT

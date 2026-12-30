@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NTFS tests
+ * PROJECT:     CompuVerse NTFS tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Streams keep their own clusters while other attributes of the file change size
  * COPYRIGHT:   Copyright 2026 LiberNT

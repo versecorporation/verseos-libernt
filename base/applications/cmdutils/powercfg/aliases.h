@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT power configuration utility
+ * PROJECT:     CompuVerse power configuration utility
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The built-in aliases of power plans, subgroups and settings
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF

@@ -1,4 +1,4 @@
-; PROJECT:     LiberNT AC'97 audio driver
+; PROJECT:     CompuVerse AC'97 audio driver
 ; LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 ; PURPOSE:     Installs the driver of the AC'97 controllers in Intel chipsets
 ; COPYRIGHT:   Copyright 2026 LiberNT
@@ -7,7 +7,7 @@
 Signature = "$Windows NT$"
 Class = MEDIA
 ClassGuid = {4d36e96c-e325-11ce-bfc1-08002be10318}
-Provider = %LiberNT%
+Provider = %CompuVerse%
 DriverVer = 12/17/2026,10.0.26100.1
 PnPLockdown = 1
 
@@ -163,7 +163,7 @@ ErrorControl = 1
 ServiceBinary = %12%\ac97.sys
 
 [Strings]
-LiberNT = "CompuVerse"
+CompuVerse = "CompuVerse"
 Intel = "Intel"
 Disk = "CompuVerse Installation Media"
 AC97.DeviceDesc = "AC'97 Audio Controller"

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Win32 Graphical Subsystem
+ * PROJECT:     CompuVerse Win32 Graphical Subsystem
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Packets exchanged between win32k and gdi32 for user-mode printer drivers
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

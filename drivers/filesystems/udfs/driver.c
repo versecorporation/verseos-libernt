@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT UDF file system driver
+ * PROJECT:     CompuVerse UDF file system driver
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Driver entry, dispatch table and the file system devices
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

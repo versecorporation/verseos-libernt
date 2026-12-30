@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Performance Provider Library
+ * PROJECT:     CompuVerse Performance Provider Library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Writes performance objects in the layout the registry returns
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT TakeOwn
+ * PROJECT:     CompuVerse TakeOwn
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Makes the user or the administrators the owner of files
  * COPYRIGHT:   Copyright 2026 LiberNT

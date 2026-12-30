@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT headers
+ * PROJECT:     CompuVerse headers
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Fits the picture of a duplicated desktop onto a display of another size
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

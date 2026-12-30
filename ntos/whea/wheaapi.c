@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel
+ * PROJECT:     CompuVerse Kernel
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Windows Hardware Error Architecture error source registry, device driver error reports and notification registrations
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -956,7 +956,7 @@ HvlRegisterWheaErrorNotification(
     _In_ PHVL_WHEA_ERROR_NOTIFICATION Callback)
 {
     UNREFERENCED_PARAMETER(Callback);
-    /* FIXME: LiberNT does not run as a hypervisor root partition, so no hypervisor error is ever delivered */
+    /* FIXME: CompuVerse does not run as a hypervisor root partition, so no hypervisor error is ever delivered */
     return STATUS_NOT_SUPPORTED;
 }
 

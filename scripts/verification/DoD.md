@@ -21,7 +21,7 @@ Apply these gates to the [design](SDD.md). Mark a row complete only for the reco
 ## Gate 2 — completed experiment
 
 - [ ] Preserve the exact command, exit code, stdout, stderr, tool log and start/end evidence. Retain serial logs, crash dumps or VM state on failure, subject to project data-handling rules.
-- [ ] For a public contract compare identical workloads on Windows 11, unfixed LiberNT and the candidate. Record all skips and differences. For a Windows-only tool identify the LiberNT binary actually exercised and retain paired before/after evidence. A host-only result is labelled as such.
+- [ ] For a public contract compare identical workloads on Windows 11, unfixed CompuVerse and the candidate. Record all skips and differences. For a Windows-only tool identify the CompuVerse binary actually exercised and retain paired before/after evidence. A host-only result is labelled as such.
 - [ ] A test with no cases, missing output, unverified target, timed-out worker, unavailable tool or unsupported hardware cannot pass. Treat unexplained new warnings, assertions, checker stops, corruption or hangs as open failures.
 - [ ] Restore settings and dismiss the overlay after exporting evidence. Confirm the original boot files and boot selection for any separately authorized physical test.
 
@@ -54,8 +54,8 @@ These are planned acceptance criteria. No Microsoft tool transfer is required to
 
 - [ ] Each proposed file or package has an identified owner, version, architecture, digest, source and documented permission for the proposed use. Unresolved items remain unstaged.
 - [ ] Windows 11 control results identify the active verifier layer and the exact EXE, DLL or driver. A clean control passes and a diagnostic control produces the expected evidence.
-- [ ] Each claimed LiberNT-compatible layer reproduces those controls with verified module paths in two fresh snapshots. Record the differences against stock LiberNT. An untested layer remains unverified.
+- [ ] Each claimed CompuVerse-compatible layer reproduces those controls with verified module paths in two fresh snapshots. Record the differences against stock CompuVerse. An untested layer remains unverified.
 - [ ] Driver Verifier claims include proof of active kernel checks for the selected driver. Utility output alone is insufficient.
 - [ ] For each blocked layer, record the first observable failure and the Windows-only fallback. Separate installation, architecture, licensing and missing OS functionality.
 - [ ] Revert the disposable guest. Confirm that neither checkout nor distributed builds contain Microsoft components. Preserve only permitted logs, hashes and decisions.
-- [ ] Decide independently for Basics, LowRes, Cuzz, Driver Verifier and UMDH whether local reuse is justified. Keep working direct LiberNT tests available regardless of this decision.
+- [ ] Decide independently for Basics, LowRes, Cuzz, Driver Verifier and UMDH whether local reuse is justified. Keep working direct CompuVerse tests available regardless of this decision.

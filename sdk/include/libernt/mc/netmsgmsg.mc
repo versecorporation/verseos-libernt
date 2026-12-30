@@ -663,7 +663,7 @@ Language=English
 An internal error occurred.
 .
 Language=Polish
-Wystąpił wewnętrzny błąd systemu LiberNT.
+Wystąpił wewnętrzny błąd systemu CompuVerse.
 .
 Language=Romanian
 An internal error occurred.
@@ -8841,7 +8841,7 @@ Language=English
 This version of the operating system cannot be joined to a domain.
 .
 Language=Polish
-Tej wersji systemu LiberNT nie można przyłączyć do domeny.
+Tej wersji systemu CompuVerse nie można przyłączyć do domeny.
 .
 Language=Romanian
 This version of the operating system cannot be joined to a domain.
@@ -13940,7 +13940,7 @@ administrator.
 .
 Language=Polish
 Nie powiodło się uwierzytelnienie tego komputera przez %2 - kontroler domeny\n
-LiberNT dla domeny %1, i dlatego ten komputer może odmawiać żądaniom logowania.\n
+CompuVerse dla domeny %1, i dlatego ten komputer może odmawiać żądaniom logowania.\n
 Ta niezdolność do uwierzytelnienia może być spowodowana używaniem tej samej\n
 nazwy przez inny komputer znajdujący się w tej samej sieci lub nierozpoznaniem\n
 hasła dla konta tego komputera. Jeśli ten komunikat będzie się powtarzał\n
@@ -16263,7 +16263,7 @@ Language=English
 More data is available than can be returned by the operating\nsystem.
 .
 Language=Polish
-Dostępnych jest więcej danych niż może zwrócić system LiberNT.
+Dostępnych jest więcej danych niż może zwrócić system CompuVerse.
 .
 Language=Romanian
 More data is available than can be returned by the operating\nsystem.
@@ -16321,7 +16321,7 @@ Language=English
 The command can be used only on a Domain Controller.
 .
 Language=Polish
-Tego polecenia można używać tylko na kontrolerze domeny systemu LiberNT.
+Tego polecenia można używać tylko na kontrolerze domeny systemu CompuVerse.
 .
 Language=Romanian
 The command can be used only on a Domain Controller.
@@ -16350,7 +16350,7 @@ Language=English
 This command cannot be used on a Domain Controller.
 .
 Language=Polish
-Tego polecenia nie można używać na kontrolerze domeny systemu LiberNT.
+Tego polecenia nie można używać na kontrolerze domeny systemu CompuVerse.
 .
 Language=Romanian
 This command cannot be used on a Domain Controller.
@@ -16379,7 +16379,7 @@ Language=English
 These services are started:
 .
 Language=Polish
-Uruchomiono następujące usługi systemu LiberNT:
+Uruchomiono następujące usługi systemu CompuVerse:
 .
 Language=Romanian
 These services are started:
@@ -17482,7 +17482,7 @@ Language=English
 The Workstation service is already running. The operating system will ignore command options for the workstation.
 .
 Language=Polish
-Usługa Stacja robocza jest już uruchomiona.  System LiberNT będzie ignorował opcje poleceń dla stacji roboczej.
+Usługa Stacja robocza jest już uruchomiona.  System CompuVerse będzie ignorował opcje poleceń dla stacji roboczej.
 .
 Language=Romanian
 The Workstation service is already running. The operating system will ignore command options for the workstation.
@@ -19979,7 +19979,7 @@ Language=English
 %1 is not a valid Windows network message number.
 .
 Language=Polish
-%1 nie jest prawidłowym numerem komunikatu sieciowego systemu LiberNT.
+%1 nie jest prawidłowym numerem komunikatu sieciowego systemu CompuVerse.
 .
 Language=Romanian
 %1 is not a valid Windows network message number.
@@ -25109,28 +25109,28 @@ Severity=Success
 Facility=System
 SymbolicName=APPERR2_4454
 Language=English
-LiberNT root directory%0
+CompuVerse root directory%0
 .
 Language=Polish
-Katalog główny systemu LiberNT%0
+Katalog główny systemu CompuVerse%0
 .
 Language=Romanian
-LiberNT root directory%0
+CompuVerse root directory%0
 .
 Language=Russian
-LiberNT root directory%0
+CompuVerse root directory%0
 .
 Language=Spanish
-LiberNT root directory%0
+CompuVerse root directory%0
 .
 Language=Turkish
-LiberNT root directory%0
+CompuVerse root directory%0
 .
 Language=Chinese
-LiberNT 根目录%0
+CompuVerse 根目录%0
 .
 Language=Taiwanese
-LiberNT 根目錄%0
+CompuVerse 根目錄%0
 .
 
 MessageId=4455
@@ -25573,28 +25573,28 @@ Severity=Success
 Facility=System
 SymbolicName=APPERR2_4470
 Language=English
-LiberNT%0
+CompuVerse%0
 .
 Language=Polish
-LiberNT%0
+CompuVerse%0
 .
 Language=Romanian
-LiberNT%0
+CompuVerse%0
 .
 Language=Russian
-LiberNT%0
+CompuVerse%0
 .
 Language=Spanish
-LiberNT%0
+CompuVerse%0
 .
 Language=Turkish
-LiberNT%0
+CompuVerse%0
 .
 Language=Chinese
-LiberNT%0
+CompuVerse%0
 .
 Language=Taiwanese
-LiberNT%0
+CompuVerse%0
 .
 
 MessageId=4481
@@ -25747,28 +25747,28 @@ Severity=Success
 Facility=System
 SymbolicName=APPERR2_4486
 Language=English
-LiberNT%0
+CompuVerse%0
 .
 Language=Polish
-LiberNT%0
+CompuVerse%0
 .
 Language=Romanian
-LiberNT%0
+CompuVerse%0
 .
 Language=Russian
-LiberNT%0
+CompuVerse%0
 .
 Language=Spanish
-LiberNT%0
+CompuVerse%0
 .
 Language=Turkish
-LiberNT%0
+CompuVerse%0
 .
 Language=Chinese
-LiberNT%0
+CompuVerse%0
 .
 Language=Taiwanese
-LiberNT%0
+CompuVerse%0
 .
 
 MessageId=4487
@@ -25805,28 +25805,28 @@ Severity=Success
 Facility=System
 SymbolicName=APPERR2_4488
 Language=English
-LiberNT Server%0
+CompuVerse Server%0
 .
 Language=Polish
-Serwer LiberNT%0
+Serwer CompuVerse%0
 .
 Language=Romanian
-LiberNT Server%0
+CompuVerse Server%0
 .
 Language=Russian
-LiberNT Server%0
+CompuVerse Server%0
 .
 Language=Spanish
-LiberNT Server%0
+CompuVerse Server%0
 .
 Language=Turkish
-LiberNT Server%0
+CompuVerse Server%0
 .
 Language=Chinese
-LiberNT 服务器%0
+CompuVerse 服务器%0
 .
 Language=Taiwanese
-LiberNT 伺服器%0
+CompuVerse 伺服器%0
 .
 
 MessageId=4489
@@ -28396,28 +28396,28 @@ Severity=Success
 Facility=System
 SymbolicName=APPERR2_4696
 Language=English
-LiberNT Server
+CompuVerse Server
 .
 Language=Polish
-LiberNT Server
+CompuVerse Server
 .
 Language=Romanian
-LiberNT Server
+CompuVerse Server
 .
 Language=Russian
-LiberNT Server
+CompuVerse Server
 .
 Language=Spanish
-LiberNT Server
+CompuVerse Server
 .
 Language=Turkish
-LiberNT Server
+CompuVerse Server
 .
 Language=Chinese
-LiberNT Server
+CompuVerse Server
 .
 Language=Taiwanese
-LiberNT Server
+CompuVerse Server
 .
 
 MessageId=4697
@@ -28425,28 +28425,28 @@ Severity=Success
 Facility=System
 SymbolicName=APPERR2_4697
 Language=English
-LiberNT Workstation
+CompuVerse Workstation
 .
 Language=Polish
-LiberNT Workstation
+CompuVerse Workstation
 .
 Language=Romanian
-LiberNT Workstation
+CompuVerse Workstation
 .
 Language=Russian
-LiberNT Workstation
+CompuVerse Workstation
 .
 Language=Spanish
-LiberNT Workstation
+CompuVerse Workstation
 .
 Language=Turkish
-LiberNT Workstation
+CompuVerse Workstation
 .
 Language=Chinese
-LiberNT Workstation
+CompuVerse Workstation
 .
 Language=Taiwanese
-LiberNT Workstation
+CompuVerse Workstation
 .
 
 MessageId=4698
@@ -39113,7 +39113,7 @@ The operating system could not be started as configured.\n
 A previous working configuration was used instead.
 .
 Language=Polish
-Nie można uruchomić systemu LiberNT zgodnie z aktualną konfiguracją.\n
+Nie można uruchomić systemu CompuVerse zgodnie z aktualną konfiguracją.\n
 Zamiast niej użyto poprzedniej działającej konfiguracji.
 .
 Language=Romanian
@@ -42834,7 +42834,7 @@ have caused this failure, run DCDiag.exe. You can find this program on the Liber
 Server installation CD in Support\\Tools\\support.cab. To learn more about\n
 DCDiag.exe, see Help and Support Center. To initiate registration of the DNS records by\n
 this domain controller, run 'nltest.exe /dsregdns' from the command prompt on the domain\n
-controller or restart Net Logon service. Nltest.exe is available in the LiberNT Server\n
+controller or restart Net Logon service. Nltest.exe is available in the CompuVerse Server\n
 Resource Kit CD. %n  Or, you can manually add this record to DNS, but it is not\n
 recommended.\n\n
 %n%nADDITIONAL DATA\n
@@ -42850,12 +42850,12 @@ mogli lokalizować ten kontroler domeny.\n\n
 %n%nAKCJA UŻYTKOWNIKA\n\n
 %nOkreśl przyczynę tego błędu, rozwiąż problem i zainicjuj rejestrację rekordów DNS\n
 przez kontroler domeny. Aby określić przyczynę tego błędu, uruchom program\n
-DCDiag.exe. Można go znaleźć na dysku instalacyjnym CD systemu LiberNT Server\n
+DCDiag.exe. Można go znaleźć na dysku instalacyjnym CD systemu CompuVerse Server\n
 w pliku Support\\Tools\\support.cab. Aby dowiedzieć się więcej o programie\n
 DCDiag.exe, zajrzyj do Centrum pomocy i obsługi technicznej. Aby zainicjować\n
 rejestrację rekordów DNS przez ten kontroler domeny, uruchom polecenie\n
 'nltest.exe /dsregdns' z wiersza polecenia na kontrolerze domeny lub uruchom ponownie\n
-usługę Net Logon. Program Nltest.exe jest dostępny na dysku CD Microsoft LiberNT Server\n
+usługę Net Logon. Program Nltest.exe jest dostępny na dysku CD Microsoft CompuVerse Server\n
 Resource Kit. %n  Lub można ręcznie dodać ten rekord do systemu DNS, choć nie jest to\n
 zalecane.\n\n
 %n%nDANE DODATKOWE\n
@@ -42875,7 +42875,7 @@ have caused this failure, run DCDiag.exe. You can find this program on the Liber
 Server installation CD in Support\\Tools\\support.cab. To learn more about\n
 DCDiag.exe, see Help and Support Center. To initiate registration of the DNS records by\n
 this domain controller, run 'nltest.exe /dsregdns' from the command prompt on the domain\n
-controller or restart Net Logon service. Nltest.exe is available in the LiberNT Server\n
+controller or restart Net Logon service. Nltest.exe is available in the CompuVerse Server\n
 Resource Kit CD. %n  Or, you can manually add this record to DNS, but it is not\n
 recommended.\n\n
 %n%nADDITIONAL DATA\n
@@ -42895,7 +42895,7 @@ have caused this failure, run DCDiag.exe. You can find this program on the Liber
 Server installation CD in Support\\Tools\\support.cab. To learn more about\n
 DCDiag.exe, see Help and Support Center. To initiate registration of the DNS records by\n
 this domain controller, run 'nltest.exe /dsregdns' from the command prompt on the domain\n
-controller or restart Net Logon service. Nltest.exe is available in the LiberNT Server\n
+controller or restart Net Logon service. Nltest.exe is available in the CompuVerse Server\n
 Resource Kit CD. %n  Or, you can manually add this record to DNS, but it is not\n
 recommended.\n\n
 %n%nADDITIONAL DATA\n
@@ -42915,7 +42915,7 @@ have caused this failure, run DCDiag.exe. You can find this program on the Liber
 Server installation CD in Support\\Tools\\support.cab. To learn more about\n
 DCDiag.exe, see Help and Support Center. To initiate registration of the DNS records by\n
 this domain controller, run 'nltest.exe /dsregdns' from the command prompt on the domain\n
-controller or restart Net Logon service. Nltest.exe is available in the LiberNT Server\n
+controller or restart Net Logon service. Nltest.exe is available in the CompuVerse Server\n
 Resource Kit CD. %n  Or, you can manually add this record to DNS, but it is not\n
 recommended.\n\n
 %n%nADDITIONAL DATA\n
@@ -42935,7 +42935,7 @@ have caused this failure, run DCDiag.exe. You can find this program on the Liber
 Server installation CD in Support\\Tools\\support.cab. To learn more about\n
 DCDiag.exe, see Help and Support Center. To initiate registration of the DNS records by\n
 this domain controller, run 'nltest.exe /dsregdns' from the command prompt on the domain\n
-controller or restart Net Logon service. Nltest.exe is available in the LiberNT Server\n
+controller or restart Net Logon service. Nltest.exe is available in the CompuVerse Server\n
 Resource Kit CD. %n  Or, you can manually add this record to DNS, but it is not\n
 recommended.\n\n
 %n%nADDITIONAL DATA\n
@@ -42964,7 +42964,7 @@ DNS 记录 '%1' 在以下 DNS 服务器上的动态注册失败：
 
 启动 DNS 记录的注册。要确定可能导致此失败的原因，
 
-请运行 DCDiag.exe。您可以在 LiberNT Server 安装 CD 的
+请运行 DCDiag.exe。您可以在 CompuVerse Server 安装 CD 的
 
 Support\Tools\support.cab 中找到此程序。要详细了解
 
@@ -42972,7 +42972,7 @@ DCDiag.exe，请参阅帮助和支持中心。要由该域控制器启动 DNS �
 
 请在域控制器上的命令提示符中运行 'nltest.exe /dsregdns'，
 
-或者重启 Net Logon 服务。Nltest.exe 位于 LiberNT Server
+或者重启 Net Logon 服务。Nltest.exe 位于 CompuVerse Server
 
 Resource Kit CD 中。%n  您也可以手动将此记录添加到 DNS，但不建议这样做。
 
@@ -43004,7 +43004,7 @@ DNS 記錄 '%1' 在下列 DNS 伺服器上的動態註冊失敗：
 
 起始 DNS 記錄的註冊。若要判斷造成此失敗的原因，
 
-請執行 DCDiag.exe。您可以在 LiberNT Server 安裝光碟的
+請執行 DCDiag.exe。您可以在 CompuVerse Server 安裝光碟的
 
 Support\Tools\support.cab 中找到此程式。若要深入了解
 
@@ -43012,7 +43012,7 @@ DCDiag.exe，請參閱說明及支援中心。若要由這個網域控制站起�
 
 請在網域控制站上的命令提示字元執行 'nltest.exe /dsregdns'，
 
-或重新啟動 Net Logon 服務。Nltest.exe 位於 LiberNT Server
+或重新啟動 Net Logon 服務。Nltest.exe 位於 CompuVerse Server
 
 Resource Kit 光碟中。%n  或者，您也可以手動將此記錄新增到 DNS，但不建議這樣做。
 
@@ -43398,7 +43398,7 @@ domain) or as an LDAP server (if the specified domain is an application partitio
 %n%nUSER ACTION\n\n
 %nFix possible misconfiguration(s) specified above and initiate registration or deletion of\n
 the DNS records by running 'nltest.exe /dsregdns' from the command prompt or by restarting\n
-Net Logon service. Nltest.exe is available in the LiberNT Server Resource Kit CD.
+Net Logon service. Nltest.exe is available in the CompuVerse Server Resource Kit CD.
 .
 Language=Polish
 Nie można dynamicznie zarejestrować lub usunąć co najmniej jednego rekordu DNS\n
@@ -43414,7 +43414,7 @@ serwera jako kontrolera domeny (jeżeli określona domena jest domeną usługi A
 %n%nAKCJA UŻYTKOWNIKA\n\n
 %nPopraw możliwe błędy konfiguracji określone powyżej i zainicjuj rejestrację lub usuwanie\n
 rekordów DNS, uruchamiając polecenie 'nltest.exe /dsregdns' z wiersza polecenia lub uruchamiając ponownie\n
-usługę Net Logon. Program Nltest.exe jest dostępny na dysku CD LiberNT Server Resource Kit.
+usługę Net Logon. Program Nltest.exe jest dostępny na dysku CD CompuVerse Server Resource Kit.
 .
 Language=Romanian
 Dynamic registration or deletion of one or more DNS records associated with DNS\n
@@ -43430,7 +43430,7 @@ domain) or as an LDAP server (if the specified domain is an application partitio
 %n%nUSER ACTION\n\n
 %nFix possible misconfiguration(s) specified above and initiate registration or deletion of\n
 the DNS records by running 'nltest.exe /dsregdns' from the command prompt or by restarting\n
-Net Logon service. Nltest.exe is available in the LiberNT Server Resource Kit CD.
+Net Logon service. Nltest.exe is available in the CompuVerse Server Resource Kit CD.
 .
 Language=Russian
 Dynamic registration or deletion of one or more DNS records associated with DNS\n
@@ -43446,7 +43446,7 @@ domain) or as an LDAP server (if the specified domain is an application partitio
 %n%nUSER ACTION\n\n
 %nFix possible misconfiguration(s) specified above and initiate registration or deletion of\n
 the DNS records by running 'nltest.exe /dsregdns' from the command prompt or by restarting\n
-Net Logon service. Nltest.exe is available in the LiberNT Server Resource Kit CD.
+Net Logon service. Nltest.exe is available in the CompuVerse Server Resource Kit CD.
 .
 Language=Spanish
 Dynamic registration or deletion of one or more DNS records associated with DNS\n
@@ -43462,7 +43462,7 @@ domain) or as an LDAP server (if the specified domain is an application partitio
 %n%nUSER ACTION\n\n
 %nFix possible misconfiguration(s) specified above and initiate registration or deletion of\n
 the DNS records by running 'nltest.exe /dsregdns' from the command prompt or by restarting\n
-Net Logon service. Nltest.exe is available in the LiberNT Server Resource Kit CD.
+Net Logon service. Nltest.exe is available in the CompuVerse Server Resource Kit CD.
 .
 Language=Turkish
 Dynamic registration or deletion of one or more DNS records associated with DNS\n
@@ -43478,7 +43478,7 @@ domain) or as an LDAP server (if the specified domain is an application partitio
 %n%nUSER ACTION\n\n
 %nFix possible misconfiguration(s) specified above and initiate registration or deletion of\n
 the DNS records by running 'nltest.exe /dsregdns' from the command prompt or by restarting\n
-Net Logon service. Nltest.exe is available in the LiberNT Server Resource Kit CD.
+Net Logon service. Nltest.exe is available in the CompuVerse Server Resource Kit CD.
 .
 Language=Chinese
 与 DNS 域 '%1' 关联的一个或多个 DNS 记录的动态注册或
@@ -43511,7 +43511,7 @@ LDAP 服务器（如果指定的域是应用程序分区）。
 
 重新启动 Net Logon 服务来启动 DNS 记录的注册或删除。
 
-LiberNT Server Resource Kit CD 中提供了 Nltest.exe。
+CompuVerse Server Resource Kit CD 中提供了 Nltest.exe。
 .
 Language=Taiwanese
 與 DNS 網域 '%1' 關聯之一或多個 DNS 記錄的動態註冊或
@@ -43544,7 +43544,7 @@ LDAP 伺服器（如果指定的網域是應用程式磁碟分割）。
 
 重新啟動 Net Logon 服務，以起始 DNS 記錄的註冊或刪除。
 
-LiberNT Server Resource Kit CD 中提供 Nltest.exe。
+CompuVerse Server Resource Kit CD 中提供 Nltest.exe。
 .
 
 MessageId=5782

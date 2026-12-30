@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HD Audio function driver
+ * PROJECT:     CompuVerse HD Audio function driver
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Display codecs whose ports share a few converters: one endpoint per converter, bound to a connected port
  * COPYRIGHT:   Copyright 2026 LiberNT

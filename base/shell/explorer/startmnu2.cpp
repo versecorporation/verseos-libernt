@@ -305,7 +305,7 @@ SM2Ease(double t)
     return 1.0 - u * u * u;
 }
 
-static const UINT g_uSM2SettingsPoint = RegisterWindowMessageW(L"LiberNT.Launcher.SettingsPoint");
+static const UINT g_uSM2SettingsPoint = RegisterWindowMessageW(L"CompuVerse.Launcher.SettingsPoint");
 static ULONG g_SM2TransitionSeq;
 
 static VOID

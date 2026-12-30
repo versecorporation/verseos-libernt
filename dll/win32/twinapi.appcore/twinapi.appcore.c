@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT twinapi.appcore.dll
+ * PROJECT:     CompuVerse twinapi.appcore.dll
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     App state change notifications
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

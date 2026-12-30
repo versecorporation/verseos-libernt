@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Web View
+ * PROJECT:     CompuVerse Web View
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Form fields laid out as replaced elements and shown as native controls
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

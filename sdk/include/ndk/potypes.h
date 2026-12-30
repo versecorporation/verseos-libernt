@@ -239,7 +239,7 @@ typedef struct _EM_CLIENT_NOTIFICATION_REGISTRATION
 
 #if !defined(NTOS_MODE_USER) && !defined(_PROCESSOR_POWER_STATE_LEGACY_MEMBERS_DEFINED)
 #define _PROCESSOR_POWER_STATE_LEGACY_MEMBERS_DEFINED
-/* LiberNT idle and throttle state, kept over the Windows processor power management members */
+/* CompuVerse idle and throttle state, kept over the Windows processor power management members */
 #define PROCESSOR_POWER_STATE_LEGACY_MEMBERS \
     PPROCESSOR_IDLE_FUNCTION IdleFunction; \
     ULONG Idle0KernelTimeLimit; \

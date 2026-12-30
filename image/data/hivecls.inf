@@ -304,7 +304,7 @@ HKCR,".emf","",0x00000000,"emffile"
 HKCR,".emf","PerceivedType",0x00000000,"image"
 HKCR,"emffile","",0x00000000,"EMF Image"
 HKCR,"emffile\DefaultIcon","",0x00020000,"%SystemRoot%\system32\shell32.dll,-226"
-; TODO: open EMF files once LiberNT has a metafile viewer
+; TODO: open EMF files once CompuVerse has a metafile viewer
 
 ; GIF Images
 HKCR,".gif","",0x00000000,"giffile"
@@ -358,11 +358,11 @@ HKCR,"pngfile\shell\open\command","",0x00020000,"%SystemRoot%\system32\mspaint.e
 HKCR,"pngfile\shell\edit\command","",0x00020000,"%SystemRoot%\system32\mspaint.exe ""%1"""
 
 ; Paint Pictures
-HKCR,".lpaint","",0x00000000,"LiberNT.Paint"
+HKCR,".lpaint","",0x00000000,"CompuVerse.Paint"
 HKCR,".lpaint","PerceivedType",0x00000000,"image"
-HKCR,"LiberNT.Paint","",0x00000000,"Paint Picture"
-HKCR,"LiberNT.Paint\DefaultIcon","",0x00020000,"%SystemRoot%\system32\mspaint.exe,0"
-HKCR,"LiberNT.Paint\shell\open\command","",0x00020000,"%SystemRoot%\system32\mspaint.exe ""%1"""
+HKCR,"CompuVerse.Paint","",0x00000000,"Paint Picture"
+HKCR,"CompuVerse.Paint\DefaultIcon","",0x00020000,"%SystemRoot%\system32\mspaint.exe,0"
+HKCR,"CompuVerse.Paint\shell\open\command","",0x00020000,"%SystemRoot%\system32\mspaint.exe ""%1"""
 
 ; TIF Images
 HKCR,".tif","",0x00000000,"TIFImage.Document"
@@ -381,7 +381,7 @@ HKCR,".wmf","",0x00000000,"wmffile"
 HKCR,".wmf","PerceivedType",0x00000000,"image"
 HKCR,"wmffile","",0x00000000,"WMF Image"
 HKCR,"wmffile\DefaultIcon","",0x00020000,"%SystemRoot%\system32\shell32.dll,-226"
-; TODO: open WMF files once LiberNT has a metafile viewer
+; TODO: open WMF files once CompuVerse has a metafile viewer
 
 ; Configuration Files
 HKCR,".ini","",0x00000000,"inifile"

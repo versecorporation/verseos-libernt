@@ -112,7 +112,7 @@ BEGIN
     IDS_ACTION_ROLLBACK "Restauration"
     IDS_ACTION_REMOVE "Suppression"
     IDS_ROLLBACK_CONFIRM "Remettre le pilote que %1 utilisait avant (version %2) ?"
-    IDS_REMOVE_CONFIRM "Supprimer le pilote du catalogue de %1 ? LiberNT installe ensuite le meilleur pilote qu'il possède encore pour ce périphérique."
+    IDS_REMOVE_CONFIRM "Supprimer le pilote du catalogue de %1 ? CompuVerse installe ensuite le meilleur pilote qu'il possède encore pour ce périphérique."
     IDS_ACTION_DONE "Terminé."
     IDS_ACTION_DONE_REBOOT "Terminé. Redémarrez le PC pour finir."
     IDS_ACTION_FAILED "La modification a échoué : %1"

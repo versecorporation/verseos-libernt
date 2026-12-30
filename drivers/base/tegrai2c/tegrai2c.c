@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Tegra I2C driver
+ * PROJECT:     CompuVerse Tegra I2C driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     SpbCx controller driver for the Tegra 3 I2C controllers
  * COPYRIGHT:   Copyright 2026 LiberNT

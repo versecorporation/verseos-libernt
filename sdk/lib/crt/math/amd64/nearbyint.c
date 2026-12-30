@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT CRT library
+ * PROJECT:     CompuVerse CRT library
  * LICENSE:     MIT (https://spdx.org/licenses/MIT)
  * PURPOSE:     x64 nearbyint.  Like rint, but the precision exception is
  *              suppressed, matching the Windows contract of never raising

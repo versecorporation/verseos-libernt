@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NTFS FS library
+ * PROJECT:     CompuVerse NTFS FS library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Check and repair an NTFS volume
  * COPYRIGHT:   Copyright 2026 LiberNT
@@ -495,7 +495,7 @@ NtfsChkdsk(
         NtfsVolumeDestroy(Volume);
     if (Restart)
     {
-        NtfsCheckPrint(Callback, "\r\nLiberNT has finished checking your disk.\r\nPlease wait while your computer restarts.\r\n");
+        NtfsCheckPrint(Callback, "\r\nCompuVerse has finished checking your disk.\r\nPlease wait while your computer restarts.\r\n");
         NtfsRestartSystem();
     }
     if (Locked)

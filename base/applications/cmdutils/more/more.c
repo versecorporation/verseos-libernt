@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT More Command
+ * PROJECT:     CompuVerse More Command
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Show text one screen at a time
  * COPYRIGHT:   Copyright 2026 LiberNT

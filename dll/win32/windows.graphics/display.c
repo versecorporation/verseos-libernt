@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Windows.Graphics
+ * PROJECT:     CompuVerse Windows.Graphics
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     DisplayInformation and AdvancedColorInfo objects for a window or a monitor
  * COPYRIGHT:   Copyright 2026 LiberNT

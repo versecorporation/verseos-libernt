@@ -327,7 +327,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_PARSE_ADDR_ERR_TITLE "CompuVerse Explorer"
-    IDS_PARSE_ADDR_ERR_TEXT "LiberNT Explorer non è in grado di trovare '%1'. Controlla la digitazione e riprova."
+    IDS_PARSE_ADDR_ERR_TEXT "CompuVerse Explorer non è in grado di trovare '%1'. Controlla la digitazione e riprova."
 END
 
 STRINGTABLE

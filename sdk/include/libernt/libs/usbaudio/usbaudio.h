@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT USB Audio Library
+ * PROJECT:     CompuVerse USB Audio Library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     What the drivers for both classes of USB audio devices have in common
  * COPYRIGHT:   Copyright 2026 LiberNT

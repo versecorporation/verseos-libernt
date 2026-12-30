@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Win32 Base API
+ * PROJECT:     CompuVerse Win32 Base API
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Reports a delay-loaded module or procedure that is missing
  * COPYRIGHT:   Copyright 2026 LiberNT

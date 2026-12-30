@@ -5,25 +5,25 @@
 </p>
 
 > [!IMPORTANT]
-> LiberNT is in active development. The builds on the [LiberNT download](https://libernt.com/download) and [Releases](https://github.com/LiberNT/LiberNT/releases) page are pre-releases for testing: run them in a virtual machine or on spare hardware, not on a computer you depend on.
+> CompuVerse is in active development. The builds on the [CompuVerse download](https://libernt.com/download) and [Releases](https://github.com/CompuVerse/CompuVerse/releases) page are pre-releases for testing: run them in a virtual machine or on spare hardware, not on a computer you depend on.
 
 <div align="center">
 
-# [LiberNT](https://libernt.com)
+# [CompuVerse](https://libernt.com)
 ### A free NT operating system
 
 **Built out of love for the NT architecture. Windows® 11 compatible, for amd64, arm64 and riscv64.**
 
-[![Build](https://img.shields.io/github/actions/workflow/status/LiberNT/LiberNT/build.yml?branch=master&label=Build&style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/LiberNT/LiberNT/actions/workflows/build.yml)
+[![Build](https://img.shields.io/github/actions/workflow/status/CompuVerse/CompuVerse/build.yml?branch=master&label=Build&style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/CompuVerse/CompuVerse/actions/workflows/build.yml)
 [![License: GPL 3.0](https://img.shields.io/badge/License-GPL_3.0-0161B6?style=for-the-badge&logo=gnu&logoColor=white)](#license)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ETvp4kxHDZ)
 [![Matrix](https://img.shields.io/badge/Matrix-%23libernt-000000?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/#libernt:matrix.org)
 
-<img src="https://img.shields.io/github/repo-size/LiberNT/LiberNT?style=flat-square&color=blue" alt="Repo Size">
-<img src="https://img.shields.io/github/stars/LiberNT/LiberNT?style=flat-square&color=yellow" alt="Stars">
-<img src="https://img.shields.io/github/forks/LiberNT/LiberNT?style=flat-square&color=lightgrey" alt="Forks">
-<img src="https://img.shields.io/github/last-commit/LiberNT/LiberNT/master?style=flat-square&color=green" alt="Last Commit">
-<img src="https://img.shields.io/github/issues/LiberNT/LiberNT?style=flat-square&color=orange" alt="Issues">
+<img src="https://img.shields.io/github/repo-size/CompuVerse/CompuVerse?style=flat-square&color=blue" alt="Repo Size">
+<img src="https://img.shields.io/github/stars/CompuVerse/CompuVerse?style=flat-square&color=yellow" alt="Stars">
+<img src="https://img.shields.io/github/forks/CompuVerse/CompuVerse?style=flat-square&color=lightgrey" alt="Forks">
+<img src="https://img.shields.io/github/last-commit/CompuVerse/CompuVerse/master?style=flat-square&color=green" alt="Last Commit">
+<img src="https://img.shields.io/github/issues/CompuVerse/CompuVerse?style=flat-square&color=orange" alt="Issues">
 
 <br>
 
@@ -35,7 +35,7 @@
 
 <p align="center">
   <a href="https://github.com/sponsors/ahmedarif193">
-    <img src="https://img.shields.io/badge/Sponsor-LiberNT-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor CompuVerse">
+    <img src="https://img.shields.io/badge/Sponsor-CompuVerse-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor CompuVerse">
   </a>
 </p>
 
@@ -45,30 +45,30 @@
   <img width="1000" alt="The CompuVerse desktop on arm64" src="media/graphics/screenshots/libernt-desktop-arm64.png">
 </p>
 
-<p align="center"><sub>The LiberNT desktop on arm64, from build nt10.0-043-2555 in QEMU</sub></p>
+<p align="center"><sub>The CompuVerse desktop on arm64, from build nt10.0-043-2555 in QEMU</sub></p>
 
 ---
 
-LiberNT is a free NT operating system. The name says it: *liber* is Latin for **free**. It targets **Windows® 11 compatibility**, with room for freestyle and experimental features.
+CompuVerse is a free NT operating system. The name says it: *liber* is Latin for **free**. It targets **Windows® 11 compatibility**, with room for freestyle and experimental features.
 
-LiberNT brings extensive work on kernel-space components and drivers, aimed at stability and modern hardware, and it focuses on 64-bit platforms: **amd64, arm64 and riscv64**.
+CompuVerse brings extensive work on kernel-space components and drivers, aimed at stability and modern hardware, and it focuses on 64-bit platforms: **amd64, arm64 and riscv64**.
 
 Our goal is a system that stays maintainable in the long run: **stable, reliable and efficient**, running on embedded devices too, and able to support every feature a modern operating system should have.
 
 > [!NOTE]
-> New to NT? **NT** is the architecture behind every modern version of Windows: its kernel, driver model and system services. LiberNT is a free operating system built on that architecture, and Windows 11 is the reference it measures itself against.
+> New to NT? **NT** is the architecture behind every modern version of Windows: its kernel, driver model and system services. CompuVerse is a free operating system built on that architecture, and Windows 11 is the reference it measures itself against.
 
 ---
 
 ## Table of Contents
 
-- [What LiberNT Includes](#what-libernt-includes)
+- [What CompuVerse Includes](#what-libernt-includes)
 - [Supported Platforms](#supported-platforms)
 - [Getting Started](#getting-started)
   - [Step 1: Download a Build](#step-1-download-a-build)
   - [Step 2: Boot It](#step-2-boot-it)
-  - [Step 3: Install LiberNT](#step-3-install-libernt)
-- [Building LiberNT Yourself](#building-libernt-yourself)
+  - [Step 3: Install CompuVerse](#step-3-install-libernt)
+- [Building CompuVerse Yourself](#building-libernt-yourself)
 - [Build Hosts](#build-hosts)
 - [Project Structure](#project-structure)
 - [Contributing](#contributing)
@@ -78,9 +78,9 @@ Our goal is a system that stays maintainable in the long run: **stable, reliable
 
 ---
 
-## What LiberNT Includes
+## What CompuVerse Includes
 
-LiberNT brings modern hardware and platforms to the NT architecture.
+CompuVerse brings modern hardware and platforms to the NT architecture.
 
 | Feature | What it means for you |
 | --- | --- |
@@ -90,11 +90,11 @@ LiberNT brings modern hardware and platforms to the NT architecture.
 | **Board support** | Real boards, including the Raspberry Pi and its RP1 I/O controller. |
 | **The Windows 11 driver model** | Windows 11 (NT10) compatibility and driver-model work, checked against Windows 11 itself. |
 | **Graphics and x86 apps on Arm** | The graphics driver model with Mesa, and WoW64 with FEX, are build options you can switch on. |
-| **LiberNT Setup** | Lists drives the way Windows Setup does, creates, deletes, formats, shrinks and extends partitions, and installs LiberNT on NTFS with the EFI system partition it needs. |
+| **CompuVerse Setup** | Lists drives the way Windows Setup does, creates, deletes, formats, shrinks and extends partitions, and installs CompuVerse on NTFS with the EFI system partition it needs. |
 | **Your own build** | `menuconfig` lets you choose the target, compiler and build type, and switch features on or off. |
 
 > [!TIP]
-> Each build on the [Releases](https://github.com/LiberNT/LiberNT/releases) page lists what changed since the previous one.
+> Each build on the [Releases](https://github.com/CompuVerse/CompuVerse/releases) page lists what changed since the previous one.
 
 ---
 
@@ -115,12 +115,12 @@ Release builds also include PowerPC images.
 
 ### Step 1: Download a Build
 
-Choose the setup CD or a preinstalled disk image for your architecture on the [LiberNT download](https://libernt.com/download) or [Releases](https://github.com/LiberNT/LiberNT/releases) page.
+Choose the setup CD or a preinstalled disk image for your architecture on the [CompuVerse download](https://libernt.com/download) or [Releases](https://github.com/CompuVerse/CompuVerse/releases) page.
 
 | File | What it is |
 | --- | --- |
-| `.iso` (sometimes inside a `bootcd-iso-….zip` download) | A CD image that runs LiberNT or starts LiberNT Setup |
-| `LiberNT-img-….zip` | A ZIP file that holds `LiberNT.img`, a disk with LiberNT already installed |
+| `.iso` (sometimes inside a `bootcd-iso-….zip` download) | A CD image that runs CompuVerse or starts CompuVerse Setup |
+| `CompuVerse-img-….zip` | A ZIP file that holds `CompuVerse.img`, a disk with CompuVerse already installed |
 
 > [!NOTE]
 > These are Clang Debug builds, made by GitHub Actions from the `master` branch.
@@ -129,20 +129,20 @@ If the download ends in `.zip`, extract it once. On Windows, right-click the ZIP
 
 ### Step 2: Boot It
 
-The quickest way to try LiberNT is the preinstalled disk:
+The quickest way to try CompuVerse is the preinstalled disk:
 
-1. Locate the preinstalled disk image (`LiberNT.img`, `LiberNT.vhd`, or `LiberNT.vhdx`).
-2. Start it in a virtual machine such as **QEMU**, or use the VHD in **VirtualBox** or a **Hyper-V** Generation 1 virtual machine. Hyper-V Generation 2 takes only `LiberNT.vhdx`, with Secure Boot turned off
-3. Or write `LiberNT.img` to a USB drive or an SD card and boot the machine from it. It boots with UEFI or BIOS
+1. Locate the preinstalled disk image (`CompuVerse.img`, `CompuVerse.vhd`, or `CompuVerse.vhdx`).
+2. Start it in a virtual machine such as **QEMU**, or use the VHD in **VirtualBox** or a **Hyper-V** Generation 1 virtual machine. Hyper-V Generation 2 takes only `CompuVerse.vhdx`, with Secure Boot turned off
+3. Or write `CompuVerse.img` to a USB drive or an SD card and boot the machine from it. It boots with UEFI or BIOS
 
 > [!CAUTION]
-> Writing `LiberNT.img` to a USB drive or an SD card erases everything on it. Double-check the target device first.
+> Writing `CompuVerse.img` to a USB drive or an SD card erases everything on it. Double-check the target device first.
 
-### Step 3: Install LiberNT
+### Step 3: Install CompuVerse
 
-In a virtual machine, attach the intact `.iso` file to the virtual CD/DVD drive and boot from it. On a PC, boot from media created from the ISO. Follow the instructions of **LiberNT Setup**.
+In a virtual machine, attach the intact `.iso` file to the virtual CD/DVD drive and boot from it. On a PC, boot from media created from the ISO. Follow the instructions of **CompuVerse Setup**.
 
-The preinstalled disk also carries LiberNT Setup. Run `C:\<architecture>\libernt.exe`, for example `C:\arm64\libernt.exe`, to install LiberNT on another disk from the running system.
+The preinstalled disk also carries CompuVerse Setup. Run `C:\<architecture>\libernt.exe`, for example `C:\arm64\libernt.exe`, to install CompuVerse on another disk from the running system.
 
 > [!CAUTION]
 > Setup can delete and format partitions. Back up anything important on the target disk before you install.
@@ -160,13 +160,13 @@ use `DetectVCRuntime = arm64`, `x64`, or `x86`; other components retain file-bas
 
 ---
 
-## Building LiberNT Yourself
+## Building CompuVerse Yourself
 
-LiberNT builds with RosBE, a cross-build toolchain. The steps below work on Linux and macOS, and on Windows through WSL2.
+CompuVerse builds with RosBE, a cross-build toolchain. The steps below work on Linux and macOS, and on Windows through WSL2.
 
 ### 1. Install the toolchain
 
-You need Git, CMake, Ninja and a C/C++ compiler for your own machine. RosBE adds the compilers that build LiberNT.
+You need Git, CMake, Ninja and a C/C++ compiler for your own machine. RosBE adds the compilers that build CompuVerse.
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/LiberNT/libernt-build-toolchain/main/rosbe-unix-bootstrap.sh | sh
@@ -178,8 +178,8 @@ curl -fsSL https://raw.githubusercontent.com/LiberNT/libernt-build-toolchain/mai
 ### 2. Get the source
 
 ```sh
-git clone https://github.com/LiberNT/LiberNT.git
-cd LiberNT
+git clone https://github.com/CompuVerse/CompuVerse.git
+cd CompuVerse
 ```
 
 > [!NOTE]
@@ -240,9 +240,9 @@ This split follows the distinct [ARM64EC ABI](https://learn.microsoft.com/en-us/
 
 | Command | Creates | Use it to |
 | --- | --- | --- |
-| `ninja liberntiso` | `LiberNT.iso` | Install LiberNT from a CD image, in a virtual machine or on a PC. |
-| `ninja liberntimg` | `LiberNT.img` | Boot a disk with LiberNT already installed. Start it in a virtual machine such as QEMU, or write it to a USB drive or SD card. It boots with UEFI or BIOS. |
-| `ninja liberntvhd` | `LiberNT.vhd`, `LiberNT.vhdx` | Use the same preinstalled disk in virtual machines: the VHD in VirtualBox and Hyper-V Generation 1, the VHDX in Hyper-V Generation 2, which does not take VHD disks. |
+| `ninja liberntiso` | `CompuVerse.iso` | Install CompuVerse from a CD image, in a virtual machine or on a PC. |
+| `ninja liberntimg` | `CompuVerse.img` | Boot a disk with CompuVerse already installed. Start it in a virtual machine such as QEMU, or write it to a USB drive or SD card. It boots with UEFI or BIOS. |
+| `ninja liberntvhd` | `CompuVerse.vhd`, `CompuVerse.vhdx` | Use the same preinstalled disk in virtual machines: the VHD in VirtualBox and Hyper-V Generation 1, the VHDX in Hyper-V Generation 2, which does not take VHD disks. |
 
 Each target builds everything it needs first, and the files are written to the output folder.
 
@@ -263,7 +263,7 @@ On every host, install Git, CMake, Ninja, Flex and Bison from your package manag
 ## Project Structure
 
 ```text
-LiberNT/
+CompuVerse/
 ├── base/            # Applications, services, setup and the shell
 ├── boot/            # FreeLoader, boot data and boot images
 ├── bootloader/      # Boot manager, Windows loader, UEFI and Open Firmware support
@@ -285,9 +285,9 @@ LiberNT/
 
 ## Contributing
 
-Report bugs and suggest features in [Issues](https://github.com/LiberNT/LiberNT/issues), and find guides and notes in the [Wiki](https://libernt.com/wiki/).
+Report bugs and suggest features in [Issues](https://github.com/CompuVerse/CompuVerse/issues), and find guides and notes in the [Wiki](https://libernt.com/wiki/).
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [PULL_REQUEST_MANAGEMENT.md](PULL_REQUEST_MANAGEMENT.md). If you're planning a larger change, ask in [Issues](https://github.com/LiberNT/LiberNT/issues) or on [Discord](https://discord.gg/ETvp4kxHDZ) first.
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [PULL_REQUEST_MANAGEMENT.md](PULL_REQUEST_MANAGEMENT.md). If you're planning a larger change, ask in [Issues](https://github.com/CompuVerse/CompuVerse/issues) or on [Discord](https://discord.gg/ETvp4kxHDZ) first.
 
 > [!WARNING]
 > **Legal notice:** If you have seen proprietary Microsoft Windows source code (including but not limited to the leaked Windows NT 3.5, NT 4, 2000 source code and the Windows Research Kernel), your contribution won't be accepted because of potential copyright violation.
@@ -296,7 +296,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [PULL_REQUEST_MANAGEMENT.md](PULL_REQ
 
 ## Use of AI
 
-We want to make it clear: AI is part of how LiberNT is built. It helps us review and write code, and everything it writes is then reviewed by a human. Before anything reaches the main branch, a person runs and validates the end-to-end tests. We care about this project too much to let a regression slip through.
+We want to make it clear: AI is part of how CompuVerse is built. It helps us review and write code, and everything it writes is then reviewed by a human. Before anything reaches the main branch, a person runs and validates the end-to-end tests. We care about this project too much to let a regression slip through.
 
 It also helps us read documentation, extract definitions and fix bugs. For any given bug, it compares what the official Microsoft Learn documentation says with what our function actually does, so we can see exactly where our behavior differs.
 
@@ -314,13 +314,13 @@ Like any other tool, AI is there to help us achieve our goals. It follows the sa
 
 ## License
 
-LiberNT is licensed under the [GNU GPL 3.0](COPYING). Code inherited from other projects keeps the licence stated in its file headers, most of it GPL 2.0 or later. The GPL 2.0, LGPL 2.1 and BSD texts those files refer to are in [COPYING2](COPYING2), [COPYING.LIB](COPYING.LIB) and [COPYING.ARM](COPYING.ARM).
+CompuVerse is licensed under the [GNU GPL 3.0](COPYING). Code inherited from other projects keeps the licence stated in its file headers, most of it GPL 2.0 or later. The GPL 2.0, LGPL 2.1 and BSD texts those files refer to are in [COPYING2](COPYING2), [COPYING.LIB](COPYING.LIB) and [COPYING.ARM](COPYING.ARM).
 
 The changes made in LiberNT are Copyright © 2026 the LiberNT contributors. Inherited and third-party code keeps the copyright notices of its authors. See [CREDITS.md](CREDITS.md).
 
 The GPL covers the code, not the brand. LiberNT™ and the LiberNT logo are the project's marks, and the artwork in `media/graphics/branding` is copyright its author, all rights reserved. [TRADEMARK.md](TRADEMARK.md) says what you may do with them without asking: refer to the project, redistribute an official build unchanged, link to us. A modified build needs its own name.
 
-LiberNT is an independent project. It is not affiliated with, endorsed by or sponsored by Microsoft. Windows® is a registered trademark of Microsoft Corporation.
+CompuVerse is an independent project. It is not affiliated with, endorsed by or sponsored by Microsoft. Windows® is a registered trademark of Microsoft Corporation.
 
 ---
 
@@ -328,8 +328,8 @@ LiberNT is an independent project. It is not affiliated with, endorsed by or spo
 
 LiberNT is built by the **LiberNT contributors**. It was started by [Ahmed Arif](https://github.com/ahmedarif193) and is maintained by [Ahmed Arif](https://github.com/ahmedarif193), [Ostap Brehin](https://github.com/osbre), [Vivyy](https://github.com/enginelesscc) and [mikuta0407](https://github.com/mikuta0407).
 
-- [Visit the LiberNT organization](https://github.com/LiberNT)
+- [Visit the CompuVerse organization](https://github.com/CompuVerse)
 - [Website](https://libernt.com)
-- [Download the latest build](https://github.com/LiberNT/LiberNT/releases)
+- [Download the latest build](https://github.com/CompuVerse/CompuVerse/releases)
 - [Wiki](https://libernt.com/wiki/)
 - Chat on [Discord](https://discord.gg/ETvp4kxHDZ) or [Matrix](https://matrix.to/#/#libernt:matrix.org)

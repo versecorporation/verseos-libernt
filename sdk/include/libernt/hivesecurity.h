@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Setup
+ * PROJECT:     CompuVerse Setup
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Security descriptors of the root keys of the system hives
  * COPYRIGHT:   Copyright 2026 LiberNT

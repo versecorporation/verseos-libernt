@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Explorer
+ * PROJECT:     CompuVerse Explorer
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Find the installed app a Start menu item belongs to and link to its page in Settings
  * COPYRIGHT:   Copyright 2026 LiberNT

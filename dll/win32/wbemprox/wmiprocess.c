@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT WMI
+ * PROJECT:     CompuVerse WMI
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Methods of Win32_Process that act on one process
  * COPYRIGHT:   Copyright 2026 LiberNT

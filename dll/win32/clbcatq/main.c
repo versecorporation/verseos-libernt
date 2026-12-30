@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT
+ * PROJECT:     CompuVerse
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     COM+ catalog DLL (clbcatq) placeholder exporting the Windows 11 surface
  * COPYRIGHT:   Copyright 2026 Bruno Pio

@@ -7,7 +7,7 @@ Signature   = "$Windows NT$"
 LayoutFile  = layout.inf
 Class       = MEDIA
 ClassGUID   = {4d36e96c-e325-11ce-bfc1-08002be10318}
-Provider    = %LiberNT%
+Provider    = %CompuVerse%
 DriverVer   = 12/17/2026,10.0.26100.1
 PnPLockdown = 1
 
@@ -55,7 +55,7 @@ HKLM, %Pins%\%Transport%, Name,, %Transport.Name%
 HKLM, %Pins%\%Transport%, Display, 0x00000001, 00,00,00,00
 
 [Strings]
-LiberNT = "CompuVerse Project"
+CompuVerse = "CompuVerse Project"
 Categories = "CLSID\{DA4E3DA0-D07D-11D0-BD50-00A0C911CE86}\Instance"
 Pins = "SYSTEM\CurrentControlSet\Control\MediaCategories"
 Tuner = "{71985F48-1CA1-11D3-9CC8-00C04F7971E0}"

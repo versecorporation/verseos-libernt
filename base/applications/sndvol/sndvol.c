@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Volume Mixer
+ * PROJECT:     CompuVerse Volume Mixer
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Shows and changes the volume of the sound device and of each application
  * COPYRIGHT:   Copyright 2026 LiberNT

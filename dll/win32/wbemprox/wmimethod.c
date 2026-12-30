@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT WMI
+ * PROJECT:     CompuVerse WMI
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Checks of the object a method is called on
  * COPYRIGHT:   Copyright 2026 LiberNT

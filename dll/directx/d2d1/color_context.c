@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Direct2D
+ * PROJECT:     CompuVerse Direct2D
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Color contexts made from a color space, an ICC profile, a DXGI color space or a simple profile
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

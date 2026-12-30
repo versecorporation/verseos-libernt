@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Network List Service
+ * PROJECT:     CompuVerse Network List Service
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Service entry point and the class that starts the service on demand
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

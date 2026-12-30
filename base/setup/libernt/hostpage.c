@@ -1,7 +1,7 @@
 /*
- * PROJECT:     LiberNT Setup
+ * PROJECT:     CompuVerse Setup
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
- * PURPOSE:     Pages of Setup started on Windows: install LiberNT alongside it or upgrade LiberNT
+ * PURPOSE:     Pages of Setup started on Windows: install CompuVerse alongside it or upgrade CompuVerse
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
  */
 
@@ -68,9 +68,9 @@ typedef struct _HOST_SETUP
     ULONGLONG MinWindowsMb;
     ULONGLONG MaxWindowsMb;
     ULONGLONG EspBytes;
-    ULONG LiberNTCount;
-    HOST_PARTITION LiberNT[HOST_MAX_LIBERNT];
-    WCHAR LiberNTVersions[HOST_MAX_LIBERNT][HOST_VERSION_CHARS];
+    ULONG CompuVerseCount;
+    HOST_PARTITION CompuVerse[HOST_MAX_LIBERNT];
+    WCHAR CompuVerseVersions[HOST_MAX_LIBERNT][HOST_VERSION_CHARS];
     ULONG Selected;
     BOOL Upgrade;
     ULONGLONG WindowsBytes;
@@ -260,7 +260,7 @@ GetSourceSystemFile(
         if (*Char == L'\\')
             *Char = L'-';
     }
-    return SUCCEEDED(StringCchCatW(Path, MAX_PATH, L"LiberNT-")) &&
+    return SUCCEEDED(StringCchCatW(Path, MAX_PATH, L"CompuVerse-")) &&
            SUCCEEDED(StringCchCatW(Path, MAX_PATH, Name)) &&
            HostExtractImageFile(Host.SourceRoot, ImagePath, Path) == ERROR_SUCCESS;
 }
@@ -456,7 +456,7 @@ CheckComputer(
     LoadWindowsName(pSetupData);
     if (!GetFirmwareType(&Firmware) || Firmware != FirmwareTypeUefi)
     {
-        /* TODO: install from Windows started by a legacy BIOS (no firmware boot options to start LiberNT Setup) */
+        /* TODO: install from Windows started by a legacy BIOS (no firmware boot options to start CompuVerse Setup) */
         HostProblem(NULL, IDS_HOST_NOUEFI);
         return FALSE;
     }
@@ -480,8 +480,8 @@ CheckComputer(
     if (!CheckSecureBoot(pSetupData))
         return FALSE;
 
-    Host.LiberNTCount = HostFindLiberNT(Host.Machine, Host.LiberNT, Host.LiberNTVersions, HOST_MAX_LIBERNT);
-    Host.Upgrade = Host.LiberNTCount != 0;
+    Host.CompuVerseCount = HostFindCompuVerse(Host.Machine, Host.CompuVerse, Host.CompuVerseVersions, HOST_MAX_LIBERNT);
+    Host.Upgrade = Host.CompuVerseCount != 0;
     Host.BootChoice = HostGetBootManagerOrder(&WindowsFirst);
     if (!Host.BootManagerGiven)
         Host.WindowsFirst = Host.BootChoice && WindowsFirst;
@@ -511,7 +511,7 @@ CheckUpgradeTarget(
     _In_opt_ HWND hwndOwner,
     _In_ ULONG Index)
 {
-    PHOST_PARTITION Target = &Host.LiberNT[Index];
+    PHOST_PARTITION Target = &Host.CompuVerse[Index];
     WCHAR Region[96], Stage[32], Size[32], Path[MAX_PATH];
     ULARGE_INTEGER FreeBytes;
 
@@ -527,7 +527,7 @@ CheckUpgradeTarget(
         HostProblem(hwndOwner, IDS_HOST_INUSE, Region);
         return FALSE;
     }
-    if (HostFindLiberNTStore(Target, &Host.System, &Host.Store) != ERROR_SUCCESS)
+    if (HostFindCompuVerseStore(Target, &Host.System, &Host.Store) != ERROR_SUCCESS)
     {
         HostProblem(hwndOwner, IDS_HOST_NOSTORE, Region);
         return FALSE;
@@ -559,10 +559,10 @@ HostStartPageProc(
         case WM_INITDIALOG:
             pSetupData = (PSETUPDATA)lParam;
             SetWindowLongPtrW(hwndDlg, GWLP_USERDATA, (LONG_PTR)pSetupData);
-            for (Index = 0; Index < Host.LiberNTCount; Index++)
+            for (Index = 0; Index < Host.CompuVerseCount; Index++)
             {
-                DescribePartition(&Host.LiberNT[Index], Region, ARRAYSIZE(Region));
-                LoadPrintfW(Text, ARRAYSIZE(Text), IDS_UPGRADE_ENTRY, Region, Host.LiberNTVersions[Index]);
+                DescribePartition(&Host.CompuVerse[Index], Region, ARRAYSIZE(Region));
+                LoadPrintfW(Text, ARRAYSIZE(Text), IDS_UPGRADE_ENTRY, Region, Host.CompuVerseVersions[Index]);
                 SendDlgItemMessageW(hwndDlg, IDC_UPGRADE_LIST, CB_ADDSTRING, 0, (LPARAM)Text);
             }
             SendDlgItemMessageW(hwndDlg, IDC_UPGRADE_LIST, CB_SETCURSEL, 0, 0);
@@ -590,7 +590,7 @@ HostStartPageProc(
             break;
 
         case SPN_QUERYSKIP:
-            SetWindowLongPtrW(hwndDlg, DWLP_MSGRESULT, Host.LiberNTCount == 0 || Host.HavePrepared);
+            SetWindowLongPtrW(hwndDlg, DWLP_MSGRESULT, Host.CompuVerseCount == 0 || Host.HavePrepared);
             return TRUE;
 
         case SPN_SETACTIVE:
@@ -603,7 +603,7 @@ HostStartPageProc(
             if (Host.Upgrade && Host.BootChoice)
                 Host.WindowsFirst = IsDlgButtonChecked(hwndDlg, IDC_UPGRADE_DEFAULT_WINDOWS) == BST_CHECKED;
             Selected = SendDlgItemMessageW(hwndDlg, IDC_UPGRADE_LIST, CB_GETCURSEL, 0, 0);
-            Host.Selected = (Selected >= 0 && (ULONG)Selected < Host.LiberNTCount) ? (ULONG)Selected : 0;
+            Host.Selected = (Selected >= 0 && (ULONG)Selected < Host.CompuVerseCount) ? (ULONG)Selected : 0;
             SetWindowLongPtrW(hwndDlg, DWLP_MSGRESULT,
                               (!Host.Upgrade || CheckUpgradeTarget(GetParent(hwndDlg), Host.Selected)) ? 0 : -1);
             return TRUE;
@@ -758,7 +758,7 @@ UpdateTypeControls(
 
     FormatSizeProblem(pSetupData, Text, ARRAYSIZE(Text));
     SetDlgItemTextW(hwndDlg, IDC_TYPE_NOTE, Text);
-    SetupFrameSetButtons(hwndDlg, Host.LiberNTCount != 0, Usable);
+    SetupFrameSetButtons(hwndDlg, Host.CompuVerseCount != 0, Usable);
 }
 
 static VOID
@@ -796,7 +796,7 @@ InitTypePage(
         ShowDlgItem(hwndDlg, IDC_TYPE_WARNING, SW_HIDE);
         LoadPrintfW(Text, ARRAYSIZE(Text), IDS_HOST_CHECKINGSIZE, pSetupData->WindowsName);
         SetDlgItemTextW(hwndDlg, IDC_TYPE_NOTE, Text);
-        SetupFrameSetButtons(hwndDlg, Host.LiberNTCount != 0, FALSE);
+        SetupFrameSetButtons(hwndDlg, Host.CompuVerseCount != 0, FALSE);
         return;
     }
 
@@ -946,20 +946,20 @@ FillHostSummary(
     _In_ HWND hwndDlg,
     _In_ PSETUPDATA pSetupData)
 {
-    WCHAR Text[2048], Region[96], Before[32], After[32], Size[32], Image[32], LiberNT[32], Drive[4], Directory[MAX_PATH];
-    ULONGLONG LiberNTBytes;
+    WCHAR Text[2048], Region[96], Before[32], After[32], Size[32], Image[32], CompuVerse[32], Drive[4], Directory[MAX_PATH];
+    ULONGLONG CompuVerseBytes;
 
     Text[0] = UNICODE_NULL;
     FormatDiskSize(Host.ImageBytes, Image, ARRAYSIZE(Image));
-    LoadStringW(pSetupData->hInstance, IDS_TYPE_LIBERNT, LiberNT, ARRAYSIZE(LiberNT));
+    LoadStringW(pSetupData->hInstance, IDS_TYPE_LIBERNT, CompuVerse, ARRAYSIZE(CompuVerse));
     if (Host.Upgrade)
     {
-        DescribePartition(&Host.LiberNT[Host.Selected], Region, ARRAYSIZE(Region));
-        AppendLine(Text, ARRAYSIZE(Text), IDS_READY_UPGRADE, Region, Host.LiberNTVersions[Host.Selected],
+        DescribePartition(&Host.CompuVerse[Host.Selected], Region, ARRAYSIZE(Region));
+        AppendLine(Text, ARRAYSIZE(Text), IDS_READY_UPGRADE, Region, Host.CompuVerseVersions[Host.Selected],
                    Host.SourceVersion);
         AppendLine(Text, ARRAYSIZE(Text), IDS_READY_UPGRADE_KEEP);
         if (Host.BootChoice)
-            AppendLine(Text, ARRAYSIZE(Text), IDS_READY_DEFAULTOS, Host.WindowsFirst ? pSetupData->WindowsName : LiberNT);
+            AppendLine(Text, ARRAYSIZE(Text), IDS_READY_DEFAULTOS, Host.WindowsFirst ? pSetupData->WindowsName : CompuVerse);
         StringCchCatW(Text, ARRAYSIZE(Text), L"\r\n");
         AppendLine(Text, ARRAYSIZE(Text), IDS_HOST_READY_UPGRADE, Image);
     }
@@ -981,10 +981,10 @@ FillHostSummary(
             FormatDiskSize(Host.WindowsBytes, After, ARRAYSIZE(After));
             AppendLine(Text, ARRAYSIZE(Text), IDS_HOST_READY_SHRINK, pSetupData->WindowsName, Drive, Before, After);
         }
-        LiberNTBytes = Host.Windows.Length - Host.WindowsBytes + Host.FreeAfterBytes;
-        FormatDiskSize(LiberNTBytes, Size, ARRAYSIZE(Size));
+        CompuVerseBytes = Host.Windows.Length - Host.WindowsBytes + Host.FreeAfterBytes;
+        FormatDiskSize(CompuVerseBytes, Size, ARRAYSIZE(Size));
         AppendLine(Text, ARRAYSIZE(Text), IDS_HOST_READY_CREATE, Size);
-        AppendLine(Text, ARRAYSIZE(Text), IDS_READY_DEFAULTOS, Host.WindowsFirst ? pSetupData->WindowsName : LiberNT);
+        AppendLine(Text, ARRAYSIZE(Text), IDS_READY_DEFAULTOS, Host.WindowsFirst ? pSetupData->WindowsName : CompuVerse);
         StringCchCatW(Text, ARRAYSIZE(Text), L"\r\n");
         AppendLine(Text, ARRAYSIZE(Text), Host.InstallImage ? IDS_HOST_READY_IMAGE : IDS_HOST_READY_RESTART, Image);
     }
@@ -1192,7 +1192,7 @@ PrepareInstall(
 static DWORD
 PrepareUpgrade(VOID)
 {
-    PHOST_PARTITION Target = &Host.LiberNT[Host.Selected];
+    PHOST_PARTITION Target = &Host.CompuVerse[Host.Selected];
     WCHAR Hash[HOST_SHA256_CHARS], Source[MAX_PATH], Loader[MAX_PATH], Number[16];
     WCHAR EntryId[UPDATE_ID_CHARS], PreviousDefault[UPDATE_ID_CHARS];
     DWORD Error;
@@ -1500,12 +1500,12 @@ RunAutomatic(
     _Inout_ PSETUPDATA pSetupData)
 {
     WCHAR Text[1024];
-    ULONGLONG LiberNTMb;
+    ULONGLONG CompuVerseMb;
 
     Host.Upgrade = Host.AutoUpgrade;
     if (Host.Upgrade)
     {
-        if (Host.LiberNTCount == 0)
+        if (Host.CompuVerseCount == 0)
         {
             HostLog(L"No CompuVerse installation to upgrade");
             return ERROR_NOT_FOUND;
@@ -1525,14 +1525,14 @@ RunAutomatic(
             HostMessage(NULL, TD_ERROR_ICON, Text);
             return Host.Error;
         }
-        LiberNTMb = Host.AutoSizeMb ? Host.AutoSizeMb
+        CompuVerseMb = Host.AutoSizeMb ? Host.AutoSizeMb
                                     : Host.WindowsMb + Host.FreeAfterBytes / HOST_MEGABYTE -
                                       (Host.MaxWindowsMb - (Host.MaxWindowsMb - Host.MinWindowsMb) / 2);
-        if (Host.WindowsMb + Host.FreeAfterBytes / HOST_MEGABYTE < LiberNTMb)
+        if (Host.WindowsMb + Host.FreeAfterBytes / HOST_MEGABYTE < CompuVerseMb)
             return ERROR_DISK_FULL;
         Host.WindowsBytes = max(Host.MinWindowsMb,
                                 min(Host.MaxWindowsMb,
-                                    Host.WindowsMb + Host.FreeAfterBytes / HOST_MEGABYTE - LiberNTMb)) * HOST_MEGABYTE;
+                                    Host.WindowsMb + Host.FreeAfterBytes / HOST_MEGABYTE - CompuVerseMb)) * HOST_MEGABYTE;
     }
     return PrepareInstall(pSetupData);
 }

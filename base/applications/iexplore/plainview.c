@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Web Browser
+ * PROJECT:     CompuVerse Web Browser
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Plain page view used when the web view is not installed
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -24,7 +24,7 @@
 #include "plainview.h"
 #include "resource.h"
 
-#define PV_CLASS_NAME L"LiberNTPlainView"
+#define PV_CLASS_NAME L"CompuVersePlainView"
 #define PV_URL_LENGTH 4096
 #define PV_TEXT_LENGTH 256
 #define PV_ID_BASE 1000
@@ -614,7 +614,7 @@ SubmitForm(PV_VIEW *View, size_t Form, size_t Submitter)
         return;
 
     Multipart = HtmlFormIsMultipart(&View->Page, Form);
-    StringCchPrintfA(Boundary, ARRAYSIZE(Boundary), "----LiberNTFormBoundary%08lX%08lX", GetTickCount(),
+    StringCchPrintfA(Boundary, ARRAYSIZE(Boundary), "----CompuVerseFormBoundary%08lX%08lX", GetTickCount(),
                      GetCurrentProcessId());
     Body = HtmlEncodeForm(&View->Page, Form, Submitter, Multipart ? Boundary : NULL, &Length);
     if (!Body)

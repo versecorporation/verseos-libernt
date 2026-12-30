@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Win32k subsystem
+ * PROJECT:     CompuVerse Win32k subsystem
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Keeps the displays of the desktop touching, without gaps or overlaps, with the primary at the origin
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

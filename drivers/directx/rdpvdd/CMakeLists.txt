@@ -1,4 +1,4 @@
-# PROJECT:  LiberNT Remote Display Miniport
+# PROJECT:  CompuVerse Remote Display Miniport
 # LICENSE:  GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 # PURPOSE:  Build file for rdpvdd.sys, the WDDM display-only miniport of the remote display
 

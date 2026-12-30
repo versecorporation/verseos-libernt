@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT PSDK
+ * PROJECT:     CompuVerse PSDK
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Property keys of devices and device interfaces
  * COPYRIGHT:   Copyright 2026 LiberNT

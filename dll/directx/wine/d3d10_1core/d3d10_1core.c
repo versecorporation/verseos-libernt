@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Direct3D 10.1 core
+ * PROJECT:     CompuVerse Direct3D 10.1 core
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Core entry points behind d3d10_1.dll
  * COPYRIGHT:   Copyright 2026 LiberNT

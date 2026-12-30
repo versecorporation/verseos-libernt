@@ -1,7 +1,7 @@
 /*
- * PROJECT:     LiberNT Setup
+ * PROJECT:     CompuVerse Setup
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
- * PURPOSE:     Page that installs LiberNT alongside an existing Windows installation
+ * PURPOSE:     Page that installs CompuVerse alongside an existing Windows installation
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
  */
 
@@ -23,7 +23,7 @@
 #define TYPE_WINDOWS10_BUILD    10240
 #define TYPE_WINDOWS_COLOR      RGB(0, 120, 215)
 #define TYPE_LIBERNT_COLOR      RGB(16, 137, 62)
-#define TYPE_PREPARED_SETUP     L"\\$LiberNT.~BT\\setup.ini"
+#define TYPE_PREPARED_SETUP     L"\\$CompuVerse.~BT\\setup.ini"
 #define TYPE_PREPARED_SECTION   L"Setup"
 
 typedef struct _TYPE_STATE

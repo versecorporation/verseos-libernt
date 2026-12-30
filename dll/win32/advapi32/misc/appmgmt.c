@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Advanced API
+ * PROJECT:     CompuVerse Advanced API
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Group Policy software installation queries
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

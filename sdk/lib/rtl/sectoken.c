@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT runtime library
+ * PROJECT:     CompuVerse runtime library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     What a token allows its holder to put into a security descriptor
  * COPYRIGHT:   Copyright 2026 LiberNT

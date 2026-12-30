@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Framework UDK system functions
+ * PROJECT:     CompuVerse Framework UDK system functions
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Direct3D helpers of the Windows App SDK
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -334,9 +334,9 @@ Partner_GetPartnerCaps(DEVICE_OBJECT *This)
 static HRESULT WINAPI
 Partner_BeginGuardRectangleSupport(DEVICE_OBJECT *This)
 {
-    ILiberNTGuardedDevice *Guarded;
+    ICompuVerseGuardedDevice *Guarded;
 
-    if (FAILED(ID3D11Device_QueryInterface(This->Device, &IID_ILiberNTGuardedDevice, (void **)&Guarded)))
+    if (FAILED(ID3D11Device_QueryInterface(This->Device, &IID_ICompuVerseGuardedDevice, (void **)&Guarded)))
         return DXGI_ERROR_UNSUPPORTED;
     Guarded->lpVtbl->Release(Guarded);
     return S_OK;
@@ -358,9 +358,9 @@ Partner_CreateGuardableTexture2D(DEVICE_OBJECT *This, const D3D11_TEXTURE2D_DESC
 static void
 SetGuard(DEVICE_OBJECT *This, ID3D11Texture2D *Texture, const RECT *Rect)
 {
-    ILiberNTGuardedDevice *Guarded;
+    ICompuVerseGuardedDevice *Guarded;
 
-    if (FAILED(ID3D11Device_QueryInterface(This->Device, &IID_ILiberNTGuardedDevice, (void **)&Guarded)))
+    if (FAILED(ID3D11Device_QueryInterface(This->Device, &IID_ICompuVerseGuardedDevice, (void **)&Guarded)))
         return;
     Guarded->lpVtbl->SetGuardRect(Guarded, Texture, Rect);
     Guarded->lpVtbl->Release(Guarded);
@@ -389,11 +389,11 @@ Partner_SetUnguarded(DEVICE_OBJECT *This, ID3D11Texture2D *Texture)
 static void WINAPI
 Partner_GetGuardRect(DEVICE_OBJECT *This, ID3D11Texture2D *Texture, BOOL *Guarded, RECT *Rect)
 {
-    ILiberNTGuardedDevice *Device;
+    ICompuVerseGuardedDevice *Device;
 
     *Guarded = FALSE;
     SetRectEmpty(Rect);
-    if (FAILED(ID3D11Device_QueryInterface(This->Device, &IID_ILiberNTGuardedDevice, (void **)&Device)))
+    if (FAILED(ID3D11Device_QueryInterface(This->Device, &IID_ICompuVerseGuardedDevice, (void **)&Device)))
         return;
     *Guarded = Device->lpVtbl->GetGuardRect(Device, Texture, Rect) == S_OK && !IsRectEmpty(Rect);
     Device->lpVtbl->Release(Device);

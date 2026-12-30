@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT USB RNDIS Network Driver
+ * PROJECT:     CompuVerse USB RNDIS Network Driver
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     NDIS 6.x miniport driver entry and initialization
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -1325,7 +1325,7 @@ RndisInitPerCpuStats(
     /*
      * Get active processor count. KeQueryActiveProcessors returns a bitmask.
      * Count the set bits to get the number of processors.
-     * Use simpler approach for LiberNT compatibility.
+     * Use simpler approach for CompuVerse compatibility.
      */
     {
         KAFFINITY AffinityMask = KeQueryActiveProcessors();

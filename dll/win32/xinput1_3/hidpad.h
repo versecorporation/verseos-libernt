@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT XInput
+ * PROJECT:     CompuVerse XInput
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Bluetooth gamepads that XInput reads through their HID reports
  * COPYRIGHT:   Copyright 2026 LiberNT

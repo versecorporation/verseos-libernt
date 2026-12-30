@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Spooler Router
+ * PROJECT:     CompuVerse Spooler Router
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Printer change notifications
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

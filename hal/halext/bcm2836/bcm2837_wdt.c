@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HAL extensions
+ * PROJECT:     CompuVerse HAL extensions
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     BCM2835 power-management watchdog restart
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT WinSock 1.1
+ * PROJECT:     CompuVerse WinSock 1.1
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Socket options in their Winsock 1.1 numbering
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

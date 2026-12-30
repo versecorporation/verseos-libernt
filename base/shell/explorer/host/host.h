@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Explorer
+ * PROJECT:     CompuVerse Explorer
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Explorer process host: desktop thread, shell services, autostart and taskbar preferences
  * COPYRIGHT:   Copyright 2026 LiberNT

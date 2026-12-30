@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Raspberry Pi HDMI Audio
+ * PROJECT:     CompuVerse Raspberry Pi HDMI Audio
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     BCM2711 and BCM2712 HDMI0 hardware differences
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

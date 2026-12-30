@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HAL extensions
+ * PROJECT:     CompuVerse HAL extensions
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Tegra 3 timer and legacy interrupt controller registers (Tegra 3 TRM DP-05644-001_v03p, chapters 2, 3 and 7)
  * COPYRIGHT:   Copyright 2026 LiberNT

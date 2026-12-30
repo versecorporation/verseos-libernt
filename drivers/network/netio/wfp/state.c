@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NetIO driver
+ * PROJECT:     CompuVerse NetIO driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Base Filtering Engine service state and its change notifications
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

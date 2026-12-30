@@ -1,4 +1,4 @@
-# LiberNT verification kit
+# CompuVerse verification kit
 
 Use Python 3.10+ on the build host. Generated jobs use native `cmd.exe` in the guest. No Python installation, network connection, SDK or package manager is required in the guest to launch a job. Each job still requires its named tool and that tool's dependencies.
 
@@ -25,14 +25,14 @@ python3 lab.py driver standard --target null.sys --vm driver-kit results/null
 
 The application example uses LLVM-MinGW to build the hostname workload for
 Windows. It exercises the no-argument path and omits localized resources.
-The packaged LiberNT hostname.exe exits with code 50 (ERROR_NOT_SUPPORTED)
-on Windows 11 even with Application Verifier off. The LiberNT CRT checks
+The packaged CompuVerse hostname.exe exits with code 50 (ERROR_NOT_SUPPORTED)
+on Windows 11 even with Application Verifier off. The CompuVerse CRT checks
 the host before calling wmain. Renaming the executable has no effect.
 Check app-rc.txt and the expected output in basics.log. An empty verifier
 log alone cannot establish that the workload ran.
 
 The driver example writes to NUL using the Windows inbox driver as a
-control. Use a compatible, signed, non-boot LiberNT driver already
+control. Use a compatible, signed, non-boot CompuVerse driver already
 installed in a dedicated guest. Put a trusted `exercise.cmd` in driver-kit
 that exercises the device after reboot, checks the result and exits
 with zero on success.
@@ -40,7 +40,7 @@ Use `%~dp0` to locate any helper files. Pass its exact SYS basename to
 `--target`. Copying a SYS into the kit does not install it.
 
 For example, prepare a disposable Windows 11 test guest with the
-test-signed LiberNT `kmtest_drv.sys` registered as a demand-start service.
+test-signed CompuVerse `kmtest_drv.sys` registered as a demand-start service.
 Enable test signing in the disposable lab and use a trusted test certificate.
 Keep the matching kmtest.exe in the same directory as the driver. The
 example assumes that directory is `C:\kmtest`. Confirm the two cases below
@@ -109,11 +109,11 @@ The suite named `all` enumerates all ten tool IDs and every required profile fro
 `lab.sample.json` is schema version 1. `lab.schema.json` is the machine-readable JSON Schema for editors and external tooling; the loader performs the same validation plus cross-reference checks without requiring a Python JSON Schema package. It rejects unknown keys, unknown tools or profiles, bad types, bad references and unsafe values with dotted error paths such as `machines.vm1.type`. Paths in the configuration are relative to the configuration file unless absolute. `results_dir` defaults to `results` and `kit_dir` to `kit` beside the configuration.
 
 For a real VM set the machine type to `script`, supply `kit_dir` and use
-`machines/xshell.py` for Windows 11 or `machines/valpipe.py` for LiberNT.
+`machines/xshell.py` for Windows 11 or `machines/valpipe.py` for CompuVerse.
 Map each target to its machine and optionally identify the device.
 
 * `type` is `script`, `exec` or `null`. `enabled: false` makes every job using the machine resolve to `skipped` with the reason recorded.
-* `os` is `win11`, `libernt` or `host`. A target may override it with `win11` or `libernt` when the target identity is more specific than the machine. `arch` and `version` record the machine architecture and exact OS build or LiberNT commit in every result.
+* `os` is `win11`, `libernt` or `host`. A target may override it with `win11` or `libernt` when the target identity is more specific than the machine. `arch` and `version` record the machine architecture and exact OS build or CompuVerse commit in every result.
 * `disposable: true` is the explicit authorization required by destructive driver, application-verifier and power profiles. It may be set on the machine, target or individual profile arguments.
 * `tools` is optional provisioning metadata. An entry with `available: false` blocks resolution before dispatch and supplies the missing-prerequisite reason. If no entry exists, the generated job still probes the executable in the guest and the adapter can report prerequisite failure.
 * `env` is an optional string-to-string object passed to the adapter process environment. The xshell adapter uses it to select the boot image (`XSHELL_BASE_IMAGE`) or relocate the lane lock; tool-specific wiring in the runner (such as blkdebug rules) takes precedence over colliding keys.
@@ -230,15 +230,15 @@ Use the same workload on each OS and distinguish connection errors from content 
 
 Use a disposable guest with only test media attached. Disconnect network drives and host shares first. The job scans all responding drive letters, including the system drive. Each volume must allow a fresh `\fsprobe-<run-id>` directory. The job stops if creation fails. Stage `fsvol.exe` in the kit alongside the generated command file.
 
-FileSystemTest prints one `(Case NNNNN) OK|KO` line per check, which makes per-check comparison possible instead of totals. The fs lane exercises **every mounted filesystem by default**, not only the payload volume: the job scans drive letters, labels each volume with its API-reported filesystem type through the kit `fsvol.exe` tool into `volumes.txt`, and runs the full case matrix once per volume into per-letter `cases-<L>.txt` files. On LiberNT the valpipe adapter ships a multi-partition payload for this lane (the `VALPIPE_MULTIFS` opt-in the runner sets automatically): the kit FAT32 stays in partition 1 at the standard offset, and NTFS, btrfs primaries plus exFAT and ext4 logical volumes join it, so one guest boot mounts every writable filesystem the tree ships. The partition geometry is measurement-driven — btrfs never mounted as a logical volume while the same content mounted as a primary, so btrfs holds a primary slot; exFAT is proven in the first logical position.
+FileSystemTest prints one `(Case NNNNN) OK|KO` line per check, which makes per-check comparison possible instead of totals. The fs lane exercises **every mounted filesystem by default**, not only the payload volume: the job scans drive letters, labels each volume with its API-reported filesystem type through the kit `fsvol.exe` tool into `volumes.txt`, and runs the full case matrix once per volume into per-letter `cases-<L>.txt` files. On CompuVerse the valpipe adapter ships a multi-partition payload for this lane (the `VALPIPE_MULTIFS` opt-in the runner sets automatically): the kit FAT32 stays in partition 1 at the standard offset, and NTFS, btrfs primaries plus exFAT and ext4 logical volumes join it, so one guest boot mounts every writable filesystem the tree ships. The partition geometry is measurement-driven — btrfs never mounted as a logical volume while the same content mounted as a primary, so btrfs holds a primary slot; exFAT is proven in the first logical position.
 
 The oracle checks each drive letter against its own filesystem baseline. Missing or empty results for any reported volume prevent a pass. A confirmed regression takes precedence over a missing result on another drive. The correct outcome of many cases is filesystem-dependent, so each filesystem type is compared per case against its own Windows 11 baseline — `fs-baseline-cases-<fstype>.txt` in the kit, harvested from a Windows 11 run of this same lane (the legacy single `fs-baseline-cases.txt` still applies to NTFS). Filesystems with no Windows counterpart — ext4 and btrfs, by definition — still execute their full matrix and harvest it as evidence, contributing `review` notes rather than verdicts. The lane verdict is `failed` when any baselined filesystem regresses per-case, `passed` when every baselined filesystem is at parity, and `review`/`incomplete` otherwise. Same-type volumes must agree with each other; divergent letters of one filesystem type are evidence of volume-dependent behavior and never merge silently.
 
-* A case KO on Windows but OK on LiberNT, or KO on both, is not a failure: the test author's expectation does not match Windows 11 either.
-* A case OK on Windows but KO on LiberNT is a regression — a real behavioral divergence — and the verdict is `failed` with the diverging filesystem and first case number in the reason.
+* A case KO on Windows but OK on CompuVerse, or KO on both, is not a failure: the test author's expectation does not match Windows 11 either.
+* A case OK on Windows but KO on CompuVerse is a regression — a real behavioral divergence — and the verdict is `failed` with the diverging filesystem and first case number in the reason.
 * Without a baseline for a filesystem the most the oracle reports for it is a `review` note, never a pass.
 
-Typical workflow: run `fs quiet --disposable` on the windows target first — the Windows job probes its own mounted volumes the same way — copy each harvested `cases-<L>.txt` into the LiberNT kit as `fs-baseline-cases-<fstype>.txt` named after the filesystem `volumes.txt` reported for that letter, then run `fs quiet --disposable` on the libernt target.
+Typical workflow: run `fs quiet --disposable` on the windows target first — the Windows job probes its own mounted volumes the same way — copy each harvested `cases-<L>.txt` into the CompuVerse kit as `fs-baseline-cases-<fstype>.txt` named after the filesystem `volumes.txt` reported for that letter, then run `fs quiet --disposable` on the libernt target.
 
 ## blkdebug guest orchestration
 
@@ -268,7 +268,7 @@ ntfs_apitest.exe DismountFlushRetry
 
 The first 4 KiB pattern arms the fault. The disk rejects every media
 flush with EIO until it sees the replacement pattern in the same block.
-LiberNT should return `STATUS_IO_DEVICE_ERROR`, allow the original file
+CompuVerse should return `STATUS_IO_DEVICE_ERROR`, allow the original file
 handle to read and write, and accept a second dismount on the original
 volume handle. The helper must observe a successful flush and a new read
 of the replacement data. Check both the guest result and the helper exit

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT TCP/IP protocol driver
+ * PROJECT:     CompuVerse TCP/IP protocol driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Address object options for TCP, UDP and raw IP sockets
  * COPYRIGHT:   Copyright 2026 LiberNT

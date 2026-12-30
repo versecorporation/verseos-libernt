@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Security Support Provider Interface
+ * PROJECT:     CompuVerse Security Support Provider Interface
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     SPNEGO exchange of the Negotiate package
  * COPYRIGHT:   Copyright 2026 mikuta0407 <mikuta0407@mikuta0407.net>

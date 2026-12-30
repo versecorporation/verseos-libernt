@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NT Virtual Memory Subsystem
+ * PROJECT:     CompuVerse NT Virtual Memory Subsystem
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     ARM64 kernel address space shadow: non-global kernel mappings and the trampoline-only root
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

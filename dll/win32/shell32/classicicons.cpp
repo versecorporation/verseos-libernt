@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Shell
+ * PROJECT:     CompuVerse Shell
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Shell icons shown while no visual style is active
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 #
-# PROJECT:     LiberNT Virtual Drive Enumerator
+# PROJECT:     CompuVerse Virtual Drive Enumerator
 # LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 # PURPOSE:     Build rules of the virtual drive root bus
 # COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

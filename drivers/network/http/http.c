@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTTP.sys driver
+ * PROJECT:     CompuVerse HTTP.sys driver
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     Core implementation of HTTP.sys protocol stack driver
  * COPYRIGHT:   Copyright 2019 Zebediah Figura

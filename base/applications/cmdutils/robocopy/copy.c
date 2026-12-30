@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Robocopy
+ * PROJECT:     CompuVerse Robocopy
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Copies and deletes single files and folders
  * COPYRIGHT:   Copyright 2026 LiberNT

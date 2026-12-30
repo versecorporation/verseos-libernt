@@ -1,7 +1,7 @@
 /*
- * PROJECT:     LiberNT CRT startup
+ * PROJECT:     CompuVerse CRT startup
  * LICENSE:     MIT (https://spdx.org/licenses/MIT)
- * PURPOSE:     Lets a LiberNT program or DLL start only on LiberNT
+ * PURPOSE:     Lets a CompuVerse program or DLL start only on CompuVerse
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
  */
 

@@ -134,7 +134,7 @@ KiPpcSystemStartup(_Inout_ PLOADER_PARAMETER_BLOCK LoaderBlock)
     if (Failure != KiPpcStartupNoFailure)
         KiPpcStartupStop(Failure);
 
-    KiPpcConsoleWrite("\nLiberNT PowerPC kernel starting, image base ", 44);
+    KiPpcConsoleWrite("\nCompuVerse PowerPC kernel starting, image base ", 44);
     KiPpcStartupPrintHex((ULONG_PTR)&__ImageBase);
     KiPpcConsoleWrite("\n", 1);
 

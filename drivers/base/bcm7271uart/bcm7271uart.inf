@@ -1,4 +1,4 @@
-; PROJECT:     LiberNT Broadcom BCM7271 UART driver
+; PROJECT:     CompuVerse Broadcom BCM7271 UART driver
 ; LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 ; PURPOSE:     Broadcom BCM7271 UART driver installation file
 ; COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

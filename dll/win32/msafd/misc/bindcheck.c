@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Winsock service provider
+ * PROJECT:     CompuVerse Winsock service provider
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Checks before a socket is bound: the address family and the two sharing options
  * COPYRIGHT:   Copyright 2026 LiberNT

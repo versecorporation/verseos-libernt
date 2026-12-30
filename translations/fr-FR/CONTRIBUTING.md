@@ -1,8 +1,8 @@
-# Contribuer à LiberNT
+# Contribuer à CompuVerse
 
 > [English](../../CONTRIBUTING.md) | [中文](../zh-CN/CONTRIBUTING.md) | **Français** | [Español](../es-ES/CONTRIBUTING.md) | [日本語](../ja-JP/CONTRIBUTING.md) | [العربية](../ar-MA/CONTRIBUTING.md) | [Українська](../uk-UA/CONTRIBUTING.md)
 
-LiberNT accueille volontiers les rapports de bogues, les tests, les correctifs, les nouvelles fonctions et la documentation. Cette page explique comment envoyer votre travail. Les règles d'ingénierie que suit chaque modification se trouvent dans [AGENTS.md](../../AGENTS.md), et elles s'appliquent aussi bien aux contributeurs humains qu'aux outils d'IA.
+CompuVerse accueille volontiers les rapports de bogues, les tests, les correctifs, les nouvelles fonctions et la documentation. Cette page explique comment envoyer votre travail. Les règles d'ingénierie que suit chaque modification se trouvent dans [AGENTS.md](../../AGENTS.md), et elles s'appliquent aussi bien aux contributeurs humains qu'aux outils d'IA.
 
 - [Que faire ?](#que-faire)
 - [Comment contribuer ?](#comment-contribuer)
@@ -12,16 +12,16 @@ LiberNT accueille volontiers les rapports de bogues, les tests, les correctifs, 
 **Avis juridique :** si vous avez vu du code source propriétaire de Microsoft Windows, votre contribution ne sera pas acceptée en raison d'une possible violation du droit d'auteur. Avant de contribuer, vous devez affirmer que ce qui suit est vrai :
 >Je jure par la présente que je n'ai ni utilisé ni vu le code source d'aucune version du système d'exploitation Windows
 >ni d'aucun produit Microsoft pouvant être lié au projet proposé et placé sous une licence incompatible
->avec une contribution à LiberNT, notamment, sans s'y limiter, le code source divulgué de Windows NT 3.5, NT 4 et 2000
+>avec une contribution à CompuVerse, notamment, sans s'y limiter, le code source divulgué de Windows NT 3.5, NT 4 et 2000
 >et le Windows Research Kernel.
 
-LiberNT est développé en salle blanche : à partir des en-têtes du Windows SDK et du WDK, des symboles publics de Windows 11, de la documentation Microsoft et d'exécutions en boîte noire sous Windows 11. Consultez [Sources de vérité](../../AGENTS.md#sources-of-truth) pour savoir ce qui peut être utilisé ou non.
+CompuVerse est développé en salle blanche : à partir des en-têtes du Windows SDK et du WDK, des symboles publics de Windows 11, de la documentation Microsoft et d'exécutions en boîte noire sous Windows 11. Consultez [Sources de vérité](../../AGENTS.md#sources-of-truth) pour savoir ce qui peut être utilisé ou non.
 
 ## Que faire ?
 
 ### Signaler des bogues
 
-Signalez les bogues dans les [Issues](https://github.com/LiberNT/LiberNT/issues). Indiquez l'architecture (amd64, i386, arm64 ou riscv64), le type de compilation, le commit que vous avez compilé et les étapes qui mènent au problème. Un journal de débogage du port série aide beaucoup.
+Signalez les bogues dans les [Issues](https://github.com/CompuVerse/CompuVerse/issues). Indiquez l'architecture (amd64, i386, arm64 ou riscv64), le type de compilation, le commit que vous avez compilé et les étapes qui mènent au problème. Un journal de débogage du port série aide beaucoup.
 
 ### Corriger des bogues
 
@@ -29,15 +29,15 @@ Corrigez le comportement sous-jacent, pas le symptôme, et faites la plus petite
 
 ### Corriger des tests
 
-Les tests vérifient LiberNT par rapport au comportement de Windows. Beaucoup ne passent pas non plus proprement sous Windows 11 ; avant de modifier LiberNT pour satisfaire un test, exécutez donc le même test sous Windows 11 et comparez les résultats vérification par vérification. Si Windows 11 échoue aussi à une vérification, c'est l'attente du test qui est fausse. Consultez [Tester par rapport à Windows 11](../../AGENTS.md#testing-against-windows-11).
+Les tests vérifient CompuVerse par rapport au comportement de Windows. Beaucoup ne passent pas non plus proprement sous Windows 11 ; avant de modifier CompuVerse pour satisfaire un test, exécutez donc le même test sous Windows 11 et comparez les résultats vérification par vérification. Si Windows 11 échoue aussi à une vérification, c'est l'attente du test qui est fausse. Consultez [Tester par rapport à Windows 11](../../AGENTS.md#testing-against-windows-11).
 
-### Tester LiberNT
+### Tester CompuVerse
 
-Lancez LiberNT dans une machine virtuelle ou sur du vrai matériel et signalez ce qui ne fonctionne pas. Le vrai matériel compte surtout pour les pilotes : une machine virtuelle prouve seulement qu'un pilote s'installe et se charge.
+Lancez CompuVerse dans une machine virtuelle ou sur du vrai matériel et signalez ce qui ne fonctionne pas. Le vrai matériel compte surtout pour les pilotes : une machine virtuelle prouve seulement qu'un pilote s'installe et se charge.
 
 ### Implémenter des nouveautés
 
-Windows 11 est la référence de compatibilité. Avant de commencer un travail important, demandez dans les [Issues](https://github.com/LiberNT/LiberNT/issues) ou sur [Discord](https://discord.gg/ETvp4kxHDZ) si quelqu'un s'en occupe déjà.
+Windows 11 est la référence de compatibilité. Avant de commencer un travail important, demandez dans les [Issues](https://github.com/CompuVerse/CompuVerse/issues) ou sur [Discord](https://discord.gg/ETvp4kxHDZ) si quelqu'un s'en occupe déjà.
 
 ### Écrire de la documentation
 
@@ -45,7 +45,7 @@ Les guides et les notes de conception vont dans [docs](../../docs/README.md). Re
 
 ### Code tiers
 
-Les composants synchronisés avec Wine sont listés dans [media/doc/WINESYNC.txt](../../media/doc/WINESYNC.txt), et le reste du code tiers dans [media/doc/3rd Party Files.txt](../../media/doc/3rd%20Party%20Files.txt). Gardez les modifications de LiberNT dans ce code sous `#ifdef __LIBERNT__`, avec le code d'origine dans la branche `#else`, afin que la prochaine synchronisation les conserve.
+Les composants synchronisés avec Wine sont listés dans [media/doc/WINESYNC.txt](../../media/doc/WINESYNC.txt), et le reste du code tiers dans [media/doc/3rd Party Files.txt](../../media/doc/3rd%20Party%20Files.txt). Gardez les modifications de CompuVerse dans ce code sous `#ifdef __LIBERNT__`, avec le code d'origine dans la branche `#else`, afin que la prochaine synchronisation les conserve.
 
 ## Comment contribuer ?
 
@@ -87,7 +87,7 @@ Vous pouvez utiliser des outils d'IA. Indiquez dans la pull request les parties 
 
 ## Droits d'auteur et licences
 
-Vous conservez les droits d'auteur sur ce que vous écrivez. LiberNT n'exige ni cession de droits d'auteur ni accord de licence de contributeur.
+Vous conservez les droits d'auteur sur ce que vous écrivez. CompuVerse n'exige ni cession de droits d'auteur ni accord de licence de contributeur.
 
 - Les nouveaux fichiers commencent par l'en-tête montré dans [Style de code](../../AGENTS.md#code-style), avec votre nom et votre adresse e-mail sur la ligne `COPYRIGHT` et un identifiant de licence SPDX.
 - Si vous apportez une modification importante à un fichier existant, vous pouvez ajouter votre propre ligne `COPYRIGHT` sous celles qui existent.
@@ -95,11 +95,11 @@ Vous conservez les droits d'auteur sur ce que vous écrivez. LiberNT n'exige ni 
 - Conservez la licence des fichiers que vous modifiez. Le code hérité de ReactOS conserve la licence indiquée dans son en-tête.
 - Ne copiez jamais de code dont la licence est incompatible avec la GNU GPL 3.0, et ne copiez jamais de code GPL de Linux.
 
-Consultez [CREDITS.md](../../CREDITS.md) pour connaître les personnes derrière LiberNT et ReactOS.
+Consultez [CREDITS.md](../../CREDITS.md) pour connaître les personnes derrière CompuVerse et ReactOS.
 
 ## Par où commencer ?
 
-- Parcourez les [Issues](https://github.com/LiberNT/LiberNT/issues) ouvertes.
+- Parcourez les [Issues](https://github.com/CompuVerse/CompuVerse/issues) ouvertes.
 - Trouvez un test qui échoue, comparez-le avec Windows 11 et faites-le passer.
 - Lisez le [Wiki](https://libernt.com/wiki/) pour les guides et les notes de conception.
 - Demandez de l'aide sur [Discord](https://discord.gg/ETvp4kxHDZ) ou sur [Matrix](https://matrix.to/#/#libernt:matrix.org).

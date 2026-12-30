@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Setup API
+ * PROJECT:     CompuVerse Setup API
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Device setup and interface class properties
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

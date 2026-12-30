@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Service Control Manager
+ * PROJECT:     CompuVerse Service Control Manager
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Delayed automatic start setting (SERVICE_CONFIG_DELAYED_AUTO_START_INFO)
  * COPYRIGHT:   Copyright 2026 LiberNT

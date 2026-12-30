@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT package index
+ * PROJECT:     CompuVerse package index
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Layout of the package index in the registry and the calls that read it
  * COPYRIGHT:   Copyright 2026 LiberNT

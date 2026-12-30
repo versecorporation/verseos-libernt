@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT TCP/IP protocol driver
+ * PROJECT:     CompuVerse TCP/IP protocol driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     NDIS 6 Ethernet protocol registration, packet queues and binding rundown
  * COPYRIGHT:   Copyright 2026 LiberNT

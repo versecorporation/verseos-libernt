@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel
+ * PROJECT:     CompuVerse Kernel
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Secure pools, deferred RCU pool frees and device address translation
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

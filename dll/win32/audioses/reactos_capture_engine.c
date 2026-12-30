@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Core Audio
+ * PROJECT:     CompuVerse Core Audio
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Cross-process shared-mode capture engine
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -123,7 +123,7 @@ unlock_region(struct reactos_shared_capture_sink *endpoint)
 static void
 format_alive_event_name(WCHAR *name, SIZE_T name_cch, DWORD process_id, const FILETIME *process_start_time)
 {
-    swprintf(name, name_cch, L"%sLiberNT.CoreAudio.Alive.%lu.%lx.%lx", reactos_audio_namespace(), process_id,
+    swprintf(name, name_cch, L"%sCompuVerse.CoreAudio.Alive.%lu.%lx.%lx", reactos_audio_namespace(), process_id,
              process_start_time->dwHighDateTime, process_start_time->dwLowDateTime);
 }
 
@@ -249,7 +249,7 @@ open_client_event(const struct reactos_shared_capture_sink *endpoint, DWORD proc
 {
     WCHAR name[128];
 
-    swprintf(name, ARRAY_SIZE(name), L"%sLiberNT.CoreAudio.%s.%lu.v2.Client.%lu.%lu", reactos_audio_namespace(),
+    swprintf(name, ARRAY_SIZE(name), L"%sCompuVerse.CoreAudio.%s.%lu.v2.Client.%lu.%lu", reactos_audio_namespace(),
              endpoint->loopback ? L"Loopback" : L"Capture", endpoint->endpoint_index, process_id, slot_index);
     return create ? CreateEventW(reactos_shared_object_security(), FALSE, FALSE, name)
                   : OpenEventW(EVENT_MODIFY_STATE, FALSE, name);
@@ -329,7 +329,7 @@ create_endpoint(
         endpoint->transport_ops = *transport_ops;
     GetProcessTimes(GetCurrentProcess(), &endpoint->process_start_time, &exit_time, &kernel_time, &user_time);
 
-    swprintf(mapping_name, ARRAY_SIZE(mapping_name), L"%sLiberNT.CoreAudio.%s.%lu.v2", reactos_audio_namespace(),
+    swprintf(mapping_name, ARRAY_SIZE(mapping_name), L"%sCompuVerse.CoreAudio.%s.%lu.v2", reactos_audio_namespace(),
              loopback ? L"Loopback" : L"Capture", endpoint_index);
     swprintf(mutex_name, ARRAY_SIZE(mutex_name), L"%s.Lock", mapping_name);
     format_alive_event_name(alive_name, ARRAY_SIZE(alive_name), GetCurrentProcessId(), &endpoint->process_start_time);
@@ -574,7 +574,7 @@ reactos_shared_capture_live_format(DWORD endpoint_index, WAVEFORMATEXTENSIBLE *f
     }
     else
     {
-        swprintf(mapping_name, ARRAY_SIZE(mapping_name), L"%sLiberNT.CoreAudio.Capture.%lu.v2", reactos_audio_namespace(),
+        swprintf(mapping_name, ARRAY_SIZE(mapping_name), L"%sCompuVerse.CoreAudio.Capture.%lu.v2", reactos_audio_namespace(),
                  endpoint_index);
         swprintf(mutex_name, ARRAY_SIZE(mutex_name), L"%s.Lock", mapping_name);
         mapping = OpenFileMappingW(FILE_MAP_READ, FALSE, mapping_name);

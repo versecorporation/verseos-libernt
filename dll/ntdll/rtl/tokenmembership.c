@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NT User-Mode DLL
+ * PROJECT:     CompuVerse NT User-Mode DLL
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Whether a token's groups hold a security identifier
  * COPYRIGHT:   Copyright 2026 LiberNT

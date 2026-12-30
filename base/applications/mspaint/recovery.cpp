@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Paint
+ * PROJECT:     CompuVerse Paint
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Copies of unsaved pictures for the next start after a crash
  * COPYRIGHT:   Copyright 2026 LiberNT

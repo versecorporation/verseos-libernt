@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT audio diagnostics
+ * PROJECT:     CompuVerse audio diagnostics
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Install the Pi 4 HDMI0 endpoint and exercise PCM playback
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

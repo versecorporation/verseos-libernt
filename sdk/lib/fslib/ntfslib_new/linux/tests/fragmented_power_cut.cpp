@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NTFS tests
+ * PROJECT:     CompuVerse NTFS tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Files whose run list spans several file records survive a power cut and a failed write at every write
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

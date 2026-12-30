@@ -1,5 +1,5 @@
 ##
-## PROJECT:     LiberNT Boot Loader
+## PROJECT:     CompuVerse Boot Loader
 ## LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 ## PURPOSE:     EFI system partition, BCD store and GPT disk image
 ## COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -177,11 +177,11 @@ add_custom_command(
         -format ${BOOTLOADER_ESP_SECTORS} fat32 LIBERNT
         -mkdir EFI
         -mkdir EFI/BOOT
-        -mkdir EFI/LiberNT
-        -mkdir EFI/LiberNT/Boot
+        -mkdir EFI/CompuVerse
+        -mkdir EFI/CompuVerse/Boot
         -add $<TARGET_FILE:bootmgfw> EFI/BOOT/${_efi_name}
-        -add $<TARGET_FILE:bootmgfw> EFI/LiberNT/Boot/bootmgfw.efi
-        -add ${CMAKE_CURRENT_BINARY_DIR}/BCD EFI/LiberNT/Boot/BCD
+        -add $<TARGET_FILE:bootmgfw> EFI/CompuVerse/Boot/bootmgfw.efi
+        -add ${CMAKE_CURRENT_BINARY_DIR}/BCD EFI/CompuVerse/Boot/BCD
     DEPENDS native-fatten bootmgfw ${CMAKE_CURRENT_BINARY_DIR}/BCD
     VERBATIM)
 
@@ -193,7 +193,7 @@ endif()
 
 add_custom_target(bootloaderimg
     COMMAND native-mkdiskimg -gpt -diskid ${BOOTLOADER_DISK_ID}
-        -o ${CMAKE_CURRENT_BINARY_DIR}/LiberNT.img
+        -o ${CMAKE_CURRENT_BINARY_DIR}/CompuVerse.img
         -partition ${CMAKE_CURRENT_BINARY_DIR}/esp.fat
         -start ${BOOTLOADER_ESP_START}
         -guid c12a7328-f81f-11d2-ba4b-00a0c93ec93b
@@ -203,7 +203,7 @@ add_custom_target(bootloaderimg
         -start ${BOOTLOADER_SYSTEM_START}
         -guid ebd0a0a2-b9e5-4433-87c0-68b6b72699c7
         -id ${BOOTLOADER_SYSTEM_ID}
-        -name LiberNT
+        -name CompuVerse
     DEPENDS native-mkdiskimg ${CMAKE_CURRENT_BINARY_DIR}/esp.fat preinstall_partition
     VERBATIM)
 
@@ -248,11 +248,11 @@ function(bootloader_media _target _directory _image)
             -format ${BOOTLOADER_MEDIA_SECTORS} fat EFIBOOT
             -mkdir EFI
             -mkdir EFI/BOOT
-            -mkdir EFI/LiberNT
-            -mkdir EFI/LiberNT/Boot
+            -mkdir EFI/CompuVerse
+            -mkdir EFI/CompuVerse/Boot
             -add $<TARGET_FILE:bootmgfw> EFI/BOOT/${_efi_name}
-            -add $<TARGET_FILE:winload> EFI/LiberNT/Boot/winload.efi
-            -add ${_directory}/BCD EFI/LiberNT/Boot/BCD
+            -add $<TARGET_FILE:winload> EFI/CompuVerse/Boot/winload.efi
+            -add ${_directory}/BCD EFI/CompuVerse/Boot/BCD
         COMMAND ${CMAKE_COMMAND} -DMODE=list
             -DBASE=${REACTOS_BINARY_DIR}/boot/livecd.$<CONFIG>.lst
             -DOPTIONAL=${REACTOS_BINARY_DIR}/boot/livecd.optional.$<CONFIG>.lst
@@ -267,7 +267,7 @@ function(bootloader_media _target _directory _image)
             -P ${CMAKE_CURRENT_SOURCE_DIR}/medialist.cmake
         COMMAND native-mkisofs -quiet -o ${_image}
             -iso-level 4 -relaxed-filenames
-            -publisher "CompuVerse Project" -preparer "CompuVerse Project" -volid LiberNT -volset LiberNT
+            -publisher "CompuVerse Project" -preparer "CompuVerse Project" -volid CompuVerse -volset CompuVerse
             ${_bios_boot_options}
             -eltorito-platform efi -eltorito-boot efi/efisys.bin -no-emul-boot
             -hide boot.catalog
@@ -358,10 +358,10 @@ endfunction()
 
 bootloader_http_boot_entry("${BOOTLOADER_LOAD_OPTIONS}${BOOTLOADER_DEBUG_LOAD_OPTIONS}")
 bootloader_ramdisk_device(BCD_OS_DEVICE "")
-bootloader_media(bootloadercd ${CMAKE_CURRENT_BINARY_DIR}/media ${CMAKE_CURRENT_BINARY_DIR}/LiberNT.iso)
+bootloader_media(bootloadercd ${CMAKE_CURRENT_BINARY_DIR}/media ${CMAKE_CURRENT_BINARY_DIR}/CompuVerse.iso)
 
 bootloader_ramdisk_device(BCD_OS_DEVICE "\\boot.wim")
-bootloader_media(bootloaderwimcd ${CMAKE_CURRENT_BINARY_DIR}/mediawim ${CMAKE_CURRENT_BINARY_DIR}/LiberNT-wim.iso
+bootloader_media(bootloaderwimcd ${CMAKE_CURRENT_BINARY_DIR}/mediawim ${CMAKE_CURRENT_BINARY_DIR}/CompuVerse-wim.iso
     -DWIM=${CMAKE_CURRENT_BINARY_DIR}/mediawim/boot.wim
     -DSTAGE=${CMAKE_CURRENT_BINARY_DIR}/mediawim/stage
     -DWIMAGE=$<TARGET_FILE:native-wimage>)

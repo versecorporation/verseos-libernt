@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT msvcrt.dll
+ * PROJECT:     CompuVerse msvcrt.dll
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     _hypot of the 32-bit msvcrt.dll
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

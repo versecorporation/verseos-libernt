@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NT Virtual Memory Subsystem
+ * PROJECT:     CompuVerse NT Virtual Memory Subsystem
  * FILE:        ntoskrnl/nvs/arch/arm/archdef.h
  * PURPOSE:     ARMv7 short-descriptor memory manager architecture definitions
  *

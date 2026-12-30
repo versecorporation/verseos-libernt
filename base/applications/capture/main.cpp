@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Capture
+ * PROJECT:     CompuVerse Capture
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Commands, one running copy and the way from a click to a file
  * COPYRIGHT:   Copyright 2026 LiberNT
@@ -18,7 +18,7 @@ namespace Capture
 {
 
 App *Program;
-static const wchar_t HostClass[] = L"LiberNTCaptureHost";
+static const wchar_t HostClass[] = L"CompuVerseCaptureHost";
 
 App::App() : Host(NULL), m_Flyout(NULL), m_Chip(NULL), m_Ring(NULL), m_Pen(NULL), m_Picker(NULL), m_Countdown(NULL),
     m_Studio(NULL), m_Video(false), m_ForStudio(false)

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Setup
+ * PROJECT:     CompuVerse Setup
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Disk, boot and firmware changes made when Setup runs on Windows
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -34,7 +34,7 @@
 #define HOST_STORAGE_NAMESPACE  L"ROOT\\Microsoft\\Windows\\Storage"
 #define HOST_BASIC_DATA_TYPE    L"{ebd0a0a2-b9e5-4433-87c0-68b6b72699c7}"
 #define HOST_RUN_KEY            L"Microsoft\\Windows\\CurrentVersion\\Run"
-#define HOST_COMPLETE_VALUE     L"LiberNTUpdateComplete"
+#define HOST_COMPLETE_VALUE     L"CompuVerseUpdateComplete"
 #define HOST_COMPLETE_COMMAND   L"%SystemRoot%\\system32\\lntupdate.exe /complete"
 #define HOST_UPGRADE_LOADER     L"\\" HOST_STAGE_DIRECTORY L"\\" UPDATE_STAGE_LOADER
 #define HOST_UPDATE_STATE       L"\\EFI\\LiberNT\\Boot\\update.state"
@@ -42,7 +42,7 @@
 #define HOST_INSTALL_INDEX      2
 #define HOST_INSTALL_DIRECTORY  L"Windows"
 #define HOST_INSTALL_TEMPLATE   "Windows/System32/config/BCD-Template"
-#define HOST_INSTALL_STORE_WORK L"LiberNT-Install.bcd"
+#define HOST_INSTALL_STORE_WORK L"CompuVerse-Install.bcd"
 #define HOST_LIBERNT_STORE_DIR  L"\\EFI\\LiberNT\\Boot"
 #define HOST_WRITE_CHUNK        (16 * 1024 * 1024)
 #define HOST_PATH_CHARS         1024
@@ -379,7 +379,7 @@ typedef struct _LIBERNT_SEARCH
 } LIBERNT_SEARCH, *PLIBERNT_SEARCH;
 
 static BOOL
-FindLiberNTCallback(
+FindCompuVerseCallback(
     _In_ PCWSTR DeviceName,
     _In_ PVOID Context)
 {
@@ -404,7 +404,7 @@ FindLiberNTCallback(
 }
 
 ULONG
-HostFindLiberNT(
+HostFindCompuVerse(
     _In_ WORD Machine,
     _Out_writes_(MaxCount) PHOST_PARTITION Partitions,
     _Out_writes_(MaxCount) WCHAR (*Versions)[HOST_VERSION_CHARS],
@@ -413,7 +413,7 @@ HostFindLiberNT(
     LIBERNT_SEARCH Search = { Machine, Partitions, Versions, MaxCount, 0 };
 
     if (MaxCount)
-        EnumerateVolumes(FindLiberNTCallback, &Search);
+        EnumerateVolumes(FindCompuVerseCallback, &Search);
     return Search.Count;
 }
 
@@ -1331,8 +1331,8 @@ HostInstallSetupBoot(
     if (FAILED(StringCchPrintfW(Media, ARRAYSIZE(Media), L"%sloader\\media.bcd", SourceRoot)) ||
         !GetTempPathW(ARRAYSIZE(Work), Work) ||
         FAILED(StringCchCopyW(Saved, ARRAYSIZE(Saved), Work)) ||
-        FAILED(StringCchCatW(Work, ARRAYSIZE(Work), L"LiberNT-Setup.bcd")) ||
-        FAILED(StringCchCatW(Saved, ARRAYSIZE(Saved), L"LiberNT-Setup.saved.bcd")) ||
+        FAILED(StringCchCatW(Work, ARRAYSIZE(Work), L"CompuVerse-Setup.bcd")) ||
+        FAILED(StringCchCatW(Saved, ARRAYSIZE(Saved), L"CompuVerse-Setup.saved.bcd")) ||
         !HostPath(SystemPartition->DeviceName, HOST_SETUP_STORE, Store))
     {
         return ERROR_BUFFER_OVERFLOW;
@@ -1699,7 +1699,7 @@ typedef enum _HOST_BOOT_MANAGER
 {
     HostBootOther,
     HostBootWindows,
-    HostBootLiberNT
+    HostBootCompuVerse
 } HOST_BOOT_MANAGER;
 
 static HOST_BOOT_MANAGER
@@ -1716,7 +1716,7 @@ GetBootManager(
     if (IsLoadOptionFor(Option, Length, NULL, HOST_WINDOWS_MANAGER))
         return HostBootWindows;
     if (IsLoadOptionFor(Option, Length, NULL, HOST_LIBERNT_MANAGER))
-        return HostBootLiberNT;
+        return HostBootCompuVerse;
     return HostBootOther;
 }
 
@@ -1726,7 +1726,7 @@ HostGetBootManagerOrder(
 {
     USHORT Order[EFI_BOOT_ORDER_MAX / sizeof(USHORT)];
     HOST_BOOT_MANAGER Manager, First = HostBootOther;
-    BOOL Windows = FALSE, LiberNT = FALSE;
+    BOOL Windows = FALSE, CompuVerse = FALSE;
     DWORD Length;
     ULONG Index;
     BOOLEAN Enabled;
@@ -1741,13 +1741,13 @@ HostGetBootManagerOrder(
         if (First == HostBootOther)
             First = Manager;
         Windows = Windows || Manager == HostBootWindows;
-        LiberNT = LiberNT || Manager == HostBootLiberNT;
+        CompuVerse = CompuVerse || Manager == HostBootCompuVerse;
     }
     *WindowsFirst = First == HostBootWindows;
     HostLog(L"Boot order: Windows Boot Manager %s, CompuVerse Boot Manager %s, %s first",
-            Windows ? L"present" : L"absent", LiberNT ? L"present" : L"absent",
-            First == HostBootWindows ? L"Windows" : First == HostBootLiberNT ? L"CompuVerse" : L"none");
-    return Windows && LiberNT;
+            Windows ? L"present" : L"absent", CompuVerse ? L"present" : L"absent",
+            First == HostBootWindows ? L"Windows" : First == HostBootCompuVerse ? L"CompuVerse" : L"none");
+    return Windows && CompuVerse;
 }
 
 DWORD
@@ -1757,7 +1757,7 @@ HostSetBootManagerFirst(
     USHORT Order[EFI_BOOT_ORDER_MAX / sizeof(USHORT)], Sorted[EFI_BOOT_ORDER_MAX / sizeof(USHORT)];
     USHORT Check[EFI_BOOT_ORDER_MAX / sizeof(USHORT)];
     HOST_BOOT_MANAGER Manager[EFI_BOOT_ORDER_MAX / sizeof(USHORT)];
-    HOST_BOOT_MANAGER Wanted = WindowsFirst ? HostBootWindows : HostBootLiberNT;
+    HOST_BOOT_MANAGER Wanted = WindowsFirst ? HostBootWindows : HostBootCompuVerse;
     DWORD Length, CheckLength;
     ULONG Count, First, Out = 0, Index;
     BOOLEAN Enabled;
@@ -1935,7 +1935,7 @@ FindStoreCallback(
 }
 
 DWORD
-HostFindLiberNTStore(
+HostFindCompuVerseStore(
     _In_ PHOST_PARTITION Target,
     _In_ PHOST_PARTITION WindowsSystemPartition,
     _Out_ PHOST_PARTITION StorePartition)
@@ -1950,7 +1950,7 @@ HostFindLiberNTStore(
         *StorePartition = *WindowsSystemPartition;
         return ERROR_SUCCESS;
     }
-    /* TODO: find the \Boot\BCD store of LiberNT installations on PC/AT firmware */
+    /* TODO: find the \Boot\BCD store of CompuVerse installations on PC/AT firmware */
     return ERROR_NOT_FOUND;
 }
 
@@ -2036,7 +2036,7 @@ HostSetCompletionCommand(
     DWORD Error;
 
     if (!HostPath(Target->DeviceName, L"\\Windows\\System32\\config\\SOFTWARE", Path) ||
-        FAILED(StringCchPrintfW(Mount, ARRAYSIZE(Mount), L"LiberNT.Setup.%lu", GetCurrentProcessId())))
+        FAILED(StringCchPrintfW(Mount, ARRAYSIZE(Mount), L"CompuVerse.Setup.%lu", GetCurrentProcessId())))
     {
         return ERROR_BUFFER_OVERFLOW;
     }
@@ -2484,9 +2484,9 @@ GetBootStorePaths(
            SUCCEEDED(StringCchCopyW(Saved, MAX_PATH, Work)) &&
            SUCCEEDED(StringCchCopyW(Template, MAX_PATH, Work)) &&
            SUCCEEDED(StringCchCatW(Work, MAX_PATH, HOST_INSTALL_STORE_WORK)) &&
-           SUCCEEDED(StringCchCatW(Old, MAX_PATH, L"LiberNT-Previous.bcd")) &&
-           SUCCEEDED(StringCchCatW(Saved, MAX_PATH, L"LiberNT-Install.saved.bcd")) &&
-           SUCCEEDED(StringCchCatW(Template, MAX_PATH, L"LiberNT-Template.bcd"));
+           SUCCEEDED(StringCchCatW(Old, MAX_PATH, L"CompuVerse-Previous.bcd")) &&
+           SUCCEEDED(StringCchCatW(Saved, MAX_PATH, L"CompuVerse-Install.saved.bcd")) &&
+           SUCCEEDED(StringCchCatW(Template, MAX_PATH, L"CompuVerse-Template.bcd"));
 }
 
 VOID

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT BCM2711 V3D
+ * PROJECT:     CompuVerse BCM2711 V3D
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     V3D resource requirements read from the firmware device tree
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

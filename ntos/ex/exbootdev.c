@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel
+ * PROJECT:     CompuVerse Kernel
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Registration of removable boot devices
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

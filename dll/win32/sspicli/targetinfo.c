@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Security Support Provider Interface
+ * PROJECT:     CompuVerse Security Support Provider Interface
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Marshaling of credential target information
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

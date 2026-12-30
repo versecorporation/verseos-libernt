@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Find Command
+ * PROJECT:     CompuVerse Find Command
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Print the lines of files or of standard input that contain a string
  * COPYRIGHT:   Copyright 2026 LiberNT

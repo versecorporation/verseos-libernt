@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT cryptui
+ * PROJECT:     CompuVerse cryptui
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Sign files without the digital signature wizard
  * COPYRIGHT:   Copyright 2026 LiberNT

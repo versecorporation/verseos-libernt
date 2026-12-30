@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT package queue
+ * PROJECT:     CompuVerse package queue
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     List of the queue's packages with a summary line and one filled row per package
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

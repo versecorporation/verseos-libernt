@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel
+ * PROJECT:     CompuVerse Kernel
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Scheduler diagnostics for the SMP reporter
  * COPYRIGHT:   Copyright 2026 LiberNT

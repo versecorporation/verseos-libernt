@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Watchdog
+ * PROJECT:     CompuVerse Watchdog
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Session change callouts between the graphics kernel and win32k
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

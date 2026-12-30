@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT header
+ * PROJECT:     CompuVerse header
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The shared format the current user chose for an audio endpoint
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

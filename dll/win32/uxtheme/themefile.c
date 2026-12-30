@@ -1,7 +1,7 @@
 /*
- * PROJECT:     LiberNT uxtheme
+ * PROJECT:     CompuVerse uxtheme
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
- * PURPOSE:     Visual style files, theme class handles and theme values read through the LiberNT theme engine
+ * PURPOSE:     Visual style files, theme class handles and theme values read through the CompuVerse theme engine
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
  */
 

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Linux subsystem tests
+ * PROJECT:     CompuVerse Linux subsystem tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Test that lookups see names deleted and created outside the subsystem
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

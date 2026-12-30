@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT fan control utility
+ * PROJECT:     CompuVerse fan control utility
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Control ACPI thermal zones through the Windows thermal ABI
  * COPYRIGHT:   Copyright 2026 LiberNT Project

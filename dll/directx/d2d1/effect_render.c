@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Direct2D
+ * PROJECT:     CompuVerse Direct2D
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Renders the output of Direct2D built-in effects into intermediate targets
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

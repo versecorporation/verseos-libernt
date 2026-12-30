@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Port Class Library
+ * PROJECT:     CompuVerse Port Class Library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Lists of the resources of a device
  * COPYRIGHT:   Copyright 2026 LiberNT

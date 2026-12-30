@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Sudoku
+ * PROJECT:     CompuVerse Sudoku
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Application window
  * COPYRIGHT:   Copyright 2026 LiberNT
@@ -20,7 +20,7 @@
 namespace Sudoku
 {
 
-static const wchar_t ClassName[] = L"LiberNTSudoku";
+static const wchar_t ClassName[] = L"CompuVerseSudoku";
 static const wchar_t SettingsKey[] = L"Software\\LiberNT\\Sudoku";
 static const float MinCell = 40, FirstCell = CellSide;
 static const UINT_PTR ClockTimer = 1, MotionTimer = 2;

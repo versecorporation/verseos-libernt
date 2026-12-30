@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT firewall programming interface
+ * PROJECT:     CompuVerse firewall programming interface
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Registration of the classes that can be activated as administrator, this file and elevation.rgs
  * COPYRIGHT:   Copyright 2026 LiberNT

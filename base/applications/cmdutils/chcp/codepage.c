@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Console Code Page Command
+ * PROJECT:     CompuVerse Console Code Page Command
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Query and change the input and output code pages of a console
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Setup
+ * PROJECT:     CompuVerse Setup
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     First-boot components: the license terms a package asks the user to accept
  * COPYRIGHT:   Copyright 2026 LiberNT

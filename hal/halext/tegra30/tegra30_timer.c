@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HAL extensions
+ * PROJECT:     CompuVerse HAL extensions
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Tegra 3 system counter (TIMERUS) and per-processor clocks (TMR1-TMR4)
  * COPYRIGHT:   Copyright 2026 LiberNT

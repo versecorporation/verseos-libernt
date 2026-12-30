@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Raspberry Pi audio
+ * PROJECT:     CompuVerse Raspberry Pi audio
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Pi 4 headphone resources and firmware PWM clock ownership
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

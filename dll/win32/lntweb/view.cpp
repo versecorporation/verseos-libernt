@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Web View
+ * PROJECT:     CompuVerse Web View
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     View window: loading, painting, scrolling, links and forms
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -17,7 +17,7 @@
 #include <cassert>
 #include <cstring>
 
-#define LNTWEB_CLASS L"LiberNTWebView"
+#define LNTWEB_CLASS L"CompuVerseWebView"
 #define LNTWEB_FORM_CSS \
     "[hidden], noscript { display: none }\n" \
     "input, select, textarea { border: 1px solid #767676; border-radius: 2px; padding: 1px 2px; background-color: white; }\n" \

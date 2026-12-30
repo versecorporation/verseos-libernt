@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT IP Helper
+ * PROJECT:     CompuVerse IP Helper
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Collect adapter errors only for interface rows returning statistics
  * COPYRIGHT:   Copyright 2026 LiberNT

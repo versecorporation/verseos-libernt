@@ -1448,7 +1448,7 @@ FontLink_Chain_FindEntry(
     return STATUS_SUCCESS;
 }
 
-/* Windows stores the SystemLink values already ordered for the system language; LiberNT ships a single static table */
+/* Windows stores the SystemLink values already ordered for the system language; CompuVerse ships a single static table */
 typedef enum _FONTLINK_CJK
 {
     FONTLINK_CJK_NONE = 0,

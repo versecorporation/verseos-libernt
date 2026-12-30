@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Calculator
+ * PROJECT:     CompuVerse Calculator
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Calculator window: keypad, display, history, keyboard and clipboard
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -18,7 +18,7 @@ extern "C"
 
 using namespace ShellFrame;
 
-#define CALC_CLASS L"LiberNTCalculator"
+#define CALC_CLASS L"CompuVerseCalculator"
 #define CALC_SETTINGS_KEY L"Software\\LiberNT\\Calculator"
 #define MAX_CONTROLS 96
 #define MAX_HISTORY 64

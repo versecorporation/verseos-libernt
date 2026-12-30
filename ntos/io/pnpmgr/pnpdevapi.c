@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel
+ * PROJECT:     CompuVerse Kernel
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     The device API device: the configuration manager's queries that any process may make
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

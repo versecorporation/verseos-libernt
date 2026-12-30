@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NT User-Mode DLL
+ * PROJECT:     CompuVerse NT User-Mode DLL
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Process and thread placeholder compatibility modes
  * COPYRIGHT:   Copyright 2026 Siddharth Upadhyay <siddharthu333@gmail.com>

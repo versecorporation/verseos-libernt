@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel
+ * PROJECT:     CompuVerse Kernel
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Read-copy-update synchronization, sleepable RCU and bound exception callbacks
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

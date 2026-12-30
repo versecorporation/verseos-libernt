@@ -55,10 +55,10 @@ The FEX runtime builds a separate ARM64EC copy of the shared ICD. The nested
 KMT support build disables the shared ICD to prevent recursive builds.
 There is no separate Softpipe build option. `ENABLE_MESA_LLVMPIPE` alone
 keeps this DLL unchanged and packages the prebuilt `mesa_llvmpipe.dll` and
-Lavapipe Vulkan ICD from the LiberNT release payload, with `mesa_llvmpipe.dll`
+Lavapipe Vulkan ICD from the CompuVerse release payload, with `mesa_llvmpipe.dll`
 as the `MSOGL` fallback. Adding `MESA_LLVMPIPE_FROM_SOURCE` builds the shared
 BasicRender package even when this hardware ICD is disabled.
-Both paths use LiberNT's `vulkan-1.dll`, including under WoW64.
+Both paths use CompuVerse's `vulkan-1.dll`, including under WoW64.
 Existing `RPI3VC4_MESA_FROM_SOURCE` caches seed the renamed
 option on migration. Explicit `RPI3VC4_MESA_VC4_ICD` and
 `RPI5VC4_MESA_V3D_ICD` paths override the shared ICD for the respective board

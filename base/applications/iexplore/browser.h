@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Web Browser
+ * PROJECT:     CompuVerse Web Browser
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Address, character set, title and generated page helpers
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

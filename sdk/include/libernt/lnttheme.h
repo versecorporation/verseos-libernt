@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT theme engine
+ * PROJECT:     CompuVerse theme engine
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Public interface of the theme engine that renders KDE colour schemes and Plasma styles
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -268,7 +268,7 @@ typedef struct _LNT_CAPTION_METRICS
 } LNT_CAPTION_METRICS, *PLNT_CAPTION_METRICS;
 
 /* The window decoration's glass: its fill colour and alpha over the backdrop blurred by Blur96 at 96 DPI and saturated
- * by Saturation percent. [LiberNT:Glass] of the decoration declares it, or else the mask elements of a frame that is
+ * by Saturation percent. [CompuVerse:Glass] of the decoration declares it, or else the mask elements of a frame that is
  * not opaque; Alpha is 0 when the frame has no fill of its own. S_FALSE when the decoration has no glass */
 typedef struct _LNT_FRAME_GLASS
 {
@@ -422,7 +422,7 @@ HRESULT WINAPI LntThemeSetOption(LNT_THEME_OPTION Option, ULONG Value);
 HRESULT WINAPI LntThemeClearOption(LNT_THEME_OPTION Option);
 HRESULT WINAPI LntThemeResetOptions(VOID);
 
-/* A theme may name its light and dark versions in [LiberNT:Mode] of its defaults; the two share their options */
+/* A theme may name its light and dark versions in [CompuVerse:Mode] of its defaults; the two share their options */
 HRESULT WINAPI LntThemeGetModeTheme(BOOL Dark, PWSTR Id, UINT Length);
 
 HRESULT WINAPI LntThemeGetActivePanelLayout(PLNT_PANEL_LAYOUT Layout);

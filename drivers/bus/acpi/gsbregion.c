@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT ACPI Driver
+ * PROJECT:     CompuVerse ACPI Driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     GenericSerialBus operation regions served over the serial bus controller's SPB connections
  * COPYRIGHT:   Copyright 2026 LiberNT

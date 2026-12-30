@@ -1,11 +1,11 @@
-; LiberNT Basic Display Adapter for display controllers without a vendor driver
+; CompuVerse Basic Display Adapter for display controllers without a vendor driver
 
 [Version]
 Signature="$Windows NT$"
 LayoutFile=layout.inf
 Class=Display
 ClassGUID={4D36E968-E325-11CE-BFC1-08002BE10318}
-Provider=%LiberNT%
+Provider=%CompuVerse%
 DriverVer=10/18/2026,1.0.0.0
 
 [DestinationDirs]
@@ -41,7 +41,7 @@ ServiceBinary=%12%\BasicDisplay.sys
 LoadOrderGroup=Video
 
 [Strings]
-LiberNT="CompuVerse"
+CompuVerse="CompuVerse"
 StdMfg="(Standard display types)"
 BasicDisplay.DeviceDesc="CompuVerse Basic Display Adapter"
 BasicDisplay.ServiceDesc="CompuVerse Basic Display Driver"

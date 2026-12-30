@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT SDK
+ * PROJECT:     CompuVerse SDK
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Intrinsics for the SSE4.1 rounding instructions
  * COPYRIGHT:   Copyright 2026 LiberNT Contributors

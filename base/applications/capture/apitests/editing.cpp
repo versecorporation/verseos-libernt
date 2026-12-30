@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT API tests
+ * PROJECT:     CompuVerse API tests
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Tests for cutting and rearranging films in Capture
  * COPYRIGHT:   Copyright 2026 LiberNT

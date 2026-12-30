@@ -1,4 +1,4 @@
-; PROJECT:     LiberNT device installation
+; PROJECT:     CompuVerse device installation
 ; LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 ; PURPOSE:     DMA remapping units, which need no driver
 ; COPYRIGHT:   Copyright 2026 LiberNT
@@ -8,7 +8,7 @@ Signature   = "$WINDOWS NT$"
 LayoutFile  = layout.inf
 Class       = System
 ClassGuid   = {4d36e97d-e325-11ce-bfc1-08002be10318}
-Provider    = %LiberNT%
+Provider    = %CompuVerse%
 DriverVer   = 12/24/2026,1.00
 PnpLockdown = 1
 
@@ -25,6 +25,6 @@ PnpLockdown = 1
 AddService = , 0x00000002
 
 [Strings]
-LiberNT = "CompuVerse Project"
+CompuVerse = "CompuVerse Project"
 StandardMfg = "(Standard system devices)"
 Iommu.DeviceDesc = "IOMMU Device"

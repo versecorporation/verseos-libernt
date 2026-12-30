@@ -1,7 +1,7 @@
 /*
- * PROJECT:     LiberNT Web Browser
+ * PROJECT:     CompuVerse Web Browser
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
- * PURPOSE:     Minimal web browser on the LiberNT web view, installed as iexplore.exe
+ * PURPOSE:     Minimal web browser on the CompuVerse web view, installed as iexplore.exe
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
  */
 
@@ -25,8 +25,8 @@
 #include "plainview.h"
 #include "resource.h"
 
-#define WB_CLASS_NAME L"LiberNTWebBrowser"
-#define WB_PROGRESS_CLASS_NAME L"LiberNTWebBrowserProgress"
+#define WB_CLASS_NAME L"CompuVerseWebBrowser"
+#define WB_PROGRESS_CLASS_NAME L"CompuVerseWebBrowserProgress"
 #define WB_USER_AGENT_TEXT "Mozilla/5.0 (Windows NT 10.0; Win64; x64) CompuVerse-WebBrowser/1.0"
 #define WB_WIDEN_(Text) L##Text
 #define WB_WIDEN(Text) WB_WIDEN_(Text)

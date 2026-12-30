@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Disk Management
+ * PROJECT:     CompuVerse Disk Management
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Sidebar theme color selection
  * COPYRIGHT:   Copyright 2026 LiberNT

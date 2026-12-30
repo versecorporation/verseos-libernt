@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Windows PowerShell launcher
+ * PROJECT:     CompuVerse Windows PowerShell launcher
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Run Windows PowerShell 5.1 command lines with PowerShell 7
  * COPYRIGHT:   Copyright 2026 LiberNT

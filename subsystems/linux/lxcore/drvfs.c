@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Linux subsystem
+ * PROJECT:     CompuVerse Linux subsystem
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Open NT files in the security context of the Linux process launcher
  * COPYRIGHT:   Copyright 2026 LiberNT

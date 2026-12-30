@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT build tools
+ * PROJECT:     CompuVerse build tools
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Lists the PE files of an image in signed catalogs
  * COPYRIGHT:   Copyright 2026 LiberNT

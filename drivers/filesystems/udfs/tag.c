@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT UDF file system driver
+ * PROJECT:     CompuVerse UDF file system driver
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Descriptor tags, OSTA compressed Unicode and timestamps
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

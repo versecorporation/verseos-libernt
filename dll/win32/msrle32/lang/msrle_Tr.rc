@@ -24,5 +24,5 @@ STRINGTABLE
 {
 	IDS_NAME	"CompuVerse MS-RLE"
 	IDS_DESCRIPTION	"CompuVerse MS-RLE Video Kodeki"
-	IDS_ABOUT       "LiberNT MS-RLE Video Kodeki\nTelif Hakkı: 2002 - Michael Günnewig"
+	IDS_ABOUT       "CompuVerse MS-RLE Video Kodeki\nTelif Hakkı: 2002 - Michael Günnewig"
 }

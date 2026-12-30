@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT GDI32
+ * PROJECT:     CompuVerse GDI32
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     User-mode printer drivers and printer device contexts
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

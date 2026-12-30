@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Interaction Context
+ * PROJECT:     CompuVerse Interaction Context
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Inertia and mouse wheel motion
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

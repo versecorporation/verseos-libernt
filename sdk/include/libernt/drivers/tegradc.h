@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Tegra display controller definitions
+ * PROJECT:     CompuVerse Tegra display controller definitions
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Display controller register indices and the decoding of the firmware's window A scanout
  * COPYRIGHT:   Copyright 2026 LiberNT

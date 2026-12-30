@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Marvell Native 802.11 Miniport
+ * PROJECT:     CompuVerse Marvell Native 802.11 Miniport
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Native 802.11 data frame conversion to and from the firmware's SDIO data packets
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT polled network adapter drivers
+ * PROJECT:     CompuVerse polled network adapter drivers
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Interface of the drivers shared by the network debugger and the boot loader
  * COPYRIGHT:   Copyright 2026 LiberNT

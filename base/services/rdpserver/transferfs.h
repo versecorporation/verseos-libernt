@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT RDP console server
+ * PROJECT:     CompuVerse RDP console server
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Relative file operations of the file transfers
  * COPYRIGHT:   Copyright 2026 mikuta0407 <mikuta0407@mikuta0407.net>

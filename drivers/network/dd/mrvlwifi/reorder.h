@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Marvell Native 802.11 Miniport
+ * PROJECT:     CompuVerse Marvell Native 802.11 Miniport
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Block Ack receive reordering and the firmware's block ack commands and events
  * COPYRIGHT:   Copyright 2026 LiberNT

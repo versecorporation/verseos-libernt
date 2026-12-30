@@ -823,7 +823,7 @@ BEGIN
 
     /* Warning format system drive dialog strings */
     IDS_NO_FORMAT_TITLE "Formatieren des Laufwerks nicht möglich"
-    IDS_NO_FORMAT "Dieses Laufwerk kann nicht formatiert werden!\nEs enthält wichtige Systemdateien, welche zur Ausführung von LiberNT benötigt werden."
+    IDS_NO_FORMAT "Dieses Laufwerk kann nicht formatiert werden!\nEs enthält wichtige Systemdateien, welche zur Ausführung von CompuVerse benötigt werden."
 
     /* Run File dialog */
     IDS_RUNDLG_ERROR "Anzeigen der Datei Ausführen Dialogbox nicht möglich (interner Fehler)"

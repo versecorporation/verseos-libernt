@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Mono host
+ * PROJECT:     CompuVerse Mono host
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Build and find the Windows Runtime contract assemblies when Mono and the application have none
  * COPYRIGHT:   Copyright 2026 LiberNT

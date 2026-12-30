@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT COM Surrogate
+ * PROJECT:     CompuVerse COM Surrogate
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Hosts the objects of one DLL server for another process
  * COPYRIGHT:   Copyright 2026 LiberNT

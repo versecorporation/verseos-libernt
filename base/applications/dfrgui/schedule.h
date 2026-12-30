@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Optimize Drives
+ * PROJECT:     CompuVerse Optimize Drives
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The recurring optimization, kept as a Task Scheduler job
  * COPYRIGHT:   Copyright 2026 LiberNT

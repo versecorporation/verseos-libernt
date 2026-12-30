@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Settings
+ * PROJECT:     CompuVerse Settings
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Gaming, accessibility, privacy and updates pages
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -17,7 +17,7 @@
 #define WINDOWS_NT_KEY L"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion"
 #define ADVANCED_KEY L"Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced"
 #define UPDATE_KEY L"SOFTWARE\\LiberNT\\Update"
-#define UPDATE_REQUEST L"\\$LiberNT.~BT\\upgrade.ini"
+#define UPDATE_REQUEST L"\\$CompuVerse.~BT\\upgrade.ini"
 #define UPDATE_INVENTORY L"\\servicing\\LiberNT.files"
 
 static std::wstring

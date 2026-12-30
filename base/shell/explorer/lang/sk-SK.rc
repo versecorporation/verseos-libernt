@@ -49,7 +49,7 @@ BEGIN
             MENUITEM "Nastav&enia", IDM_SETTINGSAPP, MFT_STRING, MFS_DEFAULT
             MENUITEM "&Ovládaci panel", IDM_CONTROLPANEL, MFT_STRING, MFS_GRAYED
             MENUITEM "", -1, MFT_SEPARATOR
-            MENUITEM "&Zabezpečenie systému LiberNT...", IDM_SECURITY, MFT_STRING, MFS_ENABLED
+            MENUITEM "&Zabezpečenie systému CompuVerse...", IDM_SECURITY, MFT_STRING, MFS_ENABLED
             MENUITEM "Sieťové pripoje&nia", IDM_NETWORKCONNECTIONS, MFT_STRING, MFS_ENABLED
             MENUITEM "&Tlačiarne a faxy", IDM_PRINTERSANDFAXES, MFT_STRING, MFS_ENABLED
             MENUITEM "P&anel úloh a ponuka Štart", IDM_TASKBARANDSTARTMENU, MFT_STRING, MFS_ENABLED

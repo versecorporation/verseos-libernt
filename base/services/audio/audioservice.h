@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Audio Services
+ * PROJECT:     CompuVerse Audio Services
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     What the audio services have in common
  * COPYRIGHT:   Copyright 2026 LiberNT

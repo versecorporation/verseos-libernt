@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT GDI32
+ * PROJECT:     CompuVerse GDI32
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Remembers which font has the characters that the selected font lacks
  * COPYRIGHT:   Copyright 2026 LiberNT

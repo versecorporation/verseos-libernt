@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT plutovg extensions
+ * PROJECT:     CompuVerse plutovg extensions
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Stroke outlines from parallel offsets, offset control polygons, joins and caps
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

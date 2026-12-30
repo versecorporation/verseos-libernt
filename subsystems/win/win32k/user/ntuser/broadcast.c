@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Win32k
+ * PROJECT:     CompuVerse Win32k
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Delivery of BroadcastSystemMessageEx to the windows of one or every desktop
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

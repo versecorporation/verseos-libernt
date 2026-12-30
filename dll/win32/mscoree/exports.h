@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT .NET Framework shim
+ * PROJECT:     CompuVerse .NET Framework shim
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Exports forwarded to the runtime: name, ordinal, x86 argument bytes, behavior without a runtime
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -92,7 +92,7 @@ BEGIN
     PUSHBUTTON "Cambiar no&mbre", IDC_HRDPROFRENAME, 108, 106, 60, 14, WS_DISABLED
     PUSHBUTTON "&Eliminar", IDC_HRDPROFDEL, 173, 106, 50, 14, WS_DISABLED
     GROUPBOX "Selección de perfiles de hardware ", IDC_STATIC, 7, 130, 240, 75
-    LTEXT "Cuando se inicie LiberNT:", IDC_STATIC, 13, 142, 210, 8
+    LTEXT "Cuando se inicie CompuVerse:", IDC_STATIC, 13, 142, 210, 8
     AUTORADIOBUTTON "Esperar &hasta que seleccione un perfil de hardware", IDC_HRDPROFWAIT, 13, 158, 190, 8, WS_GROUP
     AUTORADIOBUTTON "&Seleccionar el primer perfil de la lista si no se seleccciona uno tras", IDC_HRDPROFSELECT, 13, 173, 230, 8
     LTEXT "segundos", IDC_STATIC, 65, 187, 35, 8

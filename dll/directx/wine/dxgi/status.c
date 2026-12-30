@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT DXGI
+ * PROJECT:     CompuVerse DXGI
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Status registrations of factories and adapters
  * COPYRIGHT:   Copyright 2026 LiberNT

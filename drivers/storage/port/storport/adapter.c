@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Storport Driver
+ * PROJECT:     CompuVerse Storport Driver
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Adapter IOCTLs of the port device: inquiry data and capabilities
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

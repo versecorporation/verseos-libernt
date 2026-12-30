@@ -3930,7 +3930,7 @@ DeletePartition(
 #define LIBERNT_BOOTMGR_MAGIC_OFFSET 0x10
 #define LIBERNT_BOOTMGR_MAGIC        0x50545342
 
-/* LiberNT's PC/AT BOOTMGR carries the signature of its startup block, 'BSTP', at offset 0x10 */
+/* CompuVerse's PC/AT BOOTMGR carries the signature of its startup block, 'BSTP', at offset 0x10 */
 BOOT_MANAGER_OWNER
 GetPcatBootManagerOwner(
     _In_ PCWSTR RootPath)
@@ -3972,7 +3972,7 @@ GetPcatBootManagerOwner(
         return BootManagerForeign;
     }
 
-    return BootManagerLiberNT;
+    return BootManagerCompuVerse;
 }
 
 static
@@ -4046,8 +4046,8 @@ IsSupportedActivePartition(
                 return FALSE;
             }
 
-            /* An NTFS volume is taken as the system partition only when LiberNT already boots from it */
-            return !Ntfs || (Owner == BootManagerLiberNT);
+            /* An NTFS volume is taken as the system partition only when CompuVerse already boots from it */
+            return !Ntfs || (Owner == BootManagerCompuVerse);
         }
         else
         {

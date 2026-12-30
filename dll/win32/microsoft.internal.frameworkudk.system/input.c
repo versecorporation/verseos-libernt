@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Framework UDK system functions
+ * PROJECT:     CompuVerse Framework UDK system functions
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Input helpers of the Windows App SDK
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

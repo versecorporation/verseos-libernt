@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Capture
+ * PROJECT:     CompuVerse Capture
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Drawing, playing and exporting an edited film
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT Timeout Utility
+# PROJECT:     CompuVerse Timeout Utility
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Build the timeout utility
 # COPYRIGHT:   Copyright 2026 LiberNT

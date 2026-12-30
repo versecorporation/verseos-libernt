@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Directory Service API
+ * PROJECT:     CompuVerse Directory Service API
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Directory service calls without a bound directory service
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

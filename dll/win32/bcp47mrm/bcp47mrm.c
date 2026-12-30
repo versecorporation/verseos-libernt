@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Resource Language Tags
+ * PROJECT:     CompuVerse Resource Language Tags
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Language tag syntax
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

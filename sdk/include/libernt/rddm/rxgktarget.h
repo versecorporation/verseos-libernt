@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Display Driver Model
+ * PROJECT:     CompuVerse Display Driver Model
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     The display target a VidPN source drives, between user mode (DisplayConfig) and dxgkrnl
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

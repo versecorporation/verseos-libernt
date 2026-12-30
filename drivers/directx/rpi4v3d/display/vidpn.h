@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT BCM2711 display
+ * PROJECT:     CompuVerse BCM2711 display
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Negotiate one source and the unchanged POST raster
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

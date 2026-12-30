@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NTFS tests
+ * PROJECT:     CompuVerse NTFS tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Delete a file whose attributes spill more than 64 extension records
  * COPYRIGHT:   Copyright 2026 LiberNT

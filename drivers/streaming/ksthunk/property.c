@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel Streaming Thunks
+ * PROJECT:     CompuVerse Kernel Streaming Thunks
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Properties whose request or value holds a pointer or a handle
  * COPYRIGHT:   Copyright 2026 LiberNT

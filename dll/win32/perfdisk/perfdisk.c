@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Disk Performance Counters
+ * PROJECT:     CompuVerse Disk Performance Counters
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     PhysicalDisk and LogicalDisk performance objects
  * COPYRIGHT:   Copyright 2026 LiberNT

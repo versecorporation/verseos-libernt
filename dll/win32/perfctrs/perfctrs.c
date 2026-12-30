@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Network Performance Counters
+ * PROJECT:     CompuVerse Network Performance Counters
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Network Interface and Network Adapter performance objects
  * COPYRIGHT:   Copyright 2026 LiberNT

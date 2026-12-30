@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT SDK
+ * PROJECT:     CompuVerse SDK
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     RPC functions that take crypt32 types
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

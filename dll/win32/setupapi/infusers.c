@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Setup API
+ * PROJECT:     CompuVerse Setup API
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The devices whose driver came from a published INF
  * COPYRIGHT:   Copyright 2026 LiberNT

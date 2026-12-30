@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT USB Hub Driver
+ * PROJECT:     CompuVerse USB Hub Driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Holds a device that leaves its port in a reset until it attaches again
  * COPYRIGHT:   Copyright 2026 LiberNT

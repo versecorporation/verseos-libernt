@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT WMI
+ * PROJECT:     CompuVerse WMI
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Instance events: reports the objects of a class that appear, change and disappear
  * COPYRIGHT:   Copyright 2026 LiberNT

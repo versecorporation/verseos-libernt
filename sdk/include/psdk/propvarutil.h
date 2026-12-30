@@ -377,7 +377,7 @@ HRESULT STDAPICALLTYPE VariantToUInt32ArrayAlloc(const VARIANT *const var, ULONG
 HRESULT STDAPICALLTYPE VariantToUInt64Array(const VARIANT *const var, ULONGLONG *prgn, ULONG crgn, ULONG *pcElem);
 HRESULT STDAPICALLTYPE VariantToUInt64ArrayAlloc(const VARIANT *const var, ULONGLONG **pprgn, ULONG *pcElem);
 
-/* TODO: LiberNT does not implement the functions below yet */
+/* TODO: CompuVerse does not implement the functions below yet */
 HRESULT STDAPICALLTYPE PropVariantToStringVector(const PROPVARIANT *const propvar, PWSTR *prgsz, ULONG crgsz, ULONG *pcElem);
 HRESULT STDAPICALLTYPE PropVariantToStringVectorAlloc(const PROPVARIANT *const propvar, PWSTR **pprgsz, ULONG *pcElem);
 HRESULT STDAPICALLTYPE VariantToBuffer(const VARIANT *const varIn, void *pv, UINT cb);

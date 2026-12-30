@@ -1,6 +1,6 @@
-# LiberNT brand assets
+# CompuVerse brand assets
 
-The files in this directory are the LiberNT logo, mark and banner. They are **not** licensed under the GNU GPL that covers the LiberNT source code.
+The files in this directory are the CompuVerse logo, mark and banner. They are **not** licensed under the GNU GPL that covers the CompuVerse source code.
 
 Copyright © Ahmed ARIF. All rights reserved.
 

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Web View
+ * PROJECT:     CompuVerse Web View
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     litehtml document container: GDI text, plutovg shapes, WIC and SVG images
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

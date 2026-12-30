@@ -1,4 +1,4 @@
-; PROJECT:     LiberNT HD Audio bus driver
+; PROJECT:     CompuVerse HD Audio bus driver
 ; LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 ; PURPOSE:     Installs the bus driver of HD Audio controllers
 ; COPYRIGHT:   Copyright 2026 LiberNT
@@ -7,7 +7,7 @@
 Signature = "$Windows NT$"
 Class = System
 ClassGuid = {4d36e97d-e325-11ce-bfc1-08002be10318}
-Provider = %LiberNT%
+Provider = %CompuVerse%
 DriverVer = 12/17/2026,10.0.26100.1
 PnPLockdown = 1
 
@@ -21,7 +21,7 @@ hdaudbus.sys = 1
 HdAudBus.CopyList = 12
 
 [Manufacturer]
-%LiberNT% = HdAudBus,NTamd64,NTx86,NTarm64
+%CompuVerse% = HdAudBus,NTamd64,NTx86,NTarm64
 
 [ControlFlags]
 ExcludeFromSelect = *
@@ -108,7 +108,7 @@ ServiceBinary = %12%\hdaudbus.sys
 LoadOrderGroup = Extended Base
 
 [Strings]
-LiberNT = "CompuVerse"
+CompuVerse = "CompuVerse"
 Disk = "CompuVerse Installation Media"
 HdAudio.DeviceDesc = "High Definition Audio Controller"
 HdAudBus.ServiceDesc = "High Definition Audio Bus Driver"

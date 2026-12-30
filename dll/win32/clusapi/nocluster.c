@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Cluster API
+ * PROJECT:     CompuVerse Cluster API
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Cluster client on a node without the Cluster service
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

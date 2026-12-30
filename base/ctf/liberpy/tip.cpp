@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Simplified Chinese Pinyin TIP
+ * PROJECT:     CompuVerse Simplified Chinese Pinyin TIP
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     TSF Text Input Processor COM server and edit-session orchestration
  * COPYRIGHT:   Copyright 2026 LiberNT

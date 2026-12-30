@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT PnP Utility
+ * PROJECT:     CompuVerse PnP Utility
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Manage driver packages and devices from the command line
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

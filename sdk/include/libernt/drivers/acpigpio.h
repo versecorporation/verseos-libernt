@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT ACPI GPIO private interface
+ * PROJECT:     CompuVerse ACPI GPIO private interface
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     GeneralPurposeIo operation region accesses the ACPI driver hands to a GPIO controller's driver
  * COPYRIGHT:   Copyright 2026 LiberNT

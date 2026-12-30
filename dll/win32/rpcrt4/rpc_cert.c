@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT RPC runtime
+ * PROJECT:     CompuVerse RPC runtime
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Principal names generated from certificates
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

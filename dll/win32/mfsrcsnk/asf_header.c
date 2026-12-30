@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Media Foundation sources and sinks
+ * PROJECT:     CompuVerse Media Foundation sources and sinks
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     ASF header language list lookup
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT VHD Loopback Controller
+ * PROJECT:     CompuVerse VHD Loopback Controller
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Control requests between virtdisk.dll, the shell and vhdmp.sys
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

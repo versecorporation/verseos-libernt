@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Desktop Window Manager
+ * PROJECT:     CompuVerse Desktop Window Manager
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Dual Kawase blur with the saturation and noise of the Plasma background effect
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

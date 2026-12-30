@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Marvell Native 802.11 Miniport
+ * PROJECT:     CompuVerse Marvell Native 802.11 Miniport
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Marvell firmware power save: PS_MODE_ENH, sleep confirm and host wake
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Shell Frame
+ * PROJECT:     CompuVerse Shell Frame
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     Light and dark palettes, accent color, DPI and fonts
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -174,7 +174,7 @@ Theme::ReadFrameMetrics(const ::_LNT_SHELL_COLORS *Shell)
         m_CaptionGlass = Shell->CaptionGlass;
         return;
     }
-    if (!IsAppThemed() || !(Settings = OpenThemeData(NULL, L"LiberNTSettings")))
+    if (!IsAppThemed() || !(Settings = OpenThemeData(NULL, L"CompuVerseSettings")))
         return;
     if (SUCCEEDED(GetThemeMetric(Settings, NULL, 0, 0, TMT_WIDTH, &Value)) && Value > 0)
         m_SidebarWidth = Value;

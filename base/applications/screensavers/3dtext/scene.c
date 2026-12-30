@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT 3D Text Screen Saver
+ * PROJECT:     CompuVerse 3D Text Screen Saver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Moving 3D text
  * COPYRIGHT:   Copyright 2026 LiberNT

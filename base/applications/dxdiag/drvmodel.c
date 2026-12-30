@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT DirectX Diagnostic Tool
+ * PROJECT:     CompuVerse DirectX Diagnostic Tool
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Feature levels and driver model of a display adapter
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

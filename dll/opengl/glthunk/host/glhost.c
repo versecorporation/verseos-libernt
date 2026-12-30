@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT OpenGL thunk
+ * PROJECT:     CompuVerse OpenGL thunk
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Native OpenGL ICD reached by the ICD of emulated AMD64 processes
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Web View
+ * PROJECT:     CompuVerse Web View
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     ActiveX controls hosted by object elements
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT HTML document
+# PROJECT:     CompuVerse HTML document
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Interface members that Wine's documentmode tests expect on the prototypes of the IE document
 #              modes and that Wine's mshtml.idl does not declare; a line per member:

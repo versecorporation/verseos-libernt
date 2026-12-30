@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Intel HD Graphics Driver tests
+ * PROJECT:     CompuVerse Intel HD Graphics Driver tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Decode X201 Ironlake register and OpRegion dumps on the host
  * COPYRIGHT:   Copyright 2026 Ostap Brehin <osbre@protonmail.com>

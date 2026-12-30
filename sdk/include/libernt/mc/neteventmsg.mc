@@ -286,25 +286,25 @@ Severity=Warning
 Facility=System
 SymbolicName=EVENT_EventLogProductInfo
 Language=English
-LiberNT %1 %2 %3 %4.
+CompuVerse %1 %2 %3 %4.
 .
 Language=Russian
-LiberNT %1 %2 %3 %4.
+CompuVerse %1 %2 %3 %4.
 .
 Language=French
-LiberNT %1 %2 %3 %4.
+CompuVerse %1 %2 %3 %4.
 .
 Language=Polish
-LiberNT %1 %2 %3 %4.
+CompuVerse %1 %2 %3 %4.
 .
 Language=Romanian
-LiberNT %1 %2 %3 %4.
+CompuVerse %1 %2 %3 %4.
 .
 Language=Chinese
-LiberNT %1 %2 %3 %4.
+CompuVerse %1 %2 %3 %4.
 .
 Language=Taiwanese
-LiberNT %1 %2 %3 %4.
+CompuVerse %1 %2 %3 %4.
 .
 
 MessageId=6010
@@ -1102,25 +1102,25 @@ Severity=Error
 Facility=System
 SymbolicName=EVENT_RUNNING_LASTKNOWNGOOD
 Language=English
-LiberNT could not be started as configured.  A previous working configuration was used instead.
+CompuVerse could not be started as configured.  A previous working configuration was used instead.
 .
 Language=Russian
-LiberNT could not be started as configured.  A previous working configuration was used instead.
+CompuVerse could not be started as configured.  A previous working configuration was used instead.
 .
 Language=French
-LiberNT n'a pas pu démarrer tel que configuré. Une précédente configuration fonctionnelle a été utilisé à la place.
+CompuVerse n'a pas pu démarrer tel que configuré. Une précédente configuration fonctionnelle a été utilisé à la place.
 .
 Language=Polish
-Nie można uruchomić systemu LiberNT zgodnie z aktualną konfiguracją. Zamiast niej użyto poprzedniej działającej konfiguracji.
+Nie można uruchomić systemu CompuVerse zgodnie z aktualną konfiguracją. Zamiast niej użyto poprzedniej działającej konfiguracji.
 .
 Language=Romanian
-LiberNT nu a putut fi pornit după configurație. În locul ei, a fost folosită o configurație funcțională anterioară.
+CompuVerse nu a putut fi pornit după configurație. În locul ei, a fost folosită o configurație funcțională anterioară.
 .
 Language=Chinese
-无法按配置启动 LiberNT。已改用之前可正常工作的配置。
+无法按配置启动 CompuVerse。已改用之前可正常工作的配置。
 .
 Language=Taiwanese
-無法依照設定啟動 LiberNT。已改用先前可正常運作的設定。
+無法依照設定啟動 CompuVerse。已改用先前可正常運作的設定。
 .
 
 MessageId=7028
@@ -1405,7 +1405,7 @@ usługi %1. Element usługi: %2 jest obecnie w stanie nieprzewidywalnym.
 Jeśli ta konfiguracja nie zostanie naprawiona, ponowne uruchomienie usługi
 %1 może okazać się niemożliwe lub mogą wystąpić inne błędy. Aby upewnić się,
 że usługa jest skonfigurowana właściwie, użyj przystawki Usługi w programie
-LiberNT Management Console (MMC).
+CompuVerse Management Console (MMC).
 .
 Language=Romanian
 Administratorul de control al serviciului a întâlnit o eroare în încercarea de a anula o schimbare de configurație
@@ -1456,7 +1456,7 @@ Language=Polish
 Usługa %1 nie mogła zalogować się jako %2 z aktualnie skonfigurowanym
 hasłem z powodu następującego błędu: %n%3%n%nAby upewnić się, że usługa
 jest skonfigurowana właściwie, użyj przystawki Usługi w programie
-LiberNT Management Console (MMC).
+CompuVerse Management Console (MMC).
 .
 Language=Romanian
 Serviciul %1 nu a putut fi logat la %2 cu parola configurată din prezent,

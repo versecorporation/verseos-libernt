@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Shell
+ * PROJECT:     CompuVerse Shell
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Disk Cleanup handler of the Recycle Bin
  * COPYRIGHT:   Copyright 2026 LiberNT

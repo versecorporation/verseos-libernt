@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT WMI
+ * PROJECT:     CompuVerse WMI
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     MSFT_DiskImage of the storage namespace
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Simplified Chinese Pinyin TIP
+ * PROJECT:     CompuVerse Simplified Chinese Pinyin TIP
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     Fixed CLSID, profile, display attribute, and preserved key GUIDs for LiberPy TIP
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Desktop Window Manager
+ * PROJECT:     CompuVerse Desktop Window Manager
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Light or dark color scheme and shell material shared by every themed component
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -13,12 +13,12 @@
 #define REACTOS_PERSONALIZE_KEY L"Software\\Microsoft\\Windows\\CurrentVersion\\Themes\\Personalize"
 
 #define REACTOS_DWM_COLOR_SCHEME L"ColorScheme"
-#define DWM_NOTIFICATION_CLASS L"LiberNT.Dwm.Notification"
+#define DWM_NOTIFICATION_CLASS L"CompuVerse.Dwm.Notification"
 
 #define DWM_COLOR_SCHEME_LIGHT 0u
 #define DWM_COLOR_SCHEME_DARK  1u
 
-#define UXTHEME_PROP_STABLE_DARK_FRAME L"LiberNT.Settings.StableDarkFrame"
+#define UXTHEME_PROP_STABLE_DARK_FRAME L"CompuVerse.Settings.StableDarkFrame"
 
 #define DWM_SHELL_MATERIAL_APP(Scheme) \
     ((Scheme) == DWM_COLOR_SCHEME_LIGHT ? L"TaskbarLight" : L"Taskbar")

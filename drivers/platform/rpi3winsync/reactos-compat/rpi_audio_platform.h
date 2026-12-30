@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Raspberry Pi audio
+ * PROJECT:     CompuVerse Raspberry Pi audio
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Identify boards with the Pi 4 headphone circuit
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

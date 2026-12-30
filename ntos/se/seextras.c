@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel
+ * PROJECT:     CompuVerse Kernel
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Access checks from token state, descriptor adjustment, critical ACEs and image verification callbacks
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

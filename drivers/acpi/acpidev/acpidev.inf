@@ -2,7 +2,7 @@
 Signature = "$Windows NT$"
 Class = System
 ClassGUID = {4D36E97D-E325-11CE-BFC1-08002BE10318}
-Provider = %LiberNT%
+Provider = %CompuVerse%
 DriverVer = 12/13/2026,1.0.0.0
 
 [ControlFlags]
@@ -12,9 +12,9 @@ ExcludeFromSelect = *
 DefaultDestDir = 12
 
 [Manufacturer]
-%LiberNT% = LiberNT
+%CompuVerse% = CompuVerse
 
-[LiberNT]
+[CompuVerse]
 %AcpiDev.DeviceDesc% = AcpiDev_Inst,ACPI\ACPI0013
 
 [AcpiDev_Inst.NT]
@@ -35,6 +35,6 @@ ServiceBinary = %12%\acpidev.sys
 LoadOrderGroup = Extended Base
 
 [Strings]
-LiberNT = "CompuVerse Project"
+CompuVerse = "CompuVerse Project"
 AcpiDev.DeviceDesc = "ACPI Devices driver"
 AcpiDev.ServiceDesc = "CompuVerse ACPI Devices Driver"

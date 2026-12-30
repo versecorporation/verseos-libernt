@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Boot Loader
+ * PROJECT:     CompuVerse Boot Loader
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Boot manager main routine
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -35,7 +35,7 @@
 
 typedef enum _BM_FOUND_SYSTEM
 {
-    BmFoundLiberNT,
+    BmFoundCompuVerse,
     BmFoundWindows,
     BmFoundRemovable
 } BM_FOUND_SYSTEM;
@@ -65,7 +65,7 @@ static PCSTR BmToolMenuNames[BM_MAX_TOOLS];
 static ULONG BmCount;
 static ULONG BmToolCount;
 static ULONG BmSelected;
-static ULONG BmLiberNTEntry = MAXULONG;
+static ULONG BmCompuVerseEntry = MAXULONG;
 static BOOLEAN BmUsb[BM_MAX_ENTRIES];
 static ULONG BmStoreCount;
 static PVOID BmKnownVolumes[BM_MAX_VOLUMES];
@@ -311,7 +311,7 @@ BmAddFoundEntry(
     Entry = &BmEntries[Index];
     Entry->FirmwareDevice = Device;
     Entry->FirmwarePath = Path;
-    if (System == BmFoundLiberNT)
+    if (System == BmFoundCompuVerse)
     {
         Entry->FirmwareOptions = BM_START_DEFAULT_OPTION;
         BmGetStoreDescription(Device, FALSE, Entry->Description, RTL_NUMBER_OF(Entry->Description));
@@ -342,7 +342,7 @@ BOOLEAN
 BmExamineVolume(
     _In_ PVOID Device)
 {
-    PCWSTR Removable, LiberNTManager, WindowsManager;
+    PCWSTR Removable, CompuVerseManager, WindowsManager;
     BOOLEAN Usb, Boot, Added = FALSE;
 
     if (BmPassCount < RTL_NUMBER_OF(BmPassVolumes))
@@ -352,15 +352,15 @@ BmExamineVolume(
 
     Usb = FwIsUsbVolume(Device);
     Boot = FwIsBootVolume(Device);
-    LiberNTManager = FwGetSystemManagerPath(FALSE);
+    CompuVerseManager = FwGetSystemManagerPath(FALSE);
     WindowsManager = FwGetSystemManagerPath(TRUE);
-    if (!Boot && FwFileExists(Device, LiberNTManager) && FwIsLiberNTManager(Device, LiberNTManager) &&
-        BmAddFoundEntry(Device, Usb, BmFoundLiberNT, LiberNTManager))
+    if (!Boot && FwFileExists(Device, CompuVerseManager) && FwIsCompuVerseManager(Device, CompuVerseManager) &&
+        BmAddFoundEntry(Device, Usb, BmFoundCompuVerse, CompuVerseManager))
     {
         Added = TRUE;
     }
 
-    if (FwFileExists(Device, WindowsManager) && !FwIsLiberNTManager(Device, WindowsManager) &&
+    if (FwFileExists(Device, WindowsManager) && !FwIsCompuVerseManager(Device, WindowsManager) &&
         BmAddFoundEntry(Device, Usb, BmFoundWindows, WindowsManager))
     {
         Added = TRUE;
@@ -460,7 +460,7 @@ BmBuildMenu(VOID)
     {
         BmMenuName(BmEntries[i].Description, BmNames[i]);
         BmMenuNames[i] = BmNames[i];
-        BmMenuIcons[i] = (!BmEntries[i].FirmwareDevice || BmEntries[i].FirmwareOptions != NULL) ? UiMenuIconLiberNT :
+        BmMenuIcons[i] = (!BmEntries[i].FirmwareDevice || BmEntries[i].FirmwareOptions != NULL) ? UiMenuIconCompuVerse :
                          BmLogos[i].Pixels ? UiMenuIconImage : UiMenuIconDesktop;
         BmMenuImages[i] = BmLogos[i].Pixels ? &BmLogos[i] : NULL;
     }
@@ -605,7 +605,7 @@ BmReadBootStarts(
 
 static
 PBM_STARTUP
-BmCountLiberNTStart(
+BmCountCompuVerseStart(
     _In_ PBM_ENTRY Entry,
     _In_ PBM_STARTUP Startup,
     _Out_ PBM_STARTUP Recovery)
@@ -626,7 +626,7 @@ BmCountLiberNTStart(
     }
     if (Starts >= BM_FAILED_STARTS && Startup->Profile == 0 && !Entry->EditedOptions && !BmIsNetworkUpdateEntry(Entry))
     {
-        FwPrint(L"\r\nLiberNT did not finish starting the last %lu times; starting Safe mode.\r\n", Starts);
+        FwPrint(L"\r\nCompuVerse did not finish starting the last %lu times; starting Safe mode.\r\n", Starts);
         if (FwDebugEnabled)
             DbgPrint("Boot manager: %lu unfinished starts of %ls, starting Safe mode\n", Starts, Entry->Description);
         *Recovery = *Startup;
@@ -656,7 +656,7 @@ BmStartSelectedApplication(
     BOOLEAN Cancelled;
     ULONG Starts;
 
-    Startup = BmCountLiberNTStart(Entry, Startup, &Recovery);
+    Startup = BmCountCompuVerseStart(Entry, Startup, &Recovery);
     EntryStartup = Startup;
 
     if (Startup->Profile != 0 && Startup->Profile != BM_PROFILE_SAFE_MODE &&
@@ -744,10 +744,10 @@ BmChooseStartup(
         return TRUE;
     }
 
-    if (BmLiberNTEntry >= BmCount)
+    if (BmCompuVerseEntry >= BmCount)
         return FALSE;
 
-    *Entry = &BmEntries[BmLiberNTEntry];
+    *Entry = &BmEntries[BmCompuVerseEntry];
     return TRUE;
 }
 
@@ -1121,7 +1121,7 @@ BlMain(VOID)
         for (i = 0; i < BmCount; i++)
         {
             if (_wcsicmp(BmEntries[i].Id, BM_LIBERNT_ENTRY) == 0)
-                BmLiberNTEntry = i;
+                BmCompuVerseEntry = i;
         }
 
         BmToolCount = BmEnumerateToolEntries(BmTools, RTL_NUMBER_OF(BmTools), &DefaultTool);

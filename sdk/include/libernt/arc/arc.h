@@ -351,7 +351,7 @@ typedef struct _BOOT_DRIVER_LIST_ENTRY
     struct _KLDR_DATA_TABLE_ENTRY *LdrEntry;
 } BOOT_DRIVER_LIST_ENTRY, *PBOOT_DRIVER_LIST_ENTRY;
 
-/* FIXME: Windows does not publish the entries of HalExtensionModuleList; this layout is LiberNT's. */
+/* FIXME: Windows does not publish the entries of HalExtensionModuleList; this layout is CompuVerse's. */
 typedef struct _HAL_EXTENSION_MODULE_ENTRY
 {
     LIST_ENTRY Link;

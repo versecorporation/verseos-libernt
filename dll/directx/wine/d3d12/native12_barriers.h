@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Direct3D 12 runtime
+ * PROJECT:     CompuVerse Direct3D 12 runtime
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Resource states as the sync, access and layout of enhanced barriers
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

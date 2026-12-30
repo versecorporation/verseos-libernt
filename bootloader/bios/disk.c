@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Boot Loader
+ * PROJECT:     CompuVerse Boot Loader
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     PC/AT BIOS disk access through the INT 13h extensions, or CHS addressing on drives without them
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -45,7 +45,7 @@ typedef enum _BIOS_MANAGER
 {
     BiosManagerUnknown,
     BiosManagerNone,
-    BiosManagerLiberNT,
+    BiosManagerCompuVerse,
     BiosManagerOther
 } BIOS_MANAGER;
 
@@ -669,7 +669,7 @@ BiosVolumeManager(
     if (Data)
     {
         Volume->Manager = (Size >= BIOS_STARTUP_INFO_OFFSET + sizeof(ULONG) &&
-                           LeUlong(Data + BIOS_STARTUP_INFO_OFFSET) == BIOS_STARTUP_MAGIC) ? BiosManagerLiberNT
+                           LeUlong(Data + BIOS_STARTUP_INFO_OFFSET) == BIOS_STARTUP_MAGIC) ? BiosManagerCompuVerse
                                                                                           : BiosManagerOther;
         FwFreePages(Data, Size);
     }
@@ -829,11 +829,11 @@ FwGetSystemStorePath(
 }
 
 BOOLEAN
-FwIsLiberNTManager(
+FwIsCompuVerseManager(
     _In_ PVOID Device,
     _In_ PCWSTR Path)
 {
-    return _wcsicmp(Path, BIOS_MANAGER_PATH) == 0 && BiosVolumeManager(BiosVolume(Device)) == BiosManagerLiberNT;
+    return _wcsicmp(Path, BIOS_MANAGER_PATH) == 0 && BiosVolumeManager(BiosVolume(Device)) == BiosManagerCompuVerse;
 }
 
 /* A system's boot manager starts from its partition's boot record, run in real mode at 0:7C00 like the MBR would */

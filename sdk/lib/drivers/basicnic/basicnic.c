@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT polled network adapter drivers
+ * PROJECT:     CompuVerse polled network adapter drivers
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Start of a polled network adapter driver
  * COPYRIGHT:   Copyright 2026 LiberNT

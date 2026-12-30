@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Apple Display Coprocessor Driver
+ * PROJECT:     CompuVerse Apple Display Coprocessor Driver
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Display coprocessor (DCP) interface of the Apple silicon display miniport
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

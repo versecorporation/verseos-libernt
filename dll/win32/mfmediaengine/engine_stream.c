@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Media Engine
+ * PROJECT:     CompuVerse Media Engine
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Byte stream that leaves the stream of the application open
  * COPYRIGHT:   Copyright 2026 LiberNT

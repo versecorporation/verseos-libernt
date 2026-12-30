@@ -7,7 +7,7 @@
 Signature  = "$Windows NT$"
 Class      = MEDIA
 ClassGUID  = {4d36e96c-e325-11ce-bfc1-08002be10318}
-Provider   = %LiberNT%
+Provider   = %CompuVerse%
 DriverVer  = 12/17/2026,10.0.26100.1
 
 [SourceDisksFiles]
@@ -36,4 +36,4 @@ portcls.sys,,,0x0100
 ; TODO: drmkaud, the filter that removes the protection from audio data
 
 [Strings]
-LiberNT = "CompuVerse Project"
+CompuVerse = "CompuVerse Project"

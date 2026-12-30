@@ -1,5 +1,5 @@
 #
-# PROJECT:     LiberNT SpacemiT K1 EHCI Filter Driver
+# PROJECT:     CompuVerse SpacemiT K1 EHCI Filter Driver
 # LICENSE:     See COPYING in the top-level directory
 # PURPOSE:     Build rules
 # COPYRIGHT:   Copyright 2026 Matt Coburn <matt@coburntechsolutions.com.au>

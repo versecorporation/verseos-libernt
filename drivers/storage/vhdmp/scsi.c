@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT VHD Loopback Controller
+ * PROJECT:     CompuVerse VHD Loopback Controller
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     SCSI targets of the virtual DVD drive and the virtual disk, pass-through and storage properties
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

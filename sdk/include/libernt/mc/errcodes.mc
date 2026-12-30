@@ -1052,25 +1052,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_REM_NOT_LIST
 Language=English
-LiberNT cannot find the network path. Verify that the network path is correct and the destination computer is not busy or turned off. If LiberNT still cannot find the network path, contact your network administrator.
+CompuVerse cannot find the network path. Verify that the network path is correct and the destination computer is not busy or turned off. If CompuVerse still cannot find the network path, contact your network administrator.
 .
 Language=Russian
 Невозможно найти сетевой путь. Убедитесь, что сетевой путь указан верно, а конечный компьютер включен и не занят. Если система вновь не сможет найти путь, обратитесь к сетевому администратору.
 .
 Language=Polish
-System LiberNT nie może odnaleźć ścieżki sieciowej. Sprawdź, czy ścieżka sieciowa jest poprawna i czy komputer docelowy nie jest zajęty lub wyłączony. Jeśli system LiberNT nadal nie będzie mógł odnaleźć ścieżki sieciowej, skontaktuj się z administratorem sieci.
+System CompuVerse nie może odnaleźć ścieżki sieciowej. Sprawdź, czy ścieżka sieciowa jest poprawna i czy komputer docelowy nie jest zajęty lub wyłączony. Jeśli system CompuVerse nadal nie będzie mógł odnaleźć ścieżki sieciowej, skontaktuj się z administratorem sieci.
 .
 Language=Romanian
 Calea în rețea nu a fost găsită. Asigurați-vă că este corectă și că destinația în rețea este disponibilă fizic. Dacă veți întâmpina această problemă în continuare, contactați administratorul de rețea.
 .
 Language=Japanese
-LiberNTでネットワークパスが見つかりません。ネットワークパスが正しく、宛先コンピュータがビジー状態または電源オフになっていないことを確認します。それでもLiberNTがネットワークパスを見つけられない場合は、ネットワーク管理者に連絡してください。
+CompuVerseでネットワークパスが見つかりません。ネットワークパスが正しく、宛先コンピュータがビジー状態または電源オフになっていないことを確認します。それでもCompuVerseがネットワークパスを見つけられない場合は、ネットワーク管理者に連絡してください。
 .
 Language=Chinese
-LiberNT 找不到网络路径。请确认网络路径是否正确以及目标计算机是否正忙或已关闭。如果 LiberNT 仍然找不到网络路径，请与网络管理员联系。
+CompuVerse 找不到网络路径。请确认网络路径是否正确以及目标计算机是否正忙或已关闭。如果 CompuVerse 仍然找不到网络路径，请与网络管理员联系。
 .
 Language=Taiwanese
-LiberNT 找不到網路路徑。請確認網路路徑正確，且目的地電腦並非忙碌中或已關閉。如果 LiberNT 仍然找不到網路路徑，請連絡您的網路系統管理員。
+CompuVerse 找不到網路路徑。請確認網路路徑正確，且目的地電腦並非忙碌中或已關閉。如果 CompuVerse 仍然找不到網路路徑，請連絡您的網路系統管理員。
 .
 
 MessageId=52
@@ -4366,7 +4366,7 @@ Language=Romanian
 Fișierul imagine «%1» este valid, însă nu pentru tipul mașinii de calcul curente.
 .
 Language=Japanese
-このバージョンの %1 は、実行している LiberNT のバージョンと互換性がありません。コンピュータのシステム情報を確認してから、ソフトウェア発行元に連絡してください。
+このバージョンの %1 は、実行している CompuVerse のバージョンと互換性がありません。コンピュータのシステム情報を確認してから、ソフトウェア発行元に連絡してください。
 .
 Language=Chinese
 映像文件 %1 有效，但适用于当前计算机以外的计算机类型。
@@ -6035,7 +6035,7 @@ Language=Romanian
 The SAM database on a Windows Server is significantly out of synchronization with the copy on the Domain Controller. A complete synchronization is required.
 .
 Language=Japanese
-LiberNT Server上のSAMデータベースがドメイン コントローラー上のコピーと同期していません。完全な同期が必要です。
+CompuVerse Server上のSAMデータベースがドメイン コントローラー上のコピーと同期していません。完全な同期が必要です。
 .
 Language=Chinese
 Windows Server 上的 SAM 数据库与域控制器上的副本严重不同步。需要进行完全同步。
@@ -6061,7 +6061,7 @@ Language=Romanian
 The NtCreateFile API failed. This error should never be returned to an application, it is a place holder for the Windows Lan Manager Redirector to use in its internal error mapping routines.
 .
 Language=Japanese
-NtCreateFile APIが失敗しました。このエラーはLiberNT Lan Manager Redirectorが内部のエラーマップルーチンで使用するプレースホルダーです。
+NtCreateFile APIが失敗しました。このエラーはCompuVerse Lan Manager Redirectorが内部のエラーマップルーチンで使用するプレースホルダーです。
 .
 Language=Chinese
 NtCreateFile API 失败。此错误绝不应返回给应用程序，它是供 Windows Lan Manager 重定向器在其内部错误映射例程中使用的占位符。
@@ -6321,7 +6321,7 @@ Language=Romanian
 A Windows Server has an incorrect configuration.
 .
 Language=Japanese
-LiberNTサーバーの構成が正しくありません。
+CompuVerseサーバーの構成が正しくありません。
 .
 Language=Chinese
 Windows Server 的配置不正确。
@@ -6699,26 +6699,26 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_LOST_WRITEBEHIND_DATA
 Language=English
-LiberNT was unable to save all the data for the file %hs. The data has been lost. This error may be caused by a failure of your computer hardware or network connection. Please try to save this file elsewhere.
+CompuVerse was unable to save all the data for the file %hs. The data has been lost. This error may be caused by a failure of your computer hardware or network connection. Please try to save this file elsewhere.
 .
 Language=Russian
-LiberNT was unable to save all the data for the file %hs. The data has been lost. This error may be caused by a failure of your computer hardware or network connection. Please try to save this file elsewhere.
+CompuVerse was unable to save all the data for the file %hs. The data has been lost. This error may be caused by a failure of your computer hardware or network connection. Please try to save this file elsewhere.
 .
 Language=Polish
-System LiberNT nie mógł zapisać wszystkich danych dla pliku %hs. Dane zostały utracone. Powodem tego błędu mogła być awaria sprzętu komputerowego lub połączenia sieciowego. Spróbuj zapisać ten plik w innym miejscu.
+System CompuVerse nie mógł zapisać wszystkich danych dla pliku %hs. Dane zostały utracone. Powodem tego błędu mogła być awaria sprzętu komputerowego lub połączenia sieciowego. Spróbuj zapisać ten plik w innym miejscu.
 .
 Language=Romanian
-LiberNT was unable to save all the data for the file %hs. The data has been lost. This error may be caused by a failure of your computer hardware or network connection. Please try to save this file elsewhere.
+CompuVerse was unable to save all the data for the file %hs. The data has been lost. This error may be caused by a failure of your computer hardware or network connection. Please try to save this file elsewhere.
 .
 Language=Japanese
-LiberNT はファイル %hs のすべてのデータを保存できませんでした。
+CompuVerse はファイル %hs のすべてのデータを保存できませんでした。
 このエラーは、コンピュータのハードウェアまたはネットワーク接続の障害によって発生した可能性があります。このファイルを別の場所に保存してください。
 .
 Language=Chinese
-LiberNT 无法为文件 %hs 保存所有数据。数据已丢失。此错误可能是由您的计算机硬件或网络连接故障引起的。请尝试将此文件保存到其他位置。
+CompuVerse 无法为文件 %hs 保存所有数据。数据已丢失。此错误可能是由您的计算机硬件或网络连接故障引起的。请尝试将此文件保存到其他位置。
 .
 Language=Taiwanese
-LiberNT 無法為檔案 %hs 儲存所有資料。資料已經遺失。這個錯誤可能是因為您的電腦硬體或網路連線故障所造成的。請嘗試將這個檔案儲存到其他位置。
+CompuVerse 無法為檔案 %hs 儲存所有資料。資料已經遺失。這個錯誤可能是因為您的電腦硬體或網路連線故障所造成的。請嘗試將這個檔案儲存到其他位置。
 .
 
 MessageId=597
@@ -7394,7 +7394,7 @@ Language=Romanian
 The evaluation period for this installation of Windows has expired. This system will shutdown in 1 hour. To restore access to this installation of Windows, please upgrade this installation using a licensed distribution of this product.
 .
 Language=Japanese
-このLiberNTインストールの評価期間が終了しました。このシステムは1時間後にシャットダウンされます。LiberNTのこのインストールへのアクセスを回復するには、この製品のライセンス配布を使用してこのインストールをアップグレードしてください。
+このCompuVerseインストールの評価期間が終了しました。このシステムは1時間後にシャットダウンされます。CompuVerseのこのインストールへのアクセスを回復するには、この製品のライセンス配布を使用してこのインストールをアップグレードしてください。
 .
 Language=Chinese
 此 Windows 安装的评估期已过期。此系统将在 1 小时后关机。若要恢复对此 Windows 安装的访问权限，请使用此产品的许可分发版本升级此安装。
@@ -7408,25 +7408,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_ILLEGAL_DLL_RELOCATION
 Language=English
-The system DLL %hs was relocated in memory. The application will not run properly. The relocation occurred because the DLL %hs occupied an address range reserved for LiberNT system DLLs. The vendor supplying the DLL should be contacted for a new DLL.
+The system DLL %hs was relocated in memory. The application will not run properly. The relocation occurred because the DLL %hs occupied an address range reserved for CompuVerse system DLLs. The vendor supplying the DLL should be contacted for a new DLL.
 .
 Language=Russian
-The system DLL %hs was relocated in memory. The application will not run properly. The relocation occurred because the DLL %hs occupied an address range reserved for LiberNT system DLLs. The vendor supplying the DLL should be contacted for a new DLL.
+The system DLL %hs was relocated in memory. The application will not run properly. The relocation occurred because the DLL %hs occupied an address range reserved for CompuVerse system DLLs. The vendor supplying the DLL should be contacted for a new DLL.
 .
 Language=Polish
-Biblioteka systemowa DLL %hs została zrelokowana w pamięci. Aplikacja nie będzie działać prawidłowo. Powodem relokacji było to, że biblioteka DLL %hs zajmowała zakres adresów zarezerwowany dla LiberNT systemowej biblioteki DLL. Należy skontaktować się z dostawcą w sprawie nowej biblioteki DLL.
+Biblioteka systemowa DLL %hs została zrelokowana w pamięci. Aplikacja nie będzie działać prawidłowo. Powodem relokacji było to, że biblioteka DLL %hs zajmowała zakres adresów zarezerwowany dla CompuVerse systemowej biblioteki DLL. Należy skontaktować się z dostawcą w sprawie nowej biblioteki DLL.
 .
 Language=Romanian
-The system DLL %hs was relocated in memory. The application will not run properly. The relocation occurred because the DLL %hs occupied an address range reserved for LiberNT system DLLs. The vendor supplying the DLL should be contacted for a new DLL.
+The system DLL %hs was relocated in memory. The application will not run properly. The relocation occurred because the DLL %hs occupied an address range reserved for CompuVerse system DLLs. The vendor supplying the DLL should be contacted for a new DLL.
 .
 Language=Japanese
-システム DLL %hs がメモリ内に再配置されました。アプリは適切に動作しないかもしれません。再配置は、DLL %hs が LiberNT システム DLL 用に予約されているアドレス範囲を占有していたために発生しました。DLL を提供しているベンダーに連絡して、新しい DLL を入手してください。
+システム DLL %hs がメモリ内に再配置されました。アプリは適切に動作しないかもしれません。再配置は、DLL %hs が CompuVerse システム DLL 用に予約されているアドレス範囲を占有していたために発生しました。DLL を提供しているベンダーに連絡して、新しい DLL を入手してください。
 .
 Language=Chinese
-系统 DLL %hs 在内存中重定位。应用程序将无法正常运行。发生重定位是因为 DLL %hs 占用了为 LiberNT 系统 DLL 保留的地址范围。应与提供该 DLL 的供应商联系以获取新的 DLL。
+系统 DLL %hs 在内存中重定位。应用程序将无法正常运行。发生重定位是因为 DLL %hs 占用了为 CompuVerse 系统 DLL 保留的地址范围。应与提供该 DLL 的供应商联系以获取新的 DLL。
 .
 Language=Taiwanese
-系統 DLL %hs 在記憶體中重新定位。應用程式將無法正常執行。發生重新定位是因為 DLL %hs 佔用了保留給 LiberNT 系統 DLL 的位址範圍。應連絡提供該 DLL 的廠商以取得新的 DLL。
+系統 DLL %hs 在記憶體中重新定位。應用程式將無法正常執行。發生重新定位是因為 DLL %hs 佔用了保留給 CompuVerse 系統 DLL 的位址範圍。應連絡提供該 DLL 的廠商以取得新的 DLL。
 .
 
 MessageId=624
@@ -7720,25 +7720,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_COMMITMENT_MINIMUM
 Language=English
-Your system is low on virtual memory. LiberNT is increasing the size of your virtual memory paging file. During this process, memory requests for some applications may be denied. For more information, see Help.
+Your system is low on virtual memory. CompuVerse is increasing the size of your virtual memory paging file. During this process, memory requests for some applications may be denied. For more information, see Help.
 .
 Language=Russian
-Your system is low on virtual memory. LiberNT is increasing the size of your virtual memory paging file. During this process, memory requests for some applications may be denied. For more information, see Help.
+Your system is low on virtual memory. CompuVerse is increasing the size of your virtual memory paging file. During this process, memory requests for some applications may be denied. For more information, see Help.
 .
 Language=Polish
-System ma za mało pamięci wirtualnej. System LiberNT zwiększa rozmiar pliku stronicowania pamięci wirtualnej. W czasie trwania tego procesu, może wystąpić odmowa na żądania pamięci niektórych aplikacji. Więcej informacji możesz znaleźć w Pomocy.
+System ma za mało pamięci wirtualnej. System CompuVerse zwiększa rozmiar pliku stronicowania pamięci wirtualnej. W czasie trwania tego procesu, może wystąpić odmowa na żądania pamięci niektórych aplikacji. Więcej informacji możesz znaleźć w Pomocy.
 .
 Language=Romanian
-Your system is low on virtual memory. LiberNT is increasing the size of your virtual memory paging file. During this process, memory requests for some applications may be denied. For more information, see Help.
+Your system is low on virtual memory. CompuVerse is increasing the size of your virtual memory paging file. During this process, memory requests for some applications may be denied. For more information, see Help.
 .
 Language=Japanese
 システムの仮想メモリが不足しています。このプロセスの間、一部のアプリケーションのメモリ要求が拒否されることがあります。詳細については、ヘルプを参照してください。
 .
 Language=Chinese
-您的系统虚拟内存不足。LiberNT 正在增加虚拟内存分页文件的大小。在此过程中，某些应用程序的内存请求可能会被拒绝。有关详细信息，请参阅“帮助”。
+您的系统虚拟内存不足。CompuVerse 正在增加虚拟内存分页文件的大小。在此过程中，某些应用程序的内存请求可能会被拒绝。有关详细信息，请参阅“帮助”。
 .
 Language=Taiwanese
-您的系統虛擬記憶體不足。LiberNT 正在增加虛擬記憶體分頁檔的大小。在此過程中，部分應用程式的記憶體要求可能會遭到拒絕。如需詳細資訊，請參閱「說明」。
+您的系統虛擬記憶體不足。CompuVerse 正在增加虛擬記憶體分頁檔的大小。在此過程中，部分應用程式的記憶體要求可能會遭到拒絕。如需詳細資訊，請參閱「說明」。
 .
 
 MessageId=636
@@ -7904,25 +7904,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_DS_VERSION_CHECK_FAILURE
 Language=English
-This version of LiberNT is not compatible with the behavior version of directory forest, domain or domain controller.
+This version of CompuVerse is not compatible with the behavior version of directory forest, domain or domain controller.
 .
 Language=Russian
-This version of LiberNT is not compatible with the behavior version of directory forest, domain or domain controller.
+This version of CompuVerse is not compatible with the behavior version of directory forest, domain or domain controller.
 .
 Language=Polish
-Ta wersja systemu LiberNT jest niezgodna z wersją zachowania lasu katalogów, domeny lub kontrolera domeny.
+Ta wersja systemu CompuVerse jest niezgodna z wersją zachowania lasu katalogów, domeny lub kontrolera domeny.
 .
 Language=Romanian
-This version of LiberNT is not compatible with the behavior version of directory forest, domain or domain controller.
+This version of CompuVerse is not compatible with the behavior version of directory forest, domain or domain controller.
 .
 Language=Japanese
-このバージョンのLiberNTは、ディレクトリ フォレスト、ドメイン、またはドメイン コントローラの動作バージョンと互換性がありません。
+このバージョンのCompuVerseは、ディレクトリ フォレスト、ドメイン、またはドメイン コントローラの動作バージョンと互換性がありません。
 .
 Language=Chinese
-此版本的 LiberNT 与目录林、域或域控制器的行为版本不兼容。
+此版本的 CompuVerse 与目录林、域或域控制器的行为版本不兼容。
 .
 Language=Taiwanese
-此版本的 LiberNT 與目錄樹系、網域或網域控制站的行為版本不相容。
+此版本的 CompuVerse 與目錄樹系、網域或網域控制站的行為版本不相容。
 .
 
 MessageId=644
@@ -8254,7 +8254,7 @@ Language=Romanian
 The %hs display driver has stopped working normally. Save your work and reboot the system to restore full display functionality. The next time you reboot the machine a dialog will be displayed giving you a chance to report this failure to Microsoft.
 .
 Language=Japanese
-ディスプレイドライバ%hsが正常に動作しなくなりました。作業を保存してシステムを再起動し、ディスプレイ機能を完全に回復してください。次にマシンを再起動するとダイアログが表示され、LiberNTにこの障害を報告することができます。
+ディスプレイドライバ%hsが正常に動作しなくなりました。作業を保存してシステムを再起動し、ディスプレイ機能を完全に回復してください。次にマシンを再起動するとダイアログが表示され、CompuVerseにこの障害を報告することができます。
 .
 Language=Chinese
 %hs 显示驱动程序已停止正常工作。请保存您的工作并重启系统，以恢复完整的显示功能。下次重新启动计算机时，将显示一个对话框，使您有机会向 Microsoft 报告此故障。
@@ -8620,7 +8620,7 @@ Language=Romanian
 During the translation of a global identifier (GUID) to a Windows security ID (SID), no administratively-defined GUID prefix was found. A substitute prefix was used, which will not compromise system security. However, this may provide a more restrictive access than intended.
 .
 Language=Japanese
-グローバル識別子 (GUID)  から LiberNT セキュリティ ID (SID)  への変換中に、管理上定義された GUID 接頭辞が見つかりませんでした。システムのセキュリティを損なわない代替接頭辞が使用されました。代替接頭辞が使用されました。
+グローバル識別子 (GUID)  から CompuVerse セキュリティ ID (SID)  への変換中に、管理上定義された GUID 接頭辞が見つかりませんでした。システムのセキュリティを損なわない代替接頭辞が使用されました。代替接頭辞が使用されました。
 .
 Language=Chinese
 在将全局标识符 (GUID) 转换为 Windows 安全 ID (SID) 的过程中，未找到管理员定义的 GUID 前缀。已使用替代前缀，这不会危及系统安全。但这样做可能会提供比预期更严格的访问限制。
@@ -9752,25 +9752,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_FIRMWARE_UPDATED
 Language=English
-LiberNT has detected that the system firmware (BIOS) was updated [previous firmware date = %2, current firmware date %3].
+CompuVerse has detected that the system firmware (BIOS) was updated [previous firmware date = %2, current firmware date %3].
 .
 Language=Russian
-LiberNT has detected that the system firmware (BIOS) was updated [previous firmware date = %2, current firmware date %3].
+CompuVerse has detected that the system firmware (BIOS) was updated [previous firmware date = %2, current firmware date %3].
 .
 Language=Polish
-System LiberNT wykrył, że oprogramowanie układowe systemu (BIOS) zostało zaktualizowane [poprzednia data oprogramowania układowego = %2, bieżąca data oprogramowania układowego %3].
+System CompuVerse wykrył, że oprogramowanie układowe systemu (BIOS) zostało zaktualizowane [poprzednia data oprogramowania układowego = %2, bieżąca data oprogramowania układowego %3].
 .
 Language=Romanian
-LiberNT has detected that the system firmware (BIOS) was updated [previous firmware date = %2, current firmware date %3].
+CompuVerse has detected that the system firmware (BIOS) was updated [previous firmware date = %2, current firmware date %3].
 .
 Language=Japanese
-LiberNT はシステムのファームウェア (BIOS)  が更新されたことを検出しました [以前のファームウェアの日付 = %2、現在のファームウェアの日付 %3]。
+CompuVerse はシステムのファームウェア (BIOS)  が更新されたことを検出しました [以前のファームウェアの日付 = %2、現在のファームウェアの日付 %3]。
 .
 Language=Chinese
-LiberNT 检测到系统固件 (BIOS) 已更新 [先前的固件日期 = %2，当前固件日期 %3]。
+CompuVerse 检测到系统固件 (BIOS) 已更新 [先前的固件日期 = %2，当前固件日期 %3]。
 .
 Language=Taiwanese
-LiberNT 偵測到系統韌體 (BIOS) 已更新 [先前的韌體日期 = %2，目前的韌體日期 %3]。
+CompuVerse 偵測到系統韌體 (BIOS) 已更新 [先前的韌體日期 = %2，目前的韌體日期 %3]。
 .
 
 MessageId=729
@@ -13395,25 +13395,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_OLD_WIN_VERSION
 Language=English
-The specified program requires a newer version of LiberNT.
+The specified program requires a newer version of CompuVerse.
 .
 Language=Russian
-The specified program requires a newer version of LiberNT.
+The specified program requires a newer version of CompuVerse.
 .
 Language=Polish
-Określony program wymaga nowszej wersji systemu LiberNT.
+Określony program wymaga nowszej wersji systemu CompuVerse.
 .
 Language=Romanian
-The specified program requires a newer version of LiberNT.
+The specified program requires a newer version of CompuVerse.
 .
 Language=Japanese
-指定されたプログラムには新しいバージョンの LiberNT が必要です。
+指定されたプログラムには新しいバージョンの CompuVerse が必要です。
 .
 Language=Chinese
-指定的程序需要更高版本的 LiberNT。
+指定的程序需要更高版本的 CompuVerse。
 .
 Language=Taiwanese
-指定的程式需要較新版本的 LiberNT。
+指定的程式需要較新版本的 CompuVerse。
 .
 
 MessageId=1151
@@ -13433,7 +13433,7 @@ Language=Romanian
 The specified program is not a Windows or MS-DOS program.
 .
 Language=Japanese
-指定されたプログラムは LiberNT または MS-DOS プログラムではありません。
+指定されたプログラムは CompuVerse または MS-DOS プログラムではありません。
 .
 Language=Chinese
 指定的程序不是 Windows 或 MS-DOS 程序。
@@ -13473,25 +13473,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_RMODE_APP
 Language=English
-The specified program was written for an earlier version of LiberNT.
+The specified program was written for an earlier version of CompuVerse.
 .
 Language=Russian
-The specified program was written for an earlier version of LiberNT.
+The specified program was written for an earlier version of CompuVerse.
 .
 Language=Polish
-Określony program został napisany dla starszej wersji systemu LiberNT.
+Określony program został napisany dla starszej wersji systemu CompuVerse.
 .
 Language=Romanian
-The specified program was written for an earlier version of LiberNT.
+The specified program was written for an earlier version of CompuVerse.
 .
 Language=Japanese
-指定されたプログラムは以前のバージョンの LiberNT 用に作成されました。
+指定されたプログラムは以前のバージョンの CompuVerse 用に作成されました。
 .
 Language=Chinese
-指定的程序是为早期版本的 LiberNT 编写的。
+指定的程序是为早期版本的 CompuVerse 编写的。
 .
 Language=Taiwanese
-指定的程式是針對較早版本的 LiberNT 所撰寫。
+指定的程式是針對較早版本的 CompuVerse 所撰寫。
 .
 
 MessageId=1154
@@ -15007,25 +15007,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_NETWORK_UNREACHABLE
 Language=English
-The network location cannot be reached. For information about network troubleshooting, see LiberNT Help.
+The network location cannot be reached. For information about network troubleshooting, see CompuVerse Help.
 .
 Language=Russian
-Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе LiberNT.
+Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе CompuVerse.
 .
 Language=Polish
-Lokalizacja sieciowa jest nieosiągalna. Informacje na temat rozwiązywania problemów z siecią można znaleźć w Pomocy systemu LiberNT.
+Lokalizacja sieciowa jest nieosiągalna. Informacje na temat rozwiązywania problemów z siecią można znaleźć w Pomocy systemu CompuVerse.
 .
 Language=Romanian
-The network location cannot be reached. For information about network troubleshooting, see LiberNT Help.
+The network location cannot be reached. For information about network troubleshooting, see CompuVerse Help.
 .
 Language=Japanese
-ネットワークの場所にアクセスできません。ネットワークのトラブルシューティングについては、LiberNTヘルプを参照してください。
+ネットワークの場所にアクセスできません。ネットワークのトラブルシューティングについては、CompuVerseヘルプを参照してください。
 .
 Language=Chinese
-无法访问网络位置。有关网络疑难解答的信息，请参阅 LiberNT 帮助。
+无法访问网络位置。有关网络疑难解答的信息，请参阅 CompuVerse 帮助。
 .
 Language=Taiwanese
-無法連線到網路位置。如需網路疑難排解的資訊，請參閱 LiberNT 說明。
+無法連線到網路位置。如需網路疑難排解的資訊，請參閱 CompuVerse 說明。
 .
 
 MessageId=1232
@@ -15033,25 +15033,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_HOST_UNREACHABLE
 Language=English
-The network location cannot be reached. For information about network troubleshooting, see LiberNT Help.
+The network location cannot be reached. For information about network troubleshooting, see CompuVerse Help.
 .
 Language=Russian
-Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе LiberNT.
+Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе CompuVerse.
 .
 Language=Polish
-Lokalizacja sieciowa jest nieosiągalna. Informacje na temat rozwiązywania problemów z siecią można znaleźć w Pomocy systemu LiberNT.
+Lokalizacja sieciowa jest nieosiągalna. Informacje na temat rozwiązywania problemów z siecią można znaleźć w Pomocy systemu CompuVerse.
 .
 Language=Romanian
-The network location cannot be reached. For information about network troubleshooting, see LiberNT Help.
+The network location cannot be reached. For information about network troubleshooting, see CompuVerse Help.
 .
 Language=Japanese
-ネットワークの場所にアクセスできません。ネットワークのトラブルシューティングについては、LiberNTヘルプを参照してください。
+ネットワークの場所にアクセスできません。ネットワークのトラブルシューティングについては、CompuVerseヘルプを参照してください。
 .
 Language=Chinese
-无法访问网络位置。有关网络疑难解答的信息，请参阅 LiberNT 帮助。
+无法访问网络位置。有关网络疑难解答的信息，请参阅 CompuVerse 帮助。
 .
 Language=Taiwanese
-無法連線到網路位置。如需網路疑難排解的資訊，請參閱 LiberNT 說明。
+無法連線到網路位置。如需網路疑難排解的資訊，請參閱 CompuVerse 說明。
 .
 
 MessageId=1233
@@ -15059,25 +15059,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_PROTOCOL_UNREACHABLE
 Language=English
-The network location cannot be reached. For information about network troubleshooting, see LiberNT Help.
+The network location cannot be reached. For information about network troubleshooting, see CompuVerse Help.
 .
 Language=Russian
-Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе LiberNT.
+Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе CompuVerse.
 .
 Language=Polish
-Lokalizacja sieciowa jest nieosiągalna. Informacje na temat rozwiązywania problemów z siecią można znaleźć w Pomocy systemu LiberNT.
+Lokalizacja sieciowa jest nieosiągalna. Informacje na temat rozwiązywania problemów z siecią można znaleźć w Pomocy systemu CompuVerse.
 .
 Language=Romanian
-The network location cannot be reached. For information about network troubleshooting, see LiberNT Help.
+The network location cannot be reached. For information about network troubleshooting, see CompuVerse Help.
 .
 Language=Japanese
-ネットワークの場所にアクセスできません。ネットワークのトラブルシューティングについては、LiberNTヘルプを参照してください。
+ネットワークの場所にアクセスできません。ネットワークのトラブルシューティングについては、CompuVerseヘルプを参照してください。
 .
 Language=Chinese
-无法访问网络位置。有关网络疑难解答的信息，请参阅 LiberNT 帮助。
+无法访问网络位置。有关网络疑难解答的信息，请参阅 CompuVerse 帮助。
 .
 Language=Taiwanese
-無法連線到網路位置。如需網路疑難排解的資訊，請參閱 LiberNT 說明。
+無法連線到網路位置。如需網路疑難排解的資訊，請參閱 CompuVerse 說明。
 .
 
 MessageId=1234
@@ -15617,7 +15617,7 @@ Language=Romanian
 This operation is not supported on a computer running Windows Server 2003 for Small Business Server.
 .
 Language=Japanese
-この操作は、LiberNT Server を実行しているコンピュータではサポートされていません。
+この操作は、CompuVerse Server を実行しているコンピュータではサポートされていません。
 .
 Language=Chinese
 在运行 Windows Server 2003 for Small Business Server 的计算机上不支持此操作。
@@ -15657,25 +15657,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_HOST_DOWN
 Language=English
-The remote system is not available. For information about network troubleshooting, see LiberNT Help.
+The remote system is not available. For information about network troubleshooting, see CompuVerse Help.
 .
 Language=Russian
-Удаленная система недоступна. За информацией о разрешении проблем в сети, обратитесь к справочной системе LiberNT.
+Удаленная система недоступна. За информацией о разрешении проблем в сети, обратитесь к справочной системе CompuVerse.
 .
 Language=Polish
-System zdalny jest niedostępny. Aby uzyskać informacje dotyczące rozwiązywania problemów z siecią, zobacz Pomoc systemu LiberNT.
+System zdalny jest niedostępny. Aby uzyskać informacje dotyczące rozwiązywania problemów z siecią, zobacz Pomoc systemu CompuVerse.
 .
 Language=Romanian
-The remote system is not available. For information about network troubleshooting, see LiberNT Help.
+The remote system is not available. For information about network troubleshooting, see CompuVerse Help.
 .
 Language=Japanese
-リモート システムが使用できません。ネットワークのトラブルシューティングについては、LiberNTヘルプを参照してください。
+リモート システムが使用できません。ネットワークのトラブルシューティングについては、CompuVerseヘルプを参照してください。
 .
 Language=Chinese
-远程系统不可用。有关网络疑难解答的信息，请参阅 LiberNT 帮助。
+远程系统不可用。有关网络疑难解答的信息，请参阅 CompuVerse 帮助。
 .
 Language=Taiwanese
-遠端系統無法使用。如需網路疑難排解的資訊，請參閱 LiberNT 說明。
+遠端系統無法使用。如需網路疑難排解的資訊，請參閱 CompuVerse 說明。
 .
 
 MessageId=1257
@@ -15761,7 +15761,7 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_ACCESS_DISABLED_BY_POLICY
 Language=English
-LiberNT cannot open this program because it has been prevented by a software restriction policy. For more information, open Event Viewer or contact your system administrator.
+CompuVerse cannot open this program because it has been prevented by a software restriction policy. For more information, open Event Viewer or contact your system administrator.
 .
 Language=Russian
 Эта программа заблокирована групповой политикой. За дополнительными сведениями обращайтесь к системному администратору.
@@ -15770,16 +15770,16 @@ Language=Polish
 Ten program jest blokowany przez zasady grupy. Aby uzyskać więcej informacji, otwórz Podgląd zdarzeń lub skontaktuj się z administratorem systemu.
 .
 Language=Romanian
-LiberNT cannot open this program because it has been prevented by a software restriction policy. For more information, open Event Viewer or contact your system administrator.
+CompuVerse cannot open this program because it has been prevented by a software restriction policy. For more information, open Event Viewer or contact your system administrator.
 .
 Language=Japanese
 このプログラムはグループ ポリシーでブロックされています。詳細については、システム管理者にお問い合わせください。
 .
 Language=Chinese
-LiberNT 无法打开此程序，因为它已被软件限制策略阻止。有关详细信息，请打开事件查看器或联系系统管理员。
+CompuVerse 无法打开此程序，因为它已被软件限制策略阻止。有关详细信息，请打开事件查看器或联系系统管理员。
 .
 Language=Taiwanese
-LiberNT 無法開啟此程式，因為它已遭到軟體限制原則封鎖。如需詳細資訊，請開啟事件檢視器或連絡您的系統管理員。
+CompuVerse 無法開啟此程式，因為它已遭到軟體限制原則封鎖。如需詳細資訊，請開啟事件檢視器或連絡您的系統管理員。
 .
 
 MessageId=1261
@@ -16177,25 +16177,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_ACCESS_DISABLED_WEBBLADE
 Language=English
-LiberNT cannot open this program since it has been disabled.
+CompuVerse cannot open this program since it has been disabled.
 .
 Language=Russian
-LiberNT не удается запустить эту программу, так как она отключена.
+CompuVerse не удается запустить эту программу, так как она отключена.
 .
 Language=Polish
-System LiberNT nie może otworzyć tego programu, ponieważ został on wyłączony.
+System CompuVerse nie może otworzyć tego programu, ponieważ został on wyłączony.
 .
 Language=Romanian
-LiberNT cannot open this program since it has been disabled.
+CompuVerse cannot open this program since it has been disabled.
 .
 Language=Japanese
-LiberNTが無効になっているため、このプログラムを開くことができません。
+CompuVerseが無効になっているため、このプログラムを開くことができません。
 .
 Language=Chinese
-LiberNT 无法打开此程序，因为它已被禁用。
+CompuVerse 无法打开此程序，因为它已被禁用。
 .
 Language=Taiwanese
-LiberNT 無法開啟此程式，因為它已被停用。
+CompuVerse 無法開啟此程式，因為它已被停用。
 .
 
 MessageId=1278
@@ -16203,25 +16203,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_ACCESS_DISABLED_WEBBLADE_TAMPER
 Language=English
-LiberNT cannot open this program because the license enforcement system has been tampered with or become corrupted.
+CompuVerse cannot open this program because the license enforcement system has been tampered with or become corrupted.
 .
 Language=Russian
-LiberNT не удается открыть эту программу, так как система учета лицензий изменена или повреждена.
+CompuVerse не удается открыть эту программу, так как система учета лицензий изменена или повреждена.
 .
 Language=Polish
-System LiberNT nie może otworzyć tego programu, ponieważ system wymuszania licencji został zmieniony lub uszkodzony.
+System CompuVerse nie może otworzyć tego programu, ponieważ system wymuszania licencji został zmieniony lub uszkodzony.
 .
 Language=Romanian
-LiberNT cannot open this program because the license enforcement system has been tampered with or become corrupted.
+CompuVerse cannot open this program because the license enforcement system has been tampered with or become corrupted.
 .
 Language=Japanese
-ライセンス実施システムが改ざんされたか破損しているため、LiberNT でこのプログラムを開くことができません。
+ライセンス実施システムが改ざんされたか破損しているため、CompuVerse でこのプログラムを開くことができません。
 .
 Language=Chinese
-LiberNT 无法打开此程序，因为许可证强制实施系统已被篡改或已损坏。
+CompuVerse 无法打开此程序，因为许可证强制实施系统已被篡改或已损坏。
 .
 Language=Taiwanese
-LiberNT 無法開啟此程式，因為授權強制執行系統已遭到竄改或已損毀。
+CompuVerse 無法開啟此程式，因為授權強制執行系統已遭到竄改或已損毀。
 .
 
 MessageId=1279
@@ -16710,7 +16710,7 @@ Language=Romanian
 An operation attempted to exceed an implementation-defined limit.
 .
 Language=Japanese
-サービス LiberNT 管理コンソール (MMC) スナップイン (services.msc) およびローカルセキュリティ設定MMCスナップイン (secpol.msc) を使用して、サービス構成とアカウント構成を表示できます。
+サービス CompuVerse 管理コンソール (MMC) スナップイン (services.msc) およびローカルセキュリティ設定MMCスナップイン (secpol.msc) を使用して、サービス構成とアカウント構成を表示できます。
 .
 Language=Chinese
 操作尝试超出实现定义的限制。
@@ -21040,25 +21040,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_INSTALL_SERVICE_FAILURE
 Language=English
-The LiberNT Installer service could not be accessed. This can occur if you are running LiberNT in safe mode, or if the LiberNT Installer is not correctly installed. Contact your support personnel for assistance.
+The CompuVerse Installer service could not be accessed. This can occur if you are running CompuVerse in safe mode, or if the CompuVerse Installer is not correctly installed. Contact your support personnel for assistance.
 .
 Language=Russian
-The LiberNT Installer service could not be accessed. This can occur if you are running LiberNT in safe mode, or if the LiberNT Installer is not correctly installed. Contact your support personnel for assistance.
+The CompuVerse Installer service could not be accessed. This can occur if you are running CompuVerse in safe mode, or if the CompuVerse Installer is not correctly installed. Contact your support personnel for assistance.
 .
 Language=Polish
-Nie można uzyskać dostępu do usługi Instalator LiberNT. Może mieć to miejsce, jeśli system LiberNT jest uruchomiony w trybie awaryjnym lub Instalator LiberNT jest niepoprawnie zainstalowany. Skontaktuj się z pomocą techniczną, aby uzyskać pomoc.
+Nie można uzyskać dostępu do usługi Instalator CompuVerse. Może mieć to miejsce, jeśli system CompuVerse jest uruchomiony w trybie awaryjnym lub Instalator CompuVerse jest niepoprawnie zainstalowany. Skontaktuj się z pomocą techniczną, aby uzyskać pomoc.
 .
 Language=Romanian
-The LiberNT Installer service could not be accessed. This can occur if you are running LiberNT in safe mode, or if the LiberNT Installer is not correctly installed. Contact your support personnel for assistance.
+The CompuVerse Installer service could not be accessed. This can occur if you are running CompuVerse in safe mode, or if the CompuVerse Installer is not correctly installed. Contact your support personnel for assistance.
 .
 Language=Japanese
-LiberNT Installer サービスにアクセスできませんでした。LiberNT Installerが正しくインストールされていない場合に発生する可能性があります。サポート担当者にお問い合わせください。
+CompuVerse Installer サービスにアクセスできませんでした。CompuVerse Installerが正しくインストールされていない場合に発生する可能性があります。サポート担当者にお問い合わせください。
 .
 Language=Chinese
-无法访问 LiberNT Installer 服务。如果您在安全模式下运行 LiberNT，或者未正确安装 LiberNT Installer，则可能会发生此问题。请与支持人员联系以获得帮助。
+无法访问 CompuVerse Installer 服务。如果您在安全模式下运行 CompuVerse，或者未正确安装 CompuVerse Installer，则可能会发生此问题。请与支持人员联系以获得帮助。
 .
 Language=Taiwanese
-無法存取 LiberNT Installer 服務。如果您在安全模式下執行 LiberNT，或者未正確安裝 LiberNT Installer，就可能會發生這個問題。請洽詢您的支援人員以取得協助。
+無法存取 CompuVerse Installer 服務。如果您在安全模式下執行 CompuVerse，或者未正確安裝 CompuVerse Installer，就可能會發生這個問題。請洽詢您的支援人員以取得協助。
 .
 
 MessageId=1602
@@ -21352,25 +21352,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_INSTALL_PACKAGE_VERSION
 Language=English
-This installation package cannot be installed by the LiberNT Installer service. You must install a LiberNT service pack that contains a newer version of the LiberNT Installer service.
+This installation package cannot be installed by the CompuVerse Installer service. You must install a CompuVerse service pack that contains a newer version of the CompuVerse Installer service.
 .
 Language=Russian
-This installation package cannot be installed by the LiberNT Installer service. You must install a LiberNT service pack that contains a newer version of the LiberNT Installer service.
+This installation package cannot be installed by the CompuVerse Installer service. You must install a CompuVerse service pack that contains a newer version of the CompuVerse Installer service.
 .
 Language=Polish
-Usługa Instalator LiberNT nie może zainstalować tego pakietu instalacyjnego. Musisz zainstalować dodatek LiberNT Service Pack, zawierający nowszą wersję usługi Instalator LiberNT.
+Usługa Instalator CompuVerse nie może zainstalować tego pakietu instalacyjnego. Musisz zainstalować dodatek CompuVerse Service Pack, zawierający nowszą wersję usługi Instalator CompuVerse.
 .
 Language=Romanian
-This installation package cannot be installed by the LiberNT Installer service. You must install a LiberNT service pack that contains a newer version of the LiberNT Installer service.
+This installation package cannot be installed by the CompuVerse Installer service. You must install a CompuVerse service pack that contains a newer version of the CompuVerse Installer service.
 .
 Language=Japanese
-このインストール パッケージは LiberNT Installer サービスではインストールできません。新しいバージョンのLiberNT Installerサービスが含まれているLiberNTサービスパックをインストールする必要があります。
+このインストール パッケージは CompuVerse Installer サービスではインストールできません。新しいバージョンのCompuVerse Installerサービスが含まれているCompuVerseサービスパックをインストールする必要があります。
 .
 Language=Chinese
-LiberNT Installer 服务无法安装此安装程序包。您必须安装包含较新版本 LiberNT Installer 服务的 LiberNT Service Pack。
+CompuVerse Installer 服务无法安装此安装程序包。您必须安装包含较新版本 CompuVerse Installer 服务的 CompuVerse Service Pack。
 .
 Language=Taiwanese
-LiberNT Installer 服務無法安裝此安裝套件。您必須安裝含有較新版本 LiberNT Installer 服務的 LiberNT Service Pack。
+CompuVerse Installer 服務無法安裝此安裝套件。您必須安裝含有較新版本 CompuVerse Installer 服務的 CompuVerse Service Pack。
 .
 
 MessageId=1614
@@ -21520,7 +21520,7 @@ Language=Romanian
 This installation package could not be opened. Verify that the package exists and that you can access it, or contact the application vendor to verify that this is a valid Windows Installer package.
 .
 Language=Japanese
-このインストール パッケージを開けませんでした。パッケージが存在し、アクセスできることを確認するか、アプリケーション ベンダーに問い合わせて、このパッケージが有効な LiberNT Installer パッケージであることを確認してください。
+このインストール パッケージを開けませんでした。パッケージが存在し、アクセスできることを確認するか、アプリケーション ベンダーに問い合わせて、このパッケージが有効な CompuVerse Installer パッケージであることを確認してください。
 .
 Language=Chinese
 无法打开此安装程序包。请验证该程序包是否存在且可以访问，或者与应用程序供应商联系，以验证这是有效的 Windows Installer 程序包。
@@ -21546,7 +21546,7 @@ Language=Romanian
 This installation package could not be opened. Contact the application vendor to verify that this is a valid Windows Installer package.
 .
 Language=Japanese
-このインストール パッケージを開けませんでした。アプリケーション ベンダーに連絡して、これが有効な LiberNT Installer パッケージであることを確認してください。
+このインストール パッケージを開けませんでした。アプリケーション ベンダーに連絡して、これが有効な CompuVerse Installer パッケージであることを確認してください。
 .
 Language=Chinese
 无法打开此安装程序包。请与应用程序供应商联系，以验证这是有效的 Windows Installer 程序包。
@@ -21560,25 +21560,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_INSTALL_UI_FAILURE
 Language=English
-There was an error starting the LiberNT Installer service user interface. Contact your support personnel.
+There was an error starting the CompuVerse Installer service user interface. Contact your support personnel.
 .
 Language=Russian
-There was an error starting the LiberNT Installer service user interface. Contact your support personnel.
+There was an error starting the CompuVerse Installer service user interface. Contact your support personnel.
 .
 Language=Polish
-Podczas uruchamiania interfejsu użytkownika usługi Instalator LiberNT wystąpił błąd. Skontaktuj się z personelem technicznym.
+Podczas uruchamiania interfejsu użytkownika usługi Instalator CompuVerse wystąpił błąd. Skontaktuj się z personelem technicznym.
 .
 Language=Romanian
-There was an error starting the LiberNT Installer service user interface. Contact your support personnel.
+There was an error starting the CompuVerse Installer service user interface. Contact your support personnel.
 .
 Language=Japanese
-LiberNT Installerサービスのユーザーインターフェイスの起動にエラーが発生しました。サポート担当者にお問い合わせください。
+CompuVerse Installerサービスのユーザーインターフェイスの起動にエラーが発生しました。サポート担当者にお問い合わせください。
 .
 Language=Chinese
-启动 LiberNT Installer 服务用户界面时出错。请与您的支持人员联系。
+启动 CompuVerse Installer 服务用户界面时出错。请与您的支持人员联系。
 .
 Language=Taiwanese
-啟動 LiberNT Installer 服務使用者介面時發生錯誤。請連絡您的支援人員。
+啟動 CompuVerse Installer 服務使用者介面時發生錯誤。請連絡您的支援人員。
 .
 
 MessageId=1622
@@ -21820,25 +21820,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_CREATE_FAILED
 Language=English
-The LiberNT Installer service failed to start. Contact your support personnel.
+The CompuVerse Installer service failed to start. Contact your support personnel.
 .
 Language=Russian
-The LiberNT Installer service failed to start. Contact your support personnel.
+The CompuVerse Installer service failed to start. Contact your support personnel.
 .
 Language=Polish
-Nie można uruchomić usługi Instalator LiberNT. Skontaktuj się z działem Pomocy technicznej.
+Nie można uruchomić usługi Instalator CompuVerse. Skontaktuj się z działem Pomocy technicznej.
 .
 Language=Romanian
-The LiberNT Installer service failed to start. Contact your support personnel.
+The CompuVerse Installer service failed to start. Contact your support personnel.
 .
 Language=Japanese
-LiberNT Installer サービスの起動に失敗しました。サポート担当者にお問い合わせください。
+CompuVerse Installer サービスの起動に失敗しました。サポート担当者にお問い合わせください。
 .
 Language=Chinese
-LiberNT Installer 服务启动失败。请与您的支持人员联系。
+CompuVerse Installer 服务启动失败。请与您的支持人员联系。
 .
 Language=Taiwanese
-LiberNT Installer 服務啟動失敗。請連絡您的支援人員。
+CompuVerse Installer 服務啟動失敗。請連絡您的支援人員。
 .
 
 MessageId=1632
@@ -21936,7 +21936,7 @@ Language=Romanian
 This patch package could not be opened. Verify that the patch package exists and that you can access it, or contact the application vendor to verify that this is a valid Windows Installer patch package.
 .
 Language=Japanese
-この更新パッケージを開けませんでした。更新パッケージが存在し、アクセスできることを確認するか、アプリケーション ベンダーに連絡して、この更新パッケージが有効な LiberNT Installer 更新パッケージであることを確認してください。
+この更新パッケージを開けませんでした。更新パッケージが存在し、アクセスできることを確認するか、アプリケーション ベンダーに連絡して、この更新パッケージが有効な CompuVerse Installer 更新パッケージであることを確認してください。
 .
 Language=Chinese
 无法打开此修补程序包。请验证该修补程序包是否存在且可以访问，或者与应用程序供应商联系，以验证这是有效的 Windows Installer 修补程序包。
@@ -21962,7 +21962,7 @@ Language=Romanian
 This patch package could not be opened. Contact the application vendor to verify that this is a valid Windows Installer patch package.
 .
 Language=Japanese
-この更新パッケージを開けませんでした。アプリケーション ベンダーに連絡して、これが有効な LiberNT Installer 更新パッケージであることを確認してください。
+この更新パッケージを開けませんでした。アプリケーション ベンダーに連絡して、これが有効な CompuVerse Installer 更新パッケージであることを確認してください。
 .
 Language=Chinese
 无法打开此修补程序包。请与应用程序供应商联系，以验证这是有效的 Windows Installer 修补程序包。
@@ -21976,25 +21976,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_PATCH_PACKAGE_UNSUPPORTED
 Language=English
-This patch package cannot be processed by the LiberNT Installer service. You must install a LiberNT service pack that contains a newer version of the LiberNT Installer service.
+This patch package cannot be processed by the CompuVerse Installer service. You must install a CompuVerse service pack that contains a newer version of the CompuVerse Installer service.
 .
 Language=Russian
-This patch package cannot be processed by the LiberNT Installer service. You must install a LiberNT service pack that contains a newer version of the LiberNT Installer service.
+This patch package cannot be processed by the CompuVerse Installer service. You must install a CompuVerse service pack that contains a newer version of the CompuVerse Installer service.
 .
 Language=Polish
-Usługa Instalator LiberNT nie może przetworzyć tego pakietu aktualizacji. Musisz zainstalować dodatek LiberNT Service Pack, zawierający nowszą wersję usługi Instalator LiberNT.
+Usługa Instalator CompuVerse nie może przetworzyć tego pakietu aktualizacji. Musisz zainstalować dodatek CompuVerse Service Pack, zawierający nowszą wersję usługi Instalator CompuVerse.
 .
 Language=Romanian
-This patch package cannot be processed by the LiberNT Installer service. You must install a LiberNT service pack that contains a newer version of the LiberNT Installer service.
+This patch package cannot be processed by the CompuVerse Installer service. You must install a CompuVerse service pack that contains a newer version of the CompuVerse Installer service.
 .
 Language=Japanese
-この更新パッケージは LiberNT Installer サービスで処理できません。新しいバージョンの LiberNT Installer サービスが含まれている LiberNT サービス パックをインストールする必要があります。
+この更新パッケージは CompuVerse Installer サービスで処理できません。新しいバージョンの CompuVerse Installer サービスが含まれている CompuVerse サービス パックをインストールする必要があります。
 .
 Language=Chinese
-LiberNT Installer 服务无法处理此修补程序包。您必须安装包含较新版本 LiberNT Installer 服务的 LiberNT Service Pack。
+CompuVerse Installer 服务无法处理此修补程序包。您必须安装包含较新版本 CompuVerse Installer 服务的 CompuVerse Service Pack。
 .
 Language=Taiwanese
-LiberNT Installer 服務無法處理此修補程式套件。您必須安裝含有較新版本 LiberNT Installer 服務的 LiberNT Service Pack。
+CompuVerse Installer 服務無法處理此修補程式套件。您必須安裝含有較新版本 CompuVerse Installer 服務的 CompuVerse Service Pack。
 .
 
 MessageId=1638
@@ -22040,7 +22040,7 @@ Language=Romanian
 Invalid command line argument. Consult the Windows Installer SDK for detailed command line help.
 .
 Language=Japanese
-コマンド ライン引数が無効です。コマンド ライン ヘルプの詳細については、LiberNT Installer SDK を参照してください。
+コマンド ライン引数が無効です。コマンド ライン ヘルプの詳細については、CompuVerse Installer SDK を参照してください。
 .
 Language=Chinese
 命令行参数无效。有关详细的命令行帮助，请查阅 Windows Installer SDK。
@@ -22106,25 +22106,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_PATCH_TARGET_NOT_FOUND
 Language=English
-The upgrade patch cannot be installed by the LiberNT Installer service because the program to be upgraded may be missing, or the upgrade patch may update a different version of the program. Verify that the program to be upgraded exists on your computer and that you have the correct upgrade patch.
+The upgrade patch cannot be installed by the CompuVerse Installer service because the program to be upgraded may be missing, or the upgrade patch may update a different version of the program. Verify that the program to be upgraded exists on your computer and that you have the correct upgrade patch.
 .
 Language=Russian
-The upgrade patch cannot be installed by the LiberNT Installer service because the program to be upgraded may be missing, or the upgrade patch may update a different version of the program. Verify that the program to be upgraded exists on your computer and that you have the correct upgrade patch.
+The upgrade patch cannot be installed by the CompuVerse Installer service because the program to be upgraded may be missing, or the upgrade patch may update a different version of the program. Verify that the program to be upgraded exists on your computer and that you have the correct upgrade patch.
 .
 Language=Polish
-Uaktualnienia nie można zainstalować przez usługę Instalator LiberNT, ponieważ nie ma programu do uaktualnienia albo uaktualnienie jest przeznaczone do innej wersji tego programu. Sprawdź, czy program, który ma być uaktualniony, znajduje się na dysku i czy masz prawidłowe uaktualnienie.
+Uaktualnienia nie można zainstalować przez usługę Instalator CompuVerse, ponieważ nie ma programu do uaktualnienia albo uaktualnienie jest przeznaczone do innej wersji tego programu. Sprawdź, czy program, który ma być uaktualniony, znajduje się na dysku i czy masz prawidłowe uaktualnienie.
 .
 Language=Romanian
-The upgrade patch cannot be installed by the LiberNT Installer service because the program to be upgraded may be missing, or the upgrade patch may update a different version of the program. Verify that the program to be upgraded exists on your computer and that you have the correct upgrade patch.
+The upgrade patch cannot be installed by the CompuVerse Installer service because the program to be upgraded may be missing, or the upgrade patch may update a different version of the program. Verify that the program to be upgraded exists on your computer and that you have the correct upgrade patch.
 .
 Language=Japanese
-アップグレード対象のプログラムが存在しないか、アップグレードによって異なるバージョンのプログラムが更新される可能性があるため、LiberNT Installerサービスによってアップグレードをインストールできません。アップグレードするプログラムがコンピュータに存在すること、および正しいアップグレードがあることを確認してください。
+アップグレード対象のプログラムが存在しないか、アップグレードによって異なるバージョンのプログラムが更新される可能性があるため、CompuVerse Installerサービスによってアップグレードをインストールできません。アップグレードするプログラムがコンピュータに存在すること、および正しいアップグレードがあることを確認してください。
 .
 Language=Chinese
-LiberNT Installer 服务无法安装升级修补程序，因为要升级的程序可能已丢失，或者升级修补程序可能更新该程序的不同版本。请验证要升级的程序是否存在于您的计算机上，以及您是否拥有正确的升级修补程序。
+CompuVerse Installer 服务无法安装升级修补程序，因为要升级的程序可能已丢失，或者升级修补程序可能更新该程序的不同版本。请验证要升级的程序是否存在于您的计算机上，以及您是否拥有正确的升级修补程序。
 .
 Language=Taiwanese
-LiberNT Installer 服務無法安裝升級修補程式，因為要升級的程式可能遺失，或升級修補程式可能會更新該程式的不同版本。請驗證您的電腦上是否存在要升級的程式，以及您是否有正確的升級修補程式。
+CompuVerse Installer 服務無法安裝升級修補程式，因為要升級的程式可能遺失，或升級修補程式可能會更新該程式的不同版本。請驗證您的電腦上是否存在要升級的程式，以及您是否有正確的升級修補程式。
 .
 
 MessageId=1643
@@ -22184,25 +22184,25 @@ Severity=Success
 Facility=System
 SymbolicName=ERROR_INSTALL_REMOTE_PROHIBITED
 Language=English
-The LiberNT Installer does not permit installation from a Remote Desktop Connection.
+The CompuVerse Installer does not permit installation from a Remote Desktop Connection.
 .
 Language=Russian
-The LiberNT Installer does not permit installation from a Remote Desktop Connection.
+The CompuVerse Installer does not permit installation from a Remote Desktop Connection.
 .
 Language=Polish
-Instalator LiberNT nie zezwala na instalację przy użyciu podłączania pulpitu zdalnego.
+Instalator CompuVerse nie zezwala na instalację przy użyciu podłączania pulpitu zdalnego.
 .
 Language=Romanian
-The LiberNT Installer does not permit installation from a Remote Desktop Connection.
+The CompuVerse Installer does not permit installation from a Remote Desktop Connection.
 .
 Language=Japanese
-LiberNT インストーラは、リモート デスクトップ接続からのインストールを許可しません。
+CompuVerse インストーラは、リモート デスクトップ接続からのインストールを許可しません。
 .
 Language=Chinese
-LiberNT 安装程序不允许从远程桌面连接进行安装。
+CompuVerse 安装程序不允许从远程桌面连接进行安装。
 .
 Language=Taiwanese
-LiberNT 安裝程式不允許從遠端桌面連線進行安裝。
+CompuVerse 安裝程式不允許從遠端桌面連線進行安裝。
 .
 
 MessageId=1654
@@ -25342,7 +25342,7 @@ Language=Romanian
 The error specified is not a valid Windows RPC error code.
 .
 Language=Japanese
-指定されたエラーは有効な LiberNT RPC エラーコードではありません。
+指定されたエラーは有効な CompuVerse RPC エラーコードではありません。
 .
 Language=Chinese
 指定的错误不是有效的 Windows RPC 错误代码。
@@ -32676,7 +32676,7 @@ Language=Romanian
 This computer cannot be made a member of a cluster because it does not have the correct version of Windows installed.
 .
 Language=Japanese
-このコンピュータには正しいバージョンのLiberNTがインストールされていないため、クラスタのメンバにできません。
+このコンピュータには正しいバージョンのCompuVerseがインストールされていないため、クラスタのメンバにできません。
 .
 Language=Chinese
 此计算机无法成为群集的成员，因为它没有安装正确版本的 Windows。
@@ -32806,7 +32806,7 @@ Language=Romanian
 One or more nodes in the cluster are running a version of Windows that does not support this operation.
 .
 Language=Japanese
-クラスタ内の1つまたは複数のノードで、この操作をサポートしないバージョンのLiberNTが実行されています。
+クラスタ内の1つまたは複数のノードで、この操作をサポートしないバージョンのCompuVerseが実行されています。
 .
 Language=Chinese
 群集中的一个或多个节点正在运行不支持此操作的 Windows 版本。
@@ -41727,7 +41727,7 @@ Language=Romanian
 The directory cannot validate the proposed naming context name because it does not hold a replica of the naming context above the proposed naming context. Please ensure that the domain naming master role is held by a server that is configured as a global catalog server, and that the server is up to date with its replication partners. (Applies only to Windows 2000 Domain Naming masters)
 .
 Language=Japanese
-ディレクトリが提案されたネーミング コンテキストの上のネーミング コンテキストのレプリカを保持していないため、提案されたネーミング コンテキスト名を検証できません。グローバルカタログサーバーとして構成されているサーバーによってドメインネーミングマスターの役割が保持され、そのサーバーがレプリケーションパートナーと最新であることを確認してください。 (LiberNT 2000ドメイン ネーミング マスターにのみ適用されます) 。
+ディレクトリが提案されたネーミング コンテキストの上のネーミング コンテキストのレプリカを保持していないため、提案されたネーミング コンテキスト名を検証できません。グローバルカタログサーバーとして構成されているサーバーによってドメインネーミングマスターの役割が保持され、そのサーバーがレプリケーションパートナーと最新であることを確認してください。 (CompuVerse 2000ドメイン ネーミング マスターにのみ適用されます) 。
 .
 Language=Chinese
 目录无法验证所建议的命名上下文名称，因为它没有保存所建议命名上下文之上的命名上下文的副本。请确保域命名主机角色由配置为全局编录服务器的服务器担任，并且该服务器与其复制伙伴保持同步。（仅适用于 Windows 2000 域命名主机）
@@ -42463,7 +42463,7 @@ Language=Romanian
 Only DSAs configured to be Global Catalog servers should be allowed to hold the Domain Naming Master FSMO role. (Applies only to Windows 2000 servers)
 .
 Language=Japanese
-グローバルカタログサーバーとして構成されたDSAのみがドメインネーミングマスターFSMOロールを保持できます。 (LiberNT 2000サーバーにのみ適用されます) 。
+グローバルカタログサーバーとして構成されたDSAのみがドメインネーミングマスターFSMOロールを保持できます。 (CompuVerse 2000サーバーにのみ適用されます) 。
 .
 Language=Chinese
 只应允许配置为全局编录服务器的 DSA 持有域命名主机 FSMO 角色。（仅适用于 Windows 2000 服务器）
@@ -47272,7 +47272,7 @@ Language=Romanian
 The application directory partition operation failed. The domain controller holding the domain naming master role is down or unable to service the request or is not running Windows Server 2003.
 .
 Language=Japanese
-ドメインネーミングマスターFSMOロールに到達できなかったため、操作は失敗しました。ドメイン ネーミング マスター FSMO ロールを保持するドメイン コントローラーがダウンしているか、要求を処理できないか、LiberNT Server 2003 以降が実行されていません。
+ドメインネーミングマスターFSMOロールに到達できなかったため、操作は失敗しました。ドメイン ネーミング マスター FSMO ロールを保持するドメイン コントローラーがダウンしているか、要求を処理できないか、CompuVerse Server 2003 以降が実行されていません。
 .
 Language=Chinese
 应用程序目录分区操作失败。持有域命名主机角色的域控制器已关闭或无法处理该请求，或者未运行 Windows Server 2003。
@@ -48286,7 +48286,7 @@ Language=Romanian
 A Windows Sockets implementation may have a limit on the number of applications that may use it simultaneously.
 .
 Language=Japanese
-LiberNT ソケットの実装では、同時に使用できるアプリケーションの数に制限がある場合があります。
+CompuVerse ソケットの実装では、同時に使用できるアプリケーションの数に制限がある場合があります。
 .
 Language=Chinese
 Windows 套接字实现可能对同时可以使用的应用程序数量有所限制。
@@ -48442,7 +48442,7 @@ Language=Romanian
 The Windows Sockets version requested is not supported.
 .
 Language=Japanese
-要求された LiberNT ソケットのバージョンはサポートされていません。
+要求された CompuVerse ソケットのバージョンはサポートされていません。
 .
 Language=Chinese
 不支持请求的 Windows 套接字版本。
@@ -52264,7 +52264,7 @@ Language=Romanian
 The lifetime value received in the Responder Lifetime Notify is below the Windows 2000 configured minimum value. Please fix the policy on the peer machine.
 .
 Language=Japanese
-レスポンダライフタイム通知で受信したライフタイム値が、LiberNT 2000で設定されている最小値を下回っています。対向マシンのポリシーを修正してください。
+レスポンダライフタイム通知で受信したライフタイム値が、CompuVerse 2000で設定されている最小値を下回っています。対向マシンのポリシーを修正してください。
 .
 Language=Chinese
 在响应方生存期通知中收到的生存期值低于 Windows 2000 配置的最小值。请修复对等计算机上的策略。

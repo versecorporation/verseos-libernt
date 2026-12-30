@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HAL
+ * PROJECT:     CompuVerse HAL
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Apple silicon system restart through the SoC watchdog
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

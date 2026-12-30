@@ -1,7 +1,7 @@
 /*
- * PROJECT:     LiberNT WinUSB
+ * PROJECT:     CompuVerse WinUSB
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
- * PURPOSE:     WinUSB API on top of the LiberNT winusb.sys driver
+ * PURPOSE:     WinUSB API on top of the CompuVerse winusb.sys driver
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
  */
 

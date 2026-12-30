@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HAL
+ * PROJECT:     CompuVerse HAL
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Raspberry Pi 5 (BCM2712) PCI configuration-space backend: the
  *              firmware MCFG windows decode only function xx:00.0

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel Streaming User Library
+ * PROJECT:     CompuVerse Kernel Streaming User Library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Opens pins, clocks, allocators and nodes of streaming drivers
  * COPYRIGHT:   Copyright 2026 LiberNT

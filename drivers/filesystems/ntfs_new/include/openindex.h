@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NTFS file system driver
+ * PROJECT:     CompuVerse NTFS file system driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Index named descendants and file ID opens for rename
  * COPYRIGHT:   Copyright 2026 LiberNT

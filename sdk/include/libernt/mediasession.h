@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Shell
+ * PROJECT:     CompuVerse Shell
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Media session windows shared by applications and the shell media controls
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -7,22 +7,22 @@
 
 #pragma once
 
-#define MEDIA_SESSION_CLASS L"LiberNTMediaSession"
-#define MEDIA_SESSION_STATUS L"LiberNTMediaStatus"
-#define MEDIA_SESSION_TICK L"LiberNTMediaTick"
-#define MEDIA_SESSION_TYPE L"LiberNTMediaType"
-#define MEDIA_SESSION_CONTROLS L"LiberNTMediaControls"
-#define MEDIA_SESSION_START L"LiberNTMediaStart"
-#define MEDIA_SESSION_LENGTH L"LiberNTMediaLength"
-#define MEDIA_SESSION_MIN_SEEK L"LiberNTMediaMinSeek"
-#define MEDIA_SESSION_MAX_SEEK L"LiberNTMediaMaxSeek"
-#define MEDIA_SESSION_POSITION L"LiberNTMediaPosition"
-#define MEDIA_SESSION_POSITION_TICK L"LiberNTMediaPositionTick"
-#define MEDIA_SESSION_SHUFFLE L"LiberNTMediaShuffle"
-#define MEDIA_SESSION_REPEAT L"LiberNTMediaRepeat"
-#define MEDIA_SESSION_RATE L"LiberNTMediaRate"
+#define MEDIA_SESSION_CLASS L"CompuVerseMediaSession"
+#define MEDIA_SESSION_STATUS L"CompuVerseMediaStatus"
+#define MEDIA_SESSION_TICK L"CompuVerseMediaTick"
+#define MEDIA_SESSION_TYPE L"CompuVerseMediaType"
+#define MEDIA_SESSION_CONTROLS L"CompuVerseMediaControls"
+#define MEDIA_SESSION_START L"CompuVerseMediaStart"
+#define MEDIA_SESSION_LENGTH L"CompuVerseMediaLength"
+#define MEDIA_SESSION_MIN_SEEK L"CompuVerseMediaMinSeek"
+#define MEDIA_SESSION_MAX_SEEK L"CompuVerseMediaMaxSeek"
+#define MEDIA_SESSION_POSITION L"CompuVerseMediaPosition"
+#define MEDIA_SESSION_POSITION_TICK L"CompuVerseMediaPositionTick"
+#define MEDIA_SESSION_SHUFFLE L"CompuVerseMediaShuffle"
+#define MEDIA_SESSION_REPEAT L"CompuVerseMediaRepeat"
+#define MEDIA_SESSION_RATE L"CompuVerseMediaRate"
 
-#define MEDIA_SESSION_REQUEST_MESSAGE L"LiberNTMediaRequest"
+#define MEDIA_SESSION_REQUEST_MESSAGE L"CompuVerseMediaRequest"
 
 typedef enum _MEDIA_SESSION_REQUEST
 {

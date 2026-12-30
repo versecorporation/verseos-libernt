@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT BCM2711 V3D
+ * PROJECT:     CompuVerse BCM2711 V3D
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Hardware state owned by the render adapter while it is started
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -7,7 +7,7 @@ ReactOS FreeType is a slightly hacked version of FreeType. See also the original
 - https://freetype.org/
 - https://sourceforge.net/projects/freetype/files/freetype2/
 
-## LiberNT FreeType 2.15.0
+## CompuVerse FreeType 2.15.0
 
 - The hvf, sdf and svg modules and the VARC table support are not built.
 - Both rasterizers always take their render pool from the heap.

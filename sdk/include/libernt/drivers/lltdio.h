@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT LLTD
+ * PROJECT:     CompuVerse LLTD
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     lltdio.sys control interface for LLTD QoS controllers
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

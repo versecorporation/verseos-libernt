@@ -15,7 +15,7 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_USAGE "提供 LiberNT 命令的帮助信息。\n\n\
+    IDS_USAGE "提供 CompuVerse 命令的帮助信息。\n\n\
 HELP [command]\n\n\
   command - 显示此命令的帮助信息。\n"
     IDS_ASSOC "Manage file name associations."

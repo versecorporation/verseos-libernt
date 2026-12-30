@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Native WiFi (802.11) stack
+ * PROJECT:     CompuVerse Native WiFi (802.11) stack
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Power saving level from the wireless adapter power setting
  * COPYRIGHT:   Copyright 2026 LiberNT

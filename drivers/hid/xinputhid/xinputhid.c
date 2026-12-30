@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT XInput HID filter
+ * PROJECT:     CompuVerse XInput HID filter
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Names a Bluetooth gamepad as one that XInput reads
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NT Virtual Memory Subsystem
+ * PROJECT:     CompuVerse NT Virtual Memory Subsystem
  * FILE:        ntoskrnl/nvs/arch/ppc/hardware.h
  * PURPOSE:     Windows NT PowerPC page-table entry helpers
  *

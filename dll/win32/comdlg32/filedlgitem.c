@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Common Dialogs
+ * PROJECT:     CompuVerse Common Dialogs
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Shows GetOpenFileName and GetSaveFileName through the item dialog
  * COPYRIGHT:   Copyright 2026 mikuta0407 <mikuta0407@mikuta0407.net>

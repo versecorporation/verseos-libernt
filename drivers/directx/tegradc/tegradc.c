@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Tegra display miniport
+ * PROJECT:     CompuVerse Tegra display miniport
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Tegra 3 display platform provider: firmware scanout, panel backlight and display power
  * COPYRIGHT:   Copyright 2026 LiberNT

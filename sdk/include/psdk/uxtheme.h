@@ -437,7 +437,7 @@ THEMEAPI GetThemeAnimationProperty(HTHEME hTheme, int iStoryboardId, int iTarget
 THEMEAPI GetThemeAnimationTransform(HTHEME hTheme, int iStoryboardId, int iTargetId, DWORD dwTransformIndex, TA_TRANSFORM *pTransform, DWORD cbSize, DWORD *pcbSizeOut);
 THEMEAPI GetThemeTimingFunction(HTHEME hTheme, int iTimingFunctionId, TA_TIMINGFUNCTION *pTimingFunction, DWORD cbSize, DWORD *pcbSizeOut);
 
-/* TODO: LiberNT does not implement the functions below yet */
+/* TODO: CompuVerse does not implement the functions below yet */
 BOOL WINAPI BeginPanningFeedback(HWND hwnd);
 BOOL WINAPI EndPanningFeedback(HWND hwnd, BOOL fAnimateBack);
 HRESULT SetWindowThemeNonClientAttributes(HWND hwnd, DWORD dwMask, DWORD dwAttributes);

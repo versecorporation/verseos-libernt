@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT serial driver
+ * PROJECT:     CompuVerse serial driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Byte-spaced UART interrupts, flow control and transfer arithmetic
  * COPYRIGHT:   Copyright 2026 LiberNT

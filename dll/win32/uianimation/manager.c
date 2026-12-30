@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Windows Animation
+ * PROJECT:     CompuVerse Windows Animation
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Animation manager, animation variables and storyboards
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

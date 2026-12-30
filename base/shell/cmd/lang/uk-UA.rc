@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Command Processor
+ * PROJECT:     CompuVerse Command Processor
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     Ukrainian (Ukraine) resources
  */
@@ -284,8 +284,8 @@ EXIT\t\tЗакриття CMD\n\
     WCMD_ANYKEY, "Натисніть будь-яку клавішу для продовження... "
     WCMD_CONSTITLE, "Командний рядок Wine"
     WCMD_VERSION, "Microsoft Windows [Version %1!S!]\n"
-    WCMD_BANNER, "LiberNT [Версія %1!S! %2!S!]\n\
-(C) Авторські права %3!S! LiberNT Team.\n"
+    WCMD_BANNER, "CompuVerse [Версія %1!S! %2!S!]\n\
+(C) Авторські права %3!S! CompuVerse Team.\n"
     WCMD_MOREPROMPT, "Далі? "
     WCMD_LINETOOLONG, "Введений рядок занадто довгий.\n"
     WCMD_VOLUMELABEL, "Том на диску %1!c! має мітку %2\n"

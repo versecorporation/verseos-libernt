@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel
+ * PROJECT:     CompuVerse Kernel
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     The debugger's checks of itself: selftest
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -1063,7 +1063,7 @@ KdbpTestMoreMemory(VOID)
 
     KdbpTestPrepareMemory();
     KdbpTestFormat(Line, "db 0x%p 8", &KdbpTestBytes[32]);
-    KdbpTestCommand(Line, " LiberNT.\n", NULL);
+    KdbpTestCommand(Line, " CompuVerse.\n", NULL);
     KdbpTestFormat(Line, "dc 0x%p 1", KdbpTestBytes);
     KdbpTestCommand(Line, "5aa51110", NULL);
     KdbpTestFormat(Line, "dc 0x%p 1", &KdbpTestBytes[32]);

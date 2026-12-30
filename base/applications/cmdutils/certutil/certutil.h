@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT certutil
+ * PROJECT:     CompuVerse certutil
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Shared declarations of the CertUtil verbs
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

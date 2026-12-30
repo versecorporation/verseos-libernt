@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Performance Data Helper
+ * PROJECT:     CompuVerse Performance Data Helper
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Build the paths of counters
  * COPYRIGHT:   Copyright 2026 LiberNT

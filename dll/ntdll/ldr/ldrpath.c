@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NT User-Mode Library
+ * PROJECT:     CompuVerse NT User-Mode Library
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     DLL directories and the search paths built from them
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Winsock service provider
+ * PROJECT:     CompuVerse Winsock service provider
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Winsock status translation and shutdown completion
  * COPYRIGHT:   Copyright 2026 LiberNT

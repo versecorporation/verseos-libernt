@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Ancillary Function Driver
+ * PROJECT:     CompuVerse Ancillary Function Driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Stream state checks for connect and shutdown
  * COPYRIGHT:   Copyright 2026 LiberNT

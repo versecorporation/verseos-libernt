@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Audio Content Rights
+ * PROJECT:     CompuVerse Audio Content Rights
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Rights of audio streams, and who has to know about them
  * COPYRIGHT:   Copyright 2026 LiberNT

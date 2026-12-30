@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT qWAVE
+ * PROJECT:     CompuVerse qWAVE
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Kernel-only requests that mark a socket's traffic for a QoS flow
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

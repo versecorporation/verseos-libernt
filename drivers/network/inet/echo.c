@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT TCP/IP protocol driver
+ * PROJECT:     CompuVerse TCP/IP protocol driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Correlate IPv4 echo requests with replies, ICMP errors, cancellation and timeout
  * COPYRIGHT:   Copyright 2026 LiberNT

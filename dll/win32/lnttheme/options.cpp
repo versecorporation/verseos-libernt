@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT theme engine
+ * PROJECT:     CompuVerse theme engine
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The user's own settings on top of each theme
  * COPYRIGHT:   Copyright 2026 Eitan Hadar

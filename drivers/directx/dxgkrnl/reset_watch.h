@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT graphics kernel
+ * PROJECT:     CompuVerse graphics kernel
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Read a scheduler engine's timeout interval under the provider lock
  * COPYRIGHT:   Copyright 2026 LiberNT

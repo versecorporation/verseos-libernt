@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Windows Event Log API
+ * PROJECT:     CompuVerse Windows Event Log API
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Element tree of a classic event record
  * COPYRIGHT:   Copyright 2026 LiberNT

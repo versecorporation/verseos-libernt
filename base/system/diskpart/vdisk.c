@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT DiskPart
+ * PROJECT:     CompuVerse DiskPart
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Virtual disk commands
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NTFS tests
+ * PROJECT:     CompuVerse NTFS tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Verify that wrong sizes and flags in the metadata of a volume are refused where they are used
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

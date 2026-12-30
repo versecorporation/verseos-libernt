@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT BCM2711 V3D
+ * PROJECT:     CompuVerse BCM2711 V3D
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Describe native V3D bin and render queues
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -2,7 +2,7 @@
 
 > **English** | [中文](translations/zh-CN/CONTRIBUTING.md) | [Français](translations/fr-FR/CONTRIBUTING.md) | [Español](translations/es-ES/CONTRIBUTING.md) | [日本語](translations/ja-JP/CONTRIBUTING.md) | [العربية](translations/ar-MA/CONTRIBUTING.md) | [Українська](translations/uk-UA/CONTRIBUTING.md)
 
-LiberNT welcomes bug reports, tests, fixes, new features and documentation. This page explains how to send your work. The engineering rules every change follows are in [AGENTS.md](AGENTS.md), and they apply to human contributors and AI tools alike.
+CompuVerse welcomes bug reports, tests, fixes, new features and documentation. This page explains how to send your work. The engineering rules every change follows are in [AGENTS.md](AGENTS.md), and they apply to human contributors and AI tools alike.
 
 - [What To Do?](#what-to-do)
 - [How To Contribute?](#how-to-contribute)
@@ -12,16 +12,16 @@ LiberNT welcomes bug reports, tests, fixes, new features and documentation. This
 **Legal notice:** If you have seen proprietary Microsoft Windows source code, your contribution won't be accepted because of potential copyright violation. Before contributing, you must affirm that the following is true:
 >I hereby swear that I have not used nor seen the source code to any version of the Windows operating system
 >nor any Microsoft product that may be related to the proposed project that is under a license incompatible
->with contribution to LiberNT, including but not limited to the leaked Windows NT 3.5, NT 4 and 2000 source code
+>with contribution to CompuVerse, including but not limited to the leaked Windows NT 3.5, NT 4 and 2000 source code
 >and the Windows Research Kernel.
 
-LiberNT is built clean-room: from the Windows SDK and WDK headers, Windows 11 public symbols, Microsoft documentation and black-box runs on Windows 11. See [Sources of truth](AGENTS.md#sources-of-truth) for what may and may not be used.
+CompuVerse is built clean-room: from the Windows SDK and WDK headers, Windows 11 public symbols, Microsoft documentation and black-box runs on Windows 11. See [Sources of truth](AGENTS.md#sources-of-truth) for what may and may not be used.
 
 ## What To Do?
 
 ### Report bugs
 
-Report bugs in [Issues](https://github.com/LiberNT/LiberNT/issues). Give the architecture (amd64, i386, arm64 or riscv64), the build type, the commit you built and the steps that lead to the problem. A debug log from the serial port helps a lot.
+Report bugs in [Issues](https://github.com/CompuVerse/CompuVerse/issues). Give the architecture (amd64, i386, arm64 or riscv64), the build type, the commit you built and the steps that lead to the problem. A debug log from the serial port helps a lot.
 
 ### Fix bugs
 
@@ -29,15 +29,15 @@ Fix the underlying behavior, not the symptom, and make the smallest correct chan
 
 ### Fix tests
 
-Tests check LiberNT against Windows behavior. Many of them are not clean on Windows 11 either, so before changing LiberNT to satisfy a test, run the same test on Windows 11 and compare the results check by check. If Windows 11 fails a check too, the expectation is the bug. See [Testing against Windows 11](AGENTS.md#testing-against-windows-11).
+Tests check CompuVerse against Windows behavior. Many of them are not clean on Windows 11 either, so before changing CompuVerse to satisfy a test, run the same test on Windows 11 and compare the results check by check. If Windows 11 fails a check too, the expectation is the bug. See [Testing against Windows 11](AGENTS.md#testing-against-windows-11).
 
-### Test LiberNT
+### Test CompuVerse
 
-Run LiberNT in a virtual machine or on real hardware and report what breaks. Real hardware matters most for drivers: a virtual machine proves only that a driver installs and loads.
+Run CompuVerse in a virtual machine or on real hardware and report what breaks. Real hardware matters most for drivers: a virtual machine proves only that a driver installs and loads.
 
 ### Implement new things
 
-Windows 11 is the compatibility reference. Before starting a larger piece of work, ask in [Issues](https://github.com/LiberNT/LiberNT/issues) or on [Discord](https://discord.gg/ETvp4kxHDZ) whether someone is already working on it.
+Windows 11 is the compatibility reference. Before starting a larger piece of work, ask in [Issues](https://github.com/CompuVerse/CompuVerse/issues) or on [Discord](https://discord.gg/ETvp4kxHDZ) whether someone is already working on it.
 
 ### Write documentation
 
@@ -45,7 +45,7 @@ Guides and design notes go in [docs](docs/README.md), and the [Wiki](https://lib
 
 ### Third-party code
 
-Components synchronised with Wine are listed in [media/doc/WINESYNC.txt](media/doc/WINESYNC.txt), and other third-party code in [media/doc/3rd Party Files.txt](media/doc/3rd%20Party%20Files.txt). Keep LiberNT changes to that code under `#ifdef __LIBERNT__`, with the original code in the `#else` branch, so the next synchronisation keeps them.
+Components synchronised with Wine are listed in [media/doc/WINESYNC.txt](media/doc/WINESYNC.txt), and other third-party code in [media/doc/3rd Party Files.txt](media/doc/3rd%20Party%20Files.txt). Keep CompuVerse changes to that code under `#ifdef __LIBERNT__`, with the original code in the `#else` branch, so the next synchronisation keeps them.
 
 ## How To Contribute?
 
@@ -59,7 +59,7 @@ Before you open it:
 
 - Build amd64, i386 and arm64, not only the architecture you work on.
 - Boot or run the tests that cover your change, and say in the pull request what you ran.
-- Put a table of those tests in the description, from runs of the same test binary: Windows 11, LiberNT before your change and LiberNT after it, each cell as `checks / failures`, for example `3 / 2`. "Before" must show the bug. Keep the Windows 11 column even when a test cannot run there, and write why in its cell, for example `n/a (host-native)`.
+- Put a table of those tests in the description, from runs of the same test binary: Windows 11, CompuVerse before your change and CompuVerse after it, each cell as `checks / failures`, for example `3 / 2`. "Before" must show the bug. Keep the Windows 11 column even when a test cannot run there, and write why in its cell, for example `n/a (host-native)`.
 - Keep architecture-specific code in the architecture layer. See [Architecture neutrality](AGENTS.md#architecture-neutrality).
 
 A bot checks the title, the commit messages, the test table and the AI assistance section of every pull request, and requests changes until they follow these rules.
@@ -98,11 +98,11 @@ You keep the copyright on what you write. LiberNT has no copyright assignment an
 - Keep the licence of the files you change. Code inherited from ReactOS keeps the licence stated in its header.
 - Never copy code whose licence is incompatible with the GNU GPL 3.0, and never copy GPL code from Linux.
 
-See [CREDITS.md](CREDITS.md) for the people behind LiberNT and ReactOS.
+See [CREDITS.md](CREDITS.md) for the people behind CompuVerse and ReactOS.
 
 ## Where To Start?
 
-- Look at the open [Issues](https://github.com/LiberNT/LiberNT/issues).
+- Look at the open [Issues](https://github.com/CompuVerse/CompuVerse/issues).
 - Find a test that fails, compare it with Windows 11, and make it pass.
 - Read the [Wiki](https://libernt.com/wiki/) for guides and design notes.
 - Ask for help on [Discord](https://discord.gg/ETvp4kxHDZ) or [Matrix](https://matrix.to/#/#libernt:matrix.org).

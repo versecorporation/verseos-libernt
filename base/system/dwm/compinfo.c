@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Desktop Window Manager
+ * PROJECT:     CompuVerse Desktop Window Manager
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Publishes the renderer of the Direct3D compositor in the registry
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

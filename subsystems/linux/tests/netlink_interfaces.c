@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Linux subsystem tests
+ * PROJECT:     CompuVerse Linux subsystem tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Check interface and address dumps in a dual-NIC ARM64 guest
  * COPYRIGHT:   Copyright 2026 LiberNT

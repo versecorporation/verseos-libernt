@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT DirectX Graphics Kernel
+ * PROJECT:     CompuVerse DirectX Graphics Kernel
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Composition surface objects
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

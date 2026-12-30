@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT BCM2711 V3D
+ * PROJECT:     CompuVerse BCM2711 V3D
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Allocate and describe the Pi 4 render adapter's first VidMm segment
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

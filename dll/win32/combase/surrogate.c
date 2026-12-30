@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT combase
+ * PROJECT:     CompuVerse combase
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Tells a surrogate process that no client uses its objects any more
  * COPYRIGHT:   Copyright 2026 LiberNT

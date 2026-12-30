@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Setup Library
+ * PROJECT:     CompuVerse Setup Library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     UEFI boot files of the system partition
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

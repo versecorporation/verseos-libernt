@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT UDF file system driver
+ * PROJECT:     CompuVerse UDF file system driver
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Fast I/O and the cache manager's callbacks
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT graphics kernel
+ * PROJECT:     CompuVerse graphics kernel
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Apply kernel compositor grants and account for committed flips
  * COPYRIGHT:   Copyright 2026 LiberNT

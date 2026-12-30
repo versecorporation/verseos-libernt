@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT DXGI
+ * PROJECT:     CompuVerse DXGI
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Swap chain argument rules and frame statistics shared by the Direct3D runtimes
  * COPYRIGHT:   Copyright 2026 LiberNT

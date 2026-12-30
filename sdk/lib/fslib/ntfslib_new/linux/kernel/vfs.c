@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: MIT
 /*
- * PROJECT:     LiberNT NTFS library
+ * PROJECT:     CompuVerse NTFS library
  * LICENSE:     MIT (https://spdx.org/licenses/MIT)
  * PURPOSE:     Linux VFS glue for the NTFS core
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

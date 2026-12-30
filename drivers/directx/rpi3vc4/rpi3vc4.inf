@@ -1,4 +1,4 @@
-; PROJECT:     LiberNT Raspberry Pi 3 VC4 WDDM miniport
+; PROJECT:     CompuVerse Raspberry Pi 3 VC4 WDDM miniport
 ; LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 ; COPYRIGHT:   Copyright 2026 Ahmed Arif <arif193@gmail.com>
 
@@ -7,7 +7,7 @@ Signature="$Windows NT$"
 LayoutFile=layout.inf
 Class=Display
 ClassGUID={4D36E968-E325-11CE-BFC1-08002BE10318}
-Provider=%LiberNT%
+Provider=%CompuVerse%
 DriverVer=08/31/2026,2.0.0.0
 
 [DestinationDirs]
@@ -15,13 +15,13 @@ DefaultDestDir=12
 Rpi3Vc4.Miniport_CopyFiles=12
 
 [Manufacturer]
-%LiberNT%=LiberNT,NTarm,NTarm64
+%CompuVerse%=CompuVerse,NTarm,NTarm64
 
-[LiberNT.NTarm]
+[CompuVerse.NTarm]
 %Rpi3Vc4.DeviceDesc%=Rpi3Vc4_Install,ACPI\BCM2850
 %Rpi3Vc4.DeviceDesc%=Rpi3Vc4_Install,FDT\brcm_vc4-v3d
 
-[LiberNT.NTarm64]
+[CompuVerse.NTarm64]
 %Rpi3Vc4.DeviceDesc%=Rpi3Vc4_Install,ACPI\BCM2850
 %Rpi3Vc4.DeviceDesc%=Rpi3Vc4_Install,FDT\brcm_vc4-v3d
 
@@ -56,7 +56,7 @@ ServiceBinary=%12%\rpi3vc4.sys
 LoadOrderGroup=Video
 
 [Strings]
-LiberNT="CompuVerse"
+CompuVerse="CompuVerse"
 Rpi3Vc4.DeviceDesc="Raspberry Pi 3 VC4 Display (WDDM)"
 Rpi3Vc4.ServiceDesc="CompuVerse Raspberry Pi 3 VC4 WDDM Driver"
 REG_MULTI_SZ=0x00010000

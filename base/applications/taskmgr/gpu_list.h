@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Task Manager
+ * PROJECT:     CompuVerse Task Manager
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Choice of the GPUs and engines the Performance page shows
  * COPYRIGHT:   Copyright 2026 LiberNT

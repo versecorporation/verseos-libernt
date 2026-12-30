@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Plug and Play Manager
+ * PROJECT:     CompuVerse Plug and Play Manager
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Disables a device and enables it again
  * COPYRIGHT:   Copyright 2026 LiberNT

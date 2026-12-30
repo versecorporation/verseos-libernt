@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NTFS File System Driver
+ * PROJECT:     CompuVerse NTFS File System Driver
  * LICENSE:     MIT (https://spdx.org/licenses/MIT)
  * PURPOSE:     Release the context of a file object at its last reference
  * COPYRIGHT:   Copyright 2026 LiberNT

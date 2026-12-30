@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Command Utilities
+ * PROJECT:     CompuVerse Command Utilities
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Detect unmarked Unicode input for FIND and MORE
  * COPYRIGHT:   Copyright 2026 LiberNT

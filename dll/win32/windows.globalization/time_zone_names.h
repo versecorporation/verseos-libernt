@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Windows.Globalization
+ * PROJECT:     CompuVerse Windows.Globalization
  * LICENSE:     Unicode-3.0 (https://spdx.org/licenses/Unicode-3.0)
  * PURPOSE:     IANA time zone names of the Windows time zones, from Unicode CLDR 48
  * COPYRIGHT:   Copyright (C) 1991-2025 Unicode, Inc.

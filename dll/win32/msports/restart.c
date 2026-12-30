@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Ports class installer
+ * PROJECT:     CompuVerse Ports class installer
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Publish a newly assigned name on an already running serial port
  * COPYRIGHT:   Copyright 2026 LiberNT

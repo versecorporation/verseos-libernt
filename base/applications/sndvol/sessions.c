@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Volume Mixer
+ * PROJECT:     CompuVerse Volume Mixer
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Finds the default sound device and the sessions that play on it
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT DDK
+ * PROJECT:     CompuVerse DDK
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Broadcast driver architecture: the routines of bdasup.sys
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Security Host
+ * PROJECT:     CompuVerse Security Host
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Event trace provider and session security descriptors
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

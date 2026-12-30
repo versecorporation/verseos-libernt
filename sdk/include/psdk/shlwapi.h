@@ -1471,7 +1471,7 @@ HRESULT STDAPICALLTYPE IStream_ReadStr(IStream *pstm, PWSTR *ppsz);
 HRESULT STDAPICALLTYPE IStream_WriteStr(IStream *pstm, PCWSTR psz);
 BOOL WINAPI SHCreateThreadWithHandle(LPTHREAD_START_ROUTINE pfnThreadProc, void *pData, SHCT_FLAGS flags, LPTHREAD_START_ROUTINE pfnCallback, HANDLE *pHandle);
 
-/* TODO: LiberNT does not implement the functions below yet */
+/* TODO: CompuVerse does not implement the functions below yet */
 #ifndef NO_SHLWAPI_REG
 DWORD STDAPICALLTYPE SHGetAssocKeys(IQueryAssociations *pqa, HKEY *rgKeys, DWORD cKeys);
 #endif

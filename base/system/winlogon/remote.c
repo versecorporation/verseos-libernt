@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Winlogon
+ * PROJECT:     CompuVerse Winlogon
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Session taken over by a Remote Desktop client and the lock display of the console
  * COPYRIGHT:   Copyright 2026 mikuta0407 <mikuta0407@mikuta0407.net>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Graphics Capture
+ * PROJECT:     CompuVerse Graphics Capture
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Shared declarations of the Windows.Graphics.Capture runtime classes
  * COPYRIGHT:   Copyright 2026 LiberNT

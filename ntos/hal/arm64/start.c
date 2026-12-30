@@ -1,5 +1,5 @@
 /*
- * PROJECT:         LiberNT HAL (ARM64)
+ * PROJECT:         CompuVerse HAL (ARM64)
  * LICENSE:         GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * FILE:            ntos/hal/arm64/start.c
  * PURPOSE:         SMP (Symmetric Multi-Processing) boot support for ARM64

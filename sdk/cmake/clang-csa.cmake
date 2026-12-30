@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT build system
+# PROJECT:     CompuVerse build system
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Manual Clang static analyzer integration
 # COPYRIGHT:   Copyright 2026 xor2003 <1642627+xor2003@users.noreply.github.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Apple CPU Performance Driver
+ * PROJECT:     CompuVerse Apple CPU Performance Driver
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Performance states of the Apple silicon CPU clusters
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

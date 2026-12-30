@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Explorer
+ * PROJECT:     CompuVerse Explorer
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Application launcher laid out like the Plasma Kickoff launcher, drawn from the active Plasma style
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -64,7 +64,7 @@ enum
     KO_TIMER_ANIM = 1
 };
 
-static const UINT g_uKoSettingsPoint = RegisterWindowMessageW(L"LiberNT.Launcher.SettingsPoint");
+static const UINT g_uKoSettingsPoint = RegisterWindowMessageW(L"CompuVerse.Launcher.SettingsPoint");
 
 struct KOENTRY
 {

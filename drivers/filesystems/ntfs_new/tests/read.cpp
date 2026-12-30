@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NTFS tests
+ * PROJECT:     CompuVerse NTFS tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Exercise read dispatch with a poisoned file record
  * COPYRIGHT:   Copyright 2026 LiberNT

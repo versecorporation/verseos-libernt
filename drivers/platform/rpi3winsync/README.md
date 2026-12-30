@@ -13,7 +13,7 @@ For Raspberry Pi 4 onwards, it's designed for use with Windows 10 version 2004 a
 
 For the Raspberry Pi 4, firmware from the [Pi Firmware Task Force](https://rpi4-uefi.dev) is used, which provides UEFI and ACPI support. It is available at https://github.com/pftf/RPi4/releases.
 
-LiberNT's shipped [Pi 4 firmware](../../../media/boot/rpi/RPI4_EFI.fd) preselects
+CompuVerse's shipped [Pi 4 firmware](../../../media/boot/rpi/RPI4_EFI.fd) preselects
 **PCIe** for **ACPI XHCI/PCIe**, **ACPI + Devicetree** for **System Table
 Selection**, and **Disabled** for **Limit RAM to 3 GB**. PCIe exposes the PCIe
 bridge and USB controller through PCI enumeration, using the ACPI memory-window
@@ -44,7 +44,7 @@ the 3 GB limit); select these settings again if that happens.
 
 For the Raspberry Pi 2 (v1.2) and Raspberry Pi 3, the Pi Firmware Task Force provides firmware at https://github.com/pftf/RPi3/releases, which provides UEFI and ACPI support.
 
-## LiberNT mailbox ownership
+## CompuVerse mailbox ownership
 
 The shared transport in
 [`reactos-compat/mailbox/firmware.c`](reactos-compat/mailbox/firmware.c) owns the

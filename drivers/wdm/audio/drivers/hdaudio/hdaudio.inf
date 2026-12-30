@@ -1,4 +1,4 @@
-; PROJECT:     LiberNT HD Audio function driver
+; PROJECT:     CompuVerse HD Audio function driver
 ; LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 ; PURPOSE:     Installs the driver of every HD Audio audio function; packages of other vendors include the HdAudModel sections
 ; COPYRIGHT:   Copyright 2026 LiberNT
@@ -7,7 +7,7 @@
 Signature = "$Windows NT$"
 Class = MEDIA
 ClassGuid = {4d36e96c-e325-11ce-bfc1-08002be10318}
-Provider = %LiberNT%
+Provider = %CompuVerse%
 DriverVer = 12/17/2026,10.0.26100.1
 PnPLockdown = 1
 
@@ -71,7 +71,7 @@ ErrorControl = 1
 ServiceBinary = %12%\hdaudio.sys
 
 [Strings]
-LiberNT = "CompuVerse"
+CompuVerse = "CompuVerse"
 Generic = "(Generic system devices)"
 Disk = "CompuVerse Installation Media"
 HdAudio.DeviceDesc = "High Definition Audio Device"

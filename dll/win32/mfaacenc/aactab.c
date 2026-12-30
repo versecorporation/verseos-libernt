@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Media Foundation AAC encoder
+ * PROJECT:     CompuVerse Media Foundation AAC encoder
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     AAC Huffman codebooks and scalefactor band offsets (ISO/IEC 14496-3)
  * COPYRIGHT:   Tables from FFmpeg libavcodec/aactab.c:

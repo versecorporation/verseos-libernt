@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT PSDK
+ * PROJECT:     CompuVerse PSDK
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Kernel streaming: the objects, requests and routines of ks.sys
  * COPYRIGHT:   Copyright 2026 LiberNT

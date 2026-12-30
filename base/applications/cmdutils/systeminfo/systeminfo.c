@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT System Information
+ * PROJECT:     CompuVerse System Information
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Report configuration and memory information about the local computer
  * COPYRIGHT:   Copyright 2026 Li Pi <lpi@outlook.com>

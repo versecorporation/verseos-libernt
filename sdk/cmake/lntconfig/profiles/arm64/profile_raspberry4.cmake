@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT build configuration
+# PROJECT:     CompuVerse build configuration
 # LICENSE:     See COPYING in the top-level directory
 # PURPOSE:     Raspberry Pi 4 target profile
 # COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

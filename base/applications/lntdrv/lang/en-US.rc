@@ -112,7 +112,7 @@ BEGIN
     IDS_ACTION_ROLLBACK "Roll back"
     IDS_ACTION_REMOVE "Remove"
     IDS_ROLLBACK_CONFIRM "Put back the driver %1 used before (version %2)?"
-    IDS_REMOVE_CONFIRM "Remove the catalog driver from %1? LiberNT then installs the best driver it still has for the device."
+    IDS_REMOVE_CONFIRM "Remove the catalog driver from %1? CompuVerse then installs the best driver it still has for the device."
     IDS_ACTION_DONE "Done."
     IDS_ACTION_DONE_REBOOT "Done. Restart the PC to finish."
     IDS_ACTION_FAILED "The change failed: %1"

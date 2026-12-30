@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT web engine build
+ * PROJECT:     CompuVerse web engine build
  * LICENSE:     MIT (https://spdx.org/licenses/MIT.html)
  * PURPOSE:     Load libstdc++ before the SAL annotations, keep one math.h and the C99 math its users need in std
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

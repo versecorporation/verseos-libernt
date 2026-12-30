@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Boot Manager
+ * PROJECT:     CompuVerse Boot Manager
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Centered graphical boot menus and dialogs
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -975,7 +975,7 @@ BootUiRenderMenu(PUI_MENU_INFO Menu, LONG TimeOut, BOOLEAN CanEscape, BOOTUI_MEN
             Icon = 1;
         if (!strncmp(Item, "Back", 4))
             Icon = 2;
-        if (Menu->MenuItemIcons && Menu->MenuItemIcons[I] == UiMenuIconLiberNT)
+        if (Menu->MenuItemIcons && Menu->MenuItemIcons[I] == UiMenuIconCompuVerse)
         {
             BootUiLogo(Left + 20, Y + (RowHeight - 21) / 2, 2);
             TextInset = 64;

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT TCP/IP protocol driver
+ * PROJECT:     CompuVerse TCP/IP protocol driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Bind RFC 8684 capability negotiation and data mappings to TCP sequence space
  * COPYRIGHT:   Copyright 2026 LiberNT

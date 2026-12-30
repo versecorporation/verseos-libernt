@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT graphics kernel
+ * PROJECT:     CompuVerse graphics kernel
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Keep a queued present and its allocation dependencies until dispatch
  * COPYRIGHT:   Copyright 2026 LiberNT

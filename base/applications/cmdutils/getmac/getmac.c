@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT GetMac
+ * PROJECT:     CompuVerse GetMac
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Lists the MAC addresses of the network adapters
  * COPYRIGHT:   Copyright 2026 LiberNT

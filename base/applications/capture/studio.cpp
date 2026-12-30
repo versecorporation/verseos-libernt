@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Capture
+ * PROJECT:     CompuVerse Capture
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     The large window: picking a source and editing on a timeline
  * COPYRIGHT:   Copyright 2026 LiberNT

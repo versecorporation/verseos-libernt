@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Plug and Play Manager
+ * PROJECT:     CompuVerse Plug and Play Manager
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Refuses the eject of a device that is not removable
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

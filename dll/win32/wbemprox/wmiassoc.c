@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT WMI provider
+ * PROJECT:     CompuVerse WMI provider
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     ASSOCIATORS OF and REFERENCES OF queries and the association classes they walk
  * COPYRIGHT:   Copyright 2026 LiberNT

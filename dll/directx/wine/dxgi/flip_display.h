@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Direct3D runtimes
+ * PROJECT:     CompuVerse Direct3D runtimes
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Eligibility and fallback for displayable DXGI flip buffers
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -354,7 +354,7 @@ ROSDATA VSC_LPWSTR extended_key_names[] = {
   { 0x51, L"Bild-Nach-Unten" },
   { 0x52, L"Einfg" },
   { 0x53, L"Entf" },
-  { 0x54, L"<LiberNT>" },
+  { 0x54, L"<CompuVerse>" },
   { 0x55, L"Hilfe" },
   { 0x56, L"Linke <CompuVerse>" },
   { 0x5b, L"Rechte <CompuVerse>" },

@@ -1,7 +1,7 @@
 /*
- * PROJECT:     LiberNT Linux Subsystem
+ * PROJECT:     CompuVerse Linux Subsystem
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
- * PURPOSE:     Wayland compositor that shows Linux windows as LiberNT windows
+ * PURPOSE:     Wayland compositor that shows Linux windows as CompuVerse windows
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
  */
 
@@ -1020,7 +1020,7 @@ SendOutput(WL_RESOURCE *Output)
         WlSend(Output, WL_OUTPUT_EVENT_SCALE, 1);
     if (Output->Version >= 4)
     {
-        WlSend(Output, WL_OUTPUT_EVENT_NAME, "LiberNT-1");
+        WlSend(Output, WL_OUTPUT_EVENT_NAME, "CompuVerse-1");
         WlSend(Output, WL_OUTPUT_EVENT_DESCRIPTION, "CompuVerse desktop");
     }
     if (Output->Version >= 2)

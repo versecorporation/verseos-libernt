@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Linux subsystem tests
+ * PROJECT:     CompuVerse Linux subsystem tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Check sync flags and live descriptors across directory moves
  * COPYRIGHT:   Copyright 2026 LiberNT

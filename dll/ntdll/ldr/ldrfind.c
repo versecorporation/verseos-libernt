@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NT User-Mode Library
+ * PROJECT:     CompuVerse NT User-Mode Library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Finding a loaded module by its name or its file
  * COPYRIGHT:   Copyright 2026 LiberNT

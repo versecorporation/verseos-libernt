@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Desktop Window Manager
+ * PROJECT:     CompuVerse Desktop Window Manager
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Composition-engine module boundary
@@ -2995,7 +2995,7 @@ MilCompositionEngine_Initialize(INT Flags, HMIL_CONNECTION **Connection)
     NewConnection->Flags = Flags;
     NewConnection->HostThread = GetCurrentThreadId();
     NewConnection->ComposedEventId =
-        RegisterWindowMessageW(L"LiberNT.Dwm.Composed");
+        RegisterWindowMessageW(L"CompuVerse.Dwm.Composed");
     if (NewConnection->ComposedEventId == 0)
         NewConnection->ComposedEventId = WM_APP + 0x3D;
 

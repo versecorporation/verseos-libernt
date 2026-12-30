@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Boot Loader
+ * PROJECT:     CompuVerse Boot Loader
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     PC/AT BIOS platform definitions shared by the boot sectors, the startup stub and the boot applications
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -37,7 +37,7 @@
 /* Handed over by the boot sector in EAX together with DL = drive, DH = medium, EDI:EBX = volume start LBA and ECX = file size */
 #define BIOS_LOADER_MAGIC           0x52444C42
 
-/* \bootmgr started by a standard boot record: this stub, then the LiberNT FAT32 and NTFS boot records that load \bootpcat */
+/* \bootmgr started by a standard boot record: this stub, then the CompuVerse FAT32 and NTFS boot records that load \bootpcat */
 #define BIOS_PCAT_IMAGE_NAME        "BOOTPCAT"
 #define BIOS_STARTUP_FILE_LIMIT     0x60000
 #define BIOS_STARTUP_FAT32_OFFSET   0x4000

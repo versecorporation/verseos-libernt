@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT kernel debugger
+ * PROJECT:     CompuVerse kernel debugger
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Tells the desktop that the remote assistance key has come
  * COPYRIGHT:   Copyright 2026 LiberNT

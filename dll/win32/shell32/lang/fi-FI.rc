@@ -173,7 +173,7 @@ IDD_ABOUT_AUTHORS DIALOGEX 35, 90, 235, 85
 STYLE DS_SHELLFONT | WS_CHILD
 FONT 8, "MS Shell Dlg"
 BEGIN
-    LTEXT "LiberNT:n toi Sinulle:", IDC_STATIC, 0, 0, 180, 10
+    LTEXT "CompuVerse:n toi Sinulle:", IDC_STATIC, 0, 0, 180, 10
     LISTBOX IDC_ABOUT_AUTHORS_LISTBOX, 0, 10, 165, 75
 END
 
@@ -811,9 +811,9 @@ BEGIN
 
     /* message box strings */
     IDS_RESTART_TITLE "Käynnistä uudestaan"
-    IDS_RESTART_PROMPT "Haluatko simuloida LiberNT:n uudelleenkäynnistämistä?"
+    IDS_RESTART_PROMPT "Haluatko simuloida CompuVerse:n uudelleenkäynnistämistä?"
     IDS_SHUTDOWN_TITLE "Sammuta"
-    IDS_SHUTDOWN_PROMPT "Haluatko lopettaa LiberNT:n istunnon?"
+    IDS_SHUTDOWN_PROMPT "Haluatko lopettaa CompuVerse:n istunnon?"
 
     /* Format Dialog Strings */
     IDS_FORMAT_TITLE "Format Local Disk"

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Setup Library
+ * PROJECT:     CompuVerse Setup Library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Creation of the hive files of a new installation
  * COPYRIGHT:   Copyright 2026 LiberNT

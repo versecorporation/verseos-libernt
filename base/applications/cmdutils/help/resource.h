@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Command Help
+ * PROJECT:     CompuVerse Command Help
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Identify command summaries and usage messages
  * COPYRIGHT:   Copyright 2026 LiberNT

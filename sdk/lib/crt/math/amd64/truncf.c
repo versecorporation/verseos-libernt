@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT CRT library
+ * PROJECT:     CompuVerse CRT library
  * LICENSE:     MIT (https://spdx.org/licenses/MIT)
  * PURPOSE:     x64 truncf, see the remarks in trunc.c.
  * COPYRIGHT:   Copyright 2026 LiberNT Contributors

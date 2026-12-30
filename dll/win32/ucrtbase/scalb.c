@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT UCRT
+ * PROJECT:     CompuVerse UCRT
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     _scalb result adjustment for the non-i386 architectures
  * COPYRIGHT:   Copyright 2026 LiberNT

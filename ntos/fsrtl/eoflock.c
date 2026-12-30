@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel
+ * PROJECT:     CompuVerse Kernel
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     End of file lock and header mutex of a file control block
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

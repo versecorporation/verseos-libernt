@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NT Virtual Memory Subsystem
+ * PROJECT:     CompuVerse NT Virtual Memory Subsystem
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Unloaded system images published to debugger data readers
  * COPYRIGHT:   Copyright 2026 LiberNT

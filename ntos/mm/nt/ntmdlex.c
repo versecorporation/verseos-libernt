@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NT Virtual Memory Subsystem
+ * PROJECT:     CompuVerse NT Virtual Memory Subsystem
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Extended MDL, contiguous memory, cache attribute and verifier entry points
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

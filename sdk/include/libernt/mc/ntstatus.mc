@@ -1536,19 +1536,19 @@ Facility=System
 SymbolicName=STATUS_GUID_SUBSTITUTION_MADE
 Language=English
 {GUID Substitution}
-During the translation of a global identifier (GUID) to a LiberNT security ID (SID), no administratively-defined GUID prefix was found.
+During the translation of a global identifier (GUID) to a CompuVerse security ID (SID), no administratively-defined GUID prefix was found.
 A substitute prefix was used, which will not compromise system security.
 However, this may provide a more restrictive access than intended.
 .
 Language=Chinese
 {GUID 替换}
-将全局标识符 (GUID) 转换为 LiberNT 安全 ID (SID) 时，未找到管理员定义的 GUID 前缀。
+将全局标识符 (GUID) 转换为 CompuVerse 安全 ID (SID) 时，未找到管理员定义的 GUID 前缀。
 已使用替代前缀，这不会危及系统安全性。
 但可能会提供比预期更严格的访问限制。
 .
 Language=Taiwanese
 {GUID 替代}
-將全域識別碼 (GUID) 轉譯為 LiberNT 安全性識別碼 (SID) 時，找不到系統管理員定義的 GUID 前置詞。
+將全域識別碼 (GUID) 轉譯為 CompuVerse 安全性識別碼 (SID) 時，找不到系統管理員定義的 GUID 前置詞。
 已使用替代前置詞，這不會危及系統安全性。
 不過，這可能會提供比預期更嚴格的存取限制。
 .
@@ -2403,17 +2403,17 @@ SymbolicName=STATUS_NONCONTINUABLE_EXCEPTION
 Language=English
 {EXCEPTION}
 Cannot Continue
-LiberNT cannot continue from this exception.
+CompuVerse cannot continue from this exception.
 .
 Language=Chinese
 {异常}
 无法继续
-LiberNT 无法从此异常中继续运行。
+CompuVerse 无法从此异常中继续运行。
 .
 Language=Taiwanese
 {例外狀況}
 無法繼續
-LiberNT 無法從此例外狀況繼續執行。
+CompuVerse 無法從此例外狀況繼續執行。
 .
 
 MessageId=0x26
@@ -3409,17 +3409,17 @@ Facility=System
 SymbolicName=STATUS_INVALID_IMAGE_FORMAT
 Language=English
 {Bad Image}
-%hs is either not designed for LiberNT or it contains an error.
+%hs is either not designed for CompuVerse or it contains an error.
 Try reinstalling the application using the original installation media or contact the software vendor for support.
 .
 Language=Chinese
 {损坏的映像}
-%hs 不是为 LiberNT 设计的，或者它包含错误。
+%hs 不是为 CompuVerse 设计的，或者它包含错误。
 请尝试使用原始安装介质重新安装应用程序，或联系软件供应商获取支持。
 .
 Language=Taiwanese
 {損毀的映像}
-%hs 並非專為 LiberNT 設計，或者它包含錯誤。
+%hs 並非專為 CompuVerse 設計，或者它包含錯誤。
 請嘗試使用原始安裝媒體重新安裝應用程式，或連絡軟體廠商以取得支援。
 .
 
@@ -4718,13 +4718,13 @@ Severity=Error
 Facility=System
 SymbolicName=STATUS_SYNCHRONIZATION_REQUIRED
 Language=English
-The SAM database on a LiberNT Server is significantly out of synchronization with the copy on the Domain Controller. A complete synchronization is required.
+The SAM database on a CompuVerse Server is significantly out of synchronization with the copy on the Domain Controller. A complete synchronization is required.
 .
 Language=Chinese
-LiberNT Server 上的 SAM 数据库与域控制器上的副本严重不同步。需要进行完整同步。
+CompuVerse Server 上的 SAM 数据库与域控制器上的副本严重不同步。需要进行完整同步。
 .
 Language=Taiwanese
-LiberNT Server 上的 SAM 資料庫與網域控制站上的複本嚴重不同步。需要進行完整同步。
+CompuVerse Server 上的 SAM 資料庫與網域控制站上的複本嚴重不同步。需要進行完整同步。
 .
 
 MessageId=0x135
@@ -4749,13 +4749,13 @@ Severity=Error
 Facility=System
 SymbolicName=STATUS_OPEN_FAILED
 Language=English
-The NtCreateFile API failed. This error should never be returned to an application, it is a place holder for the LiberNT Lan Manager Redirector to use in its internal error mapping routines.
+The NtCreateFile API failed. This error should never be returned to an application, it is a place holder for the CompuVerse Lan Manager Redirector to use in its internal error mapping routines.
 .
 Language=Chinese
-NtCreateFile API 失败。绝不应将此错误返回给应用程序，它是供 LiberNT Lan Manager 重定向器在其内部错误映射例程中使用的占位符。
+NtCreateFile API 失败。绝不应将此错误返回给应用程序，它是供 CompuVerse Lan Manager 重定向器在其内部错误映射例程中使用的占位符。
 .
 Language=Taiwanese
-NtCreateFile API 失敗。此錯誤絕對不應傳回給應用程式，它是供 LiberNT Lan Manager 重新導向器在其內部錯誤對應常式使用的預留位置。
+NtCreateFile API 失敗。此錯誤絕對不應傳回給應用程式，它是供 CompuVerse Lan Manager 重新導向器在其內部錯誤對應常式使用的預留位置。
 .
 
 MessageId=0x137
@@ -6112,17 +6112,17 @@ Facility=System
 SymbolicName=STATUS_LOST_WRITEBEHIND_DATA
 Language=English
 {Delayed Write Failed}
-LiberNT was unable to save all the data for the file %hs. The data has been lost.
+CompuVerse was unable to save all the data for the file %hs. The data has been lost.
 This error may be caused by a failure of your computer hardware or network connection. Please try to save this file elsewhere.
 .
 Language=Chinese
 {延缓写入失败}
-LiberNT 无法保存文件 %hs 的所有数据。数据已丢失。
+CompuVerse 无法保存文件 %hs 的所有数据。数据已丢失。
 此错误可能是由于计算机硬件或网络连接故障引起的。请尝试将该文件保存到其他位置。
 .
 Language=Taiwanese
 {延遲寫入失敗}
-LiberNT 無法儲存檔案 %hs 的所有資料。資料已經遺失。
+CompuVerse 無法儲存檔案 %hs 的所有資料。資料已經遺失。
 此錯誤可能是因為您的電腦硬體或網路連線失敗所造成。請嘗試將此檔案儲存在其他位置。
 .
 
@@ -6842,16 +6842,16 @@ Severity=Error
 Facility=System
 SymbolicName=STATUS_EVALUATION_EXPIRATION
 Language=English
-{LiberNT Evaluation Notification}
-Your LiberNT will NEVER expire!.
+{CompuVerse Evaluation Notification}
+Your CompuVerse will NEVER expire!.
 .
 Language=Chinese
-{LiberNT 评估通知}
-您的 LiberNT 永不过期！
+{CompuVerse 评估通知}
+您的 CompuVerse 永不过期！
 .
 Language=Taiwanese
-{LiberNT 評估通知}
-您的 LiberNT 永不過期！
+{CompuVerse 評估通知}
+您的 CompuVerse 永不過期！
 .
 
 MessageId=0x269
@@ -6861,17 +6861,17 @@ SymbolicName=STATUS_ILLEGAL_DLL_RELOCATION
 Language=English
 {Illegal System DLL Relocation}
 The system DLL %hs was relocated in memory. The application will not run properly.
-The relocation occurred because the DLL %hs occupied an address range reserved for LiberNT system DLLs. The vendor supplying the DLL should be contacted for a new DLL.
+The relocation occurred because the DLL %hs occupied an address range reserved for CompuVerse system DLLs. The vendor supplying the DLL should be contacted for a new DLL.
 .
 Language=Chinese
 {非法的系统 DLL 重定位}
 系统 DLL %hs 在内存中已被重定位。应用程序将无法正常运行。
-发生重定位的原因是 DLL %hs 占用了为 LiberNT 系统 DLL 保留的地址范围。应联系提供该 DLL 的供应商以获取新的 DLL。
+发生重定位的原因是 DLL %hs 占用了为 CompuVerse 系统 DLL 保留的地址范围。应联系提供该 DLL 的供应商以获取新的 DLL。
 .
 Language=Taiwanese
 {非法的系統 DLL 重新定位}
 系統 DLL %hs 已在記憶體中重新定位。應用程式將無法正常執行。
-發生重新定位的原因是 DLL %hs 佔用了為 LiberNT 系統 DLL 保留的位址範圍。應聯繫提供該 DLL 的廠商以取得新的 DLL。
+發生重新定位的原因是 DLL %hs 佔用了為 CompuVerse 系統 DLL 保留的位址範圍。應聯繫提供該 DLL 的廠商以取得新的 DLL。
 .
 
 MessageId=0x26c
@@ -6969,13 +6969,13 @@ Severity=Error
 Facility=System
 SymbolicName=STATUS_IO_REPARSE_TAG_INVALID
 Language=English
-The LiberNT I/O reparse tag passed for the NTFS reparse point is invalid.
+The CompuVerse I/O reparse tag passed for the NTFS reparse point is invalid.
 .
 Language=Chinese
-为 NTFS 重解析点传递的 LiberNT I/O 重解析标记无效。
+为 NTFS 重解析点传递的 CompuVerse I/O 重解析标记无效。
 .
 Language=Taiwanese
-傳遞給 NTFS 重新分析點的 LiberNT I/O 重新分析標記無效。
+傳遞給 NTFS 重新分析點的 CompuVerse I/O 重新分析標記無效。
 .
 
 MessageId=0x277
@@ -6983,13 +6983,13 @@ Severity=Error
 Facility=System
 SymbolicName=STATUS_IO_REPARSE_TAG_MISMATCH
 Language=English
-The LiberNT I/O reparse tag does not match the one present in the NTFS reparse point.
+The CompuVerse I/O reparse tag does not match the one present in the NTFS reparse point.
 .
 Language=Chinese
-LiberNT I/O 重解析标记与 NTFS 重解析点中存在的标记不匹配。
+CompuVerse I/O 重解析标记与 NTFS 重解析点中存在的标记不匹配。
 .
 Language=Taiwanese
-LiberNT I/O 重新分析標記與 NTFS 重新分析點中存在的標記不相符。
+CompuVerse I/O 重新分析標記與 NTFS 重新分析點中存在的標記不相符。
 .
 
 MessageId=0x278
@@ -7399,17 +7399,17 @@ Facility=System
 SymbolicName=STATUS_COMMITMENT_MINIMUM
 Language=English
 {Virtual Memory Minimum Too Low}
-Your system is low on virtual memory. LiberNT is increasing the size of your virtual memory paging file.
+Your system is low on virtual memory. CompuVerse is increasing the size of your virtual memory paging file.
 During this process, memory requests for some applications may be denied.
 .
 Language=Chinese
 {虚拟内存最小值太低}
-您的系统虚拟内存不足。LiberNT 正在增加虚拟内存分页文件的大小。
+您的系统虚拟内存不足。CompuVerse 正在增加虚拟内存分页文件的大小。
 在此过程中，某些应用程序的内存请求可能会被拒绝。
 .
 Language=Taiwanese
 {虛擬記憶體最小值太低}
-您的系統虛擬記憶體不足。LiberNT 正在增加虛擬記憶體分頁檔的大小。
+您的系統虛擬記憶體不足。CompuVerse 正在增加虛擬記憶體分頁檔的大小。
 在此過程中，部分應用程式的記憶體要求可能會遭到拒絕。
 .
 
@@ -7452,13 +7452,13 @@ Severity=Error
 Facility=System
 SymbolicName=STATUS_NOT_SUPPORTED_ON_SBS
 Language=English
-LiberNT doesn't have any Small Business Support editions, so this error never appears.
+CompuVerse doesn't have any Small Business Support editions, so this error never appears.
 .
 Language=Chinese
-LiberNT 没有任何 Small Business Support 版本，因此永远不会出现此错误。
+CompuVerse 没有任何 Small Business Support 版本，因此永远不会出现此错误。
 .
 Language=Taiwanese
-LiberNT 沒有任何 Small Business Support 版本，因此永遠不會出現這個錯誤。
+CompuVerse 沒有任何 Small Business Support 版本，因此永遠不會出現這個錯誤。
 .
 
 MessageId=0x301
@@ -7707,13 +7707,13 @@ Severity=Error
 Facility=System
 SymbolicName=STATUS_DS_VERSION_CHECK_FAILURE
 Language=English
-This version of LiberNT is not compatible with the behavior version of directory forest, domain or domain controller.
+This version of CompuVerse is not compatible with the behavior version of directory forest, domain or domain controller.
 .
 Language=Chinese
-此版本的 LiberNT 与目录林、域或域控制器的行为版本不兼容。
+此版本的 CompuVerse 与目录林、域或域控制器的行为版本不兼容。
 .
 Language=Taiwanese
-這個版本的 LiberNT 與目錄樹系、網域或網域控制站的行為版本不相容。
+這個版本的 CompuVerse 與目錄樹系、網域或網域控制站的行為版本不相容。
 .
 
 MessageId=0x356
@@ -9212,13 +9212,13 @@ Severity=Error
 Facility=RpcRuntime
 SymbolicName=RPC_NT_NOT_RPC_ERROR
 Language=English
-The error specified is not a valid LiberNT RPC error code.
+The error specified is not a valid CompuVerse RPC error code.
 .
 Language=Chinese
-指定的错误不是有效的 LiberNT RPC 错误代码。
+指定的错误不是有效的 CompuVerse RPC 错误代码。
 .
 Language=Taiwanese
-指定的錯誤不是有效的 LiberNT RPC 錯誤碼。
+指定的錯誤不是有效的 CompuVerse RPC 錯誤碼。
 .
 
 MessageId=0x57
@@ -10097,15 +10097,15 @@ Severity=Error
 Facility=SXS
 SymbolicName=STATUS_SXS_CANT_GEN_ACTCTX
 Language=English
-LiberNT was not able to process the application binding information.
+CompuVerse was not able to process the application binding information.
 Please refer to your System Event Log for further information.
 .
 Language=Chinese
-LiberNT 无法处理应用程序绑定信息。
+CompuVerse 无法处理应用程序绑定信息。
 有关详细信息，请参阅系统事件日志。
 .
 Language=Taiwanese
-LiberNT 無法處理應用程式繫結資訊。
+CompuVerse 無法處理應用程式繫結資訊。
 如需詳細資訊，請參閱您的系統事件記錄檔。
 .
 

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Direct3D 12 runtime
+ * PROJECT:     CompuVerse Direct3D 12 runtime
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Runtime data of the resources and heaps Direct3D 11 and 12 share, read by both runtimes
  * COPYRIGHT:   Copyright 2026 LiberNT

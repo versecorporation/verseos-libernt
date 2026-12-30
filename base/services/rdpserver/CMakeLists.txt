@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT RDP console server
+# PROJECT:     CompuVerse RDP console server
 # LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 # PURPOSE:     Build the RDP console server against FreeRDP and OpenSSL
 # COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif193@gmail.com>

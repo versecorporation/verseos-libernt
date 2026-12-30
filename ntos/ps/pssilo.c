@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel
+ * PROJECT:     CompuVerse Kernel
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Silo context slots, silo monitors and silo queries for the host silo
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

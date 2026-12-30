@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NTFS library
+ * PROJECT:     CompuVerse NTFS library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Deletes a named $DATA stream, wherever its attributes are kept
  * COPYRIGHT:   Copyright 2026 LiberNT

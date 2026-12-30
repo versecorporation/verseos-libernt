@@ -1,4 +1,4 @@
-; PROJECT:     LiberNT Raspberry Pi 5 HDMI Audio Driver
+; PROJECT:     CompuVerse Raspberry Pi 5 HDMI Audio Driver
 ; LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 ; COPYRIGHT:   Copyright 2026 Ahmed Arif <arif193@gmail.com>
 
@@ -6,7 +6,7 @@
 Signature="$Windows NT$"
 Class=MEDIA
 ClassGuid={4d36e96c-e325-11ce-bfc1-08002be10318}
-Provider=%LiberNT%
+Provider=%CompuVerse%
 DriverVer=08/28/2026,1.0.0.0
 
 [DestinationDirs]
@@ -14,7 +14,7 @@ DefaultDestDir=12
 Rpi5Hdmi.CopyFiles=12
 
 [Manufacturer]
-%LiberNT%=Rpi5HdmiModels,NTARM64
+%CompuVerse%=Rpi5HdmiModels,NTARM64
 
 [Rpi5HdmiModels.NTARM64]
 %Rpi5Hdmi.DeviceDesc%=Rpi5Hdmi_Install,ACPI\RPI0006
@@ -78,7 +78,7 @@ HKR,,FriendlyName,,%Rpi5Hdmi.TopologyName%
 rpi5hdmi.sys=1
 
 [Strings]
-LiberNT="CompuVerse"
+CompuVerse="CompuVerse"
 Rpi5Hdmi.DeviceDesc="Raspberry Pi 5 HDMI Audio"
 Rpi4Hdmi.DeviceDesc="Raspberry Pi 4 HDMI0 Audio"
 Rpi5Hdmi.ServiceDesc="CompuVerse Raspberry Pi 5 HDMI Audio Driver"

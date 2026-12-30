@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT graphics kernel
+ * PROJECT:     CompuVerse graphics kernel
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Retain physical render patch inputs until the packet retires
  * COPYRIGHT:   Copyright 2026 LiberNT

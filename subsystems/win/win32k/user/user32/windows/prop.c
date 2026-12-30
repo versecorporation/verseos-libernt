@@ -31,7 +31,7 @@
 
 #define ATOM_BUFFER_SIZE 256
 
-static const WCHAR PrivatePropPrefixW[] = L"LiberNT.Dwm.";
+static const WCHAR PrivatePropPrefixW[] = L"CompuVerse.Dwm.";
 static volatile LONG PropAtomChecked[(0x10000 - MAXINTATOM) / 32];
 static volatile LONG PropAtomPrivate[(0x10000 - MAXINTATOM) / 32];
 

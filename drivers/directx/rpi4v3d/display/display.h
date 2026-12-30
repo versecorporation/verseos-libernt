@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT BCM2711 display
+ * PROJECT:     CompuVerse BCM2711 display
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Firmware-scanout display state shared by the display-only and full miniports
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

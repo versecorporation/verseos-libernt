@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Windows Runtime
+ * PROJECT:     CompuVerse Windows Runtime
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Discover audio and video codecs through Media Foundation
  * COPYRIGHT:   Copyright 2026 LiberNT

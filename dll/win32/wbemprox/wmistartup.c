@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT WMI
+ * PROJECT:     CompuVerse WMI
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Startup information of the processes Win32_Process.Create starts
  * COPYRIGHT:   Copyright 2026 LiberNT

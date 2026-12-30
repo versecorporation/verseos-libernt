@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT shell
+ * PROJECT:     CompuVerse shell
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Look up the icons of a folder's items away from its window's thread
  * COPYRIGHT:   Copyright 2026 LiberNT

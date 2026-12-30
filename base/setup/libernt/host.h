@@ -1,7 +1,7 @@
 /*
- * PROJECT:     LiberNT Setup
+ * PROJECT:     CompuVerse Setup
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
- * PURPOSE:     Setup started on Windows: install alongside it or upgrade LiberNT
+ * PURPOSE:     Setup started on Windows: install alongside it or upgrade CompuVerse
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
  */
 
@@ -9,8 +9,8 @@
 
 #include "update.h"
 
-#define HOST_STAGE_DIRECTORY    L"$LiberNT.~BT"
-#define HOST_STAGE_IMAGE        L"LiberNT.iso"
+#define HOST_STAGE_DIRECTORY    L"$CompuVerse.~BT"
+#define HOST_STAGE_IMAGE        L"CompuVerse.iso"
 #define HOST_SETUP_FILE         L"setup.ini"
 #define HOST_SETUP_SECTION      L"Setup"
 #define HOST_SETUP_STORE_DIR    L"\\EFI\\LiberNT\\Setup"
@@ -86,7 +86,7 @@ HostFindPreparedPartition(
     _Out_ PHOST_PARTITION Partition);
 
 ULONG
-HostFindLiberNT(
+HostFindCompuVerse(
     _In_ WORD Machine,
     _Out_writes_(MaxCount) PHOST_PARTITION Partitions,
     _Out_writes_(MaxCount) WCHAR (*Versions)[HOST_VERSION_CHARS],
@@ -237,7 +237,7 @@ HostReadUpgradeStage(
     _In_ DWORD Chars);
 
 DWORD
-HostFindLiberNTStore(
+HostFindCompuVerseStore(
     _In_ PHOST_PARTITION Target,
     _In_ PHOST_PARTITION WindowsSystemPartition,
     _Out_ PHOST_PARTITION StorePartition);

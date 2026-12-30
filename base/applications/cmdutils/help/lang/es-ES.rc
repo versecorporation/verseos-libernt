@@ -13,7 +13,7 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_USAGE "Otorga información de Ayuda sobre los comandos de LiberNT.\n\n\
+    IDS_USAGE "Otorga información de Ayuda sobre los comandos de CompuVerse.\n\n\
 HELP [comando]\n\n\
   comando - Imprime la información de ayuda para ese comando.\n"
     IDS_ASSOC "Manage file name associations."

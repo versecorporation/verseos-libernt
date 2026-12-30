@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Broadcom Bluetooth UART transport
+ * PROJECT:     CompuVerse Broadcom Bluetooth UART transport
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     H4 UART framing, receive parser and HCI command helper
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

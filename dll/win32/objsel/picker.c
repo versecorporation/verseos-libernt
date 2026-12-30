@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Object Picker
+ * PROJECT:     CompuVerse Object Picker
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     What the caller lets the user choose from
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

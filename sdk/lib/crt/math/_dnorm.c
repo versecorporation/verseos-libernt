@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT CRT
+ * PROJECT:     CompuVerse CRT
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Implementation of _dnorm and _fdnorm.
  * COPYRIGHT:   Copyright 2026 Li Pi <lpi@outlook.com>

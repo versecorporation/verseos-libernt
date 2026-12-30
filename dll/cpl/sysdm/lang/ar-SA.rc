@@ -90,7 +90,7 @@ BEGIN
     PUSHBUTTON "إعادة ت&سمية", IDC_HRDPROFRENAME, 118, 106, 50, 14, WS_DISABLED
     PUSHBUTTON "&حذف", IDC_HRDPROFDEL, 173, 106, 50, 14, WS_DISABLED
     GROUPBOX "تحديد ملفات تعريف الأجهزة", IDC_STATIC, 7, 130, 240, 75
-    LTEXT "عند بدء LiberNT:", IDC_STATIC, 14, 142, 210, 8
+    LTEXT "عند بدء CompuVerse:", IDC_STATIC, 14, 142, 210, 8
     AUTORADIOBUTTON "الا&نتظار حتى أحدد ملف تعريف أجهزة", IDC_HRDPROFWAIT, 14, 158, 133, 8, WS_GROUP
     AUTORADIOBUTTON "&تحديد أول ملف تعريف في القائمة إذا لم أحدد ملف تعريف خلال", IDC_HRDPROFSELECT, 14, 173, 190, 8
     LTEXT "ثوانٍ", IDC_STATIC, 65, 187, 35, 8

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Boot Configuration Data Device Library
+ * PROJECT:     CompuVerse Boot Configuration Data Device Library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Encoding and decoding of BCD device elements
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

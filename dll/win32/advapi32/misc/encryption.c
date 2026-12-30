@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT system libraries
+ * PROJECT:     CompuVerse system libraries
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     File encryption entry points of advapi32
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

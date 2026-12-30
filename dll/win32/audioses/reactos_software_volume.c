@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Core Audio
+ * PROJECT:     CompuVerse Core Audio
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Volume and mute of endpoints whose filters have no control for them
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>
@@ -113,7 +113,7 @@ HRESULT reactos_software_volume_open(const GUID *endpoint, struct reactos_softwa
     if (!(volume = calloc(1, sizeof(*volume))))
         return E_OUTOFMEMORY;
     StringFromGUID2(endpoint, volume->guid, ARRAYSIZE(volume->guid));
-    swprintf(name, ARRAYSIZE(name), L"%sLiberNT.CoreAudio.EndpointVolume.%s.v1", reactos_audio_namespace(), volume->guid);
+    swprintf(name, ARRAYSIZE(name), L"%sCompuVerse.CoreAudio.EndpointVolume.%s.v1", reactos_audio_namespace(), volume->guid);
     volume->mapping = CreateFileMappingW(INVALID_HANDLE_VALUE, reactos_shared_object_security(), PAGE_READWRITE, 0,
                                          sizeof(*volume->shared), name);
     lstrcatW(name, L".Lock");

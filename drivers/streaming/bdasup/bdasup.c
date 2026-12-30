@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Broadcast Driver Architecture Support Library
+ * PROJECT:     CompuVerse Broadcast Driver Architecture Support Library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Template topologies of filters for broadcast receivers
  * COPYRIGHT:   Copyright 2026 LiberNT

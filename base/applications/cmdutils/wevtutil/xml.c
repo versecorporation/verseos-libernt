@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Event Log Utility
+ * PROJECT:     CompuVerse Event Log Utility
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Read XML files
  * COPYRIGHT:   Copyright 2026 LiberNT

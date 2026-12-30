@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT RDP console server
+ * PROJECT:     CompuVerse RDP console server
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Open and rename the files of a transfer relative to a directory handle
  * COPYRIGHT:   Copyright 2026 mikuta0407 <mikuta0407@mikuta0407.net>

@@ -17,7 +17,7 @@
  * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA
  */
 /*
- * PROJECT:     LiberNT MARTA provider
+ * PROJECT:     CompuVerse MARTA provider
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     Inherited and protected DACLs of files
  * COPYRIGHT:   Copyright 2005-2006 ReactOS Team

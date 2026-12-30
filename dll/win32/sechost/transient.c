@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Host for SCM/SDDL/LSA Lookup APIs
+ * PROJECT:     CompuVerse Host for SCM/SDDL/LSA Lookup APIs
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Transient object security descriptor queries
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

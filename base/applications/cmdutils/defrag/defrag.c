@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Defrag
+ * PROJECT:     CompuVerse Defrag
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Analyzes, defragments and consolidates volumes
  * COPYRIGHT:   Copyright 2026 LiberNT

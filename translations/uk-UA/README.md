@@ -5,29 +5,29 @@
 </p>
 
 > [!IMPORTANT]
-> LiberNT активно розробляється. Збірки на сторінці [Releases](https://github.com/LiberNT/LiberNT/releases) є попередніми Debug-версіями для тестування: запускайте їх у віртуальній машині або на запасному обладнанні, а не на робочому комп'ютері.
+> CompuVerse активно розробляється. Збірки на сторінці [Releases](https://github.com/CompuVerse/CompuVerse/releases) є попередніми Debug-версіями для тестування: запускайте їх у віртуальній машині або на запасному обладнанні, а не на робочому комп'ютері.
 
 <div align="center">
 
-# [LiberNT](https://libernt.com)
+# [CompuVerse](https://libernt.com)
 ### Вільна операційна система NT
 
 **Створена з любові до архітектури NT. Сумісна з Windows® 11, для amd64, arm64 та riscv64.**
 
-[![Build](https://img.shields.io/github/actions/workflow/status/LiberNT/LiberNT/build.yml?branch=master&label=Build&style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/LiberNT/LiberNT/actions/workflows/build.yml)
+[![Build](https://img.shields.io/github/actions/workflow/status/CompuVerse/CompuVerse/build.yml?branch=master&label=Build&style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/CompuVerse/CompuVerse/actions/workflows/build.yml)
 [![License: GPL 3.0](https://img.shields.io/badge/License-GPL_3.0-0161B6?style=for-the-badge&logo=gnu&logoColor=white)](#ліцензія)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ETvp4kxHDZ)
 [![Matrix](https://img.shields.io/badge/Matrix-%23libernt-000000?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/#libernt:matrix.org)
 
-<img src="https://img.shields.io/github/repo-size/LiberNT/LiberNT?style=flat-square&color=blue" alt="Repo Size">
-<img src="https://img.shields.io/github/stars/LiberNT/LiberNT?style=flat-square&color=yellow" alt="Stars">
-<img src="https://img.shields.io/github/forks/LiberNT/LiberNT?style=flat-square&color=lightgrey" alt="Forks">
-<img src="https://img.shields.io/github/last-commit/LiberNT/LiberNT/master?style=flat-square&color=green" alt="Last Commit">
-<img src="https://img.shields.io/github/issues/LiberNT/LiberNT?style=flat-square&color=orange" alt="Issues">
+<img src="https://img.shields.io/github/repo-size/CompuVerse/CompuVerse?style=flat-square&color=blue" alt="Repo Size">
+<img src="https://img.shields.io/github/stars/CompuVerse/CompuVerse?style=flat-square&color=yellow" alt="Stars">
+<img src="https://img.shields.io/github/forks/CompuVerse/CompuVerse?style=flat-square&color=lightgrey" alt="Forks">
+<img src="https://img.shields.io/github/last-commit/CompuVerse/CompuVerse/master?style=flat-square&color=green" alt="Last Commit">
+<img src="https://img.shields.io/github/issues/CompuVerse/CompuVerse?style=flat-square&color=orange" alt="Issues">
 
 <br>
 
-[![Download the latest build](https://img.shields.io/badge/Download-Latest_build-0161B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LiberNT/LiberNT/releases)
+[![Download the latest build](https://img.shields.io/badge/Download-Latest_build-0161B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CompuVerse/CompuVerse/releases)
 
 </div>
 
@@ -35,7 +35,7 @@
 
 <p align="center">
   <a href="https://github.com/sponsors/ahmedarif193">
-    <img src="https://img.shields.io/badge/Sponsor-LiberNT-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Підтримати CompuVerse">
+    <img src="https://img.shields.io/badge/Sponsor-CompuVerse-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Підтримати CompuVerse">
   </a>
 </p>
 
@@ -45,30 +45,30 @@
   <img width="1000" alt="Робочий стіл CompuVerse на arm64" src="../../media/graphics/screenshots/libernt-desktop-arm64.png">
 </p>
 
-<p align="center"><sub>Робочий стіл LiberNT на arm64, зі збірки nt10.0-043-2555 у QEMU</sub></p>
+<p align="center"><sub>Робочий стіл CompuVerse на arm64, зі збірки nt10.0-043-2555 у QEMU</sub></p>
 
 ---
 
-LiberNT — це вільна операційна система NT. Її назва говорить сама за себе: *liber* латиною означає **вільний**. Вона орієнтована на **сумісність із Windows® 11**, залишаючи простір для експериментальних та авторських можливостей.
+CompuVerse — це вільна операційна система NT. Її назва говорить сама за себе: *liber* латиною означає **вільний**. Вона орієнтована на **сумісність із Windows® 11**, залишаючи простір для експериментальних та авторських можливостей.
 
-LiberNT містить масштабну роботу над компонентами простору ядра та драйверами, спрямовану на стабільність і підтримку сучасного обладнання, фокусуючись на 64-бітних платформах: **amd64, arm64 та riscv64**.
+CompuVerse містить масштабну роботу над компонентами простору ядра та драйверами, спрямовану на стабільність і підтримку сучасного обладнання, фокусуючись на 64-бітних платформах: **amd64, arm64 та riscv64**.
 
 Наша мета — система, яка залишається зручною для довготривалої підтримки: **стабільна, надійна та ефективна**, здатна працювати також на вбудованих пристроях і підтримувати всі можливості, які повинна мати сучасна операційна система.
 
 > [!NOTE]
-> Вперше чуєте про NT? **NT** — це архітектура, що лежить в основі кожної сучасної версії Windows: її ядро, модель драйверів та системні служби. LiberNT — це вільна операційна система, створена на основі цієї архітектури, а Windows 11 є еталоном, з яким вона співставляється.
+> Вперше чуєте про NT? **NT** — це архітектура, що лежить в основі кожної сучасної версії Windows: її ядро, модель драйверів та системні служби. CompuVerse — це вільна операційна система, створена на основі цієї архітектури, а Windows 11 є еталоном, з яким вона співставляється.
 
 ---
 
 ## Зміст
 
-- [Що входить до LiberNT](#що-входить-до-libernt)
+- [Що входить до CompuVerse](#що-входить-до-libernt)
 - [Підтримувані платформи](#підтримувані-платформи)
 - [Початок роботи](#початок-роботи)
   - [Крок 1: Завантажте збірку](#крок-1-завантажте-збірку)
   - [Крок 2: Завантажте систему](#крок-2-завантажте-систему)
-  - [Крок 3: Встановіть LiberNT](#крок-3-встановіть-libernt)
-- [Збирання LiberNT власноруч](#збирання-libernt-власноруч)
+  - [Крок 3: Встановіть CompuVerse](#крок-3-встановіть-libernt)
+- [Збирання CompuVerse власноруч](#збирання-libernt-власноруч)
 - [Хост-системи для збирання](#хост-системи-для-збирання)
 - [Структура проєкту](#структура-проєкту)
 - [Участь у розробці](#участь-у-розробці)
@@ -78,9 +78,9 @@ LiberNT містить масштабну роботу над компонент
 
 ---
 
-## Що входить до LiberNT
+## Що входить до CompuVerse
 
-LiberNT привносить підтримку сучасного обладнання та платформ до архітектури NT.
+CompuVerse привносить підтримку сучасного обладнання та платформ до архітектури NT.
 
 | Можливість | Що це означає для вас |
 | --- | --- |
@@ -90,11 +90,11 @@ LiberNT привносить підтримку сучасного обладн�
 | **Підтримка плат** | Реальні плати, включно з Raspberry Pi та його контролером введення-виведення RP1. |
 | **Модель драйверів Windows 11** | Сумісність із Windows 11 (NT10) та реалізація моделі драйверів, перевірені щодо самої Windows 11. |
 | **Графіка та x86-застосунки на Arm** | Графічна модель драйверів із Mesa, а також WoW64 з FEX доступні як опції збирання, які можна ввімкнути. |
-| **LiberNT Setup** | Відображає диски так само, як і програма встановлення Windows, створює, видаляє, форматує, зменшує та розширює розділи, а також встановлює LiberNT на NTFS із необхідним системним розділом EFI. |
+| **CompuVerse Setup** | Відображає диски так само, як і програма встановлення Windows, створює, видаляє, форматує, зменшує та розширює розділи, а також встановлює CompuVerse на NTFS із необхідним системним розділом EFI. |
 | **Власна збірка** | `menuconfig` дозволяє вибирати цільову архітектуру, компілятор, тип збірки та вмикати чи вимикати потрібні можливості. |
 
 > [!TIP]
-> Кожна збірка на сторінці [Releases](https://github.com/LiberNT/LiberNT/releases) містить список змін, внесених із часу попереднього випуску.
+> Кожна збірка на сторінці [Releases](https://github.com/CompuVerse/CompuVerse/releases) містить список змін, внесених із часу попереднього випуску.
 
 ---
 
@@ -115,32 +115,32 @@ LiberNT привносить підтримку сучасного обладн�
 
 ### Крок 1: Завантажте збірку
 
-Кожна збірка на сторінці [Releases](https://github.com/LiberNT/LiberNT/releases) постачається як один ZIP-файл для кожного образу та архітектури:
+Кожна збірка на сторінці [Releases](https://github.com/CompuVerse/CompuVerse/releases) постачається як один ZIP-файл для кожного образу та архітектури:
 
 | Файл | Що це таке |
 | --- | --- |
-| `LiberNT-…-<arch>-….iso` | `LiberNT.iso`, образ CD, що запускає LiberNT або інсталятор LiberNT Setup |
-| `LiberNT-img-…-<arch>-…zip` | `LiberNT.img`, диск із уже встановленою LiberNT |
+| `CompuVerse-…-<arch>-….iso` | `CompuVerse.iso`, образ CD, що запускає CompuVerse або інсталятор CompuVerse Setup |
+| `CompuVerse-img-…-<arch>-…zip` | `CompuVerse.img`, диск із уже встановленою CompuVerse |
 
 > [!NOTE]
 > Це Debug-збірки, скомпільовані Clang автоматично через GitHub Actions із гілки `master`.
 
 ### Крок 2: Завантажте систему
 
-Найшвидший спосіб спробувати LiberNT — скористатися попередньо встановленим диском:
+Найшвидший спосіб спробувати CompuVerse — скористатися попередньо встановленим диском:
 
-1. Розархівуйте `LiberNT.img` (або `LiberNT.vhd`)
-2. Запустіть його у віртуальній машині, як-от **QEMU**, або використовуйте VHD у **VirtualBox** чи у віртуальній машині **Hyper-V** Generation 1. Для Hyper-V Generation 2 використовуйте `LiberNT.vhdx` із вимкненим Secure Boot
-3. Або запишіть `LiberNT.img` на USB-накопичувач чи карту SD і завантажте з нього комп'ютер. Він завантажується через UEFI або BIOS
+1. Розархівуйте `CompuVerse.img` (або `CompuVerse.vhd`)
+2. Запустіть його у віртуальній машині, як-от **QEMU**, або використовуйте VHD у **VirtualBox** чи у віртуальній машині **Hyper-V** Generation 1. Для Hyper-V Generation 2 використовуйте `CompuVerse.vhdx` із вимкненим Secure Boot
+3. Або запишіть `CompuVerse.img` на USB-накопичувач чи карту SD і завантажте з нього комп'ютер. Він завантажується через UEFI або BIOS
 
 > [!CAUTION]
-> Запис `LiberNT.img` на USB-накопичувач або карту SD стирає всі дані на ній. Обов'язково ретельно перевірте цільовий пристрій перед записом.
+> Запис `CompuVerse.img` на USB-накопичувач або карту SD стирає всі дані на ній. Обов'язково ретельно перевірте цільовий пристрій перед записом.
 
-### Крок 3: Встановіть LiberNT
+### Крок 3: Встановіть CompuVerse
 
-Завантажте `LiberNT.iso` у віртуальній машині або на комп'ютері та дотримуйтесь інструкцій **LiberNT Setup**.
+Завантажте `CompuVerse.iso` у віртуальній машині або на комп'ютері та дотримуйтесь інструкцій **CompuVerse Setup**.
 
-Попередньо встановлений диск також містить інсталятор LiberNT Setup. Запустіть `C:\<architecture>\libernt.exe`, наприклад `C:\arm64\libernt.exe`, щоб встановити LiberNT на інший диск із запущеної системи.
+Попередньо встановлений диск також містить інсталятор CompuVerse Setup. Запустіть `C:\<architecture>\libernt.exe`, наприклад `C:\arm64\libernt.exe`, щоб встановити CompuVerse на інший диск із запущеної системи.
 
 > [!CAUTION]
 > Програма встановлення може видаляти та форматувати розділи. Створіть резервну копію всіх важливих даних на цільовому диску перед початком встановлення.
@@ -149,13 +149,13 @@ LiberNT привносить підтримку сучасного обладн�
 
 ---
 
-## Збирання LiberNT власноруч
+## Збирання CompuVerse власноруч
 
-LiberNT збирається за допомогою крос-інструментарію RosBE. Наведені нижче кроки працюють на Linux та macOS, а також у Windows через WSL2.
+CompuVerse збирається за допомогою крос-інструментарію RosBE. Наведені нижче кроки працюють на Linux та macOS, а також у Windows через WSL2.
 
 ### 1. Встановіть інструментарій
 
-Вам знадобляться Git, CMake, Ninja та компілятор C/C++ для вашої поточної системи. RosBE додає компілятори, які збирають LiberNT.
+Вам знадобляться Git, CMake, Ninja та компілятор C/C++ для вашої поточної системи. RosBE додає компілятори, які збирають CompuVerse.
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/LiberNT/libernt-build-toolchain/main/rosbe-unix-bootstrap.sh | sh
@@ -167,8 +167,8 @@ curl -fsSL https://raw.githubusercontent.com/LiberNT/libernt-build-toolchain/mai
 ### 2. Отримайте вихідний код
 
 ```sh
-git clone https://github.com/LiberNT/LiberNT.git
-cd LiberNT
+git clone https://github.com/CompuVerse/CompuVerse.git
+cd CompuVerse
 ```
 
 > [!NOTE]
@@ -220,9 +220,9 @@ ninja liberntimg
 
 | Команда | Створює | Призначення |
 | --- | --- | --- |
-| `ninja liberntiso` | `LiberNT.iso` | Встановлення LiberNT з образу CD у віртуальній машині або на комп'ютері. |
-| `ninja liberntimg` | `LiberNT.img` | Завантаження диска з уже встановленою LiberNT. Запустіть його у віртуальній машині (наприклад, QEMU) або запишіть на USB-накопичувач чи карту SD. Завантажується через UEFI або BIOS. |
-| `ninja liberntvhd` | `LiberNT.vhd`, `LiberNT.vhdx` | Використання того самого диска у віртуальних машинах: VHD у VirtualBox та Hyper-V Generation 1, VHDX у Hyper-V Generation 2, який не підтримує диски VHD. |
+| `ninja liberntiso` | `CompuVerse.iso` | Встановлення CompuVerse з образу CD у віртуальній машині або на комп'ютері. |
+| `ninja liberntimg` | `CompuVerse.img` | Завантаження диска з уже встановленою CompuVerse. Запустіть його у віртуальній машині (наприклад, QEMU) або запишіть на USB-накопичувач чи карту SD. Завантажується через UEFI або BIOS. |
+| `ninja liberntvhd` | `CompuVerse.vhd`, `CompuVerse.vhdx` | Використання того самого диска у віртуальних машинах: VHD у VirtualBox та Hyper-V Generation 1, VHDX у Hyper-V Generation 2, який не підтримує диски VHD. |
 
 Кожна ціль спочатку збирає все необхідне, і файли записуються у вихідну папку.
 
@@ -243,7 +243,7 @@ ninja liberntimg
 ## Структура проєкту
 
 ```text
-LiberNT/
+CompuVerse/
 ├── base/            # Програми, служби, встановлення та оболонка
 ├── boot/            # FreeLoader, завантажувальні дані та образи
 ├── bootloader/      # Менеджер завантаження, завантажувач Windows, підтримка UEFI та Open Firmware
@@ -265,9 +265,9 @@ LiberNT/
 
 ## Участь у розробці
 
-Повідомляйте про помилки та пропонуйте нові можливості в [Issues](https://github.com/LiberNT/LiberNT/issues); посібники та нотатки можна знайти у [Wiki](https://libernt.com/wiki/).
+Повідомляйте про помилки та пропонуйте нові можливості в [Issues](https://github.com/CompuVerse/CompuVerse/issues); посібники та нотатки можна знайти у [Wiki](https://libernt.com/wiki/).
 
-Див. [CONTRIBUTING.md](CONTRIBUTING.md) та [PULL_REQUEST_MANAGEMENT.md](PULL_REQUEST_MANAGEMENT.md). Якщо ви плануєте значні зміни, спершу запитайте про це в [Issues](https://github.com/LiberNT/LiberNT/issues) або в [Discord](https://discord.gg/ETvp4kxHDZ).
+Див. [CONTRIBUTING.md](CONTRIBUTING.md) та [PULL_REQUEST_MANAGEMENT.md](PULL_REQUEST_MANAGEMENT.md). Якщо ви плануєте значні зміни, спершу запитайте про це в [Issues](https://github.com/CompuVerse/CompuVerse/issues) або в [Discord](https://discord.gg/ETvp4kxHDZ).
 
 > [!WARNING]
 > **Юридичне застереження:** Якщо ви бачили пропрієтарний вихідний код Microsoft Windows (включно з, але не обмежуючись витоками вихідного коду Windows NT 3.5, NT 4, 2000 та Windows Research Kernel), ваш внесок не буде прийнято через потенційне порушення авторських прав.
@@ -276,7 +276,7 @@ LiberNT/
 
 ## Використання ШІ
 
-Ми хочемо пояснити прямо: ШІ є частиною того, як розробляється LiberNT. Він допомагає нам рецензувати та писати код, і все написане ним згодом перевіряється людиною. Перш ніж щось потрапить до гілки main, людина запускає та перевіряє наскрізні тести. Цей проєкт для нас надто важливий, щоб пропустити регресію.
+Ми хочемо пояснити прямо: ШІ є частиною того, як розробляється CompuVerse. Він допомагає нам рецензувати та писати код, і все написане ним згодом перевіряється людиною. Перш ніж щось потрапить до гілки main, людина запускає та перевіряє наскрізні тести. Цей проєкт для нас надто важливий, щоб пропустити регресію.
 
 Він також допомагає нам читати документацію, вилучати визначення та виправляти помилки. Для кожної помилки він порівнює написане в офіційній документації Microsoft Learn із тим, що насправді робить наша функція, щоб ми бачили, де саме різниться поведінка.
 
@@ -294,11 +294,11 @@ LiberNT/
 
 ## Ліцензія
 
-LiberNT поширюється за ліцензією [GNU GPL 3.0](../../COPYING). Код, успадкований від інших проєктів, зберігає ліцензію, зазначену в заголовках його файлів — переважно GPL 2.0 або новішу. Тексти GPL 2.0, LGPL 2.1 та BSD, на які посилаються ці файли, наведено в [COPYING2](../../COPYING2), [COPYING.LIB](../../COPYING.LIB) та [COPYING.ARM](../../COPYING.ARM).
+CompuVerse поширюється за ліцензією [GNU GPL 3.0](../../COPYING). Код, успадкований від інших проєктів, зберігає ліцензію, зазначену в заголовках його файлів — переважно GPL 2.0 або новішу. Тексти GPL 2.0, LGPL 2.1 та BSD, на які посилаються ці файли, наведено в [COPYING2](../../COPYING2), [COPYING.LIB](../../COPYING.LIB) та [COPYING.ARM](../../COPYING.ARM).
 
-Зміни, внесені до LiberNT, захищені авторським правом © 2026 Автори LiberNT. Успадкований і сторонній код зберігає повідомлення про авторські права його авторів. Див. [CREDITS.md](../../CREDITS.md).
+Зміни, внесені до CompuVerse, захищені авторським правом © 2026 Автори CompuVerse. Успадкований і сторонній код зберігає повідомлення про авторські права його авторів. Див. [CREDITS.md](../../CREDITS.md).
 
-LiberNT — це незалежний проєкт. Він не пов'язаний із корпорацією Microsoft, не схвалений і не фінансується нею. Windows® є зареєстрованою торговою маркою корпорації Microsoft.
+CompuVerse — це незалежний проєкт. Він не пов'язаний із корпорацією Microsoft, не схвалений і не фінансується нею. Windows® є зареєстрованою торговою маркою корпорації Microsoft.
 
 ---
 
@@ -306,8 +306,8 @@ LiberNT — це незалежний проєкт. Він не пов'язан�
 
 LiberNT створюється **авторами LiberNT**. Проєкт започаткував [Ahmed Arif](https://github.com/ahmedarif193), а підтримують його [Ahmed Arif](https://github.com/ahmedarif193), [Ostap Brehin](https://github.com/osbre) та [Vivyy](https://github.com/enginelesscc).
 
-- [Організація LiberNT на GitHub](https://github.com/LiberNT)
+- [Організація CompuVerse на GitHub](https://github.com/CompuVerse)
 - [Вебсайт](https://libernt.com)
-- [Завантажити останню збірку](https://github.com/LiberNT/LiberNT/releases)
+- [Завантажити останню збірку](https://github.com/CompuVerse/CompuVerse/releases)
 - [Wiki](https://libernt.com/wiki/)
 - Спілкування в [Discord](https://discord.gg/ETvp4kxHDZ) або [Matrix](https://matrix.to/#/#libernt:matrix.org)

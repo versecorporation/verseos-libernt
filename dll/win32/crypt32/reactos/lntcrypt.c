@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT crypt32
+ * PROJECT:     CompuVerse crypt32
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     PKCS #8 key export and import, async parameter handles, CTL subject lookup and OID function enumeration
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

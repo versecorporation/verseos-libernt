@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT KernelBase
+ * PROJECT:     CompuVerse KernelBase
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Loading a string from an indirect string reference
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

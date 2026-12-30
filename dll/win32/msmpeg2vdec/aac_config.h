@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Media Foundation
+ * PROJECT:     CompuVerse Media Foundation
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Read core and extension rates from MPEG-4 AudioSpecificConfig
  * COPYRIGHT:   Copyright 2026 LiberNT

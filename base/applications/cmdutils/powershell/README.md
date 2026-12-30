@@ -1,15 +1,15 @@
 <!--
- PROJECT:     LiberNT
+ PROJECT:     CompuVerse
  LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  PURPOSE:     Document the Windows PowerShell launcher
  COPYRIGHT:   Copyright 2026 LiberNT
 -->
 
-# PowerShell on LiberNT
+# PowerShell on CompuVerse
 
-LiberNT runs PowerShell scripts with PowerShell 7, the open-source .NET
+CompuVerse runs PowerShell scripts with PowerShell 7, the open-source .NET
 edition. It has no Windows PowerShell 5.1: that edition needs the .NET
-Framework 4.x, which LiberNT does not ship. Three pieces make PowerShell 7
+Framework 4.x, which CompuVerse does not ship. Three pieces make PowerShell 7
 work in the places Windows 11 programs expect Windows PowerShell, and a fourth
 lets it check signed scripts.
 
@@ -38,7 +38,7 @@ The installer runs with these properties:
 
 | Property | Why |
 |---|---|
-| `PWRSHPLUGIN_VERSION=6.3.9600.16383` | The installer refuses to run unless it finds `pwrshplugin.dll` of Windows PowerShell remoting, which LiberNT does not have. The property passes the version it looks for. |
+| `PWRSHPLUGIN_VERSION=6.3.9600.16383` | The installer refuses to run unless it finds `pwrshplugin.dll` of Windows PowerShell remoting, which CompuVerse does not have. The property passes the version it looks for. |
 | `USE_MU=0 ENABLE_MU=0` | Do not opt the system into Microsoft Update for PowerShell updates. |
 
 `ADD_PATH` and `REGISTER_MANIFEST` keep their defaults, so `pwsh` is on the
@@ -132,7 +132,7 @@ that does not know the mode keeps sending text as before.
 - Windows PowerShell 5.1 itself, its .NET Framework modules and the
   `powershell_ise.exe` editor are not available.
 - PowerShell remoting over WinRM is not available.
-- Updates of PowerShell 7 come from new LiberNT component entries, not from
+- Updates of PowerShell 7 come from new CompuVerse component entries, not from
   Microsoft Update.
 
 ## Tests

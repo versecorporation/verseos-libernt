@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT Core Audio
+# PROJECT:     CompuVerse Core Audio
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Audio streams, sessions, volume and spatial audio
 # COPYRIGHT:   Copyright 2026 LiberNT

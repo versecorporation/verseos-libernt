@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT serial driver
+ * PROJECT:     CompuVerse serial driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Acquire and release the translated resources of a UART
  * COPYRIGHT:   Copyright 2026 LiberNT

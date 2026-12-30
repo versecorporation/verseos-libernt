@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Apple RTKit Library
+ * PROJECT:     CompuVerse Apple RTKit Library
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Link power states the platform and both ends of an Apple silicon PCIe link allow
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

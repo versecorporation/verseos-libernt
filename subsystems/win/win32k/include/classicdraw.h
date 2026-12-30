@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Win32k / User32
+ * PROJECT:     CompuVerse Win32k / User32
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     DPI-aware pure-GDI hard-edge geometry drawing for Classic edges and controls
  * COPYRIGHT:   Copyright 2026 LiberNT Team

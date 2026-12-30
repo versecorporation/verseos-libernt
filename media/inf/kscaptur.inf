@@ -6,7 +6,7 @@
 Signature   = "$Windows NT$"
 Class       = MEDIA
 ClassGUID   = {4d36e96c-e325-11ce-bfc1-08002be10318}
-Provider    = %LiberNT%
+Provider    = %CompuVerse%
 DriverVer   = 12/17/2026,10.0.26100.1
 PnPLockdown = 1
 
@@ -61,6 +61,6 @@ HKCR, CLSID\{71F96460-78F3-11D0-A18C-00A0C9118956},,, "WDM Analog Crossbar"
 HKCR, CLSID\{71F96462-78F3-11D0-A18C-00A0C9118956},,, "WDM TV Audio"
 
 [Strings]
-LiberNT    = "CompuVerse"
+CompuVerse    = "CompuVerse"
 Names      = "SYSTEM\CurrentControlSet\Control\MediaCategories"
 Categories = "CLSID\{DA4E3DA0-D07D-11D0-BD50-00A0C911CE86}\Instance"

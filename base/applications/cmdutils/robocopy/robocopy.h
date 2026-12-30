@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Robocopy
+ * PROJECT:     CompuVerse Robocopy
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Shared definitions
  * COPYRIGHT:   Copyright 2026 LiberNT

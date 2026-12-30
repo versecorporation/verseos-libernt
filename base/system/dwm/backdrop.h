@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Desktop Window Manager
+ * PROJECT:     CompuVerse Desktop Window Manager
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Modular window backdrop pipeline (Source -> Effect -> Mask + Policy)
  * COPYRIGHT:   Copyright 2026 LiberNT Team
@@ -64,7 +64,7 @@ typedef struct _DWM_BACKDROP_PLAN
 #define DWM_BACKDROP_FILTER_KAWASE      0x00000200u
 #define DWM_BACKDROP_FILTER_PROGRESSIVE 0x00000400u
 
-/* Reserved extension slot for future private LiberNT custom backdrop APIs
+/* Reserved extension slot for future private CompuVerse custom backdrop APIs
  * (acquiring per-window backdrop SRV or binding a custom pixel shader at
  * register(b1) / t4+ / s2+ without restructuring the compositor loop). */
 typedef struct _DWM_BACKDROP_CUSTOM_SLOT

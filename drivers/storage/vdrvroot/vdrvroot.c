@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Virtual Drive Enumerator
+ * PROJECT:     CompuVerse Virtual Drive Enumerator
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Root bus that reports the VHD loopback controller
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

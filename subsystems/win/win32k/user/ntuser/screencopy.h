@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Win32k
+ * PROJECT:     CompuVerse Win32k
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Whether dwm's copy of the composed desktop still shows what the screen shows
  * COPYRIGHT:   Copyright 2026 LiberNT

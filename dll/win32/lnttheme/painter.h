@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT theme engine
+ * PROJECT:     CompuVerse theme engine
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Antialiased painter for widget styles: shapes, pens and brushes drawn through plutovg
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

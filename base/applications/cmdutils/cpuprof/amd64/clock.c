@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT CPU profiler
+ * PROJECT:     CompuVerse CPU profiler
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     AMD64 performance counter and time stamp counter reads
  * COPYRIGHT:   Copyright 2026 LiberNT

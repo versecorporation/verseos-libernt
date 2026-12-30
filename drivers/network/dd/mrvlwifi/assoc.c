@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Marvell Native 802.11 Miniport
+ * PROJECT:     CompuVerse Marvell Native 802.11 Miniport
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Marvell 802_11_ASSOCIATE command construction and response parsing
  * COPYRIGHT:   Copyright 2026 LiberNT

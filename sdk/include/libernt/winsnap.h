@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Win32k
+ * PROJECT:     CompuVerse Win32k
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Window snap zones and placements shared by win32k and its tests
  * COPYRIGHT:   Copyright 2026 Eitan Hadar

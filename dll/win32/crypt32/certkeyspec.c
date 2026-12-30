@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT crypt32
+ * PROJECT:     CompuVerse crypt32
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Key specification of a certificate
  * COPYRIGHT:   Copyright 2026 LiberNT

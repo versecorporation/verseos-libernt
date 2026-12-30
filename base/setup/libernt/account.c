@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Setup
+ * PROJECT:     CompuVerse Setup
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Account and time zone page
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

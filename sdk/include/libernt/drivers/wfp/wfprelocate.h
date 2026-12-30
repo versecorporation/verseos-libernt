@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NetIO driver
+ * PROJECT:     CompuVerse NetIO driver
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Encode WFP filter records and reconstruct them with the caller's pointer width
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

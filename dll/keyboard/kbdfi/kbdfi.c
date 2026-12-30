@@ -349,7 +349,7 @@ ROSDATA VSC_LPWSTR extended_key_names[] = {
   { 0x51, L"PAGE DOWN" },
   { 0x52, L"INS" },
   { 0x53, L"DEL" },
-  { 0x54, L"<LiberNT>" },
+  { 0x54, L"<CompuVerse>" },
   { 0x56, L"HELP" },
   { 0x5b, L"VASEN <CompuVerse>" },
   { 0x5c, L"OIKEA <CompuVerse>" },

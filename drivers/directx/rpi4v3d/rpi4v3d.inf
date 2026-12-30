@@ -1,4 +1,4 @@
-; PROJECT:     LiberNT BCM2711 V3D
+; PROJECT:     CompuVerse BCM2711 V3D
 ; LICENSE:     See COPYING in the top-level directory
 ; PURPOSE:     Raspberry Pi 4 V3D WDDM miniport
 ; COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -8,7 +8,7 @@ Signature="$Windows NT$"
 LayoutFile=layout.inf
 Class=Display
 ClassGUID={4D36E968-E325-11CE-BFC1-08002BE10318}
-Provider=%LiberNT%
+Provider=%CompuVerse%
 DriverVer=12/06/2026,1.0.1.0
 
 [DestinationDirs]
@@ -16,9 +16,9 @@ DefaultDestDir=12
 Rpi4V3d.Miniport_CopyFiles=12
 
 [Manufacturer]
-%LiberNT%=LiberNT,NTarm64
+%CompuVerse%=CompuVerse,NTarm64
 
-[LiberNT.NTarm64]
+[CompuVerse.NTarm64]
 %Rpi4V3d.DeviceDesc%=Rpi4V3d_Install,ACPI\BCM2850
 
 [Rpi4V3d_Install]
@@ -61,7 +61,7 @@ ServiceBinary=%12%\rpi4v3d.sys
 LoadOrderGroup=Video
 
 [Strings]
-LiberNT="CompuVerse"
+CompuVerse="CompuVerse"
 Rpi4V3d.DeviceDesc="Raspberry Pi 4 V3D (WDDM)"
 Rpi4V3d.ServiceDesc="CompuVerse Raspberry Pi 4 V3D WDDM Driver"
 REG_MULTI_SZ=0x00010000

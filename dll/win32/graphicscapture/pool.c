@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Graphics Capture
+ * PROJECT:     CompuVerse Graphics Capture
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Direct3D11CaptureFramePool, Direct3D11CaptureFrame and GraphicsCaptureSession
  * COPYRIGHT:   Copyright 2026 LiberNT

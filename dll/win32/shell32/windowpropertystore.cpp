@@ -7,7 +7,7 @@
 #include "precomp.h"
 #include <propsys.h>
 
-static const WCHAR propertyPrefix[] = L"LiberNT.PropertyStore.";
+static const WCHAR propertyPrefix[] = L"CompuVerse.PropertyStore.";
 
 class CWindowPropertyStore :
     public CComObjectRootEx<CComMultiThreadModel>,

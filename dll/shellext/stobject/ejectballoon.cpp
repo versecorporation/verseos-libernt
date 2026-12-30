@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Shell
+ * PROJECT:     CompuVerse Shell
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Safe-removal balloon of the removable devices notification icon
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

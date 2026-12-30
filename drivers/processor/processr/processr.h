@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Processor Driver
+ * PROJECT:     CompuVerse Processor Driver
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     ACPI processor idle and performance states for the kernel processor power manager
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

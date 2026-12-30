@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Process Performance Counters
+ * PROJECT:     CompuVerse Process Performance Counters
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Process and Thread performance objects
  * COPYRIGHT:   Copyright 2026 LiberNT

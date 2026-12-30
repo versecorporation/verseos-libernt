@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Btrfs file system driver
+ * PROJECT:     CompuVerse Btrfs file system driver
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Driver structures and internal interfaces
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -303,7 +303,7 @@ NTSTATUS BtrfsLookupName(_In_ PBTRFS_VCB Vcb, _In_ const BTRFS_ROOT *Root, _In_ 
 NTSTATUS BtrfsReadDirEntry(_In_ PBTRFS_VCB Vcb, _In_ const BTRFS_ROOT *Root, _In_ ULONGLONG Directory, _In_ ULONGLONG FromIndex, _Out_ PBTRFS_DIR_ENTRY Entry);
 VOID BtrfsFreeDirEntry(_Inout_ PBTRFS_DIR_ENTRY Entry);
 /* The attribute bits NTFS persists through FileBasicInformation, which the
-   user.DOSATTRIB xattr round-trips: measured on LiberNT NTFS as the set that
+   user.DOSATTRIB xattr round-trips: measured on CompuVerse NTFS as the set that
    reads back after a SetFileAttributes, where the reparse/compressed/encrypted
    and virtual bits do not stick. */
 #define BTRFS_DOS_ATTRIBUTES (FILE_ATTRIBUTE_READONLY | FILE_ATTRIBUTE_HIDDEN | \

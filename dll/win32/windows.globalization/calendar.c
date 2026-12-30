@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Windows.Globalization
+ * PROJECT:     CompuVerse Windows.Globalization
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Calendar class with its calendar systems and time zones
  * COPYRIGHT:   Copyright 2026 LiberNT

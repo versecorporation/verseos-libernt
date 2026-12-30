@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT USB Port Driver
+ * PROJECT:     CompuVerse USB Port Driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Host controller start and in-place restart
  * COPYRIGHT:   Copyright 2026 LiberNT

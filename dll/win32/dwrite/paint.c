@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT DirectWrite
+ * PROJECT:     CompuVerse DirectWrite
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     COLR paint tree reader (IDWritePaintReader)
  * COPYRIGHT:   Copyright 2026 mikuta0407 <mikuta0407@mikuta0407.net>

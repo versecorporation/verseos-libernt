@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Web View
+ * PROJECT:     CompuVerse Web View
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Shared declarations of the HTML document implementation
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>
@@ -54,8 +54,8 @@ extern "C" ULONG __cdecl DbgPrintEx(ULONG ComponentId, ULONG Level, PCSTR Format
 #include "secmgr.h"
 
 #define LNTWEB_DOCUMENT_CLASS L"Internet Explorer_Hidden"
-#define LNTWEB_FRAME_CLASS L"LiberNTWebDocumentFrame"
-#define LNTWEB_DOCUMENT_PROP L"LiberNTWebDocument"
+#define LNTWEB_FRAME_CLASS L"CompuVerseWebDocumentFrame"
+#define LNTWEB_DOCUMENT_PROP L"CompuVerseWebDocument"
 #define WM_LNTWEB_START (WM_APP + 0x110)
 #define WM_LNTWEB_WRITTEN (WM_APP + 0x111)
 #define WM_LNTWEB_SCROLLTO (WM_APP + 0x112)

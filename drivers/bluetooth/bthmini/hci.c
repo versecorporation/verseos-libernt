@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Bluetooth stack
+ * PROJECT:     CompuVerse Bluetooth stack
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     HCI command engine and controller initialization
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

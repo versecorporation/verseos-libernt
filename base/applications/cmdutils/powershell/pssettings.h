@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Windows PowerShell launcher
+ * PROJECT:     CompuVerse Windows PowerShell launcher
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Machine execution policy in a PowerShell 7 settings file
  * COPYRIGHT:   Copyright 2026 LiberNT

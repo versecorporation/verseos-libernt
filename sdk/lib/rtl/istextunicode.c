@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Runtime Library
+ * PROJECT:     CompuVerse Runtime Library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Tells UTF-16 text from 8-bit text
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Security Host
+ * PROJECT:     CompuVerse Security Host
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Waiting for service states and service change subscriptions
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

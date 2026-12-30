@@ -1,5 +1,5 @@
 ;
-; PROJECT:     LiberNT SD/SDIO/eMMC Driver Stack
+; PROJECT:     CompuVerse SD/SDIO/eMMC Driver Stack
 ; LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 ; PURPOSE:     SD Storage Function Protocol Driver INF
 ; COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

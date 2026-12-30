@@ -4456,10 +4456,10 @@ HWND TrayMedia_FindSession(BOOL *pbPlaying)
     BOOL bBestPlaying = FALSE;
     DWORD dwBestTick = 0;
 
-    while ((hwnd = FindWindowExW(HWND_MESSAGE, hwnd, L"LiberNTMediaSession", NULL)) != NULL)
+    while ((hwnd = FindWindowExW(HWND_MESSAGE, hwnd, L"CompuVerseMediaSession", NULL)) != NULL)
     {
-        ULONG_PTR Status = (ULONG_PTR)GetPropW(hwnd, L"LiberNTMediaStatus");
-        DWORD dwTick = (DWORD)(ULONG_PTR)GetPropW(hwnd, L"LiberNTMediaTick");
+        ULONG_PTR Status = (ULONG_PTR)GetPropW(hwnd, L"CompuVerseMediaStatus");
+        DWORD dwTick = (DWORD)(ULONG_PTR)GetPropW(hwnd, L"CompuVerseMediaTick");
         BOOL bPlaying = (Status == 4);
 
         if (!Status)
@@ -4497,13 +4497,13 @@ TfyMediaQuery(TFYMEDIA *pMedia)
     pMedia->hwndSession = TrayMedia_FindSession(&pMedia->bPlaying);
     if (!pMedia->hwndSession)
         return FALSE;
-    pMedia->Status = (ULONG)(ULONG_PTR)GetPropW(pMedia->hwndSession, L"LiberNTMediaStatus");
-    pMedia->LengthMs = (ULONG)(ULONG_PTR)GetPropW(pMedia->hwndSession, L"LiberNTMediaLength");
-    pMedia->PositionMs = (ULONG)(ULONG_PTR)GetPropW(pMedia->hwndSession, L"LiberNTMediaPosition");
-    pMedia->PositionTick = (DWORD)(ULONG_PTR)GetPropW(pMedia->hwndSession, L"LiberNTMediaPositionTick");
-    pMedia->Shuffle = (ULONG)(ULONG_PTR)GetPropW(pMedia->hwndSession, L"LiberNTMediaShuffle");
-    pMedia->Repeat = (ULONG)(ULONG_PTR)GetPropW(pMedia->hwndSession, L"LiberNTMediaRepeat");
-    pMedia->Controls = (ULONG)(ULONG_PTR)GetPropW(pMedia->hwndSession, L"LiberNTMediaControls");
+    pMedia->Status = (ULONG)(ULONG_PTR)GetPropW(pMedia->hwndSession, L"CompuVerseMediaStatus");
+    pMedia->LengthMs = (ULONG)(ULONG_PTR)GetPropW(pMedia->hwndSession, L"CompuVerseMediaLength");
+    pMedia->PositionMs = (ULONG)(ULONG_PTR)GetPropW(pMedia->hwndSession, L"CompuVerseMediaPosition");
+    pMedia->PositionTick = (DWORD)(ULONG_PTR)GetPropW(pMedia->hwndSession, L"CompuVerseMediaPositionTick");
+    pMedia->Shuffle = (ULONG)(ULONG_PTR)GetPropW(pMedia->hwndSession, L"CompuVerseMediaShuffle");
+    pMedia->Repeat = (ULONG)(ULONG_PTR)GetPropW(pMedia->hwndSession, L"CompuVerseMediaRepeat");
+    pMedia->Controls = (ULONG)(ULONG_PTR)GetPropW(pMedia->hwndSession, L"CompuVerseMediaControls");
 
     szText[0] = UNICODE_NULL;
     InternalGetWindowText(pMedia->hwndSession, szText, _countof(szText));
@@ -12515,7 +12515,7 @@ public:
             RECT rcLabel = { rcMini.left, rcOrb.bottom + Sc(4), rcMini.right, rcOrb.bottom + Sc(18) };
 
             EzCard(canvas, rcMini, bHot);
-            /* TODO: night light has no LiberNT backend; its tile stays unavailable */
+            /* TODO: night light has no CompuVerse backend; its tile stays unavailable */
             EzOrb(canvas, rcOrb, bHot ? m_Ez.TileHover : m_Ez.Tile,
                   i ? L"dark_theme_20_regular" : L"weather_moon_20_regular", i == 1 && m_Ez.Dark, i == 1);
             canvas.Text(i ? L"Dark mode" : L"Night light", rcLabel, m_hFontEzMini, i ? m_Ez.Text1 : m_Ez.Text3,
@@ -12627,7 +12627,7 @@ public:
         }
         SetRect(&rc, m_rcEzEdit.left + Sc(6), m_rcEzEdit.top + Sc(6), m_rcEzEdit.left + Sc(26),
                 m_rcEzEdit.top + Sc(26));
-        /* TODO: editing the quick settings has no LiberNT backend; its button stays unavailable */
+        /* TODO: editing the quick settings has no CompuVerse backend; its button stays unavailable */
         canvas.Icon(L"edit_20_regular", rc, m_Ez.Text3);
         EzSubtle(canvas, m_rcSettings, TFY_QSHIT_SETTINGS, m_Ez.Back, TRUE);
         SetRect(&rc, m_rcSettings.left + Sc(6), m_rcSettings.top + Sc(6), m_rcSettings.left + Sc(26),

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel Streaming
+ * PROJECT:     CompuVerse Kernel Streaming
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Security of the objects of a device
  * COPYRIGHT:   Copyright 2026 LiberNT

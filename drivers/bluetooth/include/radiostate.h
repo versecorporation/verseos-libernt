@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Bluetooth
+ * PROJECT:     CompuVerse Bluetooth
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Global radio state shared by Settings and Explorer
  * COPYRIGHT:   Copyright 2026 LiberNT

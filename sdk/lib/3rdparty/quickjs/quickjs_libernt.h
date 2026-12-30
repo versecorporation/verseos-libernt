@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT QuickJS build
+ * PROJECT:     CompuVerse QuickJS build
  * LICENSE:     MIT (https://spdx.org/licenses/MIT.html)
  * PURPOSE:     Headers QuickJS expects before its own on Windows
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

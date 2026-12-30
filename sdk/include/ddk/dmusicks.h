@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT DDK
+ * PROJECT:     CompuVerse DDK
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Port driver interface for MIDI with time stamps
  * COPYRIGHT:   Copyright 2026 LiberNT

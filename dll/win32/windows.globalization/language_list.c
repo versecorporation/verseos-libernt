@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Windows.Globalization
+ * PROJECT:     CompuVerse Windows.Globalization
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Language lists, numeral systems and string building
  * COPYRIGHT:   Copyright 2026 LiberNT

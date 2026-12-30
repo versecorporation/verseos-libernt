@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT
+ * PROJECT:     CompuVerse
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Private USER call that sets the scale of one monitor
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

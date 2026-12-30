@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Core Audio
+ * PROJECT:     CompuVerse Core Audio
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Streams of the audio device layer
  * COPYRIGHT:   Copyright 2026 LiberNT

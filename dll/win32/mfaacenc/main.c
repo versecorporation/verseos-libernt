@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Media Foundation AAC encoder
+ * PROJECT:     CompuVerse Media Foundation AAC encoder
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Class factory and registration of the Microsoft AAC Audio Encoder MFT
  * COPYRIGHT:   Copyright 2026 LiberNT

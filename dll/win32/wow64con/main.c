@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT
+ * PROJECT:     CompuVerse
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     wow64con.dll placeholder (Windows 11 KnownDll, one export, purpose unknown)
  * COPYRIGHT:   Copyright 2026 Bruno Pio

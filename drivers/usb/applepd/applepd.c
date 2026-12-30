@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Apple USB-C Power Delivery Driver
+ * PROJECT:     CompuVerse Apple USB-C Power Delivery Driver
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     SN201202x (ACE3) port controllers behind the Apple silicon SPMI controllers
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

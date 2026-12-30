@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Raspberry Pi mailbox
+ * PROJECT:     CompuVerse Raspberry Pi mailbox
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Serialize firmware transactions independently of RPIQ PnP startup
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

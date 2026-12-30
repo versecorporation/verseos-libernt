@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT wtsapi32
+ * PROJECT:     CompuVerse wtsapi32
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Local session query helpers
  * COPYRIGHT:   Copyright 2026 LiberNT

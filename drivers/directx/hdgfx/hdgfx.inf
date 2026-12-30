@@ -1,4 +1,4 @@
-; LiberNT display driver for Intel HD Graphics (Gen 5-7)
+; CompuVerse display driver for Intel HD Graphics (Gen 5-7)
 ;
 ; Security: Gen 5 has no PPGTT, so a user batch can write anywhere in the GGTT.
 ; The GGTT holds the rings and every client's surfaces, so such a batch can
@@ -12,7 +12,7 @@ Signature="$Windows NT$"
 LayoutFile=layout.inf
 Class=Display
 ClassGUID={4D36E968-E325-11CE-BFC1-08002BE10318}
-Provider=%LiberNT%
+Provider=%CompuVerse%
 DriverVer=06/21/2006,1.0.0.0
 
 [DestinationDirs]
@@ -49,7 +49,7 @@ ServiceBinary=%12%\hdgfx.sys
 LoadOrderGroup=Video
 
 [Strings]
-LiberNT="CompuVerse"
+CompuVerse="CompuVerse"
 IntelMfg="Intel Corporation"
 HdGfx.DeviceDesc="Intel HD Graphics (Ironlake)"
 HdGfx.Snb.DeviceDesc="Intel HD Graphics 3000"

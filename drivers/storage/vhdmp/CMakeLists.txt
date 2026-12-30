@@ -1,5 +1,5 @@
 #
-# PROJECT:     LiberNT VHD Loopback Controller
+# PROJECT:     CompuVerse VHD Loopback Controller
 # LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 # PURPOSE:     Build rules of the ISO, VHD and VHDX image controller
 # COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

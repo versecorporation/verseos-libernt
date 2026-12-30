@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Management Infrastructure
+ * PROJECT:     CompuVerse Management Infrastructure
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Queries for the associators and references of an instance
  * COPYRIGHT:   Copyright 2026 LiberNT

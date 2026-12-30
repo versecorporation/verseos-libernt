@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT ACPI Bus Driver
+ * PROJECT:     CompuVerse ACPI Bus Driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Vendor-qualified identifiers built from _HID, _SUB and _HRV
  * COPYRIGHT:   Copyright 2026 LiberNT

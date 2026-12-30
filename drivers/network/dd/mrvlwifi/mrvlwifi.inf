@@ -1,4 +1,4 @@
-; PROJECT:     LiberNT Marvell Native 802.11 Miniport
+; PROJECT:     CompuVerse Marvell Native 802.11 Miniport
 ; LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 ; PURPOSE:     Marvell 88W8797 SDIO Native Wi-Fi miniport installation file
 ; COPYRIGHT:   Copyright 2026 LiberNT
@@ -7,7 +7,7 @@
 Signature   = "$Windows NT$"
 Class       = Net
 ClassGUID   = {4d36e972-e325-11ce-bfc1-08002be10318}
-Provider    = %LiberNT%
+Provider    = %CompuVerse%
 DriverVer   = 12/20/2026,1.0.0.0
 CatalogFile = mrvlwifi.cat
 
@@ -15,7 +15,7 @@ CatalogFile = mrvlwifi.cat
 DefaultDestDir = 12
 
 [Manufacturer]
-%LiberNT% = Models,NTamd64,NTARM,NTARM64
+%CompuVerse% = Models,NTamd64,NTARM,NTARM64
 
 [Models]
 %mrvl8797.DeviceDesc% = mrvl.ndi, SD\VID_02DF&PID_9129&FN_1
@@ -73,7 +73,7 @@ HKR, , TypesSupported,   0x00010001, 7
 mrvlwifi.sys = 1
 
 [Strings]
-LiberNT             = "CompuVerse Team"
+CompuVerse             = "CompuVerse Team"
 mrvl8797.DeviceDesc = "Marvell Avastar 88W8797 SDIO WiFi Adapter"
 mrvl.ServiceDesc    = "CompuVerse Marvell 88W8797 WiFi Driver"
 DiskName            = "CompuVerse Marvell 88W8797 WiFi Driver Installation Disk"

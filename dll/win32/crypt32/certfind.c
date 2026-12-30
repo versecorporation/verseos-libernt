@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT CryptoAPI
+ * PROJECT:     CompuVerse CryptoAPI
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Certificate searches by property, attribute, key usage and hash text
  * COPYRIGHT:   Copyright 2026 LiberNT

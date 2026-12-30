@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT OLE32
+ * PROJECT:     CompuVerse OLE32
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Elevation moniker, activates a class with administrator rights
  * COPYRIGHT:   Copyright 2026 LiberNT

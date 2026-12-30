@@ -90,7 +90,7 @@ BEGIN
     PUSHBUTTON "&Μετονομασία", IDC_HRDPROFRENAME, 118, 106, 50, 14, WS_DISABLED
     PUSHBUTTON "Διαγρα&φή", IDC_HRDPROFDEL, 173, 106, 50, 14, WS_DISABLED
     GROUPBOX "Επιλογή προφίλ υλικού", IDC_STATIC, 7, 130, 240, 75
-    LTEXT "Όταν ξεκινά το LiberNT:", IDC_STATIC, 14, 142, 210, 8
+    LTEXT "Όταν ξεκινά το CompuVerse:", IDC_STATIC, 14, 142, 210, 8
     AUTORADIOBUTTON "Α&ναμονή όσπου να επιλέξω προφίλ υλικού", IDC_HRDPROFWAIT, 14, 158, 200, 8, WS_GROUP
     AUTORADIOBUTTON "Επιλογή του πρώτου προφίλ στη λίστα εάν δεν επι&λέξω ένα σε", IDC_HRDPROFSELECT, 14, 173, 213, 8
     LTEXT "δευτερόλεπτα", IDC_STATIC, 65, 187, 47, 8

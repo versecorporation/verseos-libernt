@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Smart Card API
+ * PROJECT:     CompuVerse Smart Card API
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Smart card database: card types, their interfaces and providers
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

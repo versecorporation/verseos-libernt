@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Port Class Library
+ * PROJECT:     CompuVerse Port Class Library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Port driver of streams whose buffer the client and the device share
  * COPYRIGHT:   Copyright 2026 LiberNT

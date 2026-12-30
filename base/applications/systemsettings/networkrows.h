@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Settings
+ * PROJECT:     CompuVerse Settings
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Address summaries for network adapter rows
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Apple MTP HID Transport Driver
+ * PROJECT:     CompuVerse Apple MTP HID Transport Driver
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Internal keyboard of Apple silicon laptops behind the MTP coprocessor and DockChannel
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

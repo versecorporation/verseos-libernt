@@ -1,5 +1,5 @@
 /*
- * PROJECT:         LiberNT PCI bus driver
+ * PROJECT:         CompuVerse PCI bus driver
  * LICENSE:         GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:         PCI power management D-state sequencing for child devices
  * COPYRIGHT:       Copyright 2026 LiberNT contributors

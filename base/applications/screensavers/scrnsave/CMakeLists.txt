@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT Blank Screen Saver
+# PROJECT:     CompuVerse Blank Screen Saver
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Build the blank screen saver
 # COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Direct3D 11 runtime
+ * PROJECT:     CompuVerse Direct3D 11 runtime
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     When the display may still read the next buffer of a primary chain
  * COPYRIGHT:   Copyright 2026 LiberNT

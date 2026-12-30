@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT DirectX graphics kernel
+ * PROJECT:     CompuVerse DirectX graphics kernel
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Driver-specific VIDEO_MODE_INFORMATION flags of the display bridge
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

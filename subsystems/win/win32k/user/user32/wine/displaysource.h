@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT user32.dll
+ * PROJECT:     CompuVerse user32.dll
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Picks the source that shows a path of a supplied display layout
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

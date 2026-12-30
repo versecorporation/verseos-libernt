@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT plutovg extensions
+ * PROJECT:     CompuVerse plutovg extensions
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Hairlines: strokes of one device pixel or less drawn as one-pixel lines faded by their width
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

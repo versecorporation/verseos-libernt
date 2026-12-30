@@ -345,7 +345,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_PARSE_ADDR_ERR_TITLE "مستكشف CompuVerse"
-    IDS_PARSE_ADDR_ERR_TEXT "لا يستطيع مستكشف LiberNT العثور على '%1'. تحقق من الإملاء وحاول مرة أخرى."
+    IDS_PARSE_ADDR_ERR_TEXT "لا يستطيع مستكشف CompuVerse العثور على '%1'. تحقق من الإملاء وحاول مرة أخرى."
 END
 
 STRINGTABLE

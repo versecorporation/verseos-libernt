@@ -406,7 +406,7 @@ BEGIN
     80 "Er du sikker på at du ønsker å slette denne område regelen?"
     81 "You must enter the digits to dial."
     82 "The calling card name you have entered is already in use.  Please enter a unique name."
-    83 "LiberNT trenger telefon informasjon om plasseringen fra hvem du vil ringe. Hvis du avbryter uten å skaffe denne informasjonen, dette programmet vil kanskje ikke fungere riktig når ringing. I tillegg, noen programmer svarer til din avbryting denne dialogboks av øyeblikkelig gjen-postere av seg selv.\nEr du sikker på at du vil avbryte?"
+    83 "CompuVerse trenger telefon informasjon om plasseringen fra hvem du vil ringe. Hvis du avbryter uten å skaffe denne informasjonen, dette programmet vil kanskje ikke fungere riktig når ringing. I tillegg, noen programmer svarer til din avbryting denne dialogboks av øyeblikkelig gjen-postere av seg selv.\nEr du sikker på at du vil avbryte?"
     84 "Bekreft avbryt"
     85 "Min plassering"
     86 "<ingen tjeneste produsenter er tilgjengelig for installasjon>"

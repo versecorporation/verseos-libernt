@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT header
+ * PROJECT:     CompuVerse header
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Holder of one reference to a COM object
  * COPYRIGHT:   Copyright 2026 LiberNT

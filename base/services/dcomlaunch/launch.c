@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT DCOM Server Process Launcher
+ * PROJECT:     CompuVerse DCOM Server Process Launcher
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Start of the services that serve COM classes
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT uxtheme.dll
+ * PROJECT:     CompuVerse uxtheme.dll
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Tells the windows whose client area takes the place of the caption
  * COPYRIGHT:   Copyright 2026 LiberNT

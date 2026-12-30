@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT USB Audio Library
+ * PROJECT:     CompuVerse USB Audio Library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     MIDI messages in the events of USB devices
  * COPYRIGHT:   Copyright 2026 LiberNT

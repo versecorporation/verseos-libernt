@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT BCM2711 V3D
+# PROJECT:     CompuVerse BCM2711 V3D
 # LICENSE:     See COPYING in the top-level directory
 # PURPOSE:     Build the Pi 4 V3D WDDM miniport
 # COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT RDP console server
+ * PROJECT:     CompuVerse RDP console server
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Remote Desktop server of the console session
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif193@gmail.com>
@@ -72,7 +72,7 @@ static IPMask InterfaceMask;
 static ULONG AddressContext;
 static BOOL AddressAdded;
 
-#define SERVICE_NAME "LiberNTRDPServer"
+#define SERVICE_NAME "CompuVerseRDPServer"
 #define SERVICE_PARAMETERS_KEY "SYSTEM\\CurrentControlSet\\Services\\" SERVICE_NAME "\\Parameters"
 #define SERVICE_STOP_EVENT "Global\\LiberNT-RDPServer-Stop"
 #define TERMINAL_SERVER_KEY "SYSTEM\\CurrentControlSet\\Control\\Terminal Server"

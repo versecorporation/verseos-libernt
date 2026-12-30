@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Boot Loader
+ * PROJECT:     CompuVerse Boot Loader
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     ARM64 exception and trap handlers
  * COPYRIGHT:   Copyright 2024 Ahmed ARIF (contact@eotics.com)
@@ -469,7 +469,7 @@ TrapScreenDump(
 
     FaultAddrValid = ((InstructionAbort || DataAbort) && !(Iss & ESR_ELx_FNV)) || ExceptionClass == ESR_ELx_EC_PC_ALIGN;
 
-    TrapScreenPrint("\nLiberNT loader %s: %s, class %02lx\n", Title, ExceptionName, ExceptionClass);
+    TrapScreenPrint("\nCompuVerse loader %s: %s, class %02lx\n", Title, ExceptionName, ExceptionClass);
     TrapScreenPrint("ESR %016llx ISS %07lx IL %lu\n", Esr, Iss, (Esr & ESR_ELx_IL) ? 1UL : 0UL);
     if (InstructionAbort || DataAbort)
     {

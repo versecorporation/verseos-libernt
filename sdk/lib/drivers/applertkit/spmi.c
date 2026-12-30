@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Apple RTKit Library
+ * PROJECT:     CompuVerse Apple RTKit Library
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Apple silicon SPMI controller and PMU NVMEM cell reads
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

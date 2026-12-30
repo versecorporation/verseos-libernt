@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Sound Control Panel
+ * PROJECT:     CompuVerse Sound Control Panel
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Resource numbers
  * COPYRIGHT:   Copyright 2026 LiberNT

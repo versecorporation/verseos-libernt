@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Network List Service
+ * PROJECT:     CompuVerse Network List Service
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     Network profiles shared by the Network List Service and the network list manager
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT SDK
+ * PROJECT:     CompuVerse SDK
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Transient object security query definitions
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

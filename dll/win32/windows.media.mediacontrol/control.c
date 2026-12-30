@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Windows Runtime
+ * PROJECT:     CompuVerse Windows Runtime
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Global system media transport controls sessions of every application
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

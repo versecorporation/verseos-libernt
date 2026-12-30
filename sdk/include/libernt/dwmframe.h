@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Desktop Window Manager
+ * PROJECT:     CompuVerse Desktop Window Manager
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Shared ABI between win32k (NtUserDwm* via NtUserCallOneParam)
  *              and the user-mode dwm.exe compositor.
@@ -316,37 +316,37 @@ typedef struct _DXGK_REDIRECTION_SURFACES_SYNC
 #define DWM_WINDOW_DX_UNSCALED 0x00100000u /* see DWM_DX_PUBLISH_UNSCALED */
 
 /* Private window properties shared by UXTheme, win32k and the compositor. */
-#define DWM_PROP_SYSTEM_BACKDROP_TYPE L"LiberNT.Dwm.SystemBackdropType"
-#define DWM_PROP_UXTHEME_BACKDROP_TYPE L"LiberNT.Dwm.UxthemeBackdropType"
-#define DWM_PROP_BACKDROP_OPACITY     L"LiberNT.Dwm.BackdropOpacity"
-#define DWM_PROP_BACKDROP_COLOR       L"LiberNT.Dwm.BackdropColor"
-#define DWM_PROP_BACKDROP_COLORIZATION L"LiberNT.Dwm.BackdropColorization"
-#define DWM_PROP_BACKDROP_REGION      L"LiberNT.Dwm.BackdropRegion"
-#define DWM_PROP_BACKDROP_GLASS       L"LiberNT.Dwm.BackdropGlass"
-#define DWM_PROP_CONTENT_BACKDROP     L"LiberNT.Dwm.ContentBackdrop"
-#define DWM_PROP_BORDER_COLOR         L"LiberNT.Dwm.BorderColor"
-#define DWM_PROP_CAPTION_COLOR        L"LiberNT.Dwm.CaptionColor"
-#define DWM_PROP_TEXT_COLOR           L"LiberNT.Dwm.TextColor"
-#define DWM_PROP_MICA_EFFECT          L"LiberNT.Dwm.MicaEffect"
-#define DWM_PROP_NC_RTL_LAYOUT        L"LiberNT.Dwm.NcRtlLayout"
-#define DWM_PROP_BACKDROP_NC_EXTEND   L"LiberNT.Dwm.BackdropNcExtend"
-#define DWM_PROP_BACKDROP_NC_EXTEND_LEFT L"LiberNT.Dwm.BackdropNcExtendLeft"
-#define DWM_PROP_BACKDROP_NC_EXTEND_RIGHT L"LiberNT.Dwm.BackdropNcExtendRight"
-#define DWM_PROP_BACKDROP_NC_EXTEND_BOTTOM L"LiberNT.Dwm.BackdropNcExtendBottom"
-#define DWM_PROP_FRAME_ALPHA          L"LiberNT.Dwm.FrameAlpha"
-/* The window's GDI painting in its extended frame is opaque, black aside, as LiberNT's shell windows expect */
-#define DWM_PROP_OPAQUE_FRAME_PAINT   L"LiberNT.Dwm.OpaqueFramePaint"
-#define DWM_PROP_CAPTION_CLOSE        L"LiberNT.Dwm.CaptionClose"
-#define DWM_PROP_CAPTION_MAXIMIZE     L"LiberNT.Dwm.CaptionMaximize"
-#define DWM_PROP_CAPTION_MINIMIZE     L"LiberNT.Dwm.CaptionMinimize"
-#define DWM_PROP_CAPTION_ROW          L"LiberNT.Dwm.CaptionRow"
-#define DWM_PROP_CAPTION_STATE        L"LiberNT.Dwm.CaptionState"
+#define DWM_PROP_SYSTEM_BACKDROP_TYPE L"CompuVerse.Dwm.SystemBackdropType"
+#define DWM_PROP_UXTHEME_BACKDROP_TYPE L"CompuVerse.Dwm.UxthemeBackdropType"
+#define DWM_PROP_BACKDROP_OPACITY     L"CompuVerse.Dwm.BackdropOpacity"
+#define DWM_PROP_BACKDROP_COLOR       L"CompuVerse.Dwm.BackdropColor"
+#define DWM_PROP_BACKDROP_COLORIZATION L"CompuVerse.Dwm.BackdropColorization"
+#define DWM_PROP_BACKDROP_REGION      L"CompuVerse.Dwm.BackdropRegion"
+#define DWM_PROP_BACKDROP_GLASS       L"CompuVerse.Dwm.BackdropGlass"
+#define DWM_PROP_CONTENT_BACKDROP     L"CompuVerse.Dwm.ContentBackdrop"
+#define DWM_PROP_BORDER_COLOR         L"CompuVerse.Dwm.BorderColor"
+#define DWM_PROP_CAPTION_COLOR        L"CompuVerse.Dwm.CaptionColor"
+#define DWM_PROP_TEXT_COLOR           L"CompuVerse.Dwm.TextColor"
+#define DWM_PROP_MICA_EFFECT          L"CompuVerse.Dwm.MicaEffect"
+#define DWM_PROP_NC_RTL_LAYOUT        L"CompuVerse.Dwm.NcRtlLayout"
+#define DWM_PROP_BACKDROP_NC_EXTEND   L"CompuVerse.Dwm.BackdropNcExtend"
+#define DWM_PROP_BACKDROP_NC_EXTEND_LEFT L"CompuVerse.Dwm.BackdropNcExtendLeft"
+#define DWM_PROP_BACKDROP_NC_EXTEND_RIGHT L"CompuVerse.Dwm.BackdropNcExtendRight"
+#define DWM_PROP_BACKDROP_NC_EXTEND_BOTTOM L"CompuVerse.Dwm.BackdropNcExtendBottom"
+#define DWM_PROP_FRAME_ALPHA          L"CompuVerse.Dwm.FrameAlpha"
+/* The window's GDI painting in its extended frame is opaque, black aside, as CompuVerse's shell windows expect */
+#define DWM_PROP_OPAQUE_FRAME_PAINT   L"CompuVerse.Dwm.OpaqueFramePaint"
+#define DWM_PROP_CAPTION_CLOSE        L"CompuVerse.Dwm.CaptionClose"
+#define DWM_PROP_CAPTION_MAXIMIZE     L"CompuVerse.Dwm.CaptionMaximize"
+#define DWM_PROP_CAPTION_MINIMIZE     L"CompuVerse.Dwm.CaptionMinimize"
+#define DWM_PROP_CAPTION_ROW          L"CompuVerse.Dwm.CaptionRow"
+#define DWM_PROP_CAPTION_STATE        L"CompuVerse.Dwm.CaptionState"
 #define DWM_CAPTION_PACK(Low, High) \
     ((((ULONG)(Low)) & 0xFFFFu) | ((((ULONG)(High)) & 0xFFFFu) << 16))
-#define DWM_PROP_SHEET_OF_GLASS       L"LiberNT.Dwm.SheetOfGlass"
-#define DWM_PROP_FRAME_EXTEND_TOP     L"LiberNT.Dwm.FrameExtendTop"
-#define DWM_PROP_CORNER_RADIUS        L"LiberNT.Dwm.CornerRadius"
-#define DWM_PROP_BACKGROUND_EFFECT    L"LiberNT.Dwm.BackgroundEffect"
+#define DWM_PROP_SHEET_OF_GLASS       L"CompuVerse.Dwm.SheetOfGlass"
+#define DWM_PROP_FRAME_EXTEND_TOP     L"CompuVerse.Dwm.FrameExtendTop"
+#define DWM_PROP_CORNER_RADIUS        L"CompuVerse.Dwm.CornerRadius"
+#define DWM_PROP_BACKGROUND_EFFECT    L"CompuVerse.Dwm.BackgroundEffect"
 #define DWM_BACKGROUND_EFFECT_BLUR    1u
 /* The spec's progressive blur over the blur-behind window: 5 layers of Strength / 16 .. Strength px toward Side */
 #define DWM_BACKGROUND_EFFECT_PROGRESSIVE(Side, Strength) (2u | (((ULONG)(Side) & 0xFFu) << 8) | (((ULONG)(Strength) & 0xFFu) << 16))
@@ -355,28 +355,28 @@ typedef struct _DXGK_REDIRECTION_SURFACES_SYNC
 #define DWM_PROGRESSIVE_STRENGTH(Value)   (((ULONG)(Value) >> 16) & 0xFFu)
 #define DWM_PROGRESSIVE_TOP           0u
 #define DWM_PROGRESSIVE_BOTTOM        1u
-#define DWM_PROP_WINDOW_CORNER_PREFERENCE L"LiberNT.Dwm.WindowCornerPreference"
-#define DWM_PROP_THEMED_FRAME         L"LiberNT.Dwm.ThemedFrame"
-#define DWM_PROP_RESIZE_ONLY_FRAME    L"LiberNT.Dwm.ResizeOnlyFrame"
-#define DWM_PROP_NC_RENDERING_POLICY  L"LiberNT.Dwm.NcRenderingPolicy"
-#define DWM_PROP_CLOAK                L"LiberNT.Dwm.Cloak"
-#define DWM_PROP_TRANSITION           L"LiberNT.Dwm.Transition"
-#define DWM_PROP_TRANSITION_FROM_LT   L"LiberNT.Dwm.TransitionFromLT"
-#define DWM_PROP_TRANSITION_FROM_RB   L"LiberNT.Dwm.TransitionFromRB"
+#define DWM_PROP_WINDOW_CORNER_PREFERENCE L"CompuVerse.Dwm.WindowCornerPreference"
+#define DWM_PROP_THEMED_FRAME         L"CompuVerse.Dwm.ThemedFrame"
+#define DWM_PROP_RESIZE_ONLY_FRAME    L"CompuVerse.Dwm.ResizeOnlyFrame"
+#define DWM_PROP_NC_RENDERING_POLICY  L"CompuVerse.Dwm.NcRenderingPolicy"
+#define DWM_PROP_CLOAK                L"CompuVerse.Dwm.Cloak"
+#define DWM_PROP_TRANSITION           L"CompuVerse.Dwm.Transition"
+#define DWM_PROP_TRANSITION_FROM_LT   L"CompuVerse.Dwm.TransitionFromLT"
+#define DWM_PROP_TRANSITION_FROM_RB   L"CompuVerse.Dwm.TransitionFromRB"
 #define DWM_TRANSITION_UNIT_MS        5u
 #define DWM_TRANSITION_PACK(Seq, FromAlpha, ToAlpha, Ms) \
     ((((ULONG)(Seq) & 0xFFu) << 24) | \
      ((((ULONG)(Ms) / DWM_TRANSITION_UNIT_MS) & 0xFFu) << 16) | \
      (((ULONG)(ToAlpha) & 0xFFu) << 8) | ((ULONG)(FromAlpha) & 0xFFu))
-#define DWM_PROP_TRANSITION_CURVE     L"LiberNT.Dwm.TransitionCurve"
-#define DWM_PROP_TRANSITION_PROGRESS  L"LiberNT.Dwm.TransitionProgress"
-#define DWM_PROP_OPEN_TRANSITION      L"LiberNT.Dwm.OpenTransition"
-#define DWM_PROP_COMPOSITION_HOLD     L"LiberNT.Dwm.CompositionHold"
+#define DWM_PROP_TRANSITION_CURVE     L"CompuVerse.Dwm.TransitionCurve"
+#define DWM_PROP_TRANSITION_PROGRESS  L"CompuVerse.Dwm.TransitionProgress"
+#define DWM_PROP_OPEN_TRANSITION      L"CompuVerse.Dwm.OpenTransition"
+#define DWM_PROP_COMPOSITION_HOLD     L"CompuVerse.Dwm.CompositionHold"
 /* The taskbar's own hold: ending it leaves the hold of a theme change in place */
-#define DWM_PROP_SHELL_HOLD           L"LiberNT.Dwm.ShellHold"
+#define DWM_PROP_SHELL_HOLD           L"CompuVerse.Dwm.ShellHold"
 #define DWM_COMPOSITION_HOLD_MS       5000u
 /* On the desktop window: how long window, menu and flyout animations take, in percent of their own duration */
-#define DWM_PROP_ANIMATION_SCALE      L"LiberNT.Dwm.AnimationScale"
+#define DWM_PROP_ANIMATION_SCALE      L"CompuVerse.Dwm.AnimationScale"
 #define DWM_ANIMATION_SCALE_MIN       25u
 #define DWM_ANIMATION_SCALE_MAX       200u
 
@@ -397,7 +397,7 @@ DwmScaleTransitionUnits(ULONG Units, ULONG_PTR Percent)
 }
 
 /* On the desktop window: DWM_BLUR_SCALE(percent) of every theme glass and material blur, absent = 100 */
-#define DWM_PROP_BLUR_SCALE           L"LiberNT.Dwm.BlurScale"
+#define DWM_PROP_BLUR_SCALE           L"CompuVerse.Dwm.BlurScale"
 #define DWM_BLUR_SCALE_MAX            200u
 #define DWM_BLUR_SCALE(Percent)       ((ULONG_PTR)(Percent) + 1u)
 
@@ -409,27 +409,27 @@ DwmScaleBlur(ULONG Radius, ULONG_PTR Scale)
     return (ULONG)(Radius * (Scale - 1) / 100);
 }
 
-#define DWM_PROP_WALLPAPER_DIM        L"LiberNT.Dwm.WallpaperDim"
+#define DWM_PROP_WALLPAPER_DIM        L"CompuVerse.Dwm.WallpaperDim"
 /* On the desktop window: theme glass blurs only the backdrop under its window, mirrored at the edges, as CSS does */
-#define DWM_PROP_GLASS_CLIP           L"LiberNT.Dwm.GlassClip"
-#define DWM_PROP_CLOSE_TRANSITION     L"LiberNT.Dwm.CloseTransition"
-#define DWM_PROP_CLOSE_TRANSITION_CURVE L"LiberNT.Dwm.CloseTransitionCurve"
-#define DWM_PROP_CLOSE_TRANSITION_PROGRESS L"LiberNT.Dwm.CloseTransitionProgress"
-#define DWM_PROP_OPEN_TRANSITION_CURVE L"LiberNT.Dwm.OpenTransitionCurve"
+#define DWM_PROP_GLASS_CLIP           L"CompuVerse.Dwm.GlassClip"
+#define DWM_PROP_CLOSE_TRANSITION     L"CompuVerse.Dwm.CloseTransition"
+#define DWM_PROP_CLOSE_TRANSITION_CURVE L"CompuVerse.Dwm.CloseTransitionCurve"
+#define DWM_PROP_CLOSE_TRANSITION_PROGRESS L"CompuVerse.Dwm.CloseTransitionProgress"
+#define DWM_PROP_OPEN_TRANSITION_CURVE L"CompuVerse.Dwm.OpenTransitionCurve"
 #define DWM_TRANSITION_CURVE(X1, Y1, X2, Y2) \
     ((((ULONG)(X1) & 0xFFu) << 24) | (((ULONG)(Y1) & 0xFFu) << 16) | (((ULONG)(X2) & 0xFFu) << 8) | ((ULONG)(Y2) & 0xFFu))
 #define DWM_OPEN_TRANSITION_PACK(ScaleMilli, Ms) \
     (((ULONG)(ScaleMilli) & 0x3FFu) | ((((ULONG)(Ms) / DWM_TRANSITION_UNIT_MS) & 0xFFu) << 10))
-#define DWM_PROP_MENU_TRANSITION      L"LiberNT.Dwm.MenuTransition"
-#define DWM_PROP_MENU_TRANSITION_CURVE L"LiberNT.Dwm.MenuTransitionCurve"
+#define DWM_PROP_MENU_TRANSITION      L"CompuVerse.Dwm.MenuTransition"
+#define DWM_PROP_MENU_TRANSITION_CURVE L"CompuVerse.Dwm.MenuTransitionCurve"
 #define DWM_MENU_TRANSITION_PACK(ScaleMilli, Ms, OffsetY) \
     (DWM_OPEN_TRANSITION_PACK(ScaleMilli, Ms) | ((((ULONG)(LONG)(OffsetY)) & 0xFFu) << 18))
 #define DWM_TRANSITION_POINT(x, y) \
     ((((ULONG)((LONG)(x) + 0x8000)) & 0xFFFFu) | \
      ((((ULONG)((LONG)(y) + 0x8000)) & 0xFFFFu) << 16))
-#define DWM_PROP_GPU_OUTPUT           L"LiberNT.Dwm.GpuOutput"
+#define DWM_PROP_GPU_OUTPUT           L"CompuVerse.Dwm.GpuOutput"
 /* Set by win32k on a window that mixes GDI drawing with presents: DWM_DX_SURFACE_DIRECT asks for the next frame */
-#define DWM_PROP_DIRECT_PRESENT       L"LiberNT.Dwm.DirectPresent"
+#define DWM_PROP_DIRECT_PRESENT       L"CompuVerse.Dwm.DirectPresent"
 #define DWM_DX_SURFACE_DIRECT  14u
 /* Presents that go into the window after GDI drew over a frame, and after it did so again within that many */
 #define DWM_DX_DIRECT_PRESENTS 8

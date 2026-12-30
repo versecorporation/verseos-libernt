@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Core Audio
+ * PROJECT:     CompuVerse Core Audio
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Audio sessions as the streams see them
  * COPYRIGHT:   Copyright 2026 LiberNT

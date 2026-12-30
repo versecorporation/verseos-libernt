@@ -3866,7 +3866,7 @@ LRESULT CALLBACK CatsProc(HWND window, UINT message, WPARAM wParam, LPARAM lPara
 void ShowAbout(HWND owner)
 {
     const std::wstring text = L"lntget " + WideFromUtf8(Version) +
-                              L"\nLiberNT package manager for the WinGet community repository\n\n"
+                              L"\nCompuVerse package manager for the WinGet community repository\n\n"
                               L"Copyright (C) 2026 Ahmed Arif\n"
                               L"Licensed under the GNU General Public License, version 3 or later.\n\n"
                               L"WinGet community repository and source index:\n"

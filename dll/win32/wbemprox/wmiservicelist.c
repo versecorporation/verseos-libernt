@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT WMI provider
+ * PROJECT:     CompuVerse WMI provider
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Configuration and state of services and drivers for Win32_Service and Win32_SystemDriver
  * COPYRIGHT:   Copyright 2026 LiberNT

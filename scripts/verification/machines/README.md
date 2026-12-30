@@ -1,6 +1,6 @@
 # Machine adapters
 
-`valpipe.py` executes one dependency-free verification-kit job in a disposable LiberNT QEMU guest. It is a machine adapter: it neither interprets the job verdict nor replaces `collect.py`.
+`valpipe.py` executes one dependency-free verification-kit job in a disposable CompuVerse QEMU guest. It is a machine adapter: it neither interprets the job verdict nor replaces `collect.py`.
 
 ```sh
 python3 machines/valpipe.py --job FILE.cmd --kit DIR --results DIR --timeout SECS [--image PATH] [--workdir DIR]
@@ -12,10 +12,10 @@ python3 machines/valpipe.py --job FILE.cmd --kit DIR --results DIR --timeout SEC
 - `--kit` is copied recursively to the same payload root. Put every tool, DLL, test script and data file the job needs in this directory. Symlinks, FAT-illegal names, case-insensitive duplicate names, a root `launcher.cmd`, and a root `RESULTS` entry are rejected.
 - `--results` must be absent or empty. This prevents stale artifacts from being read as a fresh pass.
 - `--timeout` is the hard guest budget in seconds. The adapter terminates only the QEMU process it started.
-- Set `--image` to your read-only LiberNT master. The adapter boots a temporary qcow2 overlay.
+- Set `--image` to your read-only CompuVerse master. The adapter boots a temporary qcow2 overlay.
 - Set `--workdir` to scratch space for the overlay, payload and serial log. It is cleaned after harvest.
 
-The payload is a raw disk with one MBR FAT32 partition at LBA 2048 (byte offset 1 MiB). QEMU attaches it as removable USB storage. The system image is IDE/AHCI. LiberNT `applaunch` is enabled by the SMBIOS OEM string `libernt.applaunch`; at logon it locates `launcher.cmd`, executes it, and emits `APPLAUNCH_*` lines on the serial log.
+The payload is a raw disk with one MBR FAT32 partition at LBA 2048 (byte offset 1 MiB). QEMU attaches it as removable USB storage. The system image is IDE/AHCI. CompuVerse `applaunch` is enabled by the SMBIOS OEM string `libernt.applaunch`; at logon it locates `launcher.cmd`, executes it, and emits `APPLAUNCH_*` lines on the serial log.
 
 The generated launcher captures the job streams as `RESULTS/job.stdout.txt` and `RESULTS/job.stderr.txt`, records `RESULTS/job.exitcode`, writes `EXIT_ZERO` or `FAILED` to `RESULTS/job.status`, writes `RESULTS/DONE.TXT`, and requests a two-second graceful shutdown. FAT8.3 case folding can uppercase short names in the harvest; comparisons are case-insensitive.
 

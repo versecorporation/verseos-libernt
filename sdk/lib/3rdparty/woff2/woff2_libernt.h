@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT WOFF2 decoder build
+ * PROJECT:     CompuVerse WOFF2 decoder build
  * LICENSE:     MIT (https://spdx.org/licenses/MIT.html)
  * PURPOSE:     Byte swaps woff2 expects from the CRT on Windows
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

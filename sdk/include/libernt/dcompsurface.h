@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT headers
+ * PROJECT:     CompuVerse headers
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Private interface of DirectComposition surfaces
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -10,8 +10,8 @@
 #include <unknwn.h>
 
 #undef INTERFACE
-#define INTERFACE ILiberNTCompositionSurface
-DECLARE_INTERFACE_(ILiberNTCompositionSurface, IUnknown)
+#define INTERFACE ICompuVerseCompositionSurface
+DECLARE_INTERFACE_(ICompuVerseCompositionSurface, IUnknown)
 {
     STDMETHOD(QueryInterface)(THIS_ REFIID iid, void **out) PURE;
     STDMETHOD_(ULONG, AddRef)(THIS) PURE;
@@ -21,7 +21,7 @@ DECLARE_INTERFACE_(ILiberNTCompositionSurface, IUnknown)
 };
 #undef INTERFACE
 
-static const GUID IID_ILiberNTCompositionSurface =
+static const GUID IID_ICompuVerseCompositionSurface =
 {
     0x5f0a7c9e, 0x21d4, 0x4b68, {0x8e, 0x37, 0xc1, 0x09, 0x5b, 0xd2, 0x6a, 0xf4}
 };

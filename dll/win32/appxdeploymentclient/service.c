@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Windows.Management.Deployment
+ * PROJECT:     CompuVerse Windows.Management.Deployment
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Calls to the package deployment service
  * COPYRIGHT:   Copyright 2026 LiberNT

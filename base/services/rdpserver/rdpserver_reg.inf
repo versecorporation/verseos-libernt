@@ -1,4 +1,4 @@
-; LiberNT RDP console server: a service that serves the console session from boot.
+; CompuVerse RDP console server: a service that serves the console session from boot.
 ; It listens while fDenyTSConnections under Control\Terminal Server is 0.
 
 [AddReg]

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT SDK Headers
+ * PROJECT:     CompuVerse SDK Headers
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Event tracing logger structures shared by the kernel and its controllers
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -67,7 +67,7 @@ typedef enum _ETWTRACECONTROLCODE
     EtwRegisterGuidsCode = 15,
     EtwEnumTraceGuidListCode = 21,
     EtwGetTraceGuidInfoCode = 22,
-    /* LiberNT-private codes between ntdll, sechost, advapi32 and the kernel */
+    /* CompuVerse-private codes between ntdll, sechost, advapi32 and the kernel */
     EtwEnableGuidCode = 0x100,
     EtwQueryRegistrationStateCode = 0x101,
     EtwSetPeriodicCaptureCode = 0x102,

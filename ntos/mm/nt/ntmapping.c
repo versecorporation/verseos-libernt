@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NT Virtual Memory Subsystem
+ * PROJECT:     CompuVerse NT Virtual Memory Subsystem
  * FILE:        ntoskrnl/nvs/nt/ntmapping.c
  * PURPOSE:     NT reserved mapping interfaces
  *

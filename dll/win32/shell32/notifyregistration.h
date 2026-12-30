@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Shell32
+ * PROJECT:     CompuVerse Shell32
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Shell watch registration and rollback
  * COPYRIGHT:   Copyright 2026 LiberNT

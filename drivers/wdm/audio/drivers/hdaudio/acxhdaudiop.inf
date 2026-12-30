@@ -1,4 +1,4 @@
-; PROJECT:     LiberNT HD Audio function driver
+; PROJECT:     CompuVerse HD Audio function driver
 ; LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 ; PURPOSE:     Sections that packages of HD Audio functions include from AcxHdAudioP.inf; it installs no device itself
 ; COPYRIGHT:   Copyright 2026 LiberNT
@@ -7,7 +7,7 @@
 Signature = "$Windows NT$"
 Class = MEDIA
 ClassGuid = {4d36e96c-e325-11ce-bfc1-08002be10318}
-Provider = %LiberNT%
+Provider = %CompuVerse%
 DriverVer = 12/18/2026,10.0.26100.1
 PnPLockdown = 1
 
@@ -21,13 +21,13 @@ hdaudio.sys = 1
 Audio_Device.NT.Copy = 12
 
 [Manufacturer]
-%LiberNT% = LiberNT,NTamd64,NTx86,NTarm64
+%CompuVerse% = CompuVerse,NTamd64,NTx86,NTarm64
 
-[LiberNT.NTamd64]
+[CompuVerse.NTamd64]
 
-[LiberNT.NTx86]
+[CompuVerse.NTx86]
 
-[LiberNT.NTarm64]
+[CompuVerse.NTarm64]
 
 [Audio_Device.NT]
 Include = ks.inf,wdmaudio.inf
@@ -81,7 +81,7 @@ HKR,,DeviceType,0x00010001,0x0000001D
 HKR,,Security,,"D:P(A;;GA;;;SY)(A;;GRGWGX;;;BA)(A;;GRGWGX;;;WD)(A;;GRGWGX;;;RC)"
 
 [Strings]
-LiberNT = "CompuVerse"
+CompuVerse = "CompuVerse"
 Disk = "CompuVerse Installation Media"
 Audio_Device.DeviceDesc = "High Definition Audio Device"
 Audio_Device.ServiceDesc = "High Definition Audio Function Driver"

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel
+ * PROJECT:     CompuVerse Kernel
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Work a processor owes itself before it returns to a thread
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

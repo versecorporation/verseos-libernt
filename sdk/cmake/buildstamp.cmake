@@ -1,5 +1,5 @@
 #
-# PROJECT:     LiberNT build system
+# PROJECT:     CompuVerse build system
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Stamp the build with the branch, commit, target, toolchain and time
 # COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

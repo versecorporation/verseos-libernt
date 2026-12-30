@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT CNG Key Storage
+ * PROJECT:     CompuVerse CNG Key Storage
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     CNG DPAPI protection descriptors and protected secrets
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

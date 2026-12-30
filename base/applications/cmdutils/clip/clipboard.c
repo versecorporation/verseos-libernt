@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Clipboard Command
+ * PROJECT:     CompuVerse Clipboard Command
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Publish redirected text as Unicode clipboard data
  * COPYRIGHT:   Copyright 2026 LiberNT

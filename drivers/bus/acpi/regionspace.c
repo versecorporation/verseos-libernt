@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT ACPI bus driver
+ * PROJECT:     CompuVerse ACPI bus driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Operation region address spaces a device declares, which only the interpreter's own objects record
  * COPYRIGHT:   Copyright 2026 LiberNT

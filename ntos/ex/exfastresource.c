@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel
+ * PROJECT:     CompuVerse Kernel
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     The fast resource, a reader/writer lock whose shared owners bring their own owner entry
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

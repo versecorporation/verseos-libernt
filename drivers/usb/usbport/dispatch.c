@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT USB port driver
+ * PROJECT:     CompuVerse USB port driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Entry point for the requests to host controllers and root hubs
  * COPYRIGHT:   Copyright 2026 LiberNT

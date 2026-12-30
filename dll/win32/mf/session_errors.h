@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Media Foundation
+ * PROJECT:     CompuVerse Media Foundation
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Report transform failures to the media session client
  * COPYRIGHT:   Copyright 2026 LiberNT

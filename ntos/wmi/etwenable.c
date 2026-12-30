@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel
+ * PROJECT:     CompuVerse Kernel
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Event tracing provider enabling, periodic capture state and profile sources
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

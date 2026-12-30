@@ -1072,10 +1072,10 @@ InstallBcdStore(
     Status = RtlAdjustPrivilege(SE_BACKUP_PRIVILEGE, TRUE, FALSE, &PrivilegeSet[1]);
     if (NT_SUCCESS(Status))
     {
-        /* The store of another LiberNT installation keeps its entries; any other store is replaced */
+        /* The store of another CompuVerse installation keeps its entries; any other store is replaced */
         Kept.Count = 0;
         if (DoesFileExist(NULL, StorePath) &&
-            (!PcAt || GetPcatBootManagerOwner(SystemRootPath->Buffer) == BootManagerLiberNT) &&
+            (!PcAt || GetPcatBootManagerOwner(SystemRootPath->Buffer) == BootManagerCompuVerse) &&
             NT_SUCCESS(NtLoadKey(&KeyAttributes, &FileAttributes)))
         {
             KeepOtherBcdEntries(OsElement, &Kept);
@@ -1702,7 +1702,7 @@ InstallPcatBootManager(
         return STATUS_OBJECT_NAME_COLLISION;
     }
 
-    /* TODO: install the media \bootmgr starter and \bootpcat so the volume still starts once a standard boot record replaces the LiberNT one */
+    /* TODO: install the media \bootmgr starter and \bootpcat so the volume still starts once a standard boot record replaces the CompuVerse one */
     return InstallBcdStore(SystemRootPath, TemplatePath, BootManagerPath, DestinationArcPath, TRUE);
 }
 

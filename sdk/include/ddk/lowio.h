@@ -77,7 +77,7 @@ RxInitializeLowIoPerFcbInfo(
 extern "C" {
 #endif
 
-/* TODO: LiberNT does not implement the functions below yet */
+/* TODO: CompuVerse does not implement the functions below yet */
 PVOID NTAPI RxLowIoGetBufferAddress(PRX_CONTEXT RxContext);
 
 #ifdef __cplusplus

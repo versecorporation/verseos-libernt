@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Port Class Library
+ * PROJECT:     CompuVerse Port Class Library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Groups of objects that want to hear of the same interrupt
  * COPYRIGHT:   Copyright 2026 LiberNT

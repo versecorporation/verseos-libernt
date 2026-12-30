@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT UCRT
+ * PROJECT:     CompuVerse UCRT
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     fmod and fmodf special-value results of AMD64
  * COPYRIGHT:   Copyright 2026 Li Pi <lpi@outlook.com>

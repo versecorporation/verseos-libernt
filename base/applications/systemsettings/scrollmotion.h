@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT System Settings
+ * PROJECT:     CompuVerse System Settings
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Moving a page smoothly to where the mouse wheel sent it
  * COPYRIGHT:   Copyright 2026 LiberNT

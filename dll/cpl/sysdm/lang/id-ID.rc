@@ -90,7 +90,7 @@ BEGIN
     PUSHBUTTON "&Ubah Nama", IDC_HRDPROFRENAME, 118, 106, 50, 14, WS_DISABLED
     PUSHBUTTON "&Hapus", IDC_HRDPROFDEL, 173, 106, 50, 14, WS_DISABLED
     GROUPBOX "Pemilihan profilperangkat keras", IDC_STATIC, 7, 130, 240, 75
-    LTEXT "Ketika memulai LiberNT:", IDC_STATIC, 14, 142, 210, 8
+    LTEXT "Ketika memulai CompuVerse:", IDC_STATIC, 14, 142, 210, 8
     AUTORADIOBUTTON "&Tunggu sampai saya memilih profilperangkat keras", IDC_HRDPROFWAIT, 14, 158, 133, 8, WS_GROUP
     AUTORADIOBUTTON "Pilih p&rofil pertama yang terdaftar jika saya tidak memilihnya dalam waktu", IDC_HRDPROFSELECT, 14, 173, 190, 8
     LTEXT "detik", IDC_STATIC, 65, 187, 35, 8

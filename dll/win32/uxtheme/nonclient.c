@@ -16,7 +16,7 @@
 #define NC_PREVIEW_MSGBOX_OFFSET_Y 71
 
 /* Shared with DwmSetWindowAttribute in dwmapi.dll. */
-static const WCHAR immersive_dark_mode_propW[] = L"LiberNT.Dwm.ImmersiveDarkMode";
+static const WCHAR immersive_dark_mode_propW[] = L"CompuVerse.Dwm.ImmersiveDarkMode";
 
 #define CAPTION_BUTTON_WIDTH_UNITS  46
 #define CAPTION_BUTTON_HEIGHT_UNITS 32
@@ -868,7 +868,7 @@ ThemeDrawCaptionButton(PDRAW_CONTEXT pcontext,
                !IsRectEmpty(&pwndData->rcCaptionButtons[HELPBUTTON]) &&
                ThemeHasCompositedFrame() &&
                !ThemeCaptionIsLight(pcontext->theme) &&
-               UXTHEME_NamedThemeValue((PTHEME_CLASS)pcontext->theme, 0, 0, L"LiberNTCaptionDecoration",
+               UXTHEME_NamedThemeValue((PTHEME_CLASS)pcontext->theme, 0, 0, L"CompuVerseCaptionDecoration",
                                        decoration, ARRAYSIZE(decoration))))
         decoration[0] = 0;
     if (decoration[0] &&

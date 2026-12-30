@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Capture
+ * PROJECT:     CompuVerse Capture
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Pictures and recordings from the command line
  * COPYRIGHT:   Copyright 2026 LiberNT
@@ -15,7 +15,7 @@
 namespace Capture
 {
 
-static const wchar_t StopName[] = L"LiberNTCaptureStop", BusyName[] = L"LiberNTCaptureRecording";
+static const wchar_t StopName[] = L"CompuVerseCaptureStop", BusyName[] = L"CompuVerseCaptureRecording";
 static const int Done = 0, Failed = 1, Wrong = 2, NotMine = -1;
 
 static const wchar_t *ValueOf(const wchar_t *word, const wchar_t *name)

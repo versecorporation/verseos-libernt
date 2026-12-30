@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT WMI provider
+ * PROJECT:     CompuVerse WMI provider
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Network classes of the root/StandardCimv2 namespace
  * COPYRIGHT:   Copyright 2026 LiberNT

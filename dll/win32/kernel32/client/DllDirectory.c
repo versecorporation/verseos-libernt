@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Win32 Base API
+ * PROJECT:     CompuVerse Win32 Base API
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Process DLL search directories
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

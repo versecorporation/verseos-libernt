@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NTFS library
+ * PROJECT:     CompuVerse NTFS library
  * LICENSE:     MIT (https://spdx.org/licenses/MIT)
  * PURPOSE:     Rename of a file's $DATA stream
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

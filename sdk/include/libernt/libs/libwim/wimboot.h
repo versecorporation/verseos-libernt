@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT WIM library
+ * PROJECT:     CompuVerse WIM library
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Files of a WIM image as WOF pointer files or extracted files: tree walk, pointer reparse data, overlay registration and extraction
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

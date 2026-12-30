@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Shell
+ * PROJECT:     CompuVerse Shell
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     The mount verb of disc and disk image files
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

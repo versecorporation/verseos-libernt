@@ -4,7 +4,7 @@
 Signature  = "$Windows NT$"
 Class      = Processor
 ClassGuid  = {50127DC3-0F36-415E-A6CC-4CB3BE910B65}
-Provider   = %LiberNT%
+Provider   = %CompuVerse%
 DriverVer  = 10/05/2026,1.0.0.0
 
 [ControlFlags]
@@ -53,7 +53,7 @@ LoadOrderGroup = Extended Base
 {6a3433f4-5626-40e8-a9b9-dbd9ecd2884b},6,0x11,,1
 
 [Strings]
-LiberNT = "CompuVerse Team"
+CompuVerse = "CompuVerse Team"
 ProcessorClassName = "Processors"
 StdMfg = "(Standard processor types)"
 processor.DeviceDesc = "Processor"

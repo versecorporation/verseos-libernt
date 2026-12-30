@@ -1,6 +1,6 @@
 # AMD64 kernel sanitizers
 
-From the LiberNT source root in RosBE, configure a checked build and build the kernel and drivers.
+From the CompuVerse source root in RosBE, configure a checked build and build the kernel and drivers.
 
 ```sh
 ./configure.sh --no-feeds-update -a amd64 -DCMAKE_BUILD_TYPE=Debug \

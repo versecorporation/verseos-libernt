@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel
+ * PROJECT:     CompuVerse Kernel
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The security attributes a token carries
  * COPYRIGHT:   Copyright 2026 LiberNT
@@ -18,7 +18,7 @@ typedef struct _SEP_ATTRIBUTE_VALUE
     ULONG Length;
 } SEP_ATTRIBUTE_VALUE, *PSEP_ATTRIBUTE_VALUE;
 
-/* The layout Windows 11 26100 x64 was seen to use, in dumps taken by a test driver; the names are LiberNT's own */
+/* The layout Windows 11 26100 x64 was seen to use, in dumps taken by a test driver; the names are CompuVerse's own */
 typedef struct _SEP_SECURITY_ATTRIBUTE
 {
     LIST_ENTRY Link;

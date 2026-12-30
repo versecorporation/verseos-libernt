@@ -1,7 +1,7 @@
 /*
- * PROJECT:     LiberNT NetAdapterCx
+ * PROJECT:     CompuVerse NetAdapterCx
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
- * PURPOSE:     WDK ndis/oidrequest.h, part of ndis.h in the LiberNT DDK
+ * PURPOSE:     WDK ndis/oidrequest.h, part of ndis.h in the CompuVerse DDK
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif193.001@gmail.com>
  */
 

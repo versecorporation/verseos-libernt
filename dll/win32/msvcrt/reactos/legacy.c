@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT C runtime
+ * PROJECT:     CompuVerse C runtime
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Legacy msvcrt time, heap and debug heap entry points
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

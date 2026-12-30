@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT OpenGL software implementation
+ * PROJECT:     CompuVerse OpenGL software implementation
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Display lists and textures shared between contexts
  * COPYRIGHT:   Copyright 2026 LiberNT

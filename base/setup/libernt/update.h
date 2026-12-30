@@ -1,15 +1,15 @@
 /*
- * PROJECT:     LiberNT Setup
+ * PROJECT:     CompuVerse Setup
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
- * PURPOSE:     Staging of a downloaded LiberNT update
+ * PURPOSE:     Staging of a downloaded CompuVerse update
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
  */
 
 #pragma once
 
 #define UPDATE_KEY              L"SOFTWARE\\LiberNT\\Update"
-#define UPDATE_STAGE_DIRECTORY  L"$LiberNT.~BT"
-#define UPDATE_STAGE_IMAGE      L"LiberNT.iso"
+#define UPDATE_STAGE_DIRECTORY  L"$CompuVerse.~BT"
+#define UPDATE_STAGE_IMAGE      L"CompuVerse.iso"
 #define UPDATE_STAGE_LOADER     L"winload.efi"
 #define UPDATE_STAGE_REQUEST    L"upgrade.ini"
 #define UPDATE_STAGE_SECTION    L"Upgrade"

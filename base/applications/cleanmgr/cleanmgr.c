@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Disk Cleanup
+ * PROJECT:     CompuVerse Disk Cleanup
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Command line and the order of the steps
  * COPYRIGHT:   Copyright 2026 LiberNT

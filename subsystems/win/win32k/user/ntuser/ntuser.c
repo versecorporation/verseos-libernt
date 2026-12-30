@@ -142,23 +142,23 @@ static const PCWSTR PredefinedUserAtoms[] =
 
 static const PCWSTR PrivatePropertyNames[] =
 {
-    L"LiberNT.Dwm.ImmersiveDarkMode",
-    L"LiberNT.Dwm.NcRenderingPolicy",
-    L"LiberNT.Dwm.TransitionsDisabled",
-    L"LiberNT.Dwm.AllowNcPaint",
-    L"LiberNT.Dwm.NcRtlLayout",
-    L"LiberNT.Dwm.ForceIconicRepresentation",
-    L"LiberNT.Dwm.HasIconicBitmap",
-    L"LiberNT.Dwm.DisallowPeek",
-    L"LiberNT.Dwm.ExcludedFromPeek",
+    L"CompuVerse.Dwm.ImmersiveDarkMode",
+    L"CompuVerse.Dwm.NcRenderingPolicy",
+    L"CompuVerse.Dwm.TransitionsDisabled",
+    L"CompuVerse.Dwm.AllowNcPaint",
+    L"CompuVerse.Dwm.NcRtlLayout",
+    L"CompuVerse.Dwm.ForceIconicRepresentation",
+    L"CompuVerse.Dwm.HasIconicBitmap",
+    L"CompuVerse.Dwm.DisallowPeek",
+    L"CompuVerse.Dwm.ExcludedFromPeek",
     DWM_PROP_CLOAK,
-    L"LiberNT.Dwm.FreezeRepresentation",
-    L"LiberNT.Dwm.PassiveUpdateMode",
-    L"LiberNT.Dwm.UseHostBackdropBrush",
-    L"LiberNT.Dwm.BorderColor",
-    L"LiberNT.Dwm.CaptionColor",
-    L"LiberNT.Dwm.TextColor",
-    L"LiberNT.Dwm.MicaEffect",
+    L"CompuVerse.Dwm.FreezeRepresentation",
+    L"CompuVerse.Dwm.PassiveUpdateMode",
+    L"CompuVerse.Dwm.UseHostBackdropBrush",
+    L"CompuVerse.Dwm.BorderColor",
+    L"CompuVerse.Dwm.CaptionColor",
+    L"CompuVerse.Dwm.TextColor",
+    L"CompuVerse.Dwm.MicaEffect",
     DWM_PROP_SYSTEM_BACKDROP_TYPE,
     DWM_PROP_UXTHEME_BACKDROP_TYPE,
     DWM_PROP_BACKDROP_OPACITY,
@@ -263,10 +263,10 @@ InitUserAtoms(VOID)
     AtomDDETrack = IntAddGlobalAtom(L"SysDT", TRUE);
     AtomQOS      = IntAddGlobalAtom(L"SysQOS", TRUE);
     AtomImeLevel = IntAddGlobalAtom(L"SysIMEL", TRUE);
-    AtomTouchWindow = IntAddGlobalAtom(L"LiberNT.TouchWindow", TRUE);
-    AtomSnapQuarter = IntAddGlobalAtom(L"LiberNT.SnapQuarter", TRUE);
-    AtomSnapPlace = IntAddGlobalAtom(L"LiberNT.SnapPlace", TRUE);
-    AtomDwmDarkMode = IntAddUserPropertyAtom(L"LiberNT.Dwm.ImmersiveDarkMode");
+    AtomTouchWindow = IntAddGlobalAtom(L"CompuVerse.TouchWindow", TRUE);
+    AtomSnapQuarter = IntAddGlobalAtom(L"CompuVerse.SnapQuarter", TRUE);
+    AtomSnapPlace = IntAddGlobalAtom(L"CompuVerse.SnapPlace", TRUE);
+    AtomDwmDarkMode = IntAddUserPropertyAtom(L"CompuVerse.Dwm.ImmersiveDarkMode");
     AtomDwmSystemBackdropType = IntAddUserPropertyAtom(DWM_PROP_SYSTEM_BACKDROP_TYPE);
     AtomDwmUxthemeBackdropType = IntAddUserPropertyAtom(DWM_PROP_UXTHEME_BACKDROP_TYPE);
     AtomDwmMicaEffect = IntAddUserPropertyAtom(DWM_PROP_MICA_EFFECT);

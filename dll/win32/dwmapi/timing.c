@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Desktop Window Manager API
+ * PROJECT:     CompuVerse Desktop Window Manager API
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Refresh timing of the composed desktop
  * COPYRIGHT:   Copyright 2026 LiberNT

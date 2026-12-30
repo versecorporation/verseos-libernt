@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT package queue
+ * PROJECT:     CompuVerse package queue
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Download threads and install loop driven by the queue scheduler
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

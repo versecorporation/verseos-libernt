@@ -14,7 +14,7 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_USAGE "Poskytuje informace nápovědy pro příkazy LiberNT.\n\n\
+    IDS_USAGE "Poskytuje informace nápovědy pro příkazy CompuVerse.\n\n\
 HELP [command]\n\n\
   command - Zobrazí nápovědu pro daný příkaz.\n"
     IDS_ASSOC "Manage file name associations."

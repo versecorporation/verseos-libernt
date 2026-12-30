@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HAL extensions
+ * PROJECT:     CompuVerse HAL extensions
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Tegra 3 timer extension, matched by the CSRT timer group NVDA/000A
  * COPYRIGHT:   Copyright 2026 LiberNT

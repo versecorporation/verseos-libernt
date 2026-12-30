@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT package queue
+ * PROJECT:     CompuVerse package queue
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Download queue feeding an install queue, shared by the setup wizards
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -208,7 +208,7 @@ PkgqAdoptTrustedDirectory(
 
 /* A list of the queue's packages: a summary line, then one row per package with its status icon, name and
  * status, the row's background filled as far as its download went, and filled whole while it installs. */
-#define WC_PKGQLISTW L"LiberNT.PackageList"
+#define WC_PKGQLISTW L"CompuVerse.PackageList"
 
 typedef struct _PKGQ_VIEW_TEXT
 {

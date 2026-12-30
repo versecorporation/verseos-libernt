@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Apple Silicon USB Glue Driver
+ * PROJECT:     CompuVerse Apple Silicon USB Glue Driver
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Powers an Apple silicon Type-C USB controller and enumerates its xHCI core
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Win32k
+ * PROJECT:     CompuVerse Win32k
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Observe independent flip eligibility under the exclusive USER lock
  * COPYRIGHT:   Copyright 2026 LiberNT

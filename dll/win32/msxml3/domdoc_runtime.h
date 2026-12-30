@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT MSXML 3.0
+ * PROJECT:     CompuVerse MSXML 3.0
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Private interface that gives a DOM document the Windows Runtime value rules
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

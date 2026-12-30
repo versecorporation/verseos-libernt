@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT Resource Hub proxy driver
+# PROJECT:     CompuVerse Resource Hub proxy driver
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Build the Resource Hub proxy driver
 # COPYRIGHT:   Copyright 2026 LiberNT

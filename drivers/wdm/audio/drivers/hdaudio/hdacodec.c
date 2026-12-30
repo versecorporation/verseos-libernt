@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HD Audio function driver
+ * PROJECT:     CompuVerse HD Audio function driver
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Runs the FreeBSD HD Audio codec code on one audio function group
  * COPYRIGHT:   Copyright 2026 LiberNT
@@ -283,7 +283,7 @@ hdafbsd_panic(const char *message)
     HdaHostPanic(message);
 }
 
-/* Devices and the frameworks the codec code reaches but LiberNT does not use */
+/* Devices and the frameworks the codec code reaches but CompuVerse does not use */
 
 device_t
 device_add_child(device_t dev, const char *name, int unit)
@@ -469,7 +469,7 @@ HDAC_UNSOL_FREE(device_t dev, device_t child, int tag)
         codec->host.UnsolFree(codec->host.Context, tag);
 }
 
-/* The LiberNT interface */
+/* The CompuVerse interface */
 
 static void
 hdacodec_add_endpoints(struct hdacodec *codec)

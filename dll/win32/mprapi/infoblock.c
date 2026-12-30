@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Multi-Protocol Router API
+ * PROJECT:     CompuVerse Multi-Protocol Router API
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Router information block helpers
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

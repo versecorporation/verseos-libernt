@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT System Settings
+ * PROJECT:     CompuVerse System Settings
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Scrolling a page together with the controls on it
  * COPYRIGHT:   Copyright 2026 LiberNT

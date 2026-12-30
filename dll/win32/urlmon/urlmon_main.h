@@ -91,7 +91,7 @@ BOOL is_registered_protocol(LPCWSTR);
 #ifdef __LIBERNT__
 BOOL is_direct_builtin_protocol(IUri*);
 #ifdef __LIBERNT__
-extern const GUID SID_LiberNTStartNotImplemented;
+extern const GUID SID_CompuVerseStartNotImplemented;
 #endif
 #endif
 HRESULT register_namespace(IClassFactory*,REFIID,LPCWSTR,BOOL);

@@ -413,7 +413,7 @@ BEGIN
     80 "Sigur ştergeţi această regulă pentru codul zonal?"
     81 "Este necesar să introduceţi cifrele care să se formeze."
     82 "Numele cartelei telefonice pe care l-aţi introdus este deja în utilizare. Introduceţi un nume unic."
-    83 "LiberNT are nevoie de informaţii pentru telefon despre amplasarea din care veţi face apel. Dacă revocaţi fără a furniza aceste informaţii, programul poate să nu funcţioneze corect la apelare. În plus, unele aplicaţii răspund la revocarea acestei casete de dialog prin reafişarea imediată a ei.\nSigur revocaţi?"
+    83 "CompuVerse are nevoie de informaţii pentru telefon despre amplasarea din care veţi face apel. Dacă revocaţi fără a furniza aceste informaţii, programul poate să nu funcţioneze corect la apelare. În plus, unele aplicaţii răspund la revocarea acestei casete de dialog prin reafişarea imediată a ei.\nSigur revocaţi?"
     84 "Confirmare revocare"
     85 "Amplasarea propriea"
     86 "<nici un furnizor de servicii disponibil pentru instalare>"

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Framework UDK system functions
+ * PROJECT:     CompuVerse Framework UDK system functions
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     System services of the Windows App SDK
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -340,10 +340,10 @@ DCompPrivates_CreateSharedVisualHandle(HANDLE *Handle)
 static HRESULT __cdecl
 DCompPrivates_ResizeDCompositionSurface(IUnknown *Surface, UINT Width, UINT Height)
 {
-    ILiberNTCompositionSurface *Private;
+    ICompuVerseCompositionSurface *Private;
     HRESULT hr;
 
-    hr = IUnknown_QueryInterface(Surface, &IID_ILiberNTCompositionSurface, (void **)&Private);
+    hr = IUnknown_QueryInterface(Surface, &IID_ICompuVerseCompositionSurface, (void **)&Private);
     if (FAILED(hr))
         return hr;
     hr = Private->lpVtbl->Resize(Private, Width, Height);

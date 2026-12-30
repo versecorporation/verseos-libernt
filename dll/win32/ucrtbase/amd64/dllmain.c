@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Universal C Runtime
+ * PROJECT:     CompuVerse Universal C Runtime
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     DLL entry point that also keeps the per-thread state of __CxxFrameHandler4
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel
+ * PROJECT:     CompuVerse Kernel
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Available CPU queries and change notifications, and multiple group affinity tokens
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

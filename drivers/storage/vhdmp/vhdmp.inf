@@ -1,4 +1,4 @@
-; PROJECT:     LiberNT VHD Loopback Controller
+; PROJECT:     CompuVerse VHD Loopback Controller
 ; LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 ; PURPOSE:     Installs the controller that surfaces CD and DVD image files
 ; COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

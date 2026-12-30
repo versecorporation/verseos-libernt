@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Local Session Manager
+ * PROJECT:     CompuVerse Local Session Manager
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Keep the user and the remote connection of each session, as the local session manager does
  * COPYRIGHT:   Copyright 2026 mikuta0407 <mikuta0407@mikuta0407.net>

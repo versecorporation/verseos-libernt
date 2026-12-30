@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT IP Helper API
+ * PROJECT:     CompuVerse IP Helper API
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Return the unicast addresses once they are usable
  * COPYRIGHT:   Copyright 2026 LiberNT

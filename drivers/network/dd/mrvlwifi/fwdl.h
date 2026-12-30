@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Marvell Native 802.11 Miniport
+ * PROJECT:     CompuVerse Marvell Native 802.11 Miniport
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Firmware download over the Marvell SDIO function 1 register interface
  * COPYRIGHT:   Copyright 2026 LiberNT

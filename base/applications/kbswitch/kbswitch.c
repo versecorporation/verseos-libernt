@@ -743,7 +743,7 @@ CreateModernTextIcon(LPCTSTR pszText, INT cxIcon, INT cyIcon)
     GdiFlush();
 
     hwndPanel = FindWindowW(L"PlasmaTrayPanel", NULL);
-    bLight = !(hwndPanel && !GetPropW(hwndPanel, L"LiberNT.Shell.TrayPanelSolid")) &&
+    bLight = !(hwndPanel && !GetPropW(hwndPanel, L"CompuVerse.Shell.TrayPanelSolid")) &&
              (DwmSettingsReadColorScheme() == DWM_COLOR_SCHEME_LIGHT);
     crInk = bLight ? RGB(25, 25, 25) : RGB(255, 255, 255);
     rInk = GetRValue(crInk);

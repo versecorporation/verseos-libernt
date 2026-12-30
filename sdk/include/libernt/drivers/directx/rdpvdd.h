@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Remote Display Miniport
+ * PROJECT:     CompuVerse Remote Display Miniport
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Private escape between the RDP server and the remote display miniport
  * COPYRIGHT:   Copyright 2026 mikuta0407 <mikuta0407@mikuta0407.net>

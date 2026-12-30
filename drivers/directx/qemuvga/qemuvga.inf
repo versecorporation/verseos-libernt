@@ -1,11 +1,11 @@
-; LiberNT driver for the legacy-free QEMU standard VGA
+; CompuVerse driver for the legacy-free QEMU standard VGA
 
 [Version]
 Signature="$Windows NT$"
 LayoutFile=layout.inf
 Class=Display
 ClassGUID={4D36E968-E325-11CE-BFC1-08002BE10318}
-Provider=%LiberNT%
+Provider=%CompuVerse%
 DriverVer=11/22/2026,1.0.0.0
 
 [DestinationDirs]
@@ -37,7 +37,7 @@ ServiceBinary=%12%\qemuvga.sys
 LoadOrderGroup=Video
 
 [Strings]
-LiberNT="CompuVerse Project"
+CompuVerse="CompuVerse Project"
 StdMfg="(Standard display types)"
 QemuVga.DeviceDesc="QEMU Standard VGA (secondary)"
 QemuVga.ServiceDesc="CompuVerse QEMU Standard VGA Driver"

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Apple Silicon PCIe Driver
+ * PROJECT:     CompuVerse Apple Silicon PCIe Driver
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Brings up the links of the Apple silicon PCIe controller
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

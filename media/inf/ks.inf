@@ -7,7 +7,7 @@ Signature   = "$Windows NT$"
 LayoutFile  = layout.inf
 Class       = MEDIA
 ClassGUID   = {4d36e96c-e325-11ce-bfc1-08002be10318}
-Provider    = %LiberNT%
+Provider    = %CompuVerse%
 DriverVer   = 12/17/2026,10.0.26100.1
 PnPLockdown = 1
 
@@ -303,6 +303,6 @@ HKLM, %Names%\{57E24340-FC5B-4612-A562-72B11A29DFAE}, Name,, "Peak Meter"
 HKLM, %Names%\{57E24340-FC5B-4612-A562-72B11A29DFAE}, Display, 0x00000001, 00,00,00,00
 
 [Strings]
-LiberNT = "CompuVerse Project"
+CompuVerse = "CompuVerse Project"
 Proxy = "CLSID\{17CCA71B-ECD7-11D0-B908-00A0C9223196}"
 Names = "SYSTEM\CurrentControlSet\Control\MediaCategories"

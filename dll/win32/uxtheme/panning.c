@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT uxtheme
+ * PROJECT:     CompuVerse uxtheme
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Boundary feedback for panning gestures
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

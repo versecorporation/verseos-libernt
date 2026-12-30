@@ -1,4 +1,4 @@
-; PROJECT:     LiberNT
+; PROJECT:     CompuVerse
 ; LICENSE:     See COPYING in the top-level directory
 ; PURPOSE:     Register the Raspberry Pi LAN MAC updater service the way RpiLanPropertyChange.inf does
 ; COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

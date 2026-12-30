@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT DXSDK
+ * PROJECT:     CompuVerse DXSDK
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Gives the identifiers of kernel streaming a definition, in every file that includes it
  * COPYRIGHT:   Copyright 2026 LiberNT

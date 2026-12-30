@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT OpenGL32
+ * PROJECT:     CompuVerse OpenGL32
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Load the OpenGL installable client driver of a device context and present its frames
  * COPYRIGHT:   Copyright 2026 LiberNT
@@ -43,7 +43,7 @@ RosOpenGLIsDriverInitializing(VOID)
 }
 
 /* A WARP adapter renders with the registered software ICD whatever display driver owns its windows */
-static const WCHAR SoftwareWindowProp[] = L"LiberNT.OpenGL.SoftwareIcd";
+static const WCHAR SoftwareWindowProp[] = L"CompuVerse.OpenGL.SoftwareIcd";
 
 BOOL WINAPI
 RosOpenGLUseSoftwareIcd(HWND hwnd)

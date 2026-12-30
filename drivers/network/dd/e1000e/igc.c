@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Intel Gigabit Ethernet Driver
+ * PROJECT:     CompuVerse Intel Gigabit Ethernet Driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Intel 82576 and I225/I226 Ethernet controllers: reset, queue start and link
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Settings
+ * PROJECT:     CompuVerse Settings
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Ukrainian resources
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -828,8 +828,8 @@ BEGIN
     IDS_BOOT_ADD_DRIVE_DESC "Інсталяція CompuVerse на іншому диску цього пристрою"
     IDS_BOOT_COPY_NAME "%s (копія)"
     IDS_BOOT_NAME "Ім’я в меню завантаження"
-    IDS_BOOT_DRIVE_ITEM "LiberNT на %c:"
-    IDS_BOOT_DRIVE_NAME "LiberNT (%c:)"
+    IDS_BOOT_DRIVE_ITEM "CompuVerse на %c:"
+    IDS_BOOT_DRIVE_NAME "CompuVerse (%c:)"
     IDS_BOOT_BACKUP_GROUP "Резервна копія"
     IDS_BOOT_EXPORT "Створити резервну копію конфігурації завантаження"
     IDS_BOOT_EXPORT_DESC "Зберегти всі системи та параметри до файлу"

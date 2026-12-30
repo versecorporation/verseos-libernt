@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Port Class Library
+ * PROJECT:     CompuVerse Port Class Library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     What all port drivers have in common: filters, pins, properties and events
  * COPYRIGHT:   Copyright 2026 LiberNT

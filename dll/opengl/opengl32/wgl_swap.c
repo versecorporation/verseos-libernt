@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT OpenGL library
+ * PROJECT:     CompuVerse OpenGL library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Swapping the buffers and the layer planes of a window
  * COPYRIGHT:   Copyright 2026 LiberNT

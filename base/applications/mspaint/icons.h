@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Paint
+ * PROJECT:     CompuVerse Paint
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Fluent UI System Icons used by the interface
  * COPYRIGHT:   Copyright 2026 LiberNT

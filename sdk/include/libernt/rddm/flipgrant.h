@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Display Driver Model
+ * PROJECT:     CompuVerse Display Driver Model
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Private retained primary exchange and kernel-only source decisions
  * COPYRIGHT:   Copyright 2026 LiberNT

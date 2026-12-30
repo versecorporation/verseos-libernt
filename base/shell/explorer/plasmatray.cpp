@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Explorer
+ * PROJECT:     CompuVerse Explorer
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     System tray pop-up laid out like the expanded Plasma system tray, drawn from the active Plasma style
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

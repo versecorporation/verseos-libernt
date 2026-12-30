@@ -20,6 +20,6 @@ add_importlibs(monohost dbghelp advapi32 shell32 ole32 oleaut32 shlwapi msvcrt k
 add_cd_file(TARGET monohost DESTINATION reactos/system32 FOR all)
 foreach(SOURCE_FILE FoundationContract.cs UniversalApiContract.cs WinRT.cs WindowsRuntime.cs)
     add_cd_file(FILE "${CMAKE_CURRENT_SOURCE_DIR}/winrt/${SOURCE_FILE}"
-                DESTINATION reactos/Microsoft.NET/LiberNT/Source FOR all)
+                DESTINATION reactos/Microsoft.NET/CompuVerse/Source FOR all)
 endforeach()
 set_wine_module_FIXME(monohost) # CORE-5743: No CONST_VTABLE

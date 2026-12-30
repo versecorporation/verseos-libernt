@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Web View
+ * PROJECT:     CompuVerse Web View
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Page scripts: QuickJS with a linkedom DOM, on a thread of their own
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

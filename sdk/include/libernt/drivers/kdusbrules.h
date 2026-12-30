@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT USB Network Kernel Debugger Extension
+ * PROJECT:     CompuVerse USB Network Kernel Debugger Extension
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     CDC rules of the USB network debugger, kept free of hardware access so they can be tested
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

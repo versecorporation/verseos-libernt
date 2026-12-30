@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT COM runtime
+ * PROJECT:     CompuVerse COM runtime
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Windows Runtime error objects and the error state of a thread
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

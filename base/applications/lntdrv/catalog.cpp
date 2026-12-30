@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Driver Installer
+ * PROJECT:     CompuVerse Driver Installer
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Microsoft Update Catalog client
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -27,7 +27,7 @@ const WCHAR CatalogRoot[] = L"https://www.catalog.update.microsoft.com/";
 const WCHAR UpdateService[] = L"https://fe3cr.delivery.mp.microsoft.com/ClientWebService/client.asmx";
 const WCHAR SecuredUpdateService[] = L"https://fe3cr.delivery.mp.microsoft.com/ClientWebService/client.asmx/secured";
 const char ServiceNamespace[] = "http://www.microsoft.com/SoftwareDistribution/Server/ClientWebService";
-const char ServiceCaller[] = "E:Id=LiberNT%20Driver%20Installer&";
+const char ServiceCaller[] = "E:Id=CompuVerse%20Driver%20Installer&";
 const char ServiceUtility[] =
     "http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd";
 const size_t MaximumPage = 8 * 1024 * 1024;
@@ -1266,7 +1266,7 @@ Catalog::Catalog()
 
     ULONG connections = DownloadConnections + 2;
 
-    m_Session = InternetOpenW(L"LiberNT-Driver-Installer/1.0", INTERNET_OPEN_TYPE_PRECONFIG, NULL, NULL, 0);
+    m_Session = InternetOpenW(L"CompuVerse-Driver-Installer/1.0", INTERNET_OPEN_TYPE_PRECONFIG, NULL, NULL, 0);
     InternetSetOptionW(NULL, INTERNET_OPTION_MAX_CONNS_PER_SERVER, &connections, sizeof(connections));
     InternetSetOptionW(NULL, INTERNET_OPTION_MAX_CONNS_PER_1_0_SERVER, &connections, sizeof(connections));
     if (m_Session)

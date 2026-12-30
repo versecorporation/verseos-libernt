@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT power configuration utility
+ * PROJECT:     CompuVerse power configuration utility
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Lists the power plans and changes the active plan and its settings from the command line
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF

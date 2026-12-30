@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Settings
+ * PROJECT:     CompuVerse Settings
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Visual style path expansion and fallback when leaving Contrast themes
  * COPYRIGHT:   Copyright 2026 LiberNT

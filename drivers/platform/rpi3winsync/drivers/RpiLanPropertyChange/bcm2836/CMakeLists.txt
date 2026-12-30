@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT
+# PROJECT:     CompuVerse
 # LICENSE:     See COPYING in the top-level directory
 # PURPOSE:     Build the unchanged Raspberry Pi LAN MAC updater service sources
 # COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

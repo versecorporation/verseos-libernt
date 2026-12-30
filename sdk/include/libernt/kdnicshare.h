@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Network Kernel Debugger
+ * PROJECT:     CompuVerse Network Kernel Debugger
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Frame queues the network debugger shares with the kdnic miniport
  * COPYRIGHT:   Copyright 2026 LiberNT

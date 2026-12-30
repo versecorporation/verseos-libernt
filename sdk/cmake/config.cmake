@@ -296,7 +296,7 @@ cmake_dependent_option(RDPSERVER_FROM_SOURCE
                        "Build OpenSSL and FreeRDP from the openssl and freerdp feeds instead of using the CompuVerse release payload." OFF
                        "ENABLE_RDPSERVER" OFF)
 
-# TODO: build WinUI 3; its compositor, input and messaging libraries have no LiberNT version
+# TODO: build WinUI 3; its compositor, input and messaging libraries have no CompuVerse version
 cmake_dependent_option(ENABLE_WINUI
                        "Whether to take the WinUI 3 source from the winui feed; nothing is built from it yet" OFF
                        "ARCH STREQUAL i386 OR ARCH STREQUAL amd64 OR ARCH STREQUAL arm64" OFF)

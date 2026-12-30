@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT PSDK
+ * PROJECT:     CompuVerse PSDK
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Interfaces of the DirectShow filter that stands for a kernel streaming filter
  * COPYRIGHT:   Copyright 2026 LiberNT

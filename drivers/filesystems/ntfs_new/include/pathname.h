@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NTFS driver
+ * PROJECT:     CompuVerse NTFS driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Checks of the path names files are opened by
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Simplified Chinese Pinyin TIP
+ * PROJECT:     CompuVerse Simplified Chinese Pinyin TIP
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     Pure Pinyin input state machine decoupled from UI, IMM32, and COM
  * COPYRIGHT:   Copyright 2026 Chenghao Liu <linkmecry@gmail.com>

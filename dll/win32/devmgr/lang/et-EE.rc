@@ -53,7 +53,7 @@ BEGIN
     IDS_DEV_LACKED_ARBITRATOR "Selle seadme draiver küsis CompuVerse'i käest ressursi millega ei oska toime tulla."
     IDS_DEV_BOOT_CONFIG_CONFLICT "Teine seade juba kaustab selle seadme jaoks vajalike ressurse."
     IDS_DEV_FAILED_FILTER "Draiverid selle seadme jaoks tuleb uuesti installida."
-    IDS_DEV_DEVLOADER_NOT_FOUND "See seade ei tööta korralikult, sest LiberNT ei saa laadida %1 faili, mis laeb draiverid selle seadme jaoks."
+    IDS_DEV_DEVLOADER_NOT_FOUND "See seade ei tööta korralikult, sest CompuVerse ei saa laadida %1 faili, mis laeb draiverid selle seadme jaoks."
     IDS_DEV_DEVLOADER_NOT_FOUND2 "See seade ei tööta korralikult, sest %1 fail mis laeb on halb."
     IDS_DEV_DEVLOADER_NOT_FOUND3 "Seadme rike: Proovi vahetada selle seadme draiverit. Kui see ei tööta, vaata enda riistvara dokumentatsiooni."
     IDS_DEV_INVALID_DATA "See seade ei tööta korralikult, sest BIOS teie arvutis teatab seadme kohta vale ressurse."

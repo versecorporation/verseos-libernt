@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT WMI provider
+ * PROJECT:     CompuVerse WMI provider
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Measurements of the running processes for Win32_Process
  * COPYRIGHT:   Copyright 2026 LiberNT

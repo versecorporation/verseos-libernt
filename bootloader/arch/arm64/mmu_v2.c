@@ -1,7 +1,7 @@
 /*
- * PROJECT:     LiberNT Boot Loader
+ * PROJECT:     CompuVerse Boot Loader
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
- * PURPOSE:     ARM64 MMU and memory management for LiberNT
+ * PURPOSE:     ARM64 MMU and memory management for CompuVerse
  * COPYRIGHT:   Copyright 2025 Ahmed Arif (arif.ing@outlook.com)
  */
 
@@ -1155,7 +1155,7 @@ get_tcr_for_el(
     tcr |= TCR_T1SZ(47) | TCR_SHARED1_INNER | TCR_ORGN1_WBWA | TCR_IRGN1_WBWA | TCR_TG1_4K
             | TCR_A1;
 
-    /* Keep hardware Access Flag updates disabled; LiberNT seeds AF in entries
+    /* Keep hardware Access Flag updates disabled; CompuVerse seeds AF in entries
      * and handles AF faults in software, matching the NT ARM64 TCR contract. */
 
     if (pips) *pips = ips_desired;

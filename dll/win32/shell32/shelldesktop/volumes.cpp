@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT shell
+ * PROJECT:     CompuVerse shell
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Drive letter broadcasts and shell notifications for the volumes of the session
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT System Settings
+ * PROJECT:     CompuVerse System Settings
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The display arrangement picture: drawing to scale, hit testing and where a dragged display lands
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

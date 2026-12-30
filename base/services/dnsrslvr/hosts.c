@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT DNS Client service
+ * PROJECT:     CompuVerse DNS Client service
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Loads the hosts file into the resolver cache and reloads it when it changes
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

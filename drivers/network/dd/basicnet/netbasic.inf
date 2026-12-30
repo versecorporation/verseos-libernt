@@ -1,4 +1,4 @@
-; PROJECT:     LiberNT Basic Ethernet Driver
+; PROJECT:     CompuVerse Basic Ethernet Driver
 ; LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 ; PURPOSE:     Installation file for Ethernet adapters that wait for their own driver
 ; COPYRIGHT:   Copyright 2026 LiberNT
@@ -8,7 +8,7 @@ Signature  = "$Windows NT$"
 LayoutFile = layout.inf
 Class      = Net
 ClassGUID  = {4D36E972-E325-11CE-BFC1-08002BE10318}
-Provider   = %LiberNT%
+Provider   = %CompuVerse%
 DriverVer  = 06/21/2006,1.0.0.0
 
 [DestinationDirs]
@@ -96,6 +96,6 @@ ServiceBinary  = %12%\basicnet.sys
 LoadOrderGroup = NDIS
 
 [Strings]
-LiberNT = "CompuVerse Project"
+CompuVerse = "CompuVerse Project"
 BasicMfg = "(Standard Ethernet adapters)"
 BasicNet.DeviceDesc = "Basic Ethernet Adapter"

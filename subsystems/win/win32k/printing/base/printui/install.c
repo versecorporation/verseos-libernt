@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Printer User Interface
+ * PROJECT:     CompuVerse Printer User Interface
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Printer driver and printer installation from an INF file
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

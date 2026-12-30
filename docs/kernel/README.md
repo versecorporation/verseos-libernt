@@ -1,6 +1,6 @@
 # Kernel
 
-How the scheduler, the waits and the debugger of the LiberNT kernel work together, and the rules that code in `ntos` has to follow.
+How the scheduler, the waits and the debugger of the CompuVerse kernel work together, and the rules that code in `ntos` has to follow.
 
 - [Dispatcher lock order](lock-order.md)
 - [Waits, signals and timers](waits-and-signals.md)

@@ -349,7 +349,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_PARSE_ADDR_ERR_TITLE "CompuVerse 资源管理器"
-    IDS_PARSE_ADDR_ERR_TEXT "LiberNT 资源管理器找不到“%1”。请检查拼写，然后重试。"
+    IDS_PARSE_ADDR_ERR_TEXT "CompuVerse 资源管理器找不到“%1”。请检查拼写，然后重试。"
 END
 
 STRINGTABLE

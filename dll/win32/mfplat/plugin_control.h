@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Media Foundation
+ * PROJECT:     CompuVerse Media Foundation
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Process-wide Media Foundation plug-in preferences and exclusions
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Windows.UI
+ * PROJECT:     CompuVerse Windows.UI
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Activation factory of the composition engine
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

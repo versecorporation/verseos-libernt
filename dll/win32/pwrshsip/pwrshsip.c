@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT PowerShell script signatures
+ * PROJECT:     CompuVerse PowerShell script signatures
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Subject interface package for the signature block of PowerShell files
  * COPYRIGHT:   Copyright 2026 LiberNT

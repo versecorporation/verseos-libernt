@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT System Settings
+ * PROJECT:     CompuVerse System Settings
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The display arrangement picture of the Display page
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>
@@ -12,7 +12,7 @@
 extern "C" {
 #endif
 
-#define ARRANGE_CONTROL_CLASS L"LiberNTDisplayArrangement"
+#define ARRANGE_CONTROL_CLASS L"CompuVerseDisplayArrangement"
 
 #define ACM_SETLAYOUT     (WM_USER + 1)
 #define ACM_GETLAYOUT     (WM_USER + 2)

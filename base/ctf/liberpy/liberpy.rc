@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Simplified Chinese Pinyin TIP
+ * PROJECT:     CompuVerse Simplified Chinese Pinyin TIP
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     Version and localization resources for liberpy.dll
  * COPYRIGHT:   Copyright 2026 Chenghao Liu <linkmecry@gmail.com>
@@ -33,24 +33,24 @@ BEGIN
     BEGIN
         BLOCK "080404B0"
         BEGIN
-            VALUE "CompanyName",      "LiberNT Project\0"
-            VALUE "FileDescription",  "LiberNT 简体中文拼音输入法 (TSF TIP)\0"
+            VALUE "CompanyName",      "Verse Corporation\0"
+            VALUE "FileDescription",  "CompuVerse 简体中文拼音输入法 (TSF TIP)\0"
             VALUE "FileVersion",      VER_PRODUCTVERSION_STR "\0"
             VALUE "InternalName",     "liberpy\0"
             VALUE "LegalCopyright",   "(C) LiberNT Contributors\0"
             VALUE "OriginalFilename", "liberpy.dll\0"
-            VALUE "ProductName",      "LiberNT Operating System\0"
+            VALUE "ProductName",      "CompuVerse Operating System\0"
             VALUE "ProductVersion",   VER_PRODUCTVERSION_STR "\0"
         END
         BLOCK "040904B0"
         BEGIN
-            VALUE "CompanyName",      "LiberNT Project\0"
-            VALUE "FileDescription",  "LiberNT Simplified Chinese Pinyin TIP\0"
+            VALUE "CompanyName",      "Verse Corporation\0"
+            VALUE "FileDescription",  "CompuVerse Simplified Chinese Pinyin TIP\0"
             VALUE "FileVersion",      VER_PRODUCTVERSION_STR "\0"
             VALUE "InternalName",     "liberpy\0"
             VALUE "LegalCopyright",   "(C) LiberNT Contributors\0"
             VALUE "OriginalFilename", "liberpy.dll\0"
-            VALUE "ProductName",      "LiberNT Operating System\0"
+            VALUE "ProductName",      "CompuVerse Operating System\0"
             VALUE "ProductVersion",   VER_PRODUCTVERSION_STR "\0"
         END
     END

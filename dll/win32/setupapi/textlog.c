@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Setup API
+ * PROJECT:     CompuVerse Setup API
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Thread log tokens and the SetupAPI text logs
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

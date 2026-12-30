@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT UDF file system driver
+ * PROJECT:     CompuVerse UDF file system driver
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Partition mapping, file entries and their allocation descriptors
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

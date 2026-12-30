@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Resource Hub proxy interface
+ * PROJECT:     CompuVerse Resource Hub proxy interface
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     User-mode GPIO and I2C interface of the Resource Hub proxy
  * COPYRIGHT:   Copyright 2026 LiberNT

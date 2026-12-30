@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Core Audio
+ * PROJECT:     CompuVerse Core Audio
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Announces volume and mute changes of an endpoint to every process that listens
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>
@@ -284,7 +284,7 @@ HRESULT reactos_volume_notify_open(const GUID *endpoint, struct reactos_volume_n
     list_init(&notify->callbacks);
     InitializeCriticalSection(&notify->lock);
     StringFromGUID2(endpoint, guid, ARRAYSIZE(guid));
-    swprintf(notify->name, ARRAYSIZE(notify->name), L"%sLiberNT.CoreAudio.VolumeNotify.%s.v1", reactos_audio_namespace(), guid);
+    swprintf(notify->name, ARRAYSIZE(notify->name), L"%sCompuVerse.CoreAudio.VolumeNotify.%s.v1", reactos_audio_namespace(), guid);
     swprintf(name, ARRAYSIZE(name), L"%s.Lock", notify->name);
     notify->mapping = CreateFileMappingW(INVALID_HANDLE_VALUE, reactos_shared_object_security(), PAGE_READWRITE, 0,
                                          sizeof(*notify->shared), notify->name);

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Streaming Device Installer
+ * PROJECT:     CompuVerse Streaming Device Installer
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Installs and removes the interfaces of software devices for installation files
  * COPYRIGHT:   Copyright 2026 LiberNT

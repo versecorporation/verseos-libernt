@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT Attrib Utility
+# PROJECT:     CompuVerse Attrib Utility
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Build the attrib utility
 # COPYRIGHT:   Copyright 2026 LiberNT

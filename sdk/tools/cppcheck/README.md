@@ -16,7 +16,7 @@ sdk/tools/cppcheck/cppcheck-libernt.sh --base upstream/master
 
 The default build is `output-Clang-amd64-debug`. Configure it first and generate
 the headers needed by the changed files. Install Python 3, Ninja and stock
-cppcheck with its matching `cppcheckdata.py`. LiberNT rules run in a separate
+cppcheck with its matching `cppcheckdata.py`. CompuVerse rules run in a separate
 Python addon. For a custom installation, put cppcheck
 on PATH and set `CPPCHECKDATA_DIR` to the directory containing that module.
 The wrapper enables CPython's JIT by default with `PYTHON_JIT=1` when the
@@ -87,7 +87,7 @@ caused by deleting a reset even when the reported free is unchanged.
 Identical findings in the same function can be indistinguishable. Pure
 renames, deleted files and header-only changes are outside this check.
 
-Only new LiberNT errors appear by default. Use `--advisories` to see warnings
+Only new CompuVerse errors appear by default. Use `--advisories` to see warnings
 about stability, wait times, cleanup paths and outputs that need review.
 Built-in diagnostics such as Windows API modeling warnings are excluded.
 Missing compile commands and detected parser failures

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Processor Driver
+ * PROJECT:     CompuVerse Processor Driver
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     CPPC registers in a Platform Communications Channel (ACPI 6.5, chapter 14)
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

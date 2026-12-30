@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT CRT library
+ * PROJECT:     CompuVerse CRT library
  * LICENSE:     MIT (https://spdx.org/licenses/MIT)
  * PURPOSE:     Portable truncf matching the Windows rounding-family contract:
  *              integral results never raise inexact/denormal, signaling NaNs

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Registry
+ * PROJECT:     CompuVerse Registry
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The keys with a 32-bit view of their own ("Registry Keys Affected by WOW64" documentation)
  * COPYRIGHT:   Copyright 2026 LiberNT

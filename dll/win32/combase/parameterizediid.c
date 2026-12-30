@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT COM base library
+ * PROJECT:     CompuVerse COM base library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Interface identifiers of parameterized Windows Runtime types
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Boot Loader
+ * PROJECT:     CompuVerse Boot Loader
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Give a Tegra firmware's Blt-only GOP the display controller's linear scanout, then start the boot manager
  * COPYRIGHT:   Copyright 2026 LiberNT

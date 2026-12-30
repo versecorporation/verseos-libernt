@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT PSDK
+ * PROJECT:     CompuVerse PSDK
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Media types of MPEG-2, DVD and broadcast streams
  * COPYRIGHT:   Copyright 2026 LiberNT

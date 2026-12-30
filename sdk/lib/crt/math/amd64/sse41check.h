@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT CRT library
+ * PROJECT:     CompuVerse CRT library
  * LICENSE:     MIT (https://spdx.org/licenses/MIT)
  * PURPOSE:     Lazy SSE4.1 feature detection for the x64 CRT math routines
  * COPYRIGHT:   Copyright 2026 LiberNT Contributors

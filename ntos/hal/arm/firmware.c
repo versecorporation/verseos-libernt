@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HAL
+ * PROJECT:     CompuVerse HAL
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     ARMv7 UEFI runtime service calls, returning FALSE when the firmware aborts
  * COPYRIGHT:   Copyright 2026 LiberNT

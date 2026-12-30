@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Terminal
+ * PROJECT:     CompuVerse Terminal
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Terminal settings: profiles, color schemes, key bindings and the settings file
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -64,7 +64,7 @@ struct SchemeSource
     COLORREF Table[16];
 };
 
-/* The LiberNT schemes are this project's own palettes; Solarized and Tango keep the
+/* The CompuVerse schemes are this project's own palettes; Solarized and Tango keep the
    published values of those palettes, and the Campbell schemes those of Windows Terminal. */
 const SchemeSource BuiltInSchemes[] =
 {

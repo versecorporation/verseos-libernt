@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Windows Firewall service
+ * PROJECT:     CompuVerse Windows Firewall service
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Load firewall rules and translate them into WFP filters
  * COPYRIGHT:   Copyright 2026 Ostap Brehin <osbre@protonmail.com>

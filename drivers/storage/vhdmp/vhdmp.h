@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT VHD Loopback Controller
+ * PROJECT:     CompuVerse VHD Loopback Controller
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Shared definitions of the controller and its image formats
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

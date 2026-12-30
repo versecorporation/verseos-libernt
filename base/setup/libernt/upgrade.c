@@ -1,7 +1,7 @@
 /*
- * PROJECT:     LiberNT Setup
+ * PROJECT:     CompuVerse Setup
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
- * PURPOSE:     Page that upgrades a LiberNT installation found on the computer
+ * PURPOSE:     Page that upgrades a CompuVerse installation found on the computer
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
  */
 
@@ -276,7 +276,7 @@ DescribeUpgrade(
     _In_ SIZE_T cchText)
 {
     WCHAR Line[512];
-    WCHAR LiberNT[32];
+    WCHAR CompuVerse[32];
 
     Text[0] = UNICODE_NULL;
     if (!Selected)
@@ -289,9 +289,9 @@ DescribeUpgrade(
     StringCchCatW(Text, cchText, Line);
     if (BootChoice)
     {
-        LoadStringW(pSetupData->hInstance, IDS_TYPE_LIBERNT, LiberNT, ARRAYSIZE(LiberNT));
+        LoadStringW(pSetupData->hInstance, IDS_TYPE_LIBERNT, CompuVerse, ARRAYSIZE(CompuVerse));
         LoadPrintfW(Line, ARRAYSIZE(Line), IDS_READY_DEFAULTOS,
-                    pSetupData->bWindowsFirst ? GetWindowsName(pSetupData) : LiberNT);
+                    pSetupData->bWindowsFirst ? GetWindowsName(pSetupData) : CompuVerse);
         StringCchCatW(Text, cchText, L"\r\n\r\n");
         StringCchCatW(Text, cchText, Line);
     }

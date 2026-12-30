@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Direct3D 12 runtime
+ * PROJECT:     CompuVerse Direct3D 12 runtime
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     DXGI flip swap chain presented through desktop composition
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif193@gmail.com>
@@ -376,7 +376,7 @@ public:
     }
     HRESULT STDMETHODCALLTYPE GetPrivateData(REFGUID guid, UINT *size, void *data) override
     {
-        if (IsEqualGUID(guid, GUID_LiberNTSwapChainFrames))
+        if (IsEqualGUID(guid, GUID_CompuVerseSwapChainFrames))
         {
             if (!size) return E_INVALIDARG;
             if (*size < sizeof(LIBERNT_SWAPCHAIN_FRAMES) || !data)
@@ -391,7 +391,7 @@ public:
             *size = sizeof(frames);
             return S_OK;
         }
-        if (IsEqualGUID(guid, GUID_LiberNTDCompSurfaceToken))
+        if (IsEqualGUID(guid, GUID_CompuVerseDCompSurfaceToken))
         {
             if (!composition) return DXGI_ERROR_NOT_FOUND;
             if (!size) return E_INVALIDARG;

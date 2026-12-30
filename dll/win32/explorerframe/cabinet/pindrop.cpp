@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Explorer
+ * PROJECT:     CompuVerse Explorer
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     Manage Quick Access pins in the navigation pane
  * COPYRIGHT:   Copyright 2026 Li Pi <lpi@outlook.com>

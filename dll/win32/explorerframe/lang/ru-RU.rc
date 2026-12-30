@@ -336,7 +336,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_PARSE_ADDR_ERR_TITLE "Проводник CompuVerse"
-    IDS_PARSE_ADDR_ERR_TEXT "Проводник LiberNT не может найти '%1'. Проверьте правильность написания и попробуйте снова."
+    IDS_PARSE_ADDR_ERR_TEXT "Проводник CompuVerse не может найти '%1'. Проверьте правильность написания и попробуйте снова."
 END
 
 STRINGTABLE

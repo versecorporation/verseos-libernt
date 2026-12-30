@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Boot Loader
+ * PROJECT:     CompuVerse Boot Loader
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Linear GOP mode on the Tegra display controller scanout behind a Blt-only firmware GOP
  * COPYRIGHT:   Copyright 2026 LiberNT

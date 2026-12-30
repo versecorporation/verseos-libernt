@@ -336,7 +336,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_PARSE_ADDR_ERR_TITLE "Eksplorator CompuVerse"
-    IDS_PARSE_ADDR_ERR_TEXT "Eksplorator systemu LiberNT nie może znaleźć elementu '%1'. Sprawdź pisownię i ponów próbę."
+    IDS_PARSE_ADDR_ERR_TEXT "Eksplorator systemu CompuVerse nie może znaleźć elementu '%1'. Sprawdź pisownię i ponów próbę."
 END
 
 STRINGTABLE

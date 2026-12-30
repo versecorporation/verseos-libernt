@@ -1,8 +1,8 @@
-# LiberNT への貢献
+# CompuVerse への貢献
 
 > [English](../../CONTRIBUTING.md) | [中文](../zh-CN/CONTRIBUTING.md) | [Français](../fr-FR/CONTRIBUTING.md) | [Español](../es-ES/CONTRIBUTING.md) | **日本語** | [العربية](../ar-MA/CONTRIBUTING.md) | [Українська](../uk-UA/CONTRIBUTING.md)
 
-LiberNT は、バグ報告、テスト、修正、新機能、ドキュメントを歓迎します。このページでは、作業の送り方を説明します。すべての変更が従うエンジニアリングのルールは [AGENTS.md](../../AGENTS.md) にあり、人間のコントリビューターにも AI ツールにも同じように適用されます。
+CompuVerse は、バグ報告、テスト、修正、新機能、ドキュメントを歓迎します。このページでは、作業の送り方を説明します。すべての変更が従うエンジニアリングのルールは [AGENTS.md](../../AGENTS.md) にあり、人間のコントリビューターにも AI ツールにも同じように適用されます。
 
 - [何をすればよいか](#何をすればよいか)
 - [貢献の方法](#貢献の方法)
@@ -10,18 +10,18 @@ LiberNT は、バグ報告、テスト、修正、新機能、ドキュメント
 - [どこから始めるか](#どこから始めるか)
 
 **法的注意事項:** Microsoft Windows のプロプライエタリなソースコードを見たことがある場合、著作権侵害のおそれがあるため、あなたの貢献は受け付けられません。貢献する前に、次の内容が真実であることを確約する必要があります。
->私は、LiberNT への貢献と両立しないライセンスの下にある Windows オペレーティングシステムのいかなるバージョンのソースコードも、
+>私は、CompuVerse への貢献と両立しないライセンスの下にある Windows オペレーティングシステムのいかなるバージョンのソースコードも、
 >提案されたプロジェクトに関連しうるいかなる Microsoft 製品のソースコードも、使用したことも見たこともないことをここに誓います。
 >これには、流出した Windows NT 3.5、NT 4、2000 のソースコード、
 >および Windows Research Kernel が含まれますが、これらに限りません。
 
-LiberNT はクリーンルームで開発されています。Windows SDK と WDK のヘッダー、Windows 11 の公開シンボル、Microsoft のドキュメント、Windows 11 上でのブラックボックス実行をもとにしています。使ってよいものと使ってはいけないものについては、[情報源](../../AGENTS.md#sources-of-truth)を参照してください。
+CompuVerse はクリーンルームで開発されています。Windows SDK と WDK のヘッダー、Windows 11 の公開シンボル、Microsoft のドキュメント、Windows 11 上でのブラックボックス実行をもとにしています。使ってよいものと使ってはいけないものについては、[情報源](../../AGENTS.md#sources-of-truth)を参照してください。
 
 ## 何をすればよいか
 
 ### バグを報告する
 
-バグは [Issues](https://github.com/LiberNT/LiberNT/issues) で報告してください。アーキテクチャ（amd64、i386、arm64、riscv64）、ビルドの種類、ビルドしたコミット、問題に至る手順を書いてください。シリアルポートのデバッグログがあると大いに役立ちます。
+バグは [Issues](https://github.com/CompuVerse/CompuVerse/issues) で報告してください。アーキテクチャ（amd64、i386、arm64、riscv64）、ビルドの種類、ビルドしたコミット、問題に至る手順を書いてください。シリアルポートのデバッグログがあると大いに役立ちます。
 
 ### バグを修正する
 
@@ -29,15 +29,15 @@ LiberNT はクリーンルームで開発されています。Windows SDK と WD
 
 ### テストを修正する
 
-テストは、LiberNT を Windows の動作と照らし合わせて確認します。多くのテストは Windows 11 でもすべては通らないため、テストを通すために LiberNT を変更する前に、同じテストを Windows 11 で実行し、結果を 1 項目ずつ比較してください。Windows 11 でも失敗する項目があれば、誤っているのはテストの期待値です。[Windows 11 との比較テスト](../../AGENTS.md#testing-against-windows-11)を参照してください。
+テストは、CompuVerse を Windows の動作と照らし合わせて確認します。多くのテストは Windows 11 でもすべては通らないため、テストを通すために CompuVerse を変更する前に、同じテストを Windows 11 で実行し、結果を 1 項目ずつ比較してください。Windows 11 でも失敗する項目があれば、誤っているのはテストの期待値です。[Windows 11 との比較テスト](../../AGENTS.md#testing-against-windows-11)を参照してください。
 
-### LiberNT をテストする
+### CompuVerse をテストする
 
-仮想マシンまたは実機で LiberNT を実行し、動かないものを報告してください。ドライバーにとっては実機が最も重要です。仮想マシンで証明できるのは、ドライバーがインストールされて読み込まれることだけです。
+仮想マシンまたは実機で CompuVerse を実行し、動かないものを報告してください。ドライバーにとっては実機が最も重要です。仮想マシンで証明できるのは、ドライバーがインストールされて読み込まれることだけです。
 
 ### 新しい機能を実装する
 
-互換性の基準は Windows 11 です。大きな作業を始める前に、すでに誰かが取り組んでいないか [Issues](https://github.com/LiberNT/LiberNT/issues) または [Discord](https://discord.gg/ETvp4kxHDZ) で確認してください。
+互換性の基準は Windows 11 です。大きな作業を始める前に、すでに誰かが取り組んでいないか [Issues](https://github.com/CompuVerse/CompuVerse/issues) または [Discord](https://discord.gg/ETvp4kxHDZ) で確認してください。
 
 ### ドキュメントを書く
 
@@ -45,7 +45,7 @@ LiberNT はクリーンルームで開発されています。Windows SDK と WD
 
 ### サードパーティのコード
 
-Wine と同期しているコンポーネントは [media/doc/WINESYNC.txt](../../media/doc/WINESYNC.txt) に、その他のサードパーティのコードは [media/doc/3rd Party Files.txt](../../media/doc/3rd%20Party%20Files.txt) に記載されています。それらのコードに LiberNT の変更を加えるときは `#ifdef __LIBERNT__` の中に入れ、元のコードを `#else` 側に残してください。そうすれば、次の同期でも変更が保たれます。
+Wine と同期しているコンポーネントは [media/doc/WINESYNC.txt](../../media/doc/WINESYNC.txt) に、その他のサードパーティのコードは [media/doc/3rd Party Files.txt](../../media/doc/3rd%20Party%20Files.txt) に記載されています。それらのコードに CompuVerse の変更を加えるときは `#ifdef __LIBERNT__` の中に入れ、元のコードを `#else` 側に残してください。そうすれば、次の同期でも変更が保たれます。
 
 ## 貢献の方法
 
@@ -87,7 +87,7 @@ AI ツールを使ってもかまいません。どの部分で助けを借り�
 
 ## 著作権とライセンス
 
-あなたが書いたものの著作権はあなたが保持します。LiberNT には著作権の譲渡も、コントリビューターライセンス契約もありません。
+あなたが書いたものの著作権はあなたが保持します。CompuVerse には著作権の譲渡も、コントリビューターライセンス契約もありません。
 
 - 新しいファイルは、[コードスタイル](../../AGENTS.md#code-style)に示されたヘッダーで始め、`COPYRIGHT` 行にあなたの名前とメールアドレスを、そして SPDX ライセンス識別子を記載します。
 - 既存のファイルに大きな変更を加えた場合は、既存の行の下に自分の `COPYRIGHT` 行を追加してかまいません。
@@ -95,11 +95,11 @@ AI ツールを使ってもかまいません。どの部分で助けを借り�
 - 変更するファイルのライセンスは維持してください。ReactOS から引き継いだコードは、ヘッダーに記載されたライセンスを維持します。
 - GNU GPL 3.0 と互換性のないライセンスのコードや、Linux の GPL コードは決してコピーしないでください。
 
-LiberNT と ReactOS を支える人々については [CREDITS.md](../../CREDITS.md) を参照してください。
+CompuVerse と ReactOS を支える人々については [CREDITS.md](../../CREDITS.md) を参照してください。
 
 ## どこから始めるか
 
-- オープンな [Issues](https://github.com/LiberNT/LiberNT/issues) を見てください。
+- オープンな [Issues](https://github.com/CompuVerse/CompuVerse/issues) を見てください。
 - 失敗しているテストを見つけ、Windows 11 と比較して、通るようにしてください。
 - ガイドや設計メモは [Wiki](https://libernt.com/wiki/) で読めます。
 - [Discord](https://discord.gg/ETvp4kxHDZ) または [Matrix](https://matrix.to/#/#libernt:matrix.org) で助けを求めてください。

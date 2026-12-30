@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT package queue
+ * PROJECT:     CompuVerse package queue
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Creates download folders that only SYSTEM and Administrators can write
  * COPYRIGHT:   Copyright 2026 mikuta0407 <mikuta0407@mikuta0407.net>

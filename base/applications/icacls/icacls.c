@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT icacls utility
+ * PROJECT:     CompuVerse icacls utility
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Shows, edits, saves and restores the access control lists of files
  * COPYRIGHT:   Copyright 2026 LiberNT

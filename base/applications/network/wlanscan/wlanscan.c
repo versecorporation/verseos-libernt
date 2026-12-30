@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Native WiFi
+ * PROJECT:     CompuVerse Native WiFi
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Command-line scan of available 802.11 networks
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

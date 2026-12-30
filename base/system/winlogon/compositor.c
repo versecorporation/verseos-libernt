@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Winlogon
+ * PROJECT:     CompuVerse Winlogon
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Starts the desktop compositor of a session and watches for its exit
  * COPYRIGHT:   Copyright 2026 LiberNT

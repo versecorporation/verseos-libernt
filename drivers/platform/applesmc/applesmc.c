@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Apple SMC Driver
+ * PROJECT:     CompuVerse Apple SMC Driver
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     System Management Controller of Apple silicon machines
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

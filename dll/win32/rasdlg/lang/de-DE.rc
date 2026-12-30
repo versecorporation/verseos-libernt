@@ -2235,7 +2235,7 @@ BEGIN
     1611 "Breitbandverbindung"
     1612 "Sie haben sich entschieden einen vordefinierten Schlüssel zu verwenden, aber keine eingegeben.\nGeben Sie einen vordefinierten Schlüssel ein."
     1613 "Anmeldeinformationen können nicht übertragen werden"
-    1634 "Die Anzeigeeigenschaften dieser Verbindung bzw. des Heimnetzwerks konnten nicht angezeigt werden, da die (LiberNT-)Win-Verwaltungsinstrumenation (WMI) deaktiviert wurde.\n\nSie müssen den WMI-Dienst aktivieren, um Verbindungseigenschaften dieser Verbindung oder des Heimnetzwerks konfigurieren zu können. Doppelklicken Sie dazu in der Systemsteuerungsoption Verwaltung auf Dienste, klicken Sie anschließend mit der rechten Maustaste auf LiberNT-Verwaltungsinstrumenation und auf Starten."
+    1634 "Die Anzeigeeigenschaften dieser Verbindung bzw. des Heimnetzwerks konnten nicht angezeigt werden, da die (CompuVerse-)Win-Verwaltungsinstrumenation (WMI) deaktiviert wurde.\n\nSie müssen den WMI-Dienst aktivieren, um Verbindungseigenschaften dieser Verbindung oder des Heimnetzwerks konfigurieren zu können. Doppelklicken Sie dazu in der Systemsteuerungsoption Verwaltung auf Dienste, klicken Sie anschließend mit der rechten Maustaste auf CompuVerse-Verwaltungsinstrumenation und auf Starten."
     1635 "Die Eigenschaften dieser Verbindung können nicht angezeigt werden. Die Informationen der (CompuVerse-)Win-Verwaltungsinstrumentation (WMI) sind eventuell beschädigt. Verwenden Sie die Systemwiederherstellung zur Behebung dieses Problems, um das CompuVerse-System zu einem früherem Zeitpunkt wiederherzustellen. Die Systemwiederherstellung befindet sich im Ordner Systemprogramme unter Zubehör."
     1646 "Eingehende Echoanforderung zulassen"
     1647 "Eingehende Zeitstempelanforderung zulassen"

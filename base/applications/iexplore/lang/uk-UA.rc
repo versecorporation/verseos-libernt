@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Web Browser
+ * PROJECT:     CompuVerse Web Browser
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Ukrainian resources
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -35,7 +35,7 @@ BEGIN
     IDS_VIEW_SOURCE "Переглянути &код сторінки\tCtrl+U"
     IDS_COPY_ADDRESS "&Копіювати адресу"
     IDS_ABOUT "&Про Простий веббраузер"
-    IDS_ABOUT_TEXT "Простий веббраузер\n\nВідображає вебсторінки за допомогою компонента вебперегляду LiberNT: HTML і CSS через litehtml, JavaScript через QuickJS."
+    IDS_ABOUT_TEXT "Простий веббраузер\n\nВідображає вебсторінки за допомогою компонента вебперегляду CompuVerse: HTML і CSS через litehtml, JavaScript через QuickJS."
     IDS_WEB_PAGES "Вебсторінки"
     IDS_SUBMIT "Надіслати"
     IDS_NO_SCRIPTS "Ця сторінка використовує сценарії, які ця збірка браузера не виконує, тому частина вмісту може бути відсутньою."

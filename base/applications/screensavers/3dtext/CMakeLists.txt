@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT 3D Text Screen Saver
+# PROJECT:     CompuVerse 3D Text Screen Saver
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Build the 3D text screen saver
 # COPYRIGHT:   Copyright 2026 LiberNT

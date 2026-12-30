@@ -1,8 +1,8 @@
-# LiberNT documentation
+# CompuVerse documentation
 
-These pages explain the general logic of LiberNT: the rules that several files share. A comment in the code explains the line next to it, and a page here explains the design the line belongs to.
+These pages explain the general logic of CompuVerse: the rules that several files share. A comment in the code explains the line next to it, and a page here explains the design the line belongs to.
 
-The website publishes them in the [LiberNT wiki](https://libernt.com/wiki/).
+The website publishes them in the [CompuVerse wiki](https://libernt.com/wiki/).
 
 ## Pages
 

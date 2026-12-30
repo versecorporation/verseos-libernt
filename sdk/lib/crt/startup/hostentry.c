@@ -1,7 +1,7 @@
 /*
- * PROJECT:     LiberNT CRT startup
+ * PROJECT:     CompuVerse CRT startup
  * LICENSE:     MIT (https://spdx.org/licenses/MIT)
- * PURPOSE:     Entry point that lets a DLL with its own entry point load only on LiberNT
+ * PURPOSE:     Entry point that lets a DLL with its own entry point load only on CompuVerse
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
  */
 

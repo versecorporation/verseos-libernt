@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Win32 Base API
+ * PROJECT:     CompuVerse Win32 Base API
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     String resource loading and partition unit replacement
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

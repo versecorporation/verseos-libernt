@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel Streaming Thunks
+ * PROJECT:     CompuVerse Kernel Streaming Thunks
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Events of 32-bit programs
  * COPYRIGHT:   Copyright 2026 LiberNT

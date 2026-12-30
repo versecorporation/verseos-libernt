@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Audio Services
+ * PROJECT:     CompuVerse Audio Services
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Audio service
  * COPYRIGHT:   Copyright 2026 LiberNT
@@ -79,7 +79,7 @@ StartEngineHost(DWORD SessionId, const AUDIO_ENGINE_HOST_REQUEST *Request)
 
     if (!GetSystemDirectoryW(SystemDirectory, ARRAYSIZE(SystemDirectory)))
         return HRESULT_FROM_WIN32(GetLastError());
-    swprintf(ReadyName, ARRAYSIZE(ReadyName), L"LiberNT.AudioEngineHost.%lu.%ld", GetCurrentProcessId(),
+    swprintf(ReadyName, ARRAYSIZE(ReadyName), L"CompuVerse.AudioEngineHost.%lu.%ld", GetCurrentProcessId(),
              InterlockedIncrement(&EngineHostSerial));
     Ready = CreateEventW(NULL, TRUE, FALSE, ReadyName);
     if (!Ready)

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT advapi32
+ * PROJECT:     CompuVerse advapi32
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Read the security descriptor of a service
  * COPYRIGHT:   Copyright 2026 LiberNT

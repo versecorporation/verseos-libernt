@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Driver Installer
+ * PROJECT:     CompuVerse Driver Installer
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Chinese (Simplified) resource file
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -119,7 +119,7 @@ BEGIN
     IDS_ACTION_ROLLBACK "回滚"
     IDS_ACTION_REMOVE "删除"
     IDS_ROLLBACK_CONFIRM "要恢复 %1 之前使用的驱动程序(版本 %2)吗?"
-    IDS_REMOVE_CONFIRM "要从 %1 删除目录驱动程序吗? 之后 LiberNT 将为该设备安装它现有的最佳驱动程序。"
+    IDS_REMOVE_CONFIRM "要从 %1 删除目录驱动程序吗? 之后 CompuVerse 将为该设备安装它现有的最佳驱动程序。"
     IDS_ACTION_DONE "完成。"
     IDS_ACTION_DONE_REBOOT "完成。请重新启动电脑以完成操作。"
     IDS_ACTION_FAILED "更改失败: %1"

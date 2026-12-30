@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Basic Ethernet Driver
+ * PROJECT:     CompuVerse Basic Ethernet Driver
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Adapter state of the basic Ethernet driver
  * COPYRIGHT:   Copyright 2026 LiberNT

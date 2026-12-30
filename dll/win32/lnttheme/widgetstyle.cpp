@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT theme engine
+ * PROJECT:     CompuVerse theme engine
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Visual style parts drawn by the active KDE widget style (Breeze or a Kvantum theme)
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

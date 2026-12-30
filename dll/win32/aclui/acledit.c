@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Access Control List Editor
+ * PROJECT:     CompuVerse Access Control List Editor
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     What the check boxes of the security page mean for an access control list
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

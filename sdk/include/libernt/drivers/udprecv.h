@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT TCP/IP
+ * PROJECT:     CompuVerse TCP/IP
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Kernel-only request that sizes the receive queue of a UDP address object
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

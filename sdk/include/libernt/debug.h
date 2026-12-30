@@ -89,7 +89,7 @@ RtlAssert(
 #endif
 
 /* For internal purposes only */
-/* DbgPrint is filtered as DPFLTR_DEFAULT_ID at DPFLTR_INFO_LEVEL; LiberNT traces use DPFLTR_DEFAULT_ID (101) at DPFLTR_ERROR_LEVEL (0) */
+/* DbgPrint is filtered as DPFLTR_DEFAULT_ID at DPFLTR_INFO_LEVEL; CompuVerse traces use DPFLTR_DEFAULT_ID (101) at DPFLTR_ERROR_LEVEL (0) */
 #define __DEBUG_PRINT(fmt, ...)     DbgPrintEx(101, 0, fmt, ##__VA_ARGS__)
 #define __NOTICE(level, fmt, ...)   __DEBUG_PRINT(#level ":  %s at %s:%d " fmt, __FUNCTION__, __RELFILE__, __LINE__, ##__VA_ARGS__)
 

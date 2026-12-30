@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Boot Loader
+ * PROJECT:     CompuVerse Boot Loader
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     ARM64 early UART discovery via ACPI SPCR and DBG2.
  * COPYRIGHT:   Copyright 2025 Ahmed Arif (arif.ing@outlook.com)

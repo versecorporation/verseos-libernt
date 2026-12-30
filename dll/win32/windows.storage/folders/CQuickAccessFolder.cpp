@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Windows Storage
+ * PROJECT:     CompuVerse Windows Storage
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Quick access folder, its pins and the command that pins a folder to it
  * COPYRIGHT:   Copyright 2026 LiberNT

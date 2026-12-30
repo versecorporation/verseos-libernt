@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT Direct3D 12 runtime
+# PROJECT:     CompuVerse Direct3D 12 runtime
 # LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
 # PURPOSE:     Build the Direct3D 12 on Vulkan bridge for adapters without a native D3D12 driver
 # COPYRIGHT:   Copyright 2026 Earzu Chan <contact@earzuchan.me>

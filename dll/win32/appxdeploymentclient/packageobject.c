@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Windows.Management.Deployment
+ * PROJECT:     CompuVerse Windows.Management.Deployment
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Windows.ApplicationModel.Package objects of the packages in the index
  * COPYRIGHT:   Copyright 2026 LiberNT

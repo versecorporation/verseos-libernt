@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Virtual Native 802.11 (dot11) Miniport
+ * PROJECT:     CompuVerse Virtual Native 802.11 (dot11) Miniport
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Access point side of the WPA2-PSK 4-way handshake for the secured test network
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

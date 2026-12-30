@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT VHD Loopback Controller
+ * PROJECT:     CompuVerse VHD Loopback Controller
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Surfaces ISO, VHD and VHDX image files as SCSI CD-ROM and disk devices
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

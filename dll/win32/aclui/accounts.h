@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Access Control List Editor
+ * PROJECT:     CompuVerse Access Control List Editor
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The names of accounts, asked for on a thread of their own because a server may have to answer
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

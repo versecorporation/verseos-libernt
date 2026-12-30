@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT ucrtbase
+ * PROJECT:     CompuVerse ucrtbase
  * LICENSE:     MIT (https://spdx.org/licenses/MIT)
  * PURPOSE:     Legacy _scalbf helper
  * COPYRIGHT:   Copyright 2026 Li Pi <lpi@outlook.com>

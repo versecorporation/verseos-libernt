@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Extended Linguistic Services
+ * PROJECT:     CompuVerse Extended Linguistic Services
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Character mappings of the transliteration services
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

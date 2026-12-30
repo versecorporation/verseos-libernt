@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT SpacemiT K1 EHCI Filter Driver
+ * PROJECT:     CompuVerse SpacemiT K1 EHCI Filter Driver
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Clock, reset, transceiver and VBUS of the SpacemiT K1 USB 2.0 host controllers
  * COPYRIGHT:   Copyright 2026 Matt Coburn <matt@coburntechsolutions.com.au>

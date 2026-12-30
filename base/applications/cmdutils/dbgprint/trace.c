@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Debug Output
+ * PROJECT:     CompuVerse Debug Output
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Relay launcher markers and command output to the system debugger
  * COPYRIGHT:   Copyright 2026 LiberNT

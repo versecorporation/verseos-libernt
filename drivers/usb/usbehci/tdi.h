@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT USB EHCI Miniport Driver
+ * PROJECT:     CompuVerse USB EHCI Miniport Driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Register layout of EHCI hosts with an integrated transaction translator
  * COPYRIGHT:   Copyright 2026 LiberNT

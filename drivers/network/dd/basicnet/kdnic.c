@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel Debug Network Adapter
+ * PROJECT:     CompuVerse Kernel Debug Network Adapter
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Virtual adapter that reaches the network through the adapter the network debugger uses
  * COPYRIGHT:   Copyright 2026 LiberNT

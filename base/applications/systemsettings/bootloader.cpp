@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Settings
+ * PROJECT:     CompuVerse Settings
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Boot loader pages and self-test over the system Boot Configuration Data store
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -11,7 +11,7 @@
 #include <commdlg.h>
 
 #define BCD_KEY            L"BCD00000000"
-#define BCD_IMPORT_KEY     L"LiberNTBcdImport"
+#define BCD_IMPORT_KEY     L"CompuVerseBcdImport"
 #define BCD_BOOTMGR        L"{9dea862c-5cdd-4e70-acc1-f32b344d4795}"
 #define BCD_TYPE_BOOTMGR   0x10100002
 #define BCD_TYPE_OSLOADER  0x10200003
@@ -829,7 +829,7 @@ InstallRemoteDesktopService()
     manager = OpenSCManagerW(NULL, NULL, SC_MANAGER_CONNECT | SC_MANAGER_CREATE_SERVICE);
     if (!manager)
         return GetLastError();
-    service = CreateServiceW(manager, L"LiberNTRDPServer", L"CompuVerse RDP Console Server", SERVICE_START,
+    service = CreateServiceW(manager, L"CompuVerseRDPServer", L"CompuVerse RDP Console Server", SERVICE_START,
                              SERVICE_WIN32_OWN_PROCESS, SERVICE_AUTO_START, SERVICE_ERROR_NORMAL,
                              (folder + L"rdpserver.exe /service " + folder + L"rdpserver.ini").c_str(),
                              NULL, NULL, NULL, NULL, NULL);

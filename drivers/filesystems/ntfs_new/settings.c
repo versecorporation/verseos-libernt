@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NTFS File System Driver
+ * PROJECT:     CompuVerse NTFS File System Driver
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Select mount defaults before registering the file system
  * COPYRIGHT:   Copyright 2026 LiberNT

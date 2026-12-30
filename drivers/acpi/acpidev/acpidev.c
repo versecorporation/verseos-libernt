@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT ACPI Devices Driver
+ * PROJECT:     CompuVerse ACPI Devices Driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Function driver of the ACPI Generic Event Device (ACPI0013)
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

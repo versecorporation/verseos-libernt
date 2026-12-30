@@ -151,7 +151,7 @@ DWORD ShellPlasmaDialogBorders(HWND hwnd, const RECT *prcWindow);
 VOID ShellDrawPlasmaDialog(HLNTSTYLE Style, HWND hwnd, HDC hdc, const RECT *prc);
 VOID ShellClosePlasmaStyle(HLNTSTYLE *Style);
 VOID ShellClearBackdrop(HWND hwnd);
-#define SHELL_GLASS_LUMA_PROP L"LiberNT.Shell.GlassLuma"
+#define SHELL_GLASS_LUMA_PROP L"CompuVerse.Shell.GlassLuma"
 VOID ShellPublishDesktopEffects(VOID);
 BOOL ShellAdaptiveLuma(HLNTSTYLE Style, PCWSTR Image, const RECT *Screen, ULONG *Luma);
 BOOL ShellAdaptiveGlass(HWND hwnd, HLNTSTYLE Style, PCWSTR Image, ULONG Luma);
@@ -294,7 +294,7 @@ ShellTaskbarIsLight(VOID)
 }
 
 #define SHELL_TRAY_PANEL_CLASS L"PlasmaTrayPanel"
-#define SHELL_TRAY_PANEL_SOLID L"LiberNT.Shell.TrayPanelSolid"
+#define SHELL_TRAY_PANEL_SOLID L"CompuVerse.Shell.TrayPanelSolid"
 
 static inline BOOL
 ShellTrayOnPanel(HWND hwnd)

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Driver Installer
+ * PROJECT:     CompuVerse Driver Installer
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Japanese resource file
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -119,7 +119,7 @@ BEGIN
     IDS_ACTION_ROLLBACK "ロールバック"
     IDS_ACTION_REMOVE "削除"
     IDS_ROLLBACK_CONFIRM "%1 が以前に使用していたドライバー (バージョン %2) に戻しますか?"
-    IDS_REMOVE_CONFIRM "%1 からカタログのドライバーを削除しますか? その後、LiberNT はこのデバイス用に残っている最適なドライバーをインストールします。"
+    IDS_REMOVE_CONFIRM "%1 からカタログのドライバーを削除しますか? その後、CompuVerse はこのデバイス用に残っている最適なドライバーをインストールします。"
     IDS_ACTION_DONE "完了しました。"
     IDS_ACTION_DONE_REBOOT "完了しました。完了するには PC を再起動してください。"
     IDS_ACTION_FAILED "変更に失敗しました: %1"

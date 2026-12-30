@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Direct3D runtime
+ * PROJECT:     CompuVerse Direct3D runtime
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Resolve a display adapter's software rendering partner
  * COPYRIGHT:   Copyright 2026 LiberNT

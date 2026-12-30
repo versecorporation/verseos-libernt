@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HID PID force feedback driver
+ * PROJECT:     CompuVerse HID PID force feedback driver
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     IDirectInputEffectDriver for HID Physical Interface Devices
  * COPYRIGHT:   Copyright 2021 Rémi Bernon for CodeWeavers

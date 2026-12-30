@@ -39,7 +39,7 @@
             "dependsOrder": "sequence",
             "command": "qemu-system-i386",
             "args": [
-                "-cdrom", "LiberNT.iso",
+                "-cdrom", "CompuVerse.iso",
                 "-hda", "${env:HOME}/reactos_hdd.qcow",
                 "-boot", "d",
                 "-m", "1024",

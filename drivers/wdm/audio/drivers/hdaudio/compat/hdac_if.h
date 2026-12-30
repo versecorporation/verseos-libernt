@@ -1,7 +1,7 @@
 /*
- * PROJECT:     LiberNT HD Audio function driver
+ * PROJECT:     CompuVerse HD Audio function driver
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
- * PURPOSE:     The controller methods the vendored HD Audio codec code calls, answered by the LiberNT bus glue
+ * PURPOSE:     The controller methods the vendored HD Audio codec code calls, answered by the CompuVerse bus glue
  * COPYRIGHT:   Copyright 2026 LiberNT
  */
 

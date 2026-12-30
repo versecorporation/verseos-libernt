@@ -762,7 +762,7 @@ static BOOL UXTHEME_ClassListContains(LPCWSTR classList, LPCWSTR wanted)
     return FALSE;
 }
 
-static const WCHAR szWidgetFrameGlassProp[] = L"LiberNT.UxTheme.WidgetFrameGlass";
+static const WCHAR szWidgetFrameGlassProp[] = L"CompuVerse.UxTheme.WidgetFrameGlass";
 
 static void UXTHEME_ClearWidgetFrameGlass(HWND hwnd)
 {
@@ -864,7 +864,7 @@ enum
 BOOLEAN WINAPI ShouldAppsUseDarkMode(void);
 
 static LONG g_PreferredAppMode = PreferredAppModeDefault;
-static const WCHAR szAllowDarkModeProp[] = L"LiberNT.UxTheme.AllowDarkMode";
+static const WCHAR szAllowDarkModeProp[] = L"CompuVerse.UxTheme.AllowDarkMode";
 
 static BOOL UXTHEME_AppUsesDarkContent(HWND hwnd)
 {

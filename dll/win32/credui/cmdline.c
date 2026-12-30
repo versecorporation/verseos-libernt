@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Credentials UI
+ * PROJECT:     CompuVerse Credentials UI
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Credential prompt on the console
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Calculator
+ * PROJECT:     CompuVerse Calculator
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Decimal floating point number interface
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

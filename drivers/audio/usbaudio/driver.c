@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT USB Audio Class 1 Driver
+ * PROJECT:     CompuVerse USB Audio Class 1 Driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Start and stop of a device
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT graphics kernel
+ * PROJECT:     CompuVerse graphics kernel
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Serialize the single-plane writer and its latch on one compositor source
  * COPYRIGHT:   Copyright 2026 LiberNT

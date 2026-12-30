@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Standalone Update Installer
+ * PROJECT:     CompuVerse Standalone Update Installer
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Check a standalone update package and report why it is not installed
  * COPYRIGHT:   Copyright 2018 Denis Malikov (filedem@gmail.com)

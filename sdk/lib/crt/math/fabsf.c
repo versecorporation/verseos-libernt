@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT CRT library
+ * PROJECT:     CompuVerse CRT library
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Portable implementation of fabsf
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -10,5 +10,5 @@
         "License": "GPL-2.0-or-later",
         "Name": "aero-caption-light"
     },
-    "X-LiberNT-Glyphs": "Fluent UI System Icons (MIT), media/themes/KDE/sources/caption-glyphs"
+    "X-CompuVerse-Glyphs": "Fluent UI System Icons (MIT), media/themes/KDE/sources/caption-glyphs"
 }

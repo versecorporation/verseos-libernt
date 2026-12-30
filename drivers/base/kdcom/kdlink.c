@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT
+ * PROJECT:     CompuVerse
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Bind the debugger link before the first debug packet
  */

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HD Audio function driver
+ * PROJECT:     CompuVerse HD Audio function driver
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     The codec layer the PortCls side drives: endpoints, streams, levels and jacks of one audio function group
  * COPYRIGHT:   Copyright 2026 LiberNT

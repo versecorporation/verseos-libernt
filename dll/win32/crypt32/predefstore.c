@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT crypt32
+ * PROJECT:     CompuVerse crypt32
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Predefined system stores that have no registry key yet
  * COPYRIGHT:   Copyright 2026 LiberNT

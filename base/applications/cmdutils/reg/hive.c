@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT registry console tool
+ * PROJECT:     CompuVerse registry console tool
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Load and unload registry hives
  * COPYRIGHT:   Copyright 2026 LiberNT

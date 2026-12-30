@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Drive Optimization Library
+ * PROJECT:     CompuVerse Drive Optimization Library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Analysis and defragmentation engine, independent of how the volume is reached
  * COPYRIGHT:   Copyright 2026 LiberNT

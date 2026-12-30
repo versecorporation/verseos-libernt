@@ -408,7 +408,7 @@ BEGIN
     80 "Bu alan kodu protokolünü silmek istediğinizden emin misiniz?"
     81 "Çevirmek için basamakları girmelisiniz."
     82 "Girdiğiniz arama kartı adı zaten kullanımda. Lütfen eşsiz bir ad giriniz."
-    83 "LiberNT, içinden çevireceğiniz konum hakkında telefon bilgisine gereksinim duyar. Bu bilgiyi sağlamadan iptal ederseniz, bu program çevirirken doğru çalışmayabilir. Ek olarak, bazı uygulamalar onu gecikmeden yeniden göndererek bu iletişim kutusunu iptal ettiğinize yanıt verir.\nİptal etmek istedğinizden emin misiniz?"
+    83 "CompuVerse, içinden çevireceğiniz konum hakkında telefon bilgisine gereksinim duyar. Bu bilgiyi sağlamadan iptal ederseniz, bu program çevirirken doğru çalışmayabilir. Ek olarak, bazı uygulamalar onu gecikmeden yeniden göndererek bu iletişim kutusunu iptal ettiğinize yanıt verir.\nİptal etmek istedğinizden emin misiniz?"
     84 "Doğrulamayı İptal Et"
     85 "Konumum"
     86 "<Kurulum için hizmet sağlayıcısı yok.>"

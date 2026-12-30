@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT BCM2711 V3D
+ * PROJECT:     CompuVerse BCM2711 V3D
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     V3D DMA packet shared by the Pi 4 and Pi 5 miniports and vc4kmt
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Headers
+ * PROJECT:     CompuVerse Headers
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Tells display drivers that the memory of the firmware's screen goes to another owner
  * COPYRIGHT:   Copyright 2026 LiberNT

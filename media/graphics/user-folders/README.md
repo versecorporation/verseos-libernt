@@ -32,7 +32,7 @@ records the icon name, design size, file and SHA-256 of each one.
 | Command Prompt, Terminal | `apps/utilities-terminal` | cmd.exe, terminal.exe |
 | Task Manager | `devices/computer` with `apps/com.github.stsdc.monitor` centered on its screen | taskmgr.exe |
 | Device Manager | `devices/computer` with `emblems/emblem-system` over its bottom-right quarter | devmgmt.exe |
-| LiberNT Setup | `apps/yast-vm-install` | libernt.exe, oobe.exe |
+| CompuVerse Setup | `apps/yast-vm-install` | libernt.exe, oobe.exe |
 | Linux applications | `apps/tux` | lxwinhost.exe |
 | Linux Terminal | `apps/utilities-terminal` with `apps/tux` over its bottom-right quarter | lxterm.exe |
 
@@ -90,7 +90,7 @@ of each one. The brand icons of the theme are not used.
 | Documents, Pictures, Music, Videos, Downloads | `folder-documents`, `folder-pictures`, `folder-music`, `folder-videos`, `folder-downloads` | shell32.dll, -235 to -238 and -16722 |
 | Command Prompt | `terminal` | shell32.dll, -278 |
 | User's Files | `folder-home` | windows.storage.dll, -123 |
-| LiberNT Setup | `installer` | libernt.exe, its first icon |
+| CompuVerse Setup | `installer` | libernt.exe, its first icon |
 | Settings | `preferences-desktop` | systemsettings.exe, its first icon |
 | Sound, Keyboard and User Accounts in Control Panel | `speaker`, `keyboard`, `people` | mmsys.cpl, -3004; main.cpl, -200; usrmgr.cpl, -40 |
 

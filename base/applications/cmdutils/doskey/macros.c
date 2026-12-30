@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT DOSKEY
+ * PROJECT:     CompuVerse DOSKEY
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Manage aliases, command history and console editing modes
  * COPYRIGHT:   Copyright 2026 LiberNT

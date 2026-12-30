@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT package manager
+ * PROJECT:     CompuVerse package manager
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Hides the system scroll bar of a control behind its window region
  * COPYRIGHT:   Copyright 2026 LiberNT

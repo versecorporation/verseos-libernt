@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT WoW64 x86 CPU
+ * PROJECT:     CompuVerse WoW64 x86 CPU
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Run 32-bit x86 code of WoW64 processes with the felix86 recompiler
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

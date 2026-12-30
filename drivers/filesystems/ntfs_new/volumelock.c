@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NTFS File System Driver
+ * PROJECT:     CompuVerse NTFS File System Driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Lock a volume for one handle, and unlock it
  * COPYRIGHT:   Copyright 2026 LiberNT

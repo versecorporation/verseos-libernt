@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT BCM2711 display
+ * PROJECT:     CompuVerse BCM2711 display
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Manage one fixed, firmware-owned raster under the adapter mutex
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

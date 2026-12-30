@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT net command
+ * PROJECT:     CompuVerse net command
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Wait until a service has started, shared with net_apitest
  * COPYRIGHT:   Copyright 2026 LiberNT

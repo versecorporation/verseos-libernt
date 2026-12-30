@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Setup Library
+ * PROJECT:     CompuVerse Setup Library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Partition device elements of the boot configuration data
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

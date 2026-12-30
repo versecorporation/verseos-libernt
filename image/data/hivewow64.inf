@@ -1,9 +1,9 @@
-; PROJECT:     LiberNT boot data
+; PROJECT:     CompuVerse boot data
 ; LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 ; PURPOSE:     32-bit registry view entries of the WoW64 system components
 ; COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
 ; COPYRIGHT:   Modifications Copyright 2026 Verse Corporation
-; CHANGES:     2026-12-30 Verse Corporation: product name changed from LiberNT to CompuVerse
+; CHANGES:     2026-12-30 Verse Corporation: product name changed from CompuVerse to CompuVerse
 
 [Version]
 Signature = "$Windows NT$"

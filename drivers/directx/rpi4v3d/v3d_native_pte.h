@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT BCM2711 V3D
+ * PROJECT:     CompuVerse BCM2711 V3D
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Encode dxgkrnl page table entries in the V3D MMU format
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

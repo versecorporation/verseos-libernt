@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT USB Audio Class 2 Driver
+ * PROJECT:     CompuVerse USB Audio Class 2 Driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The filter with the terminals and the controls
  * COPYRIGHT:   Copyright 2026 LiberNT

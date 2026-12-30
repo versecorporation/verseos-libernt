@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Raspberry Pi mailbox
+ * PROJECT:     CompuVerse Raspberry Pi mailbox
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Complete RPIQ requests through the shared firmware transport
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

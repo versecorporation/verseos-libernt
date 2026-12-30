@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT KernelBase
+ * PROJECT:     CompuVerse KernelBase
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Queries about the packages of the current user
  * COPYRIGHT:   Copyright 2026 LiberNT

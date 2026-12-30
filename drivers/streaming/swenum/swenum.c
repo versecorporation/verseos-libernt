@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Software Device Enumerator
+ * PROJECT:     CompuVerse Software Device Enumerator
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Driver of the bus whose devices are created when they are opened
  * COPYRIGHT:   Copyright 2026 LiberNT

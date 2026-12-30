@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT qwinsta
+ * PROJECT:     CompuVerse qwinsta
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Show the sessions of Remote Desktop Services
  * COPYRIGHT:   Copyright 2026 mikuta0407 <mikuta0407@mikuta0407.net>

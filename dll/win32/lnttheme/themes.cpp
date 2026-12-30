@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT theme engine
+ * PROJECT:     CompuVerse theme engine
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Installed KDE themes: listing, global theme selection and the default selection
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -825,12 +825,12 @@ PublishMenuMetrics(VOID)
         if (KvantumSectionInt(Widgets, "MenuItem", "min_height", Metrics.iItemHeight) && Metrics.iItemHeight > 0)
         {
             KvantumSectionInt(Widgets, "MenuItem", "text.margin.left", Metrics.iItemPadding);
-            KvantumSectionInt(Widgets, "LiberNT:Menu", "icon-gap", Metrics.iIconGap);
+            KvantumSectionInt(Widgets, "CompuVerse:Menu", "icon-gap", Metrics.iIconGap);
             KvantumSectionInt(Widgets, "Menu", "frame.top", Metrics.iPadding);
             KvantumGeneralInt(Widgets, "menu_separator_height", Metrics.iSeparatorHeight);
             KvantumSectionInt(Widgets, "MenuItem", "min_width", Metrics.iMinWidth);
             KvantumGeneralInt(Widgets, "menu_blur_radius", Metrics.iRadius);
-            KvantumSectionInt(Widgets, "LiberNT:Menu", "item-radius", Metrics.iItemRadius);
+            KvantumSectionInt(Widgets, "CompuVerse:Menu", "item-radius", Metrics.iItemRadius);
         }
         PublishMenuArrow(Widgets);
         LntThemeCloseWidgets(Widgets);
@@ -848,10 +848,10 @@ PublishMenuMetrics(VOID)
 void
 PublishMenuTransition(HWND Desktop, Config &Settings)
 {
-    double Scale = Settings.Number("LiberNT:Animation", "menu-open-scale", 0.0);
-    double Duration = Settings.Number("LiberNT:Animation", "menu-open-duration", 0.0);
-    double Offset = Settings.Number("LiberNT:Animation", "menu-open-offset", 0.0), Point[4] = {};
-    std::string Curve = Settings.String("LiberNT:Animation", "menu-open-curve", std::string());
+    double Scale = Settings.Number("CompuVerse:Animation", "menu-open-scale", 0.0);
+    double Duration = Settings.Number("CompuVerse:Animation", "menu-open-duration", 0.0);
+    double Offset = Settings.Number("CompuVerse:Animation", "menu-open-offset", 0.0), Point[4] = {};
+    std::string Curve = Settings.String("CompuVerse:Animation", "menu-open-curve", std::string());
 
     if (!(Scale > 0.0 && Scale <= 1.0 && Duration >= DWM_TRANSITION_UNIT_MS && Duration <= 255.0 * DWM_TRANSITION_UNIT_MS &&
           Offset >= -128.0 && Offset <= 127.0) ||
@@ -873,9 +873,9 @@ PublishMenuTransition(HWND Desktop, Config &Settings)
 static void
 PublishWindowTransition(HWND Desktop, Config &Settings, const char *Prefix, PCWSTR Prop, PCWSTR CurveProp)
 {
-    std::string Base(Prefix), Curve = Settings.String("LiberNT:Animation", Base + "-curve", std::string());
-    double Scale = Settings.Number("LiberNT:Animation", Base + "-scale", 0.0);
-    double Duration = Settings.Number("LiberNT:Animation", Base + "-duration", 0.0), Point[4] = {};
+    std::string Base(Prefix), Curve = Settings.String("CompuVerse:Animation", Base + "-curve", std::string());
+    double Scale = Settings.Number("CompuVerse:Animation", Base + "-scale", 0.0);
+    double Duration = Settings.Number("CompuVerse:Animation", Base + "-duration", 0.0), Point[4] = {};
 
     if (!(Scale > 0.0 && Scale <= 1.0 && Duration >= DWM_TRANSITION_UNIT_MS && Duration <= 255.0 * DWM_TRANSITION_UNIT_MS) ||
         sscanf(Curve.c_str(), "%lf,%lf,%lf,%lf", &Point[0], &Point[1], &Point[2], &Point[3]) != 4)
@@ -936,9 +936,9 @@ PublishWindowShadow(Config &Settings)
 {
     LNTWINDOWSHADOW Shadow = { sizeof(Shadow) };
 
-    if (!ParseBoxShadow(Settings.String("LiberNT:Shadow", "active", std::string()), Shadow.Active))
+    if (!ParseBoxShadow(Settings.String("CompuVerse:Shadow", "active", std::string()), Shadow.Active))
         ZeroMemory(Shadow.Active, sizeof(Shadow.Active));
-    else if (!ParseBoxShadow(Settings.String("LiberNT:Shadow", "inactive", std::string()), Shadow.Inactive))
+    else if (!ParseBoxShadow(Settings.String("CompuVerse:Shadow", "inactive", std::string()), Shadow.Inactive))
         CopyMemory(Shadow.Inactive, Shadow.Active, sizeof(Shadow.Active));
     if (Shadow.Active[0].uAlpha == 0 && Shadow.Active[1].uAlpha == 0)
         ZeroMemory(Shadow.Inactive, sizeof(Shadow.Inactive));
@@ -959,7 +959,7 @@ PublishDesktopEffects(VOID)
         Settings.LoadFile(Style->Root + L"\\plasmarc");
         LntThemeCloseStyle(Style);
     }
-    Dim = Settings.Boolean("LiberNT:Glass", "wallpaper-dim", false);
+    Dim = Settings.Boolean("CompuVerse:Glass", "wallpaper-dim", false);
     if (Dim != (GetPropW(Desktop, DWM_PROP_WALLPAPER_DIM) != NULL))
     {
         if (Dim)
@@ -970,7 +970,7 @@ PublishDesktopEffects(VOID)
         if (Shell)
             RedrawWindow(Shell, NULL, NULL, RDW_INVALIDATE | RDW_ERASE | RDW_ALLCHILDREN);
     }
-    if (Settings.Boolean("LiberNT:Glass", "backdrop-clip", false))
+    if (Settings.Boolean("CompuVerse:Glass", "backdrop-clip", false))
         SetPropW(Desktop, DWM_PROP_GLASS_CLIP, (HANDLE)1);
     else
         RemovePropW(Desktop, DWM_PROP_GLASS_CLIP);
@@ -1328,7 +1328,7 @@ WriteGlobalThemeSelection(PCWSTR Id)
         }
         Font = Utf8ToWide(Defaults.String("kdeglobals][General", "font", std::string("Noto Sans,10")));
         Accent = Defaults.String("kdeglobals][General", "AccentColor", std::string());
-        DarkAccent = Defaults.String("LiberNT:Accent", "Dark", std::string());
+        DarkAccent = Defaults.String("CompuVerse:Accent", "Dark", std::string());
         Status = RegCreateKeyExW(HKEY_CURRENT_USER, LNT_THEME_KEY, 0, NULL, 0, KEY_SET_VALUE, NULL, &Key, NULL);
         if (Status != ERROR_SUCCESS)
             return HRESULT_FROM_WIN32(Status);
@@ -1500,7 +1500,7 @@ LntTheme::ReadThemeModes(const std::wstring &Id, std::wstring (&Modes)[2])
         return false;
     for (int Mode = 0; Mode < 2; Mode++)
     {
-        Modes[Mode] = Utf8ToWide(Defaults.String("LiberNT:Mode", Names[Mode], std::string()));
+        Modes[Mode] = Utf8ToWide(Defaults.String("CompuVerse:Mode", Names[Mode], std::string()));
         if (Modes[Mode].empty() || Modes[Mode].find_first_of(L"\\/:") != std::wstring::npos || Modes[Mode] == L"." ||
             Modes[Mode] == L".." || !FindPackage(L"plasma\\look-and-feel\\" + Modes[Mode], Package))
             return false;
@@ -1914,8 +1914,8 @@ LntThemeClearSelection(VOID)
  * Atomically switch the system theme in a single CompositionHold + single
  * WM_THEMECHANGED broadcast:
  *   Id == NULL       -> Classic (ThemeActive = 0, lnttheme cleared)
- *   Id[0] == L'\0'   -> LiberNT Default (aero.msstyles, lnttheme cleared)
- *   Id[0] != L'\0'   -> Named KDE/LiberNT global theme (aero.msstyles + lnttheme)
+ *   Id[0] == L'\0'   -> CompuVerse Default (aero.msstyles, lnttheme cleared)
+ *   Id[0] != L'\0'   -> Named KDE/CompuVerse global theme (aero.msstyles + lnttheme)
  */
 extern "C" HRESULT WINAPI
 LntThemeApplySystemTheme(PCWSTR Id)

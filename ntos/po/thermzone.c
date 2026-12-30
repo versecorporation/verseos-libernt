@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel
+ * PROJECT:     CompuVerse Kernel
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Thermal zone policy: cooling, hibernation and critical shutdown at the zones' trip points
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF

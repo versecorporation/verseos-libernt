@@ -1,7 +1,7 @@
 /*
- * PROJECT:     LiberNT Boot Loader
+ * PROJECT:     CompuVerse Boot Loader
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
- * PURPOSE:     Installs a staged LiberNT image over the operating system volume
+ * PURPOSE:     Installs a staged CompuVerse image over the operating system volume
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
  */
 
@@ -1841,7 +1841,7 @@ OslVerifyImage(
         if (Percent != Shown)
         {
             Shown = Percent;
-            FwPrint(L"\rChecking the LiberNT update... %lu%%", Percent);
+            FwPrint(L"\rChecking the CompuVerse update... %lu%%", Percent);
         }
     }
     BlSha256Final(&Context, Digest);
@@ -1898,7 +1898,7 @@ OslInstallOpenedImage(
 
     if (!OslIndexImage(Install))
     {
-        FwPrint(L"INSTALL: %hs is not a LiberNT image; starting the installed system.\r\n", ImagePath);
+        FwPrint(L"INSTALL: %hs is not a CompuVerse image; starting the installed system.\r\n", ImagePath);
         OslFail(Install, "image", STATUS_FILE_CORRUPT_ERROR);
         return;
     }

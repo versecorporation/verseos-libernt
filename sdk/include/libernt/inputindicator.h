@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT CTF
+ * PROJECT:     CompuVerse CTF
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     Private protocol between msctf and the input indicator
  * COPYRIGHT:   Copyright 2026 mikuta0407 <mikuta0407@mikuta0407.net>
@@ -7,7 +7,7 @@
 
 #pragma once
 
-#define INPUTINDICATOR_TIP_WNDCLASS L"LiberNTTipInputModeWnd"
+#define INPUTINDICATOR_TIP_WNDCLASS L"CompuVerseTipInputModeWnd"
 
 #define INPUTINDICATOR_COPYDATA_ID 0x4C4E4949
 

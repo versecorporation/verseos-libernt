@@ -1,4 +1,4 @@
-; PROJECT:     LiberNT boot data
+; PROJECT:     CompuVerse boot data
 ; LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 ; PURPOSE:     Registry data that the code of the run-time registered DLLs writes, captured with comregcap
 ; COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

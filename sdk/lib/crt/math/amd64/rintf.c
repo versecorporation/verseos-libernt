@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT CRT library
+ * PROJECT:     CompuVerse CRT library
  * LICENSE:     MIT (https://spdx.org/licenses/MIT)
  * PURPOSE:     x64 rintf, see the remarks in rint.c.
  * COPYRIGHT:   Copyright 2026 LiberNT Contributors

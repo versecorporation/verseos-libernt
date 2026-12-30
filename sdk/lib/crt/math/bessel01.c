@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT C runtime
+ * PROJECT:     CompuVerse C runtime
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Bessel functions of order zero and one
  * COPYRIGHT:   Copyright 2026 LiberNT

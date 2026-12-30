@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Direct2D
+ * PROJECT:     CompuVerse Direct2D
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Drawing a recorded command list as an image
  * COPYRIGHT:   Copyright 2026 LiberNT

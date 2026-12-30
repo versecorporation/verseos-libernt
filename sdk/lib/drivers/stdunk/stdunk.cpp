@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Driver Library
+ * PROJECT:     CompuVerse Driver Library
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Reference counting and interface lookup of aggregatable kernel-mode COM objects
  * COPYRIGHT:   Copyright 2026 LiberNT

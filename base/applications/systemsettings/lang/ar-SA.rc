@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Settings
+ * PROJECT:     CompuVerse Settings
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     English resources
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -834,8 +834,8 @@ BEGIN
     IDS_BOOT_ADD_DRIVE_DESC "تثبيت CompuVerse على محرك أقراص آخر في هذا الجهاز"
     IDS_BOOT_COPY_NAME "%s (نسخة)"
     IDS_BOOT_NAME "الاسم في قائمة الإقلاع"
-    IDS_BOOT_DRIVE_ITEM "LiberNT على %c:"
-    IDS_BOOT_DRIVE_NAME "LiberNT ‏(%c:)"
+    IDS_BOOT_DRIVE_ITEM "CompuVerse على %c:"
+    IDS_BOOT_DRIVE_NAME "CompuVerse ‏(%c:)"
     IDS_BOOT_BACKUP_GROUP "النسخ الاحتياطي"
     IDS_BOOT_EXPORT "نسخ تكوين الإقلاع احتياطيًا"
     IDS_BOOT_EXPORT_DESC "حفظ كل نظام وإعداد في ملف"

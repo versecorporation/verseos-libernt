@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT WDDM DirectX Graphics Kernel
+ * PROJECT:     CompuVerse WDDM DirectX Graphics Kernel
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     WDDM display device registration for win32ss integration
  * COPYRIGHT:   Copyright 2024-2025 LiberNT WDDM Team
@@ -8142,7 +8142,7 @@ DxgkpDisplayPublishVideoKey(
                          REG_OPTION_VOLATILE | REG_OPTION_CREATE_LINK, NULL);
     if (!NT_SUCCESS(Status))
         return Status;
-    /* FIXME: Windows links the adapter's driver key; LiberNT keeps each display's settings in a key below it */
+    /* FIXME: Windows links the adapter's driver key; CompuVerse keeps each display's settings in a key below it */
     RtlInitUnicodeString(&ValueName, L"SymbolicLinkValue");
     Status = ZwSetValueKey(Link, &ValueName, 0, REG_LINK, (PVOID)SettingsKey, (ULONG)(wcslen(SettingsKey) * sizeof(WCHAR)));
     ZwClose(Link);

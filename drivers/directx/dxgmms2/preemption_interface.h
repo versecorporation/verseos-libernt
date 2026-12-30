@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT graphics scheduler
+ * PROJECT:     CompuVerse graphics scheduler
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Optional priority preemption extension of the scheduler interface
  * COPYRIGHT:   Copyright 2026 LiberNT

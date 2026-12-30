@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Direct2D
+ * PROJECT:     CompuVerse Direct2D
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     Private factory, device and device context the compositor of the Windows App SDK draws with
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -793,14 +793,14 @@ static void STDMETHODCALLTYPE d2d_compositor_context_SetGuardRect(ID2D1PrivateCo
 {
     struct d2d_device_context *context = impl_from_compositor_context(iface);
     struct d2d_bitmap *object = unsafe_impl_from_ID2D1Bitmap(bitmap);
-    ILiberNTGuardedDevice *device;
+    ICompuVerseGuardedDevice *device;
     ID3D11Texture2D *texture;
 
     TRACE("iface %p, bitmap %p, rect %s.\n", iface, bitmap, wine_dbgstr_rect(rect));
 
     if (!object || FAILED(ID3D11Resource_QueryInterface(object->resource, &IID_ID3D11Texture2D, (void **)&texture)))
         return;
-    if (SUCCEEDED(ID3D11Device1_QueryInterface(context->d3d_device, &IID_ILiberNTGuardedDevice, (void **)&device)))
+    if (SUCCEEDED(ID3D11Device1_QueryInterface(context->d3d_device, &IID_ICompuVerseGuardedDevice, (void **)&device)))
     {
         device->lpVtbl->SetGuardRect(device, texture, rect);
         device->lpVtbl->Release(device);

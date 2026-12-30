@@ -1,7 +1,7 @@
 /*
- * PROJECT:     LiberNT storage expansion tool
+ * PROJECT:     CompuVerse storage expansion tool
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
- * PURPOSE:     Grow the flashed LiberNT partition to fill the storage device
+ * PURPOSE:     Grow the flashed CompuVerse partition to fill the storage device
  * COPYRIGHT:   Copyright 2026 Ahmed Arif
  *
  * Usage: lntexpandstorage [/d N] [/p N] [/pad MB] [/min MB] [/n] [/y] [/r]
@@ -551,7 +551,7 @@ ScheduleUniqueRetry(void)
     }
 
     RegSetValueExW(Key,
-                   L"LiberNTDiskSignature",
+                   L"CompuVerseDiskSignature",
                    0,
                    REG_SZ,
                    (const BYTE*)Command,

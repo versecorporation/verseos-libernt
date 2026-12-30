@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Access Control List Editor
+ * PROJECT:     CompuVerse Access Control List Editor
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The security page: who has which permissions for an object
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

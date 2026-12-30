@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT DirectComposition
+ * PROJECT:     CompuVerse DirectComposition
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Client DirectComposition runtime backed by kernel NtDComposition channels
  * COPYRIGHT:   Copyright 2020 Nikolay Sivov for CodeWeavers
@@ -236,7 +236,7 @@ struct dcomp_retired_buffer
 struct dcomp_surface
 {
     IDCompositionSurface IDCompositionSurface_iface;
-    ILiberNTCompositionSurface ILiberNTCompositionSurface_iface;
+    ICompuVerseCompositionSurface ICompuVerseCompositionSurface_iface;
     struct list retired;
     LONG refcount;
     struct dcomp_device *device;
@@ -1402,10 +1402,10 @@ static HRESULT STDMETHODCALLTYPE dcomp_surface_QueryInterface(IDCompositionSurfa
     if (!out)
         return E_POINTER;
     *out = NULL;
-    if (IsEqualGUID(iid, &IID_ILiberNTCompositionSurface))
+    if (IsEqualGUID(iid, &IID_ICompuVerseCompositionSurface))
     {
         iface->lpVtbl->AddRef(iface);
-        *out = &impl_from_IDCompositionSurface(iface)->ILiberNTCompositionSurface_iface;
+        *out = &impl_from_IDCompositionSurface(iface)->ICompuVerseCompositionSurface_iface;
         return S_OK;
     }
     if (IsEqualGUID(iid, &IID_IUnknown) || IsEqualGUID(iid, &IID_IDCompositionSurface_local))
@@ -1532,11 +1532,11 @@ fail:
 /* The caller may have left a guard rectangle on the texture. It is for what the caller draws, not for this copy. */
 static void dcomp_surface_copy_front(struct dcomp_surface *surface, ID3D11Texture2D *tex)
 {
-    ILiberNTGuardedDevice *guarded;
+    ICompuVerseGuardedDevice *guarded;
     BOOL active = FALSE;
     RECT guard;
 
-    if (FAILED(ID3D11Device_QueryInterface(surface->d3d_device, &IID_ILiberNTGuardedDevice, (void **)&guarded)))
+    if (FAILED(ID3D11Device_QueryInterface(surface->d3d_device, &IID_ICompuVerseGuardedDevice, (void **)&guarded)))
         guarded = NULL;
     if (guarded)
     {
@@ -1763,30 +1763,30 @@ static HRESULT dcomp_surface_clear(struct dcomp_surface *surface, ID3D11Texture2
     return S_OK;
 }
 
-static inline struct dcomp_surface *impl_from_ILiberNTCompositionSurface(ILiberNTCompositionSurface *iface)
+static inline struct dcomp_surface *impl_from_ICompuVerseCompositionSurface(ICompuVerseCompositionSurface *iface)
 {
-    return CONTAINING_RECORD(iface, struct dcomp_surface, ILiberNTCompositionSurface_iface);
+    return CONTAINING_RECORD(iface, struct dcomp_surface, ICompuVerseCompositionSurface_iface);
 }
 
-static HRESULT STDMETHODCALLTYPE dcomp_private_surface_QueryInterface(ILiberNTCompositionSurface *iface, REFIID iid,
+static HRESULT STDMETHODCALLTYPE dcomp_private_surface_QueryInterface(ICompuVerseCompositionSurface *iface, REFIID iid,
         void **out)
 {
-    return dcomp_surface_QueryInterface(&impl_from_ILiberNTCompositionSurface(iface)->IDCompositionSurface_iface, iid, out);
+    return dcomp_surface_QueryInterface(&impl_from_ICompuVerseCompositionSurface(iface)->IDCompositionSurface_iface, iid, out);
 }
 
-static ULONG STDMETHODCALLTYPE dcomp_private_surface_AddRef(ILiberNTCompositionSurface *iface)
+static ULONG STDMETHODCALLTYPE dcomp_private_surface_AddRef(ICompuVerseCompositionSurface *iface)
 {
-    return dcomp_surface_AddRef(&impl_from_ILiberNTCompositionSurface(iface)->IDCompositionSurface_iface);
+    return dcomp_surface_AddRef(&impl_from_ICompuVerseCompositionSurface(iface)->IDCompositionSurface_iface);
 }
 
-static ULONG STDMETHODCALLTYPE dcomp_private_surface_Release(ILiberNTCompositionSurface *iface)
+static ULONG STDMETHODCALLTYPE dcomp_private_surface_Release(ICompuVerseCompositionSurface *iface)
 {
-    return dcomp_surface_Release(&impl_from_ILiberNTCompositionSurface(iface)->IDCompositionSurface_iface);
+    return dcomp_surface_Release(&impl_from_ICompuVerseCompositionSurface(iface)->IDCompositionSurface_iface);
 }
 
-static HRESULT STDMETHODCALLTYPE dcomp_private_surface_Resize(ILiberNTCompositionSurface *iface, UINT width, UINT height)
+static HRESULT STDMETHODCALLTYPE dcomp_private_surface_Resize(ICompuVerseCompositionSurface *iface, UINT width, UINT height)
 {
-    struct dcomp_surface *surface = impl_from_ILiberNTCompositionSurface(iface);
+    struct dcomp_surface *surface = impl_from_ICompuVerseCompositionSurface(iface);
     struct dcomp_retired_buffer *retired[2] = {NULL, NULL};
     ID3D11Texture2D *textures[2] = {NULL, NULL};
     HANDLE release_events[2] = {NULL, NULL};
@@ -1836,7 +1836,7 @@ static HRESULT STDMETHODCALLTYPE dcomp_private_surface_Resize(ILiberNTCompositio
     return S_OK;
 }
 
-static const ILiberNTCompositionSurfaceVtbl dcomp_private_surface_vtbl =
+static const ICompuVerseCompositionSurfaceVtbl dcomp_private_surface_vtbl =
 {
     dcomp_private_surface_QueryInterface,
     dcomp_private_surface_AddRef,
@@ -1861,7 +1861,7 @@ static HRESULT dcomp_surface_create(struct dcomp_device *device, IUnknown *rende
     if (!(surface = calloc(1, sizeof(*surface))))
         return E_OUTOFMEMORY;
     surface->IDCompositionSurface_iface.lpVtbl = &dcomp_surface_vtbl;
-    surface->ILiberNTCompositionSurface_iface.lpVtbl = &dcomp_private_surface_vtbl;
+    surface->ICompuVerseCompositionSurface_iface.lpVtbl = &dcomp_private_surface_vtbl;
     list_init(&surface->retired);
     surface->refcount = 1;
     surface->device = device;
@@ -2215,7 +2215,7 @@ static HRESULT STDMETHODCALLTYPE dcomp_visual_SetContent(IDCompositionVisual *if
             UINT size = sizeof(tok);
             UINT cmd[4];
 
-            hr = IDXGIObject_GetPrivateData(dxgi_obj, &GUID_LiberNTDCompSurfaceToken, &size, &tok);
+            hr = IDXGIObject_GetPrivateData(dxgi_obj, &GUID_CompuVerseDCompSurfaceToken, &size, &tok);
             IDXGIObject_Release(dxgi_obj);
             if (FAILED(hr) || !tok.SurfaceToken)
                 return FAILED(hr) ? E_INVALIDARG : E_INVALIDARG;

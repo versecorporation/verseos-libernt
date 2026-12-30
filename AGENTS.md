@@ -1,21 +1,21 @@
 # AGENTS.md
 
-This file introduces LiberNT and sets the working rules and engineering criteria for everyone who changes it: human contributors, AI agents and other automated tools. Start with the introduction; the rules follow it.
+This file introduces CompuVerse and sets the working rules and engineering criteria for everyone who changes it: human contributors, AI agents and other automated tools. Start with the introduction; the rules follow it.
 
-## About LiberNT
+## About CompuVerse
 
-LiberNT is a free NT operating system. It is a fork of ReactOS with extensive changes to kernel-space components and drivers, aimed at stability and modern hardware. It focuses on 64-bit platforms, amd64, arm64 and riscv64, and targets NT10/Windows 11 compatibility. LiberNT may collaborate with ReactOS occasionally, but the code written here is written for LiberNT first: never shape a change around sending it to ReactOS.
+CompuVerse is a free NT operating system. It is a fork of ReactOS with extensive changes to kernel-space components and drivers, aimed at stability and modern hardware. It focuses on 64-bit platforms, amd64, arm64 and riscv64, and targets NT10/Windows 11 compatibility. CompuVerse may collaborate with ReactOS occasionally, but the code written here is written for CompuVerse first: never shape a change around sending it to ReactOS.
 
 - Target architectures: amd64, i386 and arm64, with RISC-V64/PPC in progress.
 - Windows 11 is the compatibility reference.
 - A subdirectory can have its own `AGENTS.md`; its rules add to these for that subtree. The kernel has one for the memory manager.
 - `docs/README.md` lists the pages that explain how the parts work together. Read the page of the area you change.
 
-### How LiberNT differs from ReactOS
+### How CompuVerse differs from ReactOS
 
 Most of the tree is still shared with ReactOS, and the components synchronised with Wine are listed in `media/doc/WINESYNC.txt`. The main departures are:
 
-| Area | In LiberNT | Where |
+| Area | In CompuVerse | Where |
 |---|---|---|
 | Memory manager | NVS, the NT Virtual Memory Subsystem: a clean-room NT10 memory manager with its own kernel pool. | `ntos/mm` |
 | Cache manager | A clean-room cache manager. | `ntos/cc` |
@@ -71,7 +71,7 @@ Most of the tree is still shared with ReactOS, and the components synchronised w
 
 - Leaked code is strictly forbidden. Never read, copy, transcribe or reference leaked Microsoft source code, or any other code that was not lawfully published, in any form. Do not even look at it, and never open it in Ghidra, IDA, an IDE or any other tool. Any change that uses it is rejected, and whoever submitted it, directly or through an AI tool, will be permanently banned from the project, with no exception.
 - Say which source a definition came from.
-- LiberNT's own headers show what LiberNT declares today, not what is right. Check them against the sources above.
+- CompuVerse's own headers show what CompuVerse declares today, not what is right. Check them against the sources above.
 - Never transcribe disassembled or decompiled Windows code. Use Windows 11 as a black box. Inspect the Windows 11 binaries in the cleanroom store only when there is no way around it: no header, public symbol, documentation or Windows 11 run answers the question. Use what you read only to understand the behavior, never as the implementation: the Windows code itself is not necessarily correct. Record only the fact you needed (a layout, offset, constant or behavior), never the code.
 - Black-box study is the legal default. A lawful user may observe, study and test a program while running it to find the ideas and principles behind it (EU Software Directive 2009/24/EC, art. 5(3); in France, Code de la propriété intellectuelle L122-6-1 III).
 - Reading Windows binaries is decompilation and is allowed only within art. 6 of the same directive (L122-6-1 IV): by a lawful licensee, only when the information needed for interoperability is not otherwise readily available, and only for the parts needed for interoperability. Never use that information for another goal, never give it to others except for interoperability, and never use it to write a program substantially similar in its expression. The Windows licence forbids reverse engineering beyond what this law allows.
@@ -87,15 +87,15 @@ Most of the tree is still shared with ReactOS, and the components synchronised w
 ## Kernel structures and ABI
 
 - New kernel structure state goes in the field Windows 11 defines for it, at the offset its public symbols give. Fill in missing intermediate members from the symbols and add ARM64 `C_ASSERT(FIELD_OFFSET(...))` checks.
-- Never add LiberNT-private tail fields (`#if defined(__LIBERNT__)`) to Windows structures. If Windows 11 has no field for the state, report `INFO_NEEDED`.
-- For every ARM64 layout decision (field, offset, size, constant, intrinsic, generated assembler offset), use the first evidence that exists: the public headers, Windows 11 public symbols, a Windows 11 runtime dump, or an existing LiberNT consumer. Reject a change that has none.
-- A field backed only by an existing LiberNT consumer is LiberNT-private scaffolding. Keep it stable until that code moves to the Windows field.
+- Never add CompuVerse-private tail fields (`#if defined(__LIBERNT__)`) to Windows structures. If Windows 11 has no field for the state, report `INFO_NEEDED`.
+- For every ARM64 layout decision (field, offset, size, constant, intrinsic, generated assembler offset), use the first evidence that exists: the public headers, Windows 11 public symbols, a Windows 11 runtime dump, or an existing CompuVerse consumer. Reject a change that has none.
+- A field backed only by an existing CompuVerse consumer is CompuVerse-private scaffolding. Keep it stable until that code moves to the Windows field.
 - A field missing from the public SDK is private, not gone. Delete a field only after proving that nothing consumes it and Windows does not need it.
 - Each structure needs its own evidence. Verifying one field does not verify its neighbors.
 - Every generated assembler offset maps to a validated C field.
-- Layout test expectations come from the same evidence, never invented. When LiberNT lacks a field Windows has, keep the check visible as a logged note instead of deleting it.
-- When Windows 11 has something LiberNT lacks, record the gap. Do not silently rewrite Windows-mirrored headers.
-- Parity is not a clean build, a boot or a passing LiberNT test; those tests check their own constants.
+- Layout test expectations come from the same evidence, never invented. When CompuVerse lacks a field Windows has, keep the check visible as a logged note instead of deleting it.
+- When Windows 11 has something CompuVerse lacks, record the gap. Do not silently rewrite Windows-mirrored headers.
+- Parity is not a clean build, a boot or a passing CompuVerse test; those tests check their own constants.
 - Use the correct calling conventions and annotations, follow the existing error handling (`NTSTATUS`, `EFI_STATUS`), and respect IRQL, locking and paging constraints in kernel code.
 
 ## Assertions
@@ -154,8 +154,8 @@ Most of the tree is still shared with ReactOS, and the components synchronised w
 ## Testing against Windows 11
 
 - Every feature and every bug fix comes with a test that pins its exact behavior, checked against Windows 11: a unit test, an API test or a kernel-mode test. The tests let the maintainer hold the level the OS has reached as it develops; a feature without one is not finished.
-- Every fix or feature pull request carries a table of its tests, from runs of the same test binary: Windows 11, LiberNT before, LiberNT after, each cell as `checks / failures`. "Before" shows the bug. The Windows 11 column is always there: when there is no way to run a test on Windows 11, its cell says why, for example `n/a (host-native)`.
-- Before changing behavior to satisfy a LiberNT test, run the same test on Windows 11 and compare per-check results, not totals. Many LiberNT apitests are not Windows 11 clean.
+- Every fix or feature pull request carries a table of its tests, from runs of the same test binary: Windows 11, CompuVerse before, CompuVerse after, each cell as `checks / failures`. "Before" shows the bug. The Windows 11 column is always there: when there is no way to run a test on Windows 11, its cell says why, for example `n/a (host-native)`.
+- Before changing behavior to satisfy a CompuVerse test, run the same test on Windows 11 and compare per-check results, not totals. Many CompuVerse apitests are not Windows 11 clean.
 - If Windows 11 fails a check too, the expectation is the bug.
 - Run the Windows 11 baseline once per test binary and reuse its results. Rerun it only when the test binary changes in a way that alters results, and batch those reruns.
 - Use Windows 11 as a black box only: observable status codes, outputs and sizes.
@@ -167,7 +167,7 @@ Most of the tree is still shared with ReactOS, and the components synchronised w
 
 - Reuse the existing build directories and artifacts. Do not duplicate build caches, executables or disk images, or create per-test, per-session, dated or prefixed output paths.
 - Run builds with `CCACHE_DISABLE=1`; compiler caching is disabled to avoid duplicate artifacts.
-- Keep one working log, overwritten in place. Use the existing build's `LiberNT.img` and one fixed test payload image. Pass the raw payload image to `--apps`; passing a directory creates additional cached images and overlays.
+- Keep one working log, overwritten in place. Use the existing build's `CompuVerse.img` and one fixed test payload image. Pass the raw payload image to `--apps`; passing a directory creates additional cached images and overlays.
 - `scripts/vm_monitor.py` only forwards to the real monitor, `~/reactos-scripts/vm_monitor.py` or the path in `ROS_VM_MONITOR`, which is not part of this repository. Run it with `--timeout 30 --stall 6`. Never use a timeout above 30 seconds or a stall timeout above 6 seconds.
 - Run without a display by setting `ROS_QEMU_DISPLAY=none`; omit screen arguments.
 - Never rebuild or repack a disk image while a VM is using it.
@@ -182,8 +182,8 @@ On an AMD64, i386 or ARM64 image built with the integrated debugger, edit the bo
 
 | Kernel load options | Host |
 |---|---|
-| `DEBUG DEBUGGER=LIBERNT DEBUGPORT=COM1` | Serial terminal with the LiberNT `kdb:>` prompt |
-| `DEBUG DEBUGGER=LIBERNT DEBUGPORT=NET LOCAL_BROADCAST=1` | LiberNT cable debugger described below |
+| `DEBUG DEBUGGER=LIBERNT DEBUGPORT=COM1` | Serial terminal with the CompuVerse `kdb:>` prompt |
+| `DEBUG DEBUGGER=LIBERNT DEBUGPORT=NET LOCAL_BROADCAST=1` | CompuVerse cable debugger described below |
 | `DEBUG DEBUGGER=WINDBG DEBUGPORT=COM1 BAUDRATE=115200` | `windbg -k com:port=COM3,baud=115200`, using the actual host COM port |
 | `DEBUG DEBUGGER=WINDBG DEBUGPORT=NET HOST_IP=<host-ipv4> HOST_PORT=50000 ENCRYPTION_KEY=<key>` | `windbg -k net:port=50000,key=<key>` |
 
@@ -238,7 +238,7 @@ These rules apply to bugs in new code and existing code alike.
 - A bug is a bug only once a unit test reproduces it. A crash, a log line, a report or a failure seen in a run is a lead to investigate, not a bug, and nothing is fixed on its strength. A lead that analysis cannot turn into a failing test stays unfixed and goes in the report as open, with what was tried.
 - No fix without its pinning unit test, with no exception. The unit test is the only accepted proof of a bug and of its fix: a boot, a manual repro, a log or a review does not replace it. A fix merge request without its test is rejected.
 - Start from the code, not from reruns. Read and analyze the code around the failure to find the cause, then write the unit test that reproduces it.
-- The order is mandatory: the failing test comes first, the fix second, and the fix is confirmed in a separate run of that test. The test must fail on the unfixed LiberNT and pass on Windows 11; if it passes nowhere or everywhere it proves nothing. A host-native test of LiberNT-internal code cannot run on Windows 11: it must fail on the unfixed code, and the invariant it checks needs a source from "Sources of truth" or the locking rules above. Before writing a new test, check the existing rostests (apitests, kmtests, driver tests) and winetests for coverage and extend what is there.
+- The order is mandatory: the failing test comes first, the fix second, and the fix is confirmed in a separate run of that test. The test must fail on the unfixed CompuVerse and pass on Windows 11; if it passes nowhere or everywhere it proves nothing. A host-native test of CompuVerse-internal code cannot run on Windows 11: it must fail on the unfixed code, and the invariant it checks needs a source from "Sources of truth" or the locking rules above. Before writing a new test, check the existing rostests (apitests, kmtests, driver tests) and winetests for coverage and extend what is there.
 - The pinning test is deterministic: it fails on every run of the unfixed code and passes on every run of the fixed code. It never sleeps, never waits out a delay, never polls against a timeout, and never depends on timing, load, scheduling luck or the number of runs. Force the state or the interleaving that triggers the bug with explicit synchronization (events, barriers, hooks at the racing points) and wait only on those signals, never on elapsed time. A test that fails only sometimes pins nothing.
 - A failure seen once, such as a race, is a lead worth chasing, not yet a bug. Do not shut down the harness that caught it: keep the machine stopped in the debugger and find the cause live, then write the deterministic unit test that forces it. The harness always accepts a debugger, gdb through kdgdb on a Linux host or the kernel debugger on a Windows host, to debug it end to end.
 
@@ -286,7 +286,7 @@ Apply these rules equally to new code, features and bug fixes.
   ls -l "$SA"/*.txt
   ```
 
-  Use the cppcheck installation documented in `sdk/tools/cppcheck/README.md`, with its matching `cppcheckdata.py`; do not use an arbitrary system cppcheck merely because it is first on `PATH`. When using the LiberNT cppcheck build, select it explicitly before the analyzer runs:
+  Use the cppcheck installation documented in `sdk/tools/cppcheck/README.md`, with its matching `cppcheckdata.py`; do not use an arbitrary system cppcheck merely because it is first on `PATH`. When using the CompuVerse cppcheck build, select it explicitly before the analyzer runs:
 
   ```sh
   export LIBERNT_CPPCHECK_HOME="${XDG_DATA_HOME:-$HOME/.local/share}/libernt-cppcheck"
@@ -294,7 +294,7 @@ Apply these rules equally to new code, features and bug fixes.
   export CPPCHECKDATA_DIR="$LIBERNT_CPPCHECK_HOME/current/addons"
   ```
 
-  The LiberNT scanner can be run as an additional manual review pass; it does not replace the cppcheck, clang-tidy and GCC analyzer runs above and is not a mandatory gate unless the project leads decide otherwise. It uses `libernt.cfg` and `libernt_checks.py`, compares findings against the merge base, and returns exit 2 when coverage is incomplete:
+  The CompuVerse scanner can be run as an additional manual review pass; it does not replace the cppcheck, clang-tidy and GCC analyzer runs above and is not a mandatory gate unless the project leads decide otherwise. It uses `libernt.cfg` and `libernt_checks.py`, compares findings against the merge base, and returns exit 2 when coverage is incomplete:
 
   ```sh
   PYTHON_JIT=1 sdk/tools/cppcheck/cppcheck-libernt.sh \
@@ -312,7 +312,7 @@ Apply these rules equally to new code, features and bug fixes.
 
 ```c
 /*
- * PROJECT:     LiberNT API tests
+ * PROJECT:     CompuVerse API tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     <one line>
  * COPYRIGHT:   Copyright <year> LiberNT

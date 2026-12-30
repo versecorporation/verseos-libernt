@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel
+ * PROJECT:     CompuVerse Kernel
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Processor power management: idle state selection and performance control
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

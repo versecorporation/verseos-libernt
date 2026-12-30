@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Advanced API Library
+ * PROJECT:     CompuVerse Advanced API Library
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Event trace class callbacks registered by trace consumers
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Data Driven Disk Cleaner
+ * PROJECT:     CompuVerse Data Driven Disk Cleaner
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     The cleanup handler that takes what it deletes from its registry key
  * COPYRIGHT:   Copyright 2026 LiberNT

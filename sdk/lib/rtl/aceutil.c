@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Runtime Library
+ * PROJECT:     CompuVerse Runtime Library
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     ACE lookup helpers
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,6 +1,6 @@
-# LiberNT RDP console server
+# CompuVerse RDP console server
 
-`rdpserver.exe` is the Remote Desktop server of LiberNT. Once Remote Desktop
+`rdpserver.exe` is the Remote Desktop server of CompuVerse. Once Remote Desktop
 is turned on, the user signed in at the console gets the console session,
 one client at a time; a client that signs in replaces the one already
 connected. Any other user gets a session of their own, started for them on a
@@ -29,7 +29,7 @@ built in for NTLM):
   left out.
 
 The images then carry a single `%SystemRoot%\system32\rdpserver\rdpserver.exe`,
-its `rdpserver.ini`, the automatic `LiberNTRDPServer` service and the FreeRDP
+its `rdpserver.ini`, the automatic `CompuVerseRDPServer` service and the FreeRDP
 and OpenSSL licenses in `licenses`.
 
 The service (`rdpserver.exe /service [ini]`) runs in session 0, which has no

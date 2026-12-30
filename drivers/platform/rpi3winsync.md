@@ -198,7 +198,7 @@ the defective native paths: PHY initialization errors propagate, receive
 cleanup visits only successfully allocated buffers, the DMA address limit
 initializes the whole `PHYSICAL_ADDRESS`, cancellation halts transmission and
 returns both rings without waiting for descriptor progress, and DPC draining
-runs outside spin locks during queue stop. These are not LiberNT-specific
+runs outside spin locks during queue stop. These are not CompuVerse-specific
 ABI adaptations. The original hardware halt sequence is retained.
 
 The contracts come from Microsoft's documentation for
@@ -267,7 +267,7 @@ Windows 11 baseline also remain untested. These results use the firmware's
 the USB network debugger; that failure remains unresolved.
 
 The disk images of the ARM64 Raspberry Pi profiles include a separate
-`LiberNT (screen boot log)` boot entry (`BOOTLOADER_SCREEN_LOG_ENTRY`).
+`CompuVerse (screen boot log)` boot entry (`BOOTLOADER_SCREEN_LOG_ENTRY`).
 It preserves the normal default and uses `KDWATCHDOG=0 DEBUGPORT=SCREEN`, verbose
 driver loading and no inherited debugger settings. It uses the kernel's debug
 output infrastructure without selecting a USB/network or serial debugger

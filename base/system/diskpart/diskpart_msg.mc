@@ -734,10 +734,10 @@ Language=English
 
 Syntax:  AUTOMOUNT [ENABLE] [DISABLE] [SCRUB] [NOERR]
 
-    ENABLE      Enables LiberNT to automatically assign drive letters
+    ENABLE      Enables CompuVerse to automatically assign drive letters
                 to volumes that are added to the system.
 
-    DISABLE     Prevents LiberNT from automatically assigning drive letters
+    DISABLE     Prevents CompuVerse from automatically assigning drive letters
                 to volumes that are added to the system.
 
     SCRUB       Removes mounted folder pathnames, drive letters, mounted
@@ -752,10 +752,10 @@ Syntax:  AUTOMOUNT [ENABLE] [DISABLE] [SCRUB] [NOERR]
                 Without the NOERR parameter, an error causes DiskPart to exit
                 with an error code.
 
-    When the AutoMount feature is enabled, LiberNT automatically brings the
+    When the AutoMount feature is enabled, CompuVerse automatically brings the
     volume online and assigns a drive letter and a volume GUID pathname to
     the volume, when the volume is added to the system. In storage area network
-    (SAN) configurations, disabling AutoMount prevents LiberNT from automatically
+    (SAN) configurations, disabling AutoMount prevents CompuVerse from automatically
     onlining the volume and assigning drive letters or volume GUID pathnames
     to any new volumes that are visible to the system.
 
@@ -771,10 +771,10 @@ Language=German
 
 Syntax:  AUTOMOUNT [ENABLE] [DISABLE] [SCRUB] [NOERR]
 
-    ENABLE      Ermöglicht es LiberNT, dem System hinzugefügten Volumes
+    ENABLE      Ermöglicht es CompuVerse, dem System hinzugefügten Volumes
                 automatisch Laufwerkbuchstaben zuzuordnen.
 
-    DISABLE     Verhindert, dass LiberNT dem System hinzugefügten
+    DISABLE     Verhindert, dass CompuVerse dem System hinzugefügten
                 Volumes Laufwerkbuchstaben zuordnet.
 
     SCRUB       Entfernt eingebundene Ordnerpfadnamen, Laufwerkbuchstaben,
@@ -810,10 +810,10 @@ Language=Polish
 
 Syntax:  AUTOMOUNT [ENABLE] [DISABLE] [SCRUB] [NOERR]
 
-    ENABLE      Enables LiberNT to automatically assign drive letters
+    ENABLE      Enables CompuVerse to automatically assign drive letters
                 to volumes that are added to the system.
 
-    DISABLE     Prevents LiberNT from automatically assigning drive letters
+    DISABLE     Prevents CompuVerse from automatically assigning drive letters
                 to volumes that are added to the system.
 
     SCRUB       Removes mounted folder pathnames, drive letters, mounted
@@ -828,10 +828,10 @@ Syntax:  AUTOMOUNT [ENABLE] [DISABLE] [SCRUB] [NOERR]
                 Without the NOERR parameter, an error causes DiskPart to exit
                 with an error code.
 
-    When the AutoMount feature is enabled, LiberNT automatically brings the
+    When the AutoMount feature is enabled, CompuVerse automatically brings the
     volume online and assigns a drive letter and a volume GUID pathname to
     the volume, when the volume is added to the system. In storage area network
-    (SAN) configurations, disabling AutoMount prevents LiberNT from automatically
+    (SAN) configurations, disabling AutoMount prevents CompuVerse from automatically
     onlining the volume and assigning drive letters or volume GUID pathnames
     to any new volumes that are visible to the system.
 
@@ -846,10 +846,10 @@ Language=Portugese
 
 Syntax:  AUTOMOUNT [ENABLE] [DISABLE] [SCRUB] [NOERR]
 
-    ENABLE      Enables LiberNT to automatically assign drive letters
+    ENABLE      Enables CompuVerse to automatically assign drive letters
                 to volumes that are added to the system.
 
-    DISABLE     Prevents LiberNT from automatically assigning drive letters
+    DISABLE     Prevents CompuVerse from automatically assigning drive letters
                 to volumes that are added to the system.
 
     SCRUB       Removes mounted folder pathnames, drive letters, mounted
@@ -864,10 +864,10 @@ Syntax:  AUTOMOUNT [ENABLE] [DISABLE] [SCRUB] [NOERR]
                 Without the NOERR parameter, an error causes DiskPart to exit
                 with an error code.
 
-    When the AutoMount feature is enabled, LiberNT automatically brings the
+    When the AutoMount feature is enabled, CompuVerse automatically brings the
     volume online and assigns a drive letter and a volume GUID pathname to
     the volume, when the volume is added to the system. In storage area network
-    (SAN) configurations, disabling AutoMount prevents LiberNT from automatically
+    (SAN) configurations, disabling AutoMount prevents CompuVerse from automatically
     onlining the volume and assigning drive letters or volume GUID pathnames
     to any new volumes that are visible to the system.
 
@@ -882,10 +882,10 @@ Language=Romanian
 
 Syntax:  AUTOMOUNT [ENABLE] [DISABLE] [SCRUB] [NOERR]
 
-    ENABLE      Enables LiberNT to automatically assign drive letters
+    ENABLE      Enables CompuVerse to automatically assign drive letters
                 to volumes that are added to the system.
 
-    DISABLE     Prevents LiberNT from automatically assigning drive letters
+    DISABLE     Prevents CompuVerse from automatically assigning drive letters
                 to volumes that are added to the system.
 
     SCRUB       Removes mounted folder pathnames, drive letters, mounted
@@ -900,10 +900,10 @@ Syntax:  AUTOMOUNT [ENABLE] [DISABLE] [SCRUB] [NOERR]
                 Without the NOERR parameter, an error causes DiskPart to exit
                 with an error code.
 
-    When the AutoMount feature is enabled, LiberNT automatically brings the
+    When the AutoMount feature is enabled, CompuVerse automatically brings the
     volume online and assigns a drive letter and a volume GUID pathname to
     the volume, when the volume is added to the system. In storage area network
-    (SAN) configurations, disabling AutoMount prevents LiberNT from automatically
+    (SAN) configurations, disabling AutoMount prevents CompuVerse from automatically
     onlining the volume and assigning drive letters or volume GUID pathnames
     to any new volumes that are visible to the system.
 
@@ -918,10 +918,10 @@ Language=Russian
 
 Syntax:  AUTOMOUNT [ENABLE] [DISABLE] [SCRUB] [NOERR]
 
-    ENABLE      Enables LiberNT to automatically assign drive letters
+    ENABLE      Enables CompuVerse to automatically assign drive letters
                 to volumes that are added to the system.
 
-    DISABLE     Prevents LiberNT from automatically assigning drive letters
+    DISABLE     Prevents CompuVerse from automatically assigning drive letters
                 to volumes that are added to the system.
 
     SCRUB       Removes mounted folder pathnames, drive letters, mounted
@@ -936,10 +936,10 @@ Syntax:  AUTOMOUNT [ENABLE] [DISABLE] [SCRUB] [NOERR]
                 Without the NOERR parameter, an error causes DiskPart to exit
                 with an error code.
 
-    When the AutoMount feature is enabled, LiberNT automatically brings the
+    When the AutoMount feature is enabled, CompuVerse automatically brings the
     volume online and assigns a drive letter and a volume GUID pathname to
     the volume, when the volume is added to the system. In storage area network
-    (SAN) configurations, disabling AutoMount prevents LiberNT from automatically
+    (SAN) configurations, disabling AutoMount prevents CompuVerse from automatically
     onlining the volume and assigning drive letters or volume GUID pathnames
     to any new volumes that are visible to the system.
 
@@ -954,10 +954,10 @@ Language=Albanian
 
 Syntax:  AUTOMOUNT [ENABLE] [DISABLE] [SCRUB] [NOERR]
 
-    ENABLE      Enables LiberNT to automatically assign drive letters
+    ENABLE      Enables CompuVerse to automatically assign drive letters
                 to volumes that are added to the system.
 
-    DISABLE     Prevents LiberNT from automatically assigning drive letters
+    DISABLE     Prevents CompuVerse from automatically assigning drive letters
                 to volumes that are added to the system.
 
     SCRUB       Removes mounted folder pathnames, drive letters, mounted
@@ -972,10 +972,10 @@ Syntax:  AUTOMOUNT [ENABLE] [DISABLE] [SCRUB] [NOERR]
                 Without the NOERR parameter, an error causes DiskPart to exit
                 with an error code.
 
-    When the AutoMount feature is enabled, LiberNT automatically brings the
+    When the AutoMount feature is enabled, CompuVerse automatically brings the
     volume online and assigns a drive letter and a volume GUID pathname to
     the volume, when the volume is added to the system. In storage area network
-    (SAN) configurations, disabling AutoMount prevents LiberNT from automatically
+    (SAN) configurations, disabling AutoMount prevents CompuVerse from automatically
     onlining the volume and assigning drive letters or volume GUID pathnames
     to any new volumes that are visible to the system.
 
@@ -990,10 +990,10 @@ Language=Turkish
 
 Syntax:  AUTOMOUNT [ENABLE] [DISABLE] [SCRUB] [NOERR]
 
-    ENABLE      Enables LiberNT to automatically assign drive letters
+    ENABLE      Enables CompuVerse to automatically assign drive letters
                 to volumes that are added to the system.
 
-    DISABLE     Prevents LiberNT from automatically assigning drive letters
+    DISABLE     Prevents CompuVerse from automatically assigning drive letters
                 to volumes that are added to the system.
 
     SCRUB       Removes mounted folder pathnames, drive letters, mounted
@@ -1008,10 +1008,10 @@ Syntax:  AUTOMOUNT [ENABLE] [DISABLE] [SCRUB] [NOERR]
                 Without the NOERR parameter, an error causes DiskPart to exit
                 with an error code.
 
-    When the AutoMount feature is enabled, LiberNT automatically brings the
+    When the AutoMount feature is enabled, CompuVerse automatically brings the
     volume online and assigns a drive letter and a volume GUID pathname to
     the volume, when the volume is added to the system. In storage area network
-    (SAN) configurations, disabling AutoMount prevents LiberNT from automatically
+    (SAN) configurations, disabling AutoMount prevents CompuVerse from automatically
     onlining the volume and assigning drive letters or volume GUID pathnames
     to any new volumes that are visible to the system.
 
@@ -1026,9 +1026,9 @@ Language=Chinese
 
 语法：  AUTOMOUNT [ENABLE] [DISABLE] [SCRUB] [NOERR]
 
-    ENABLE      允许 LiberNT 为添加到系统的卷自动分配驱动器号。
+    ENABLE      允许 CompuVerse 为添加到系统的卷自动分配驱动器号。
 
-    DISABLE     阻止 LiberNT 为添加到系统的卷自动分配驱动器号。
+    DISABLE     阻止 CompuVerse 为添加到系统的卷自动分配驱动器号。
 
     SCRUB       删除不再位于系统中的卷的装入文件夹路径名、驱动器号、
                 装入文件夹目录和注册表设置。这可防止以前在系统中的卷
@@ -1038,9 +1038,9 @@ Language=Chinese
                 就像未发生错误一样。如果不使用 NOERR 参数，
                 发生错误会导致 DiskPart 退出并返回错误代码。
 
-    启用自动装入功能后，在将卷添加到系统时，LiberNT 会自动使卷联机，
+    启用自动装入功能后，在将卷添加到系统时，CompuVerse 会自动使卷联机，
     并为该卷分配驱动器号和卷 GUID 路径名。在存储区域网络 (SAN)
-    配置中，禁用自动装入可防止 LiberNT 自动使卷联机，
+    配置中，禁用自动装入可防止 CompuVerse 自动使卷联机，
     并防止为系统可见的任何新卷分配驱动器号或卷 GUID 路径名。
 
 示例：
@@ -1054,9 +1054,9 @@ Language=Taiwanese
 
 語法：  AUTOMOUNT [ENABLE] [DISABLE] [SCRUB] [NOERR]
 
-    ENABLE      讓 LiberNT 自動將磁碟機代號指派給新增至系統的磁碟區。
+    ENABLE      讓 CompuVerse 自動將磁碟機代號指派給新增至系統的磁碟區。
 
-    DISABLE     防止 LiberNT 自動將磁碟機代號指派給新增至系統的磁碟區。
+    DISABLE     防止 CompuVerse 自動將磁碟機代號指派給新增至系統的磁碟區。
 
     SCRUB       移除系統中已不存在之磁碟區的掛接資料夾路徑名稱、磁碟機代號、
                 掛接資料夾目錄及登錄設定。這可避免先前曾在系統中的磁碟區
@@ -1066,9 +1066,9 @@ Language=Taiwanese
                 就如同未發生錯誤一般。若未使用 NOERR 參數，
                 發生錯誤會導致 DiskPart 結束並傳回錯誤碼。
 
-    啟用 AutoMount 功能時，在磁碟區新增至系統後，LiberNT 會自動使磁碟區上線，
+    啟用 AutoMount 功能時，在磁碟區新增至系統後，CompuVerse 會自動使磁碟區上線，
     並將磁碟機代號和磁碟區 GUID 路徑名稱指派給該磁碟區。
-    在存放區域網路 (SAN) 設定中，停用 AutoMount 可防止 LiberNT
+    在存放區域網路 (SAN) 設定中，停用 AutoMount 可防止 CompuVerse
     自動將磁碟區上線，並防止將磁碟機代號或磁碟區 GUID 路徑名稱
     指派給系統可見的任何新磁碟區。
 
@@ -2846,12 +2846,12 @@ Syntax:  CREATE PARTITION MSR [SIZE=<N>] [OFFSET=<N>] [NOERR]
         Be very careful when using this command. Because GPT disks require a
         specific partition layout, creating Microsoft Reserved partitions could
         cause the disk to become unreadable. On GPT disks that are used to boot
-        LiberNT, the EFI System partition is the first partition on the disk,
+        CompuVerse, the EFI System partition is the first partition on the disk,
         followed by the Microsoft Reserved partition. GPT disks used only for
         data storage do not have an EFI System partition, in which case the
         Microsoft Reserved partition is the first partition.
 
-    LiberNT does not online Microsoft Reserved partitions. You cannot store data
+    CompuVerse does not online Microsoft Reserved partitions. You cannot store data
     on them and you cannot delete them.
 
 Example:
@@ -2888,13 +2888,13 @@ Syntax:  CREATE PARTITION MSR [SIZE=<N>] [OFFSET=<N>] [NOERR]
         Gehen Sie bei Verwendung dieses Befehls mit äußerster Vorsicht vor.
         Da GPT-Datenträger ein bestimmtes Partitionslayout erfordern, könnte
         der Datenträger beim Erstellen von MSR-Partitionen unlesbar werden.
-        Auf GPT-Datenträgern, die zum Starten von LiberNT verwendet werden, ist
+        Auf GPT-Datenträgern, die zum Starten von CompuVerse verwendet werden, ist
         die EFI-Systempartition die erste Partition auf dem Datenträger,
         gefolgt von der MSR-Partition. GPT-Datenträger, die nur zum Speichern
         von Daten verwendet werden, haben keine, EFI-Systempartition. Die
         MSR-Partition ist daher in einem solchen Fall die erste Partition.
 
-    Von LiberNT werden online keine MSR-Partitionen bereitgestellt.
+    Von CompuVerse werden online keine MSR-Partitionen bereitgestellt.
     Auf MSR-Partitionen können Sie keine Daten speichern, und Sie können
     MSR-Partitionen nicht löschen.
 
@@ -2929,12 +2929,12 @@ Syntax:  CREATE PARTITION MSR [SIZE=<N>] [OFFSET=<N>] [NOERR]
         Be very careful when using this command. Because GPT disks require a
         specific partition layout, creating Microsoft Reserved partitions could
         cause the disk to become unreadable. On GPT disks that are used to boot
-        LiberNT, the EFI System partition is the first partition on the disk,
+        CompuVerse, the EFI System partition is the first partition on the disk,
         followed by the Microsoft Reserved partition. GPT disks used only for
         data storage do not have an EFI System partition, in which case the
         Microsoft Reserved partition is the first partition.
 
-    LiberNT does not online Microsoft Reserved partitions. You cannot store data
+    CompuVerse does not online Microsoft Reserved partitions. You cannot store data
     on them and you cannot delete them.
 
 Example:
@@ -2968,12 +2968,12 @@ Syntax:  CREATE PARTITION MSR [SIZE=<N>] [OFFSET=<N>] [NOERR]
         Be very careful when using this command. Because GPT disks require a
         specific partition layout, creating Microsoft Reserved partitions could
         cause the disk to become unreadable. On GPT disks that are used to boot
-        LiberNT, the EFI System partition is the first partition on the disk,
+        CompuVerse, the EFI System partition is the first partition on the disk,
         followed by the Microsoft Reserved partition. GPT disks used only for
         data storage do not have an EFI System partition, in which case the
         Microsoft Reserved partition is the first partition.
 
-    LiberNT does not online Microsoft Reserved partitions. You cannot store data
+    CompuVerse does not online Microsoft Reserved partitions. You cannot store data
     on them and you cannot delete them.
 
 Example:
@@ -3007,12 +3007,12 @@ Syntax:  CREATE PARTITION MSR [SIZE=<N>] [OFFSET=<N>] [NOERR]
         Be very careful when using this command. Because GPT disks require a
         specific partition layout, creating Microsoft Reserved partitions could
         cause the disk to become unreadable. On GPT disks that are used to boot
-        LiberNT, the EFI System partition is the first partition on the disk,
+        CompuVerse, the EFI System partition is the first partition on the disk,
         followed by the Microsoft Reserved partition. GPT disks used only for
         data storage do not have an EFI System partition, in which case the
         Microsoft Reserved partition is the first partition.
 
-    LiberNT does not online Microsoft Reserved partitions. You cannot store data
+    CompuVerse does not online Microsoft Reserved partitions. You cannot store data
     on them and you cannot delete them.
 
 Example:
@@ -3046,12 +3046,12 @@ Syntax:  CREATE PARTITION MSR [SIZE=<N>] [OFFSET=<N>] [NOERR]
         Be very careful when using this command. Because GPT disks require a
         specific partition layout, creating Microsoft Reserved partitions could
         cause the disk to become unreadable. On GPT disks that are used to boot
-        LiberNT, the EFI System partition is the first partition on the disk,
+        CompuVerse, the EFI System partition is the first partition on the disk,
         followed by the Microsoft Reserved partition. GPT disks used only for
         data storage do not have an EFI System partition, in which case the
         Microsoft Reserved partition is the first partition.
 
-    LiberNT does not online Microsoft Reserved partitions. You cannot store data
+    CompuVerse does not online Microsoft Reserved partitions. You cannot store data
     on them and you cannot delete them.
 
 Example:
@@ -3085,12 +3085,12 @@ Syntax:  CREATE PARTITION MSR [SIZE=<N>] [OFFSET=<N>] [NOERR]
         Be very careful when using this command. Because GPT disks require a
         specific partition layout, creating Microsoft Reserved partitions could
         cause the disk to become unreadable. On GPT disks that are used to boot
-        LiberNT, the EFI System partition is the first partition on the disk,
+        CompuVerse, the EFI System partition is the first partition on the disk,
         followed by the Microsoft Reserved partition. GPT disks used only for
         data storage do not have an EFI System partition, in which case the
         Microsoft Reserved partition is the first partition.
 
-    LiberNT does not online Microsoft Reserved partitions. You cannot store data
+    CompuVerse does not online Microsoft Reserved partitions. You cannot store data
     on them and you cannot delete them.
 
 Example:
@@ -3124,12 +3124,12 @@ Syntax:  CREATE PARTITION MSR [SIZE=<N>] [OFFSET=<N>] [NOERR]
         Be very careful when using this command. Because GPT disks require a
         specific partition layout, creating Microsoft Reserved partitions could
         cause the disk to become unreadable. On GPT disks that are used to boot
-        LiberNT, the EFI System partition is the first partition on the disk,
+        CompuVerse, the EFI System partition is the first partition on the disk,
         followed by the Microsoft Reserved partition. GPT disks used only for
         data storage do not have an EFI System partition, in which case the
         Microsoft Reserved partition is the first partition.
 
-    LiberNT does not online Microsoft Reserved partitions. You cannot store data
+    CompuVerse does not online Microsoft Reserved partitions. You cannot store data
     on them and you cannot delete them.
 
 Example:
@@ -3158,11 +3158,11 @@ Language=Chinese
 
         使用此命令时请务必格外小心。由于 GPT 磁盘需要特定的分区布局，
         创建 Microsoft 保留分区可能会导致磁盘无法读取。在用于启动
-        LiberNT 的 GPT 磁盘上，EFI 系统分区是磁盘上的第一个分区，
+        CompuVerse 的 GPT 磁盘上，EFI 系统分区是磁盘上的第一个分区，
         其次是 Microsoft 保留分区。仅用于数据存储的 GPT 磁盘没有
         EFI 系统分区，在这种情况下，Microsoft 保留分区是第一个分区。
 
-    LiberNT 不会使 Microsoft 保留分区联机。您无法在其中存储数据，
+    CompuVerse 不会使 Microsoft 保留分区联机。您无法在其中存储数据，
     也无法将其删除。
 
 示例：
@@ -3191,12 +3191,12 @@ Language=Taiwanese
 
         使用這個命令時請務必非常小心。因為 GPT 磁碟需要特定的磁碟分割
         配置，建立 Microsoft 保留磁碟分割可能會導致磁碟無法讀取。
-        在用來啟動 LiberNT 的 GPT 磁碟上，EFI 系統磁碟分割是磁碟上的
+        在用來啟動 CompuVerse 的 GPT 磁碟上，EFI 系統磁碟分割是磁碟上的
         第一個磁碟分割，其次是 Microsoft 保留磁碟分割。僅用於資料儲存的
         GPT 磁碟沒有 EFI 系統磁碟分割，在這種情況下，Microsoft 保留
         磁碟分割就是第一個磁碟分割。
 
-    LiberNT 不會讓 Microsoft 保留磁碟分割連線。您無法在其中儲存資料，
+    CompuVerse 不會讓 Microsoft 保留磁碟分割連線。您無法在其中儲存資料，
     也無法將其刪除。
 
 範例：
@@ -5317,7 +5317,7 @@ SymbolicName=MSG_COMMAND_FORMAT
 Severity=Informational
 Facility=System
 Language=English
-    Formats the specified volume for use with LiberNT.
+    Formats the specified volume for use with CompuVerse.
 
 Syntax:  FORMAT [[FS=<FS>] [REVISION=<X.XX>] | RECOMMENDED] [LABEL=<"label">]
                 [UNIT=<N>] [QUICK] [COMPRESS] [OVERRIDE] [DUPLICATE] [NOWAIT]
@@ -5382,7 +5382,7 @@ Examples:
     FORMAT RECOMMENDED OVERRIDE
 .
 Language=German
-    Formatiert das angegebene Volume für die Verwendung mit LiberNT.
+    Formatiert das angegebene Volume für die Verwendung mit CompuVerse.
 
 Syntax:  FORMAT [[FS=<FS>] [REVISION=<X.XX>] | RECOMMENDED] [LABEL=<"label">]
                 [UNIT=<N>] [QUICK] [COMPRESS] [OVERRIDE] [DUPLICATE] [NOWAIT]
@@ -5456,7 +5456,7 @@ Beispiele:
     FORMAT RECOMMENDED OVERRIDE
 .
 Language=Polish
-    Formats the specified volume for use with LiberNT.
+    Formats the specified volume for use with CompuVerse.
 
 Syntax:  FORMAT [[FS=<FS>] [REVISION=<X.XX>] | RECOMMENDED] [LABEL=<"label">]
                 [UNIT=<N>] [QUICK] [COMPRESS] [OVERRIDE] [DUPLICATE] [NOWAIT]
@@ -5521,7 +5521,7 @@ Examples:
     FORMAT RECOMMENDED OVERRIDE
 .
 Language=Portugese
-    Formats the specified volume for use with LiberNT.
+    Formats the specified volume for use with CompuVerse.
 
 Syntax:  FORMAT [[FS=<FS>] [REVISION=<X.XX>] | RECOMMENDED] [LABEL=<"label">]
                 [UNIT=<N>] [QUICK] [COMPRESS] [OVERRIDE] [DUPLICATE] [NOWAIT]
@@ -5586,7 +5586,7 @@ Examples:
     FORMAT RECOMMENDED OVERRIDE
 .
 Language=Romanian
-    Formatează volumul specificat pentru folosire cu LiberNT.
+    Formatează volumul specificat pentru folosire cu CompuVerse.
 
 Sintaxă:  FORMAT [[FS=<FS>] [REVISION=<X.XX>] | RECOMMENDED] [LABEL=<"label">]
                 [UNIT=<N>] [QUICK] [COMPRESS] [OVERRIDE] [DUPLICATE] [NOWAIT]
@@ -5653,7 +5653,7 @@ De exemplu:
     FORMAT RECOMMENDED OVERRIDE
 .
 Language=Russian
-    Formats the specified volume for use with LiberNT.
+    Formats the specified volume for use with CompuVerse.
 
 Syntax:  FORMAT [[FS=<FS>] [REVISION=<X.XX>] | RECOMMENDED] [LABEL=<"label">]
                 [UNIT=<N>] [QUICK] [COMPRESS] [OVERRIDE] [DUPLICATE] [NOWAIT]
@@ -5718,7 +5718,7 @@ Examples:
     FORMAT RECOMMENDED OVERRIDE
 .
 Language=Albanian
-    Formats the specified volume for use with LiberNT.
+    Formats the specified volume for use with CompuVerse.
 
 Syntax:  FORMAT [[FS=<FS>] [REVISION=<X.XX>] | RECOMMENDED] [LABEL=<"label">]
                 [UNIT=<N>] [QUICK] [COMPRESS] [OVERRIDE] [DUPLICATE] [NOWAIT]
@@ -5783,7 +5783,7 @@ Examples:
     FORMAT RECOMMENDED OVERRIDE
 .
 Language=Turkish
-    Formats the specified volume for use with LiberNT.
+    Formats the specified volume for use with CompuVerse.
 
 Syntax:  FORMAT [[FS=<FS>] [REVISION=<X.XX>] | RECOMMENDED] [LABEL=<"label">]
                 [UNIT=<N>] [QUICK] [COMPRESS] [OVERRIDE] [DUPLICATE] [NOWAIT]
@@ -5848,7 +5848,7 @@ Examples:
     FORMAT RECOMMENDED OVERRIDE
 .
 Language=Chinese
-    格式化指定的卷以供 LiberNT 使用。
+    格式化指定的卷以供 CompuVerse 使用。
 
 语法：  FORMAT [[FS=<FS>] [REVISION=<X.XX>] | RECOMMENDED] [LABEL=<"label">]
                 [UNIT=<N>] [QUICK] [COMPRESS] [OVERRIDE] [DUPLICATE] [NOWAIT]
@@ -5903,7 +5903,7 @@ Language=Chinese
     FORMAT RECOMMENDED OVERRIDE
 .
 Language=Taiwanese
-    格式化指定的磁碟區以供 LiberNT 使用。
+    格式化指定的磁碟區以供 CompuVerse 使用。
 
 語法:  FORMAT [[FS=<FS>] [REVISION=<X.XX>] | RECOMMENDED] [LABEL=<"label">]
                 [UNIT=<N>] [QUICK] [COMPRESS] [OVERRIDE] [DUPLICATE] [NOWAIT]
@@ -6922,7 +6922,7 @@ Syntax:  INACTIVE
 
         Your computer might not start without an active partition. Do not mark
         a system or boot partition as inactive unless you are an experienced
-        user with a thorough understanding of LiberNT storage management.
+        user with a thorough understanding of CompuVerse storage management.
 
 Example:
 
@@ -6947,7 +6947,7 @@ Syntax:  INACTIVE
         Möglicherweise kann der Computer nicht gestartet werden, wenn es
         keine aktive Partition gibt. Markieren Sie eine System- oder
         Startpartition nur dann als inaktiv, wenn Sie ein erfahrener
-        Benutzer und mit der LiberNT-Speicherverwaltung umfassend vertraut
+        Benutzer und mit der CompuVerse-Speicherverwaltung umfassend vertraut
         sind.
 
 Beispiel:
@@ -6995,7 +6995,7 @@ Syntax:  INACTIVE
 
         Your computer might not start without an active partition. Do not mark
         a system or boot partition as inactive unless you are an experienced
-        user with a thorough understanding of LiberNT storage management.
+        user with a thorough understanding of CompuVerse storage management.
 
 Example:
 
@@ -7020,7 +7020,7 @@ Sintaxă:  INACTIVE
         Calculatorul dumneavoastră ar putea să nu pornească fără o partiție
         activă. Nu marcați o partiție de sistem sau de inițializare ca inactivă
         dacă nu sunteți un utilizator experimentat cu o înțelegere aprofundată
-        a gestionării stocării LiberNT.
+        a gestionării stocării CompuVerse.
 
 De exemplu:
 
@@ -7043,7 +7043,7 @@ Syntax:  INACTIVE
 
         Your computer might not start without an active partition. Do not mark
         a system or boot partition as inactive unless you are an experienced
-        user with a thorough understanding of LiberNT storage management.
+        user with a thorough understanding of CompuVerse storage management.
 
 Example:
 
@@ -7066,7 +7066,7 @@ Syntax:  INACTIVE
 
         Your computer might not start without an active partition. Do not mark
         a system or boot partition as inactive unless you are an experienced
-        user with a thorough understanding of LiberNT storage management.
+        user with a thorough understanding of CompuVerse storage management.
 
 Example:
 
@@ -7089,7 +7089,7 @@ Syntax:  INACTIVE
 
         Your computer might not start without an active partition. Do not mark
         a system or boot partition as inactive unless you are an experienced
-        user with a thorough understanding of LiberNT storage management.
+        user with a thorough understanding of CompuVerse storage management.
 
 Example:
 
@@ -7110,7 +7110,7 @@ Language=Chinese
     注意：
 
         如果没有活动分区，您的计算机可能无法启动。除非您是充分
-        了解 LiberNT 存储管理的经验丰富的用户，否则请勿将系统分区
+        了解 CompuVerse 存储管理的经验丰富的用户，否则请勿将系统分区
         或启动分区标记为非活动。
 
 示例：
@@ -7132,7 +7132,7 @@ Language=Taiwanese
     注意:
 
         如果沒有使用中的磁碟分割，您的電腦將無法啟動。
-        除非您是非常熟悉 LiberNT 存放管理的進階使用者，
+        除非您是非常熟悉 CompuVerse 存放管理的進階使用者，
         否則請勿將系統或開機磁碟分割標示為非使用中。
 
 範例:

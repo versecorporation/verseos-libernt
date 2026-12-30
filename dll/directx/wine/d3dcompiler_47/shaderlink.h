@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT D3D compiler
+ * PROJECT:     CompuVerse D3D compiler
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Shader libraries, function linking graphs and the linker
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

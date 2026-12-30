@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT IF Monitor DLL
+ * PROJECT:     CompuVerse IF Monitor DLL
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The interface context of NetSh
  * COPYRIGHT:   Copyright 2025 Eric Kohl <eric.kohl@reactos.org>

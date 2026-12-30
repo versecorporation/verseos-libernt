@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT win32k
+ * PROJECT:     CompuVerse win32k
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Hand win32k over to a graphics kernel that has no win32k bridge
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

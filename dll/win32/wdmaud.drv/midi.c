@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Multimedia Driver for Kernel Streaming
+ * PROJECT:     CompuVerse Multimedia Driver for Kernel Streaming
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     MIDI output and input
  * COPYRIGHT:   Copyright 2026 LiberNT

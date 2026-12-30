@@ -415,7 +415,7 @@ BEGIN
     80 "Czy na pewno chcesz skasować tę regułę numeru międzymiastowego?"
     81 "Musisz wprowadzić cyfry do wybierania."
     82 "Podana nazwa karty telefonicznej jest już użyta. Proszę wprowadzić nazwę unikalną."
-    83 "LiberNT potrzebuje informacji o lokalizacji z której będziesz dzwonić. Jeżeli anulujesz, bez podania tych informacji, ten program może nie działać poprawnie podczas wybierania. W dodatku niektóre aplikacje ponownie wywołają to okno po naciśnięciu Anuluj\nCzy na pewno chcesz anulować?"
+    83 "CompuVerse potrzebuje informacji o lokalizacji z której będziesz dzwonić. Jeżeli anulujesz, bez podania tych informacji, ten program może nie działać poprawnie podczas wybierania. W dodatku niektóre aplikacje ponownie wywołają to okno po naciśnięciu Anuluj\nCzy na pewno chcesz anulować?"
     84 "Potwierdź Anulowanie"
     85 "Moja Lokalizacja"
     86 "<Żaden usługodawca nie jest dostępny dla celów instalacji>"

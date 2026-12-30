@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Multimedia API
+ * PROJECT:     CompuVerse Multimedia API
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     Move the default device to the front of a wave device map
  * COPYRIGHT:   Copyright 2011 Andrew Eikum for CodeWeavers

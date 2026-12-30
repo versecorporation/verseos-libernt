@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT AppX Deployment Service
+ * PROJECT:     CompuVerse AppX Deployment Service
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     RPC interface of the service
  * COPYRIGHT:   Copyright 2026 LiberNT

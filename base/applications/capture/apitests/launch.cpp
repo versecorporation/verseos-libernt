@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT API tests
+ * PROJECT:     CompuVerse API tests
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Tests for starting Capture and for its keyboard shortcuts
  * COPYRIGHT:   Copyright 2026 LiberNT
@@ -52,7 +52,7 @@ START_TEST(Launch)
     HWND flyout, studio;
     DWORD code = 1;
 
-    ok(FindWindowW(L"LiberNTCaptureHost", NULL) == NULL, "Capture already runs\n");
+    ok(FindWindowW(L"CompuVerseCaptureHost", NULL) == NULL, "Capture already runs\n");
     GetModuleFileNameW(NULL, path, ARRAYSIZE(path));
     if (!Run(path, L"/flyout", &first))
     {
@@ -60,23 +60,23 @@ START_TEST(Launch)
         return;
     }
     ok(WaitForInputIdle(first.hProcess, INFINITE) == 0, "Capture is never idle\n");
-    flyout = FindShown(first.dwProcessId, L"LiberNTCapturePopup");
+    flyout = FindShown(first.dwProcessId, L"CompuVerseCapturePopup");
     ok(flyout != NULL, "There is no flyout\n");
-    ok(FindShown(first.dwProcessId, L"LiberNTCapture") == NULL, "The studio opened as well\n");
+    ok(FindShown(first.dwProcessId, L"CompuVerseCapture") == NULL, "The studio opened as well\n");
 
     ok(Run(path, L"", &second), "The second start failed, error %lu\n", GetLastError());
     WaitForSingleObject(second.hProcess, INFINITE);
     ok(GetExitCodeProcess(second.hProcess, &code) && code == 0, "The second start returned %lu\n", code);
     CloseHandle(second.hThread);
     CloseHandle(second.hProcess);
-    studio = FindShown(first.dwProcessId, L"LiberNTCapture");
+    studio = FindShown(first.dwProcessId, L"CompuVerseCapture");
     ok(studio != NULL, "The second start did not open the studio\n");
     if (studio)
     {
         ok((GetWindowLongW(studio, GWL_STYLE) & WS_CAPTION) == WS_CAPTION, "The studio has no system title bar\n");
         SendMessageW(studio, WM_CLOSE, 0, 0);
     }
-    flyout = FindShown(first.dwProcessId, L"LiberNTCapturePopup");
+    flyout = FindShown(first.dwProcessId, L"CompuVerseCapturePopup");
     if (flyout)
         SendMessageW(flyout, WM_CLOSE, 0, 0);
     if (studio || flyout)

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT SetX
+ * PROJECT:     CompuVerse SetX
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Stores environment variables in the registry
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Settings
+ * PROJECT:     CompuVerse Settings
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Chinese (Simplified) resources
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -834,8 +834,8 @@ BEGIN
     IDS_BOOT_ADD_DRIVE_DESC "此设备另一个驱动器上的 CompuVerse 安装"
     IDS_BOOT_COPY_NAME "%s (副本)"
     IDS_BOOT_NAME "启动菜单中的名称"
-    IDS_BOOT_DRIVE_ITEM "%c: 上的 LiberNT"
-    IDS_BOOT_DRIVE_NAME "LiberNT (%c:)"
+    IDS_BOOT_DRIVE_ITEM "%c: 上的 CompuVerse"
+    IDS_BOOT_DRIVE_NAME "CompuVerse (%c:)"
     IDS_BOOT_BACKUP_GROUP "备份"
     IDS_BOOT_EXPORT "备份启动配置"
     IDS_BOOT_EXPORT_DESC "将所有系统和设置保存到文件"

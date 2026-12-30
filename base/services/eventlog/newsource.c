@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Event Log Service
+ * PROJECT:     CompuVerse Event Log Service
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Find event sources and logs registered after the service started
  * COPYRIGHT:   Copyright 2026 LiberNT

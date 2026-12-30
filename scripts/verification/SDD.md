@@ -1,8 +1,8 @@
-# Software design document — LiberNT validation on Windows 11 and LiberNT
+# Software design document — CompuVerse validation on Windows 11 and CompuVerse
 
 ## Purpose
 
-Find reproducible correctness and reliability defects in LiberNT applications, DLLs, drivers and OS services. Start a workload on LiberNT directly whenever its dependencies load. Run the identical binary on Windows 11 for comparison. Use Windows-only diagnostics on compatible LiberNT components in a separate Windows 11 VM. Keep the two kinds of evidence distinct.
+Find reproducible correctness and reliability defects in CompuVerse applications, DLLs, drivers and OS services. Start a workload on CompuVerse directly whenever its dependencies load. Run the identical binary on Windows 11 for comparison. Use Windows-only diagnostics on compatible CompuVerse components in a separate Windows 11 VM. Keep the two kinds of evidence distinct.
 
 ## Required user interface for all ten tools
 
@@ -27,7 +27,7 @@ For individual launches use the following values with `run --tool TOOL --profile
 
 Use the documented [HLK automation interfaces](https://learn.microsoft.com/en-us/windows-hardware/test/hlk/developer/hlk-api-overview) or [HLK Automation Tool](https://learn.microsoft.com/en-us/windows-hardware/test/hlk/user/hlk-automation-tool) on the controller. Opening Studio or finding its executable does not satisfy the HLK profile. Record the controller project, machine pool, client, target ID, selected tests and run identifiers. Flag tests requiring physical intervention explicitly. Never silently omit them.
 
-The suite must enumerate all ten tools before dispatch. Resolve each profile on its actual execution machine. Permit direct LiberNT jobs when supported, with explicit Windows reference and paired runs where applicable. A Windows fallback cannot count as LiberNT coverage. Require explicit configuration for disruptive operations, isolation and recovery. Report missing prerequisites and continue independent jobs. Resume interrupted multi-phase runs from verified checkpoints without repeating the write phase. Return per-profile JSON and a human-readable summary with commands, versions, target, timing, outcome, reason and artifact paths. A full suite exits zero only when all requested checks pass.
+The suite must enumerate all ten tools before dispatch. Resolve each profile on its actual execution machine. Permit direct CompuVerse jobs when supported, with explicit Windows reference and paired runs where applicable. A Windows fallback cannot count as CompuVerse coverage. Require explicit configuration for disruptive operations, isolation and recovery. Report missing prerequisites and continue independent jobs. Resume interrupted multi-phase runs from verified checkpoints without repeating the write phase. Return per-profile JSON and a human-readable summary with commands, versions, target, timing, outcome, reason and artifact paths. A full suite exits zero only when all requested checks pass.
 
 ## Execution model
 
@@ -35,7 +35,7 @@ The developer supplies trusted tools, a target manifest and disposable storage. 
 
 1. Identify the target and dependencies. Record commit, architecture, build type, artifact digest, guest build, tool version and hash, controller, volume format, test vector and timeout. Keep OS, tool and component binaries constant inside a comparison except for the intended variable.
 2. Probe the guest with `query.cmd`. Exercise one small workload. An installed executable with missing imports is an unavailable dependency. Keep the loader error. Never silently substitute the Windows system DLL for the candidate.
-3. For public behavior run Windows 11 reference, unfixed LiberNT and candidate LiberNT. For Windows-only instrumentation run a known-good control, the unfixed component and the candidate in separate copies of the same Windows VM. Accept only drivers built for that architecture and supported device contract. Use mocks or native LiberNT tests for components tied to private kernel interfaces.
+3. For public behavior run Windows 11 reference, unfixed CompuVerse and candidate CompuVerse. For Windows-only instrumentation run a known-good control, the unfixed component and the candidate in separate copies of the same Windows VM. Accept only drivers built for that architecture and supported device contract. Use mocks or native CompuVerse tests for components tied to private kernel interfaces.
 4. Tag every run with an ID. Save immutable manifests alongside logs. The host owns timeout, crash capture, reboot and rollback. The generator emits one job per invocation or a sequential batch through [batch.py](batch.py). The runner coordinates execution, timeouts, result retrieval and multi-phase checkpoints on preconfigured machines. Machine-specific adapters remain responsible for VM power, reboot, rollback and artifact transfer; VM provisioning is a separate task.
 5. Compare observations, reduce a failure to a deterministic regression test and repeat on both revisions. A new failure must be separated from baseline noise. Classify differences in undocumented behavior as observations pending a documented contract.
 
@@ -53,7 +53,7 @@ Scores are engineering priorities. Compatibility is established per workload and
 | 6 | [HLK Device Fundamentals](https://learn.microsoft.com/en-us/windows-hardware/test/hlk/user/hlk-studio) | 9/10 | Windows HLK controller and supported Windows client. Select exact hardware ID, applicable device fundamentals tests and prerequisites. Export project, test IDs, logs, failed tasks and package. Schedule and collect through the controller adapter. |
 | 7 | [ctsTraffic](https://github.com/microsoft/ctsTraffic) | 9/10 | Both. Loopback first, then isolated peer, reverse roles. Record completed connections, network and data errors for each adapter. |
 | 8 | [UMDH](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/using-umdh-to-find-a-user-mode-memory-leak) | 8/10 | Windows 11. Warm up a long-lived process. Compare two snapshots per equal workload, repeat three times with symbols. Inspect persistent growth by call stack. |
-| 9 | [PwrTest](https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/pwrtest-sleep-scenario) | 8/10 | Windows 11. Record supported states, exercise one supported sleep cycle, then repeat and check device functionality. On LiberNT use native power transitions with a recovery controller when available. |
+| 9 | [PwrTest](https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/pwrtest-sleep-scenario) | 8/10 | Windows 11. Record supported states, exercise one supported sleep cycle, then repeat and check device functionality. On CompuVerse use native power transitions with a recovery controller when available. |
 | 10 | [fio](https://fio.readthedocs.io/en/latest/fio_doc.html) | 8/10 | Both. Write and sync a fixed-size test file, reboot, verify the same bytes and checksum. Keep boot IDs, I/O counts and corruption offsets. |
 
 ## Targeted experiments
@@ -74,30 +74,30 @@ Each workstream owns one unique results directory and VM overlay. Run destructiv
 
 ## Decision — reuse Microsoft verifier components before implementing equivalents
 
-**Planning only.** Keep the first working reference in a licensed Windows 11 VM. Evaluate local reuse of complete, unmodified Microsoft user-mode components on an isolated LiberNT test copy where the applicable terms permit it. No Microsoft files, registry exports or packaged Windows images belong in the repository or its build artifacts. This plan authorizes no file transfer, install, reboot or change to a host.
+**Planning only.** Keep the first working reference in a licensed Windows 11 VM. Evaluate local reuse of complete, unmodified Microsoft user-mode components on an isolated CompuVerse test copy where the applicable terms permit it. No Microsoft files, registry exports or packaged Windows images belong in the repository or its build artifacts. This plan authorizes no file transfer, install, reboot or change to a host.
 
 ### Phase A — inventory and reference
 
 1. Record Windows build, target architecture, SDK/WDK and Application Verifier versions. Inventory the registered provider and layer names, installation sources, file versions, signatures and SHA-256 digests. Separate x64 and x86/WoW64. Use documented interfaces and black-box observations only.
 2. Distinguish an unavailable executable on PATH from an absent installation. The Windows 11 26300.9457 probe located `verifier.exe` in System32 and did not locate `appverif.exe` in the kit or PATH. Check installed SDK features and official installation media before identifying anything as missing.
 3. For each proposed component, record its source package, intended destination, applicable license and permission for local use on that destination. Check the specific package terms and redistributable list where provided. Record Windows-only or unresolved components as such. Never infer reuse rights from file availability.
-4. Establish a Windows reference with a small self-testing LiberNT EXE and a distinct EXE exercising a LiberNT DLL. Run without verification, then with Basics. Save loaded paths, layer names, test checks, exit status and verifier evidence. Use a controlled failing fixture with a known diagnostic and a clean fixture. Validate LowRes and Cuzz independently.
+4. Establish a Windows reference with a small self-testing CompuVerse EXE and a distinct EXE exercising a CompuVerse DLL. Run without verification, then with Basics. Save loaded paths, layer names, test checks, exit status and verifier evidence. Use a controlled failing fixture with a known diagnostic and a clean fixture. Validate LowRes and Cuzz independently.
 
 ### Phase B — decide what can move
 
 | Component | Proposed handling | Stop condition or fallback |
 |---|---|---|
 | [Application Verifier](https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/application-verifier-faqs) | First reuse candidate. Prefer the matching SDK installer. If permitted, stage only the required application, engine, provider modules and resources from one matching distribution in a private disposable guest. Record each file and installation requirement individually. | If the loader or provider registration cannot activate a layer, retain the Windows reference and document the missing OS interface. |
-| [Driver Verifier utility](https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/the-verifier-utility) | Keep active driver verification on Windows. The utility configures and reports verifier state. A copied executable cannot supply kernel enforcement. Run only compatible LiberNT test drivers in the Windows guest. | Require an active target and an observed verification event. Never transplant Windows kernel, HAL or boot drivers. Use existing native LiberNT checks for the rest. |
+| [Driver Verifier utility](https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/the-verifier-utility) | Keep active driver verification on Windows. The utility configures and reports verifier state. A copied executable cannot supply kernel enforcement. Run only compatible CompuVerse test drivers in the Windows guest. | Require an active target and an observed verification event. Never transplant Windows kernel, HAL or boot drivers. Use existing native CompuVerse checks for the rest. |
 | UMDH and debugger dependencies | Evaluate a matching permitted Debugging Tools package after Application Verifier. Check symbol resolution and stack capture with a known allocation workload. | Keep analysis on Windows if stack tracing or symbols are unavailable. |
-| PwrTest and HLK | Keep WDK power tooling and the HLK controller/client on supported Windows systems initially. | Compare observable device state and I/O on LiberNT through native tests. Record unsupported sleep states. |
+| PwrTest and HLK | Keep WDK power tooling and the HLK controller/client on supported Windows systems initially. | Compare observable device state and I/O on CompuVerse through native tests. Record unsupported sleep states. |
 
-### Phase C — bounded LiberNT experiment
+### Phase C — bounded CompuVerse experiment
 
-Use a throwaway snapshot, a private staging directory outside the checkout and a known-good recovery disk. Compare three runs of the same harness. First use Windows with the enabled layer, then stock LiberNT, then LiberNT with the permitted staged package. Start with one architecture, one application and one layer. Verify actual module paths, provider activation and the expected diagnostic. Starting a GUI or finding an export is insufficient.
+Use a throwaway snapshot, a private staging directory outside the checkout and a known-good recovery disk. Compare three runs of the same harness. First use Windows with the enabled layer, then stock CompuVerse, then CompuVerse with the permitted staged package. Start with one architecture, one application and one layer. Verify actual module paths, provider activation and the expected diagnostic. Starting a GUI or finding an export is insufficient.
 
-If a dependency is missing, identify its public contract and exact observable failure. Prioritize a small compatibility fix only when it unlocks a measured workload. Do not copy Windows source, disassemble Windows binaries, substitute core system DLLs or import a machine-wide registry snapshot. If the dependency requires unavailable OS internals, keep that test on Windows and continue direct LiberNT workloads independently.
+If a dependency is missing, identify its public contract and exact observable failure. Prioritize a small compatibility fix only when it unlocks a measured workload. Do not copy Windows source, disassemble Windows binaries, substitute core system DLLs or import a machine-wide registry snapshot. If the dependency requires unavailable OS internals, keep that test on Windows and continue direct CompuVerse workloads independently.
 
 ### Phase D — decision record
 
-Maintain a per-build matrix with component, version, architecture, source, permitted-use evidence, target OS, activation proof, positive control, negative control, rollback evidence and disposition. Allowed dispositions are **verified on LiberNT**, **Windows only**, **blocked by dependency**, **permission unresolved** and **not tested**. Re-evaluate on SDK or OS changes. Only after this decision consider automating local provisioning. No implementation of a replacement verifier is scheduled in this phase.
+Maintain a per-build matrix with component, version, architecture, source, permitted-use evidence, target OS, activation proof, positive control, negative control, rollback evidence and disposition. Allowed dispositions are **verified on CompuVerse**, **Windows only**, **blocked by dependency**, **permission unresolved** and **not tested**. Re-evaluate on SDK or OS changes. Only after this decision consider automating local provisioning. No implementation of a replacement verifier is scheduled in this phase.

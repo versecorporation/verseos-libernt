@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Web Browser
+ * PROJECT:     CompuVerse Web Browser
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Russian resources
  * COPYRIGHT:   Copyright 2026 Armen Mkrtchyan <mkrtchyanarmen200@gmail.com>
@@ -35,7 +35,7 @@ BEGIN
     IDS_VIEW_SOURCE "Посмотреть &исходный код страницы\tCtrl+U"
     IDS_COPY_ADDRESS "&Копировать адрес"
     IDS_ABOUT "&О программе"
-    IDS_ABOUT_TEXT "Простой веб-браузер\n\nПоказывает веб-страницы через веб-вью LiberNT: HTML и CSS через litehtml, JavaScript через QuickJS."
+    IDS_ABOUT_TEXT "Простой веб-браузер\n\nПоказывает веб-страницы через веб-вью CompuVerse: HTML и CSS через litehtml, JavaScript через QuickJS."
     IDS_WEB_PAGES "Веб-страницы"
     IDS_SUBMIT "Отправить"
     IDS_NO_SCRIPTS "Эта страница использует скрипты, которые эта сборка браузера не выполняет, поэтому некоторые части страницы могут отсутствовать."

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Cryptographic Services
+ * PROJECT:     CompuVerse Cryptographic Services
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Cryptographic Services service entry points
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

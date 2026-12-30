@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Network Shell
+ * PROJECT:     CompuVerse Network Shell
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Display wireless LAN information
  * COPYRIGHT:   Copyright 2026 Li Pi <lpi@outlook.com>

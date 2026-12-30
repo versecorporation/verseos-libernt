@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT shell
+ * PROJECT:     CompuVerse shell
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Messages between the notification platform and the shell that shows its pop-ups
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

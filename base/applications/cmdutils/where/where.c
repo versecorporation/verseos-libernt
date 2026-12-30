@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT WHERE command
+ * PROJECT:     CompuVerse WHERE command
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Show the location of the files that match a pattern
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

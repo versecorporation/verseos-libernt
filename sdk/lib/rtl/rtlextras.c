@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Runtime Library
+ * PROJECT:     CompuVerse Runtime Library
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Counted string, integer parsing, bitmap, hash table, AVL table, decompression and security descriptor routines
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

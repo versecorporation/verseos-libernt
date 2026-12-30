@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT serial driver
+ * PROJECT:     CompuVerse serial driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Cancel-safe serial requests and absolute read and write deadlines
  * COPYRIGHT:   Copyright 2026 LiberNT

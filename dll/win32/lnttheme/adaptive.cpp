@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Theme Engine
+ * PROJECT:     CompuVerse Theme Engine
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Adaptive glass: backdrop luminance from the wallpaper and the theme's tint for it
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -298,7 +298,7 @@ CollectOccluder(HWND Window, LPARAM Param)
         (GetWindowLongPtrW(Window, GWL_EXSTYLE) & WS_EX_TOOLWINDOW) ||
         (GetClassNameW(Window, Class, _countof(Class)) && !lstrcmpW(Class, L"#32768")) || !GetWindowRect(Window, &Entry.Rect))
         return TRUE;
-    Entry.Luma = Scan->ThemeDark || GetPropW(Window, L"LiberNT.Dwm.ImmersiveDarkMode") ? 0.17 : 0.95;
+    Entry.Luma = Scan->ThemeDark || GetPropW(Window, L"CompuVerse.Dwm.ImmersiveDarkMode") ? 0.17 : 0.95;
     Scan->List->push_back(Entry);
     return TRUE;
 }

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Timeout Utility
+ * PROJECT:     CompuVerse Timeout Utility
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Wait a number of seconds or until a key is pressed
  * COPYRIGHT:   Copyright 2026 LiberNT

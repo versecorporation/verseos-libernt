@@ -1,11 +1,11 @@
-; LiberNT Remote Display Adapter
+; CompuVerse Remote Display Adapter
 
 [Version]
 Signature="$Windows NT$"
 LayoutFile=layout.inf
 Class=Display
 ClassGUID={4D36E968-E325-11CE-BFC1-08002BE10318}
-Provider=%LiberNT%
+Provider=%CompuVerse%
 DriverVer=11/05/2026,1.0.0.0
 
 [DestinationDirs]
@@ -35,7 +35,7 @@ ServiceBinary=%12%\rdpvdd.sys
 LoadOrderGroup=Video
 
 [Strings]
-LiberNT="CompuVerse"
+CompuVerse="CompuVerse"
 StdMfg="(Standard display types)"
 RdpVdd.DeviceDesc="CompuVerse Remote Display Adapter"
 RdpVdd.ServiceDesc="CompuVerse Remote Display Driver"

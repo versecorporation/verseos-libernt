@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT shell32
+ * PROJECT:     CompuVerse shell32
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Load file URL icons through the shell folder's icon handler
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT Build System
+# PROJECT:     CompuVerse Build System
 # LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 # PURPOSE:     Build libcrypto and libssl for the RDP server from the openssl feed
 # COPYRIGHT:   Copyright 2026 mikuta0407 <mikuta0407@mikuta0407.net>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Sudoku
+ * PROJECT:     CompuVerse Sudoku
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Vector drawing on a pixel surface
  * COPYRIGHT:   Copyright 2026 LiberNT

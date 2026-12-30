@@ -1,7 +1,7 @@
 /*
- * PROJECT:     LiberNT Setup
+ * PROJECT:     CompuVerse Setup
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
- * PURPOSE:     Checks for LiberNT updates, downloads and stages them for Setup
+ * PURPOSE:     Checks for CompuVerse updates, downloads and stages them for Setup
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
  */
 
@@ -22,7 +22,7 @@
 #include <debug.h>
 
 #define AGENT_MUTEX             L"Local\\LiberNTUpdateAgent"
-#define AGENT_CLASS             L"LiberNTUpdateAgent"
+#define AGENT_CLASS             L"CompuVerseUpdateAgent"
 #define AGENT_FIRST_DELAY       (10 * 60)
 #define AGENT_INTERVAL          (12 * 60 * 60)
 #define AGENT_TIMER             1
@@ -50,9 +50,9 @@
 #define BOOT_UPDATE_STATE       L"EFI\\LiberNT\\Boot\\update.state"
 #define SETUP_KEY               L"SYSTEM\\Setup"
 #define RUN_KEY                 L"SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run"
-#define COMPLETE_VALUE          L"LiberNTUpdateComplete"
+#define COMPLETE_VALUE          L"CompuVerseUpdateComplete"
 #define COMPLETE_COMMAND        L"lntupdate.exe /complete"
-#define COMPLETE_SECTION        L"LiberNT.Upgrade"
+#define COMPLETE_SECTION        L"CompuVerse.Upgrade"
 #define TEXT_FILE_MAX           (8 * 1024 * 1024)
 #define PM_COMPLETE_STEP        (WM_APP + 7)
 #define PM_COMPLETE_DONE        (WM_APP + 8)

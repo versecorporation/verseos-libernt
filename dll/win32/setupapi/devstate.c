@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Setup API
+ * PROJECT:     CompuVerse Setup API
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Enable, disable and remove a device for every hardware profile
  * COPYRIGHT:   Copyright 2026 LiberNT

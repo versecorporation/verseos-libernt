@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Advanced API
+ * PROJECT:     CompuVerse Advanced API
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Legacy event trace provider enumeration
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

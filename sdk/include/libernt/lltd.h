@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT LLTD
+ * PROJECT:     CompuVerse LLTD
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Link Layer Topology Discovery QoS diagnostics frames ([MS-LLTD] 2.2.3, 2.2.5, 2.2.6)
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

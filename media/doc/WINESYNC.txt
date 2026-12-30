@@ -1,15 +1,15 @@
-# LiberNT Wine porting/syncing reference file
+# CompuVerse Wine porting/syncing reference file
 # Update this file when you port/sync a dll/program from Wine.
 
-LiberNT shares quite a bit of code with the Wine project.
+CompuVerse shares quite a bit of code with the Wine project.
 This document should provide a complete reference for all of the
-locations in the LiberNT source tree where code is shared between the
+locations in the CompuVerse source tree where code is shared between the
 two projects. If you find something is missing from this documentation
 please add it.
 
-If you find that a function in LiberNT is not implemented properly
+If you find that a function in CompuVerse is not implemented properly
 and is based on Wine sources, check the latest Wine sources and see if
-it has been fixed there. If so, sync the fix into LiberNT and record
+it has been fixed there. If so, sync the fix into CompuVerse and record
 the new Wine version here.
 
 The following build tools are shared with Wine.
@@ -43,10 +43,10 @@ sdk/include/psdk/sapi.idl       # Synced to Wine-11.14
 sdk/include/psdk/sapiaut.idl    # Synced to Wine-11.14
 sdk/include/psdk/sapiddk.idl    # Synced to Wine-11.14
 sdk/include/psdk/sperror.h      # Synced to Wine-11.14
-sdk/include/psdk/uianimation.idl # Synced to Wine-11.23 (LiberNT adds UI_ANIMATION_REPEAT_INDEFINITELY)
+sdk/include/psdk/uianimation.idl # Synced to Wine-11.23 (CompuVerse adds UI_ANIMATION_REPEAT_INDEFINITELY)
 sdk/include/psdk/netioapi.h     # Synced to Wine-11.14 (mirrors sdk/include/wine/netioapi.h)
 sdk/include/psdk/winevt.h       # Synced to Wine-11.14
-sdk/include/psdk/wldp.h         # Synced to Wine-11.13-83-ge8781e7c8d0 (LiberNT adds the documented declarations)
+sdk/include/psdk/wldp.h         # Synced to Wine-11.13-83-ge8781e7c8d0 (CompuVerse adds the documented declarations)
 sdk/include/psdk/xact.h         # Synced to Wine-11.14
 sdk/include/psdk/xact2wb.h      # Synced to Wine-11.14
 sdk/include/psdk/xact3.h        # Synced to Wine-11.14
@@ -87,7 +87,7 @@ dll/directx/wine/d3dx11_42      # Synced to Wine-11.14
 dll/directx/wine/d3dx11_43      # Synced to Wine-11.14
 dll/directx/wine/d3dx9_24 => 43 # Synced to Wine-11.23
 dll/directx/wine/d3dxof         # Synced to Wine-11.14
-dll/directx/wine/dcomp          # Synced to Wine-11.14 (LiberNT composition backend)
+dll/directx/wine/dcomp          # Synced to Wine-11.14 (CompuVerse composition backend)
 dll/directx/wine/ddraw          # Synced to Wine-11.14
 dll/directx/wine/ddrawex        # Synced to Wine-11.23
 dll/directx/wine/devenum        # Synced to Wine-11.14
@@ -113,17 +113,17 @@ dll/directx/wine/dpvoice        # Synced to Wine-11.23
 dll/directx/wine/dpwsockx       # Synced to Wine-11.14
 dll/directx/wine/dsdmo          # Synced to Wine-11.14
 dll/directx/wine/dsound         # Synced to Wine-11.14
-dll/directx/wine/colorcnv       # Synced to Wine-11.21 (LiberNT pixel conversion instead of FFmpeg)
+dll/directx/wine/colorcnv       # Synced to Wine-11.21 (CompuVerse pixel conversion instead of FFmpeg)
 dll/directx/wine/dswave         # Synced to Wine-11.14
 dll/directx/wine/dxdiagn        # Synced to Wine-11.14
-dll/directx/wine/mp3dmod        # Synced to Wine-11.21 (LiberNT output framing and IPropertyStore)
+dll/directx/wine/mp3dmod        # Synced to Wine-11.21 (CompuVerse output framing and IPropertyStore)
 dll/directx/wine/msdmo          # Synced to Wine-11.14
-dll/directx/wine/msvproc        # Synced to Wine-11.21 (LiberNT pixel conversion instead of FFmpeg)
+dll/directx/wine/msvproc        # Synced to Wine-11.21 (CompuVerse pixel conversion instead of FFmpeg)
 dll/directx/wine/qcap           # Synced to Wine-11.14
 dll/directx/wine/qedit          # Synced to Wine-11.14
 dll/directx/wine/quartz         # Synced to Wine-11.14
-dll/directx/wine/wined3d        # Synced to Wine-11.14 (LiberNT GLSL fixes under __LIBERNT__)
-dll/directx/wine/winegstreamer  # Synced to Wine-11.14 (LiberNT native parser backend)
+dll/directx/wine/wined3d        # Synced to Wine-11.14 (CompuVerse GLSL fixes under __LIBERNT__)
+dll/directx/wine/winegstreamer  # Synced to Wine-11.14 (CompuVerse native parser backend)
 dll/directx/wine/x3daudio1_0    # Synced to Wine-11.14
 dll/directx/wine/x3daudio1_1    # Synced to Wine-11.14
 dll/directx/wine/x3daudio1_2    # Synced to Wine-11.14
@@ -171,11 +171,11 @@ dll/win32/avifil32            # Synced to Wine-11.14
 dll/win32/concrt140             # Synced to Wine-11.14
 dll/win32/gameinput             # Synced to Wine-11.23
 dll/win32/gamingtcui            # Synced to Wine-11.23
-dll/win32/iyuv_32             # Synced to Wine-11.14 (LiberNT native colorspace backend)
+dll/win32/iyuv_32             # Synced to Wine-11.14 (CompuVerse native colorspace backend)
 dll/win32/bcrypt              # Synced to Wine-11.14
 dll/win32/bcryptprimitives    # Synced to Wine-11.14
 dll/win32/bluetoothapis       # Synced to Wine-11.14
-dll/win32/explorerframe       # Synced to Wine-11.14 browseui (LiberNT shell extensions retained)
+dll/win32/explorerframe       # Synced to Wine-11.14 browseui (CompuVerse shell extensions retained)
 dll/win32/cabinet             # Synced to Wine-11.14
 dll/win32/cfgmgr32            # Synced to Wine-11.14
 dll/win32/clusapi             # Synced to Wine-11.14
@@ -348,7 +348,7 @@ dll/win32/rpcrt4              # Synced to Wine-11.14
 dll/win32/rsabase             # Synced to Wine-11.14
 dll/win32/rsaenh              # Synced to Wine-11.14
 dll/win32/rtworkq             # Synced to Wine-11.23
-dll/win32/sapi                # Synced to Wine-11.14 (LiberNT drops the empty Wine default voice token)
+dll/win32/sapi                # Synced to Wine-11.14 (CompuVerse drops the empty Wine default voice token)
 dll/win32/sccbase             # Synced to Wine-11.14
 dll/win32/schannel            # Synced to Wine-11.14
 dll/win32/scrrun              # Synced to Wine-11.14
@@ -381,7 +381,7 @@ dll/win32/updspapi            # Synced to Wine-11.14
 dll/win32/url                 # Synced to Wine-11.14
 dll/win32/urlmon              # Synced to Wine-11.14
 dll/win32/usp10               # Synced to Wine-11.14
-dll/win32/uxtheme             # Synced to Wine-11.14 (LiberNT native theme hooks and rendering retained; msstyles.c replaced by the LiberNT themefile.c on the lnttheme engine)
+dll/win32/uxtheme             # Synced to Wine-11.14 (CompuVerse native theme hooks and rendering retained; msstyles.c replaced by the CompuVerse themefile.c on the lnttheme engine)
 dll/win32/vbscript            # Synced to Wine-11.14
 dll/win32/vcomp                 # Synced to Wine-11.14
 dll/win32/vcomp100              # Synced to Wine-11.14
@@ -410,7 +410,7 @@ dll/win32/windows.media.devices # Synced to Wine-11.14
 dll/win32/windows.media.mediacontrol # Synced to Wine-11.14
 dll/win32/windows.media.playback.backgroundmediaplayer # Synced to Wine-11.14
 dll/win32/windows.media.playback.mediaplayer # Synced to Wine-11.14
-dll/win32/windows.media.speech # Synced to Wine-11.14 (LiberNT synthesizes through the SAPI voices)
+dll/win32/windows.media.speech # Synced to Wine-11.14 (CompuVerse synthesizes through the SAPI voices)
 dll/win32/windows.networking  # Synced to Wine-11.14
 dll/win32/windows.networking.connectivity # Synced to Wine-11.14
 dll/win32/windows.networking.hostname # Synced to Wine-11.14
@@ -438,7 +438,7 @@ dll/win32/winscard            # Synced to Wine-11.14
 dll/win32/wintrust            # Synced to Wine-11.14
 dll/win32/winusb              # Synced to Wine-11.14
 dll/win32/wintypes            # Synced to Wine-11.14
-dll/win32/winedmo             # Synced to Wine-11.23 (LiberNT native FFmpeg backend)
+dll/win32/winedmo             # Synced to Wine-11.23 (CompuVerse native FFmpeg backend)
 dll/win32/wldap32             # Synced to Wine-11.14
 dll/win32/wmi                 # Synced to Wine-11.14
 dll/win32/wmiutils            # Synced to Wine-11.14
@@ -469,7 +469,7 @@ dll/cpl/joy                   # Synced to Wine-11.14
 win32ss/printing/monitors/localmon/ui/  # Synced to Wine-11.14 (known there as /dlls/localui)
 drivers/network/http                    # Forked from Wine-11.14 (known there as /dlls/http.sys)
 
-LiberNT shares the following programs with Wine.
+CompuVerse shares the following programs with Wine.
 
 base/applications/cmdutils/cscript  # Synced to Wine-11.14
 base/applications/cmdutils/reg      # Synced to Wine-11.14

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Simplified Chinese Pinyin IME
+ * PROJECT:     CompuVerse Simplified Chinese Pinyin IME
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Rank UTF-8 words through the public libime language model API
  * COPYRIGHT:   Copyright 2026 LiberNT

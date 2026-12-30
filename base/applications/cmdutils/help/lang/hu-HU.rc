@@ -14,7 +14,7 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_USAGE "Segítséget nyújt a LiberNT parancsok használatához.\n\n\
+    IDS_USAGE "Segítséget nyújt a CompuVerse parancsok használatához.\n\n\
 HELP [command]\n\n\
   parancs - Segítséget ad ehhez a parancshoz.\n"
     IDS_ASSOC "Manage file name associations."

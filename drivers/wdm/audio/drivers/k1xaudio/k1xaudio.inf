@@ -1,4 +1,4 @@
-; PROJECT:     LiberNT SpacemiT K1 Audio Driver
+; PROJECT:     CompuVerse SpacemiT K1 Audio Driver
 ; LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 ; COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
 
@@ -6,7 +6,7 @@
 Signature="$Windows NT$"
 Class=MEDIA
 ClassGuid={4d36e96c-e325-11ce-bfc1-08002be10318}
-Provider=%LiberNT%
+Provider=%CompuVerse%
 DriverVer=08/28/2026,1.0.0.0
 
 [DestinationDirs]
@@ -14,7 +14,7 @@ DefaultDestDir=12
 K1xAudio.CopyFiles=12
 
 [Manufacturer]
-%LiberNT%=K1xAudioModels,NTRISCV64
+%CompuVerse%=K1xAudioModels,NTRISCV64
 
 [K1xAudioModels.NTRISCV64]
 %K1xAudio.DeviceDesc%=K1xAudio_Install,FDT\spacemit_k1x-audio
@@ -76,7 +76,7 @@ HKR,,FriendlyName,,%K1xAudio.TopologyName%
 k1xaudio.sys=1
 
 [Strings]
-LiberNT="CompuVerse"
+CompuVerse="CompuVerse"
 K1xAudio.DeviceDesc="SpacemiT K1 Audio"
 K1xAudio.ServiceDesc="CompuVerse SpacemiT K1 Audio Driver"
 K1xAudio.WaveName="SpacemiT K1 Audio Wave"

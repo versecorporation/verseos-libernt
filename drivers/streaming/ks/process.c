@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel Streaming
+ * PROJECT:     CompuVerse Kernel Streaming
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Processing control of AVStream filters and pins
  * COPYRIGHT:   Copyright 2026 LiberNT

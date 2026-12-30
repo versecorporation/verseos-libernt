@@ -1,4 +1,4 @@
-# lwext4 in LiberNT
+# lwext4 in CompuVerse
 
 Upstream: https://github.com/gkostka/lwext4, commit 58bcf89a121b72d4fb66334f1693d3b30e4cb9c5.
 

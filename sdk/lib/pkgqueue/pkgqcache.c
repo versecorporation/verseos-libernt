@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT package queue
+ * PROJECT:     CompuVerse package queue
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Download cache shared by the installers: one folder per downloaded file
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Base API
+ * PROJECT:     CompuVerse Base API
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Locale names that are well formed but have no data
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Core Audio
+ * PROJECT:     CompuVerse Core Audio
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Cross-process shared-mode render engine
  * COPYRIGHT:   Copyright 2026 Ahmed Arif <arif.ing@outlook.com>
@@ -845,7 +845,7 @@ open_client_event(DWORD endpoint_index, DWORD process_id, DWORD slot_index, BOOL
     WCHAR name[112];
 
     /* The slot identity survives Reset, which changes the queued-data token. */
-    swprintf(name, ARRAY_SIZE(name), L"%sLiberNT.CoreAudio.Render.%lu.v2.Client.%lu.%lu", reactos_audio_namespace(),
+    swprintf(name, ARRAY_SIZE(name), L"%sCompuVerse.CoreAudio.Render.%lu.v2.Client.%lu.%lu", reactos_audio_namespace(),
              endpoint_index, process_id, slot_index);
     return create ? CreateEventW(reactos_shared_object_security(), FALSE, FALSE, name)
                   : OpenEventW(EVENT_MODIFY_STATE, FALSE, name);
@@ -1411,7 +1411,7 @@ create_local_endpoint(
     if (!get_current_process_start_time(&endpoint->process_start_time))
         ZeroMemory(&endpoint->process_start_time, sizeof(endpoint->process_start_time));
 
-    swprintf(mapping_name, ARRAY_SIZE(mapping_name), L"%sLiberNT.CoreAudio.Render.%lu.v4", reactos_audio_namespace(),
+    swprintf(mapping_name, ARRAY_SIZE(mapping_name), L"%sCompuVerse.CoreAudio.Render.%lu.v4", reactos_audio_namespace(),
              endpoint_index);
     swprintf(mutex_name, ARRAY_SIZE(mutex_name), L"%s.Lock", mapping_name);
     swprintf(wake_name, ARRAY_SIZE(wake_name), L"%s.Wake", mapping_name);
@@ -1513,7 +1513,7 @@ reactos_shared_render_live_format(DWORD endpoint_index, WAVEFORMATEXTENSIBLE *fo
 
     if (!region)
     {
-        swprintf(mapping_name, ARRAY_SIZE(mapping_name), L"%sLiberNT.CoreAudio.Render.%lu.v4", reactos_audio_namespace(),
+        swprintf(mapping_name, ARRAY_SIZE(mapping_name), L"%sCompuVerse.CoreAudio.Render.%lu.v4", reactos_audio_namespace(),
                  endpoint_index);
         swprintf(mutex_name, ARRAY_SIZE(mutex_name), L"%s.Lock", mapping_name);
         mapping = OpenFileMappingW(FILE_MAP_READ, FALSE, mapping_name);

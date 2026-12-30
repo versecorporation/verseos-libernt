@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Kernel CRT
+ * PROJECT:     CompuVerse Kernel CRT
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     The secure routines the kernel exports: string fills, number conversions and bsearch_s
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -280,7 +280,7 @@ bsearch_s(
 
     if (Count == 0)
         return NULL;
-    /* FIXME: on Windows 11 a call with an invalid parameter never returns; LiberNT returns NULL */
+    /* FIXME: on Windows 11 a call with an invalid parameter never returns; CompuVerse returns NULL */
     if (Key == NULL || Base == NULL || Width == 0 || Compare == NULL)
         return NULL;
 

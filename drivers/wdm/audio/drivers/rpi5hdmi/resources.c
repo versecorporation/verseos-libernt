@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Raspberry Pi HDMI Audio
+ * PROJECT:     CompuVerse Raspberry Pi HDMI Audio
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Pi 4 HDMI0 resources from the firmware device tree
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

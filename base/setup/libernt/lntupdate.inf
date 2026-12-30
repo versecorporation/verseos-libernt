@@ -1,5 +1,5 @@
-; Modified by Verse Corporation, 2026-12-30: the upstream LiberNT updater is disabled
-; (Enabled=0) so a CompuVerse installation is never offered a LiberNT replacement image.
+; Modified by Verse Corporation, 2026-12-30: the upstream CompuVerse updater is disabled
+; (Enabled=0) so a CompuVerse installation is never offered a CompuVerse replacement image.
 ; The server value and the updater code path are left unchanged.
 ; LiberNT is Copyright 2026 Ahmed ARIF and contributors, GPL-3.0-or-later (see COPYING).
 [Version]
@@ -8,4 +8,4 @@ Signature = "$Windows NT$"
 [AddReg]
 HKLM,"SOFTWARE\LiberNT\Update","Server",0x00000002,"https://libernt.com/api/update/"
 HKLM,"SOFTWARE\LiberNT\Update","Enabled",0x00010003,0
-HKLM,"SOFTWARE\Microsoft\Windows\CurrentVersion\Run","LiberNTUpdate",0x00020000,"%SystemRoot%\system32\lntupdate.exe /agent"
+HKLM,"SOFTWARE\Microsoft\Windows\CurrentVersion\Run","CompuVerseUpdate",0x00020000,"%SystemRoot%\system32\lntupdate.exe /agent"

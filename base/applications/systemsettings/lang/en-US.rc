@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Settings
+ * PROJECT:     CompuVerse Settings
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     English resources
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -834,8 +834,8 @@ BEGIN
     IDS_BOOT_ADD_DRIVE_DESC "A CompuVerse installation on another drive of this device"
     IDS_BOOT_COPY_NAME "%s (copy)"
     IDS_BOOT_NAME "Name in the boot menu"
-    IDS_BOOT_DRIVE_ITEM "LiberNT on %c:"
-    IDS_BOOT_DRIVE_NAME "LiberNT (%c:)"
+    IDS_BOOT_DRIVE_ITEM "CompuVerse on %c:"
+    IDS_BOOT_DRIVE_NAME "CompuVerse (%c:)"
     IDS_BOOT_BACKUP_GROUP "Backup"
     IDS_BOOT_EXPORT "Back up the boot configuration"
     IDS_BOOT_EXPORT_DESC "Save every system and setting to a file"

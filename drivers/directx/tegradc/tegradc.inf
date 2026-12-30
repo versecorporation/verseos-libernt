@@ -1,4 +1,4 @@
-; PROJECT:     LiberNT Tegra display miniport
+; PROJECT:     CompuVerse Tegra display miniport
 ; LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 ; PURPOSE:     Tegra 3 display driver installation file
 ; COPYRIGHT:   Copyright 2026 LiberNT
@@ -8,7 +8,7 @@ Signature="$Windows NT$"
 LayoutFile=layout.inf
 Class=Display
 ClassGUID={4D36E968-E325-11CE-BFC1-08002BE10318}
-Provider=%LiberNT%
+Provider=%CompuVerse%
 DriverVer=12/19/2026,1.0.0.0
 
 [DestinationDirs]
@@ -16,9 +16,9 @@ DefaultDestDir=12
 Tegradc.Miniport_CopyFiles=12
 
 [Manufacturer]
-%LiberNT%=LiberNT,NTarm
+%CompuVerse%=CompuVerse,NTarm
 
-[LiberNT.NTarm]
+[CompuVerse.NTarm]
 %Tegradc.DeviceDesc%=Tegradc_Install,ACPI\NVDA0105
 
 [Tegradc_Install]
@@ -45,7 +45,7 @@ ServiceBinary=%12%\tegradc.sys
 LoadOrderGroup=Video
 
 [Strings]
-LiberNT="CompuVerse"
+CompuVerse="CompuVerse"
 Tegradc.DeviceDesc="Tegra 3 Display (WDDM)"
 Tegradc.ServiceDesc="CompuVerse Tegra 3 Display Driver"
 REG_MULTI_SZ=0x00010000

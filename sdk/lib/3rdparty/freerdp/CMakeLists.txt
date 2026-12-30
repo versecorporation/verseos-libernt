@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT Build System
+# PROJECT:     CompuVerse Build System
 # LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 # PURPOSE:     Build WinPR, FreeRDP and its server for the RDP server from the freerdp feed
 # COPYRIGHT:   Copyright 2026 mikuta0407 <mikuta0407@mikuta0407.net>

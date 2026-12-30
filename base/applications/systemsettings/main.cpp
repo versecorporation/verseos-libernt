@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Settings
+ * PROJECT:     CompuVerse Settings
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Settings window, navigation, search and page rendering
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -3681,7 +3681,7 @@ private:
             cls.lpfnWndProc = MenuProc;
             cls.hInstance = GetModuleHandleW(NULL);
             cls.hCursor = LoadCursorW(NULL, (LPCWSTR)IDC_ARROW);
-            cls.lpszClassName = L"LiberNTSettingsMenu";
+            cls.lpszClassName = L"CompuVerseSettingsMenu";
             registered = RegisterClassExW(&cls) != 0;
         }
         m_MenuItems.clear();
@@ -3719,7 +3719,7 @@ private:
         m_MenuStart = GetTickCount64();
         NotifySelect(combo, CBN_DROPDOWN);
         m_MenuOwner = combo;
-        m_Menu = CreateWindowExW(WS_EX_LAYERED | WS_EX_TOOLWINDOW | WS_EX_TOPMOST | WS_EX_NOACTIVATE, L"LiberNTSettingsMenu",
+        m_Menu = CreateWindowExW(WS_EX_LAYERED | WS_EX_TOOLWINDOW | WS_EX_TOPMOST | WS_EX_NOACTIVATE, L"CompuVerseSettingsMenu",
                                  L"", WS_POPUP, m_MenuBody.left - m_MenuMargin, m_MenuBody.top - m_MenuMargin,
                                  width + 2 * m_MenuMargin, height + 2 * m_MenuMargin, m_hwnd, NULL,
                                  GetModuleHandleW(NULL), this);
@@ -5654,7 +5654,7 @@ wWinMain(HINSTANCE instance, HINSTANCE previous, LPWSTR commandLine, int showCmd
         LocalFree(argv);
     }
     SetProcessDpiAwarenessContext(DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2);
-    existing = FindWindowW(L"LiberNTSettingsWindow", NULL);
+    existing = FindWindowW(L"CompuVerseSettingsWindow", NULL);
     if (existing)
     {
         COPYDATASTRUCT data = { 1, (DWORD)((lstrlenW(commandLine) + 1) * sizeof(WCHAR)), commandLine };
@@ -5670,7 +5670,7 @@ wWinMain(HINSTANCE instance, HINSTANCE previous, LPWSTR commandLine, int showCmd
     InitCommonControlsEx(&icc);
     if (!Startup())
         return 1;
-    if (!window.Create(L"LiberNTSettingsWindow", Str(IDS_APP_TITLE).c_str(), NULL, 1100, 760, showCmd))
+    if (!window.Create(L"CompuVerseSettingsWindow", Str(IDS_APP_TITLE).c_str(), NULL, 1100, 760, showCmd))
     {
         Shutdown();
         return 1;

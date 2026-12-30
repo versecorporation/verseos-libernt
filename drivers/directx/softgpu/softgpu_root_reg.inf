@@ -1,4 +1,4 @@
-; LiberNT Basic Display fallback (live-image preinstall)
+; CompuVerse Basic Display fallback (live-image preinstall)
 
 [AddReg]
 HKLM,"SYSTEM\CurrentControlSet\Services\BasicDisplay","ErrorControl",0x00010001,0x00000000

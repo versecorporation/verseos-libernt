@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT BCM2711 V3D
+ * PROJECT:     CompuVerse BCM2711 V3D
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Describe the V3D page table levels to dxgkrnl
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

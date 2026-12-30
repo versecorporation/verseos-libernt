@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT ACPI Driver
+ * PROJECT:     CompuVerse ACPI Driver
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Device Check, Bus Check and namespace deletion: expose the devices that appear at run time, remove those that leave
  * COPYRIGHT:   Copyright 2026 LiberNT

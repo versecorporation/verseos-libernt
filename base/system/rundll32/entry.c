@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT rundll32
+ * PROJECT:     CompuVerse rundll32
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Call a DLL entry point on architectures with a single calling convention
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

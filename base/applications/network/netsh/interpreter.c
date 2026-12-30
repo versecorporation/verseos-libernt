@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Network Shell
+ * PROJECT:     CompuVerse Network Shell
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Command interpreter of netsh.exe
  * COPYRIGHT:   Copyright 2023 Eric Kohl <eric.kohl@reactos.org>

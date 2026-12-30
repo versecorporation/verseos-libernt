@@ -10,7 +10,7 @@ LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
 
 STRINGTABLE
 BEGIN
-    IDS_HEADER "\nLiberNT IP 配置\n\n"
+    IDS_HEADER "\nCompuVerse IP 配置\n\n"
     IDS_HOSTNAME            "\t主机名 . . . . . . . . . . . . . . : %hs\n"
     IDS_PRIMARYDNSSUFFIX    "\t主 DNS 后缀 . . . . . . . . . . . : %hs\n"
     IDS_NODETYPEBCAST       "\tNode Type . . . . . . . . . . . . : 广播\n"

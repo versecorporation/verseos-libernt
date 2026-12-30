@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Media Foundation H.264 encoder
+ * PROJECT:     CompuVerse Media Foundation H.264 encoder
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     IMFTransform and ICodecAPI of the H.264 encoder
  * COPYRIGHT:   Copyright 2026 LiberNT

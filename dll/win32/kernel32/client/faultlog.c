@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT System Libraries
+ * PROJECT:     CompuVerse System Libraries
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Debug log entry of an exception that a program does not handle
  * COPYRIGHT:   Copyright 2026 LiberNT

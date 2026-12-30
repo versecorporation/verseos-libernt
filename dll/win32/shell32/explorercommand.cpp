@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Shell
+ * PROJECT:     CompuVerse Shell
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Menu titles of the verbs an IExplorerCommand handler implements
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

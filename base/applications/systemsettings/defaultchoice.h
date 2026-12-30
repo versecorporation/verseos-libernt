@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Settings
+ * PROJECT:     CompuVerse Settings
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Choose the handler of a file extension from Default apps
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

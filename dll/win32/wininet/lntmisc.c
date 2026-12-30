@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT WinINet
+ * PROJECT:     CompuVerse WinINet
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Mixed-charset FTP transfers, security protocol names and debug time
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

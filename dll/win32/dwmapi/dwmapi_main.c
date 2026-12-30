@@ -53,25 +53,25 @@ DWORD_PTR NTAPI NtUserCallTwoParam(DWORD_PTR Param1, DWORD_PTR Param2, DWORD Rou
 #endif
 
 /* Shared with the themed non-client renderer in uxtheme.dll. */
-static const WCHAR immersive_dark_mode_propW[] = L"LiberNT.Dwm.ImmersiveDarkMode";
-static const WCHAR nc_rendering_policy_propW[] = L"LiberNT.Dwm.NcRenderingPolicy";
-static const WCHAR transitions_disabled_propW[] = L"LiberNT.Dwm.TransitionsDisabled";
-static const WCHAR allow_ncpaint_propW[] = L"LiberNT.Dwm.AllowNcPaint";
-static const WCHAR nc_rtl_layout_propW[] = L"LiberNT.Dwm.NcRtlLayout";
-static const WCHAR force_iconic_propW[] = L"LiberNT.Dwm.ForceIconicRepresentation";
-static const WCHAR has_iconic_bitmap_propW[] = L"LiberNT.Dwm.HasIconicBitmap";
-static const WCHAR disallow_peek_propW[] = L"LiberNT.Dwm.DisallowPeek";
-static const WCHAR excluded_from_peek_propW[] = L"LiberNT.Dwm.ExcludedFromPeek";
+static const WCHAR immersive_dark_mode_propW[] = L"CompuVerse.Dwm.ImmersiveDarkMode";
+static const WCHAR nc_rendering_policy_propW[] = L"CompuVerse.Dwm.NcRenderingPolicy";
+static const WCHAR transitions_disabled_propW[] = L"CompuVerse.Dwm.TransitionsDisabled";
+static const WCHAR allow_ncpaint_propW[] = L"CompuVerse.Dwm.AllowNcPaint";
+static const WCHAR nc_rtl_layout_propW[] = L"CompuVerse.Dwm.NcRtlLayout";
+static const WCHAR force_iconic_propW[] = L"CompuVerse.Dwm.ForceIconicRepresentation";
+static const WCHAR has_iconic_bitmap_propW[] = L"CompuVerse.Dwm.HasIconicBitmap";
+static const WCHAR disallow_peek_propW[] = L"CompuVerse.Dwm.DisallowPeek";
+static const WCHAR excluded_from_peek_propW[] = L"CompuVerse.Dwm.ExcludedFromPeek";
 static const WCHAR cloak_propW[] = DWM_PROP_CLOAK;
-static const WCHAR freeze_representation_propW[] = L"LiberNT.Dwm.FreezeRepresentation";
-static const WCHAR passive_update_propW[] = L"LiberNT.Dwm.PassiveUpdateMode";
-static const WCHAR host_backdrop_propW[] = L"LiberNT.Dwm.UseHostBackdropBrush";
-static const WCHAR corner_preference_propW[] = L"LiberNT.Dwm.WindowCornerPreference";
-static const WCHAR border_color_propW[] = L"LiberNT.Dwm.BorderColor";
-static const WCHAR caption_color_propW[] = L"LiberNT.Dwm.CaptionColor";
-static const WCHAR text_color_propW[] = L"LiberNT.Dwm.TextColor";
-static const WCHAR system_backdrop_propW[] = L"LiberNT.Dwm.SystemBackdropType";
-static const WCHAR mica_effect_propW[] = L"LiberNT.Dwm.MicaEffect";
+static const WCHAR freeze_representation_propW[] = L"CompuVerse.Dwm.FreezeRepresentation";
+static const WCHAR passive_update_propW[] = L"CompuVerse.Dwm.PassiveUpdateMode";
+static const WCHAR host_backdrop_propW[] = L"CompuVerse.Dwm.UseHostBackdropBrush";
+static const WCHAR corner_preference_propW[] = L"CompuVerse.Dwm.WindowCornerPreference";
+static const WCHAR border_color_propW[] = L"CompuVerse.Dwm.BorderColor";
+static const WCHAR caption_color_propW[] = L"CompuVerse.Dwm.CaptionColor";
+static const WCHAR text_color_propW[] = L"CompuVerse.Dwm.TextColor";
+static const WCHAR system_backdrop_propW[] = L"CompuVerse.Dwm.SystemBackdropType";
+static const WCHAR mica_effect_propW[] = L"CompuVerse.Dwm.MicaEffect";
 
 static BOOL (WINAPI *dwm_theme_defwndproc)(HWND, UINT, WPARAM, LPARAM, LRESULT *);
 static VOID (WINAPI *dwm_theme_frame_changed)(HWND);

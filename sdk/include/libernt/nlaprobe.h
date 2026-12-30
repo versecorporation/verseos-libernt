@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Network Location Awareness
+ * PROJECT:     CompuVerse Network Location Awareness
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     Internet probe results shared by NlaSvc and the network list manager
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

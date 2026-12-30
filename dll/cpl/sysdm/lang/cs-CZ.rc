@@ -95,7 +95,7 @@ BEGIN
     PUSHBUTTON "&Přejmenovat", IDC_HRDPROFRENAME, 118, 106, 50, 14, WS_DISABLED
     PUSHBUTTON "&Odstranit", IDC_HRDPROFDEL, 173, 106, 50, 14, WS_DISABLED
     GROUPBOX "Výběr hardwarového profilu", IDC_STATIC, 7, 130, 240, 75
-    LTEXT "Při spuštění systému LiberNT:", IDC_STATIC, 14, 142, 210, 8
+    LTEXT "Při spuštění systému CompuVerse:", IDC_STATIC, 14, 142, 210, 8
     AUTORADIOBUTTON "Č&ekat, dokud nebude vybrán hardwarový profil", IDC_HRDPROFWAIT, 14, 158, 133, 8, WS_GROUP
     AUTORADIOBUTTON "&Zvolit první profil, pokud nebude žádný zvolen během", IDC_HRDPROFSELECT, 14, 173, 190, 8
     LTEXT "vteřin", IDC_STATIC, 65, 187, 35, 8
