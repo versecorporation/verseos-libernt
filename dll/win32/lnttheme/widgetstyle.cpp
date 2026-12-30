@@ -677,8 +677,11 @@ LntThemeGetWidgetPartColor(HLNTWIDGETSTYLE Style, const LNT_MSSTYLES_PART *Part,
     {
         if (!Style->Breeze || Entry.Control != "frameborder")
             return S_FALSE;
-        *Color = ToColorRef(Mix(Style->Palette.Title[Entry.State == "inactive" ? 1 : 0],
-                                Style->Palette.Roles[BreezeGroupActive][BreezeText], Style->Palette.FrameContrast));
+        /* VerseOS: the window outline is a neutral grey, the way Windows 11 draws it, not the
+           accent colour the title bar can carry. The active window gets the brighter of the two. */
+        *Color = ToColorRef(Mix(Style->Palette.Roles[BreezeGroupActive][BreezeWindow],
+                                Style->Palette.Roles[BreezeGroupActive][BreezeWindowText],
+                                Entry.State == "inactive" ? 0.30 : 0.42));
         return S_OK;
     }
     if (!Style->Breeze)
