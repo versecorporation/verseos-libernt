@@ -17,32 +17,46 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 TARGET = "dll/win32/shell32/res/icons/30.ico"
 
 
-def mask(size, ss=8):
-    S = size * ss
-    im = Image.new("L", (S, S), 0)
+def badge(size):
+    """Side of the arrow badge in icon pixels: a quarter of the icon, the way Windows
+    draws the shortcut overlay (about 4 px on a 16 px icon, 8 on 32, 12 on 48)."""
+    return max(4, int(round(size * 0.25)))
+
+
+def mask(b, ss=8):
+    """The arrow, drawn inside a b x b badge at ss times that size."""
+    B = b * ss
+    im = Image.new("L", (B, B), 0)
     d = ImageDraw.Draw(im)
-    tip = (0.68 * S, 0.22 * S); tail = (0.18 * S, 0.70 * S)
+    tip = (0.74 * B, 0.16 * B); tail = (0.14 * B, 0.76 * B)
     dx, dy = tip[0] - tail[0], tip[1] - tail[1]
     L = math.hypot(dx, dy); ux, uy = dx / L, dy / L; px, py = -uy, ux
-    w = 0.105 * S
+    w = 0.135 * B
     shaft = [(tail[0] + px * w, tail[1] + py * w), (tip[0] + px * w * 0.6, tip[1] + py * w * 0.6),
              (tip[0] - px * w * 0.6, tip[1] - py * w * 0.6), (tail[0] - px * w, tail[1] - py * w)]
-    hw = 0.255 * S; base = (tip[0] - ux * 0.28 * S, tip[1] - uy * 0.28 * S)
+    hw = 0.30 * B; base = (tip[0] - ux * 0.26 * B, tip[1] - uy * 0.26 * B)
     head = [(tip[0], tip[1]), (base[0] + px * hw, base[1] + py * hw), (base[0] - px * hw, base[1] - py * hw)]
     d.polygon(shaft, fill=255); d.polygon(head, fill=255)
     return im
 
 
 def build(size):
-    S = size * 8
-    m = mask(size)
-    ring = m.filter(ImageFilter.MaxFilter(23))
-    out = Image.new("RGBA", (S, S), (0, 0, 0, 0))
-    dark = Image.new("RGBA", (S, S), (24, 24, 24, 255)); dark.putalpha(ring)
-    white = Image.new("RGBA", (S, S), (255, 255, 255, 255)); white.putalpha(m)
-    out = Image.alpha_composite(out, dark)
-    out = Image.alpha_composite(out, white)
-    return out.resize((size, size), Image.LANCZOS)
+    b = badge(size)
+    ss = 8
+    B = b * ss
+    m = mask(b, ss)
+    edge = max(1, int(round(b * 0.14))) * ss
+    ring = m.filter(ImageFilter.MaxFilter(2 * edge + 1))
+    arrow = Image.new("RGBA", (B, B), (0, 0, 0, 0))
+    dark = Image.new("RGBA", (B, B), (24, 24, 24, 255)); dark.putalpha(ring)
+    white = Image.new("RGBA", (B, B), (255, 255, 255, 255)); white.putalpha(m)
+    arrow = Image.alpha_composite(arrow, dark)
+    arrow = Image.alpha_composite(arrow, white)
+    arrow = arrow.resize((b, b), Image.LANCZOS)
+
+    out = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    out.paste(arrow, (0, size - b), arrow)
+    return out
 
 
 def frames_of(path):
