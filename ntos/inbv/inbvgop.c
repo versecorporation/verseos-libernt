@@ -138,9 +138,9 @@ static BOOLEAN InbvGopQueryInfo(PLOADER_PARAMETER_FRAMEBUFFER FbInfo);
 #define INBV_SPINNER_CX         512
 #define INBV_SPINNER_CY         430
 #define INBV_SPINNER_FRAME_MS   70
-#define INBV_SPINNER_BG_RED     5
-#define INBV_SPINNER_BG_GREEN   10
-#define INBV_SPINNER_BG_BLUE    28
+#define INBV_SPINNER_BG_RED     0
+#define INBV_SPINNER_BG_GREEN   0
+#define INBV_SPINNER_BG_BLUE    0
 
 static const SHORT InbvSpinnerCos[INBV_SPINNER_STEPS] =
 {
