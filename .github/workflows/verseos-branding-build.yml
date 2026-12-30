@@ -94,6 +94,18 @@ jobs:
         python3 -m pip install --quiet --user pillow
         python3 tools/branding/apply-win11-icons.py --pack /tmp/win11 --real /tmp/real11 --apply
 
+    # Firefox is not in this repository either: the build downloads Mozilla's own win32
+    # release, unpacks it, and the image installs the unpacked tree into Program Files.
+    # 52.9 ESR is the newest ESR that starts on this kernel (see tools/branding/FIREFOX.md).
+    - name: Fetch Firefox
+      run: |
+        curl -fsSL -o /tmp/firefox.exe "https://archive.mozilla.org/pub/firefox/releases/52.9.0esr/win32/en-US/Firefox%20Setup%2052.9.0esr.exe"
+        mkdir -p /tmp/firefox
+        7z x -y -o/tmp/firefox /tmp/firefox.exe > /dev/null
+        if [ -d /tmp/firefox/core ]; then cp -a /tmp/firefox/core/. /tmp/firefox/ && rm -rf /tmp/firefox/core; fi
+        test -f /tmp/firefox/firefox.exe
+        echo "FIREFOX_DIR=/tmp/firefox" >> "$GITHUB_ENV"
+
     - name: Install host build tools
       run: |
         # The runner image lists Microsoft's package repository, which can refuse access; the build needs nothing from it.
