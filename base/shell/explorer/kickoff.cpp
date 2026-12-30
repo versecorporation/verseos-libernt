@@ -27,6 +27,8 @@ enum KOHIT
     KOH_TAB,
     KOH_LEAVE,
     KOH_OVERFLOW,
+    KOH_RAIL,
+    KOH_RAILPOWER,
     KOH_SCROLLBAR
 };
 
@@ -280,6 +282,11 @@ public:
     RECT m_rcFooter;
     RECT m_rcTabs[2];
     RECT m_rcOverflow;
+    RECT m_rcRail;
+    RECT m_rcRailUser;
+    RECT m_rcRailItem[3];
+    RECT m_rcRailPower;
+    INT m_RailW;
     BOOL m_bCollapseButtons;
     BOOL m_bCollapseOverflow;
 
@@ -652,7 +659,8 @@ public:
         while (m_GridRows > 1 && m_GridRows * m_Cell > (rcWork.bottom - rcWork.top) * 7 / 10)
             m_GridRows--;
 
-        m_HeaderH = max(m_SearchH, m_ToolH) + m_Pad.Top + m_Pad.Bottom + m_Dialog.Bottom;
+        m_RailW = max(Sc(40), Sc(22) + 2 * Small);
+        m_HeaderH = 0;
         m_FooterH = 2 * Small + m_LeaveH + 2 * Small;
     }
 
@@ -921,6 +929,40 @@ public:
         }
     }
 
+    /* Windows 10 style: the whole menu sits to the right of a narrow rail that carries the user, the
+       places and the power control down the far left edge. */
+    VOID LayoutRail()
+    {
+        INT IconSm = Sc(22), Pad = (m_RailW - IconSm) / 2, Top, Bottom;
+
+        m_Size.cx += m_RailW;
+        ShiftLayout(m_RailW);
+        SetRect(&m_rcRail, 0, 0, m_RailW, m_Size.cy);
+        Top = m_Dialog.Top + Pad;
+        SetRect(&m_rcRailUser, Pad, Top, Pad + IconSm, Top + IconSm);
+        Bottom = m_rcBody.bottom - Pad;
+        SetRect(&m_rcRailPower, Pad, Bottom - IconSm, Pad + IconSm, Bottom);
+        Bottom = m_rcRailPower.top - Sc(8);
+        for (INT i = 2; i >= 0; i--)
+        {
+            SetRect(&m_rcRailItem[i], Pad, Bottom - IconSm, Pad + IconSm, Bottom);
+            Bottom -= IconSm + Sc(8);
+        }
+    }
+
+    VOID ShiftLayout(INT dx)
+    {
+        RECT *Rects[] = { &m_rcHeader, &m_rcAvatar, &m_rcName, &m_rcSearch, &m_rcConfigure, &m_rcPin, &m_rcBody,
+                          &m_rcSide, &m_rcLine, &m_rcContent, &m_rcFooter, &m_rcTabs[0], &m_rcTabs[1],
+                          &m_rcOverflow };
+
+        for (SIZE_T i = 0; i < _countof(Rects); i++)
+        {
+            Rects[i]->left += dx;
+            Rects[i]->right += dx;
+        }
+    }
+
     VOID Layout()
     {
         INT Small = Sc(4), Spacing = m_Pad.Left, ContentW, X0, X1, Y, LayoutH, LayoutTop, SideBarW, InitialSideH;
@@ -966,6 +1008,7 @@ public:
         hdc = GetDC();
         LayoutLeave(hdc);
         ReleaseDC(hdc);
+        LayoutRail();
         if (!m_Query.IsEmpty())
         {
             m_rcSide.right = m_rcSide.left;
@@ -980,6 +1023,8 @@ public:
                            (m_rcSearch.right - m_LineEdit.Right) - (m_rcSearch.left + m_LineEdit.Left + Sc(8) +
                                                                     KoRoundedIconSize(m_FontH)),
                            m_FontH, SWP_NOZORDER | SWP_NOACTIVATE);
+            if (!m_HeaderH)
+                ::ShowWindow(m_hwndEdit, SW_HIDE);
         }
     }
 
@@ -1114,7 +1159,7 @@ public:
         DrawGlyph(hdc, Glyph, (rc.left + rc.right - IconSm) / 2, (rc.top + rc.bottom - IconSm) / 2, IconSm, Ink);
     }
 
-    VOID DrawAvatar(HDC hdc, COLORREF Back, COLORREF Ink)
+    VOID DrawAvatar(HDC hdc, const RECT &rcIn, COLORREF Back, COLORREF Ink)
     {
         static const COLORREF Palette[] = { RGB(0xe9, 0x3a, 0x9a), RGB(0xe9, 0x3d, 0x58), RGB(0xe9, 0x64, 0x3a),
                                             RGB(0xef, 0x97, 0x3c), RGB(0xe8, 0xcb, 0x2d), RGB(0xb6, 0xe5, 0x21),
@@ -1122,7 +1167,7 @@ public:
                                             RGB(0x3d, 0xae, 0xe9), RGB(0xb8, 0x75, 0xdc), RGB(0x92, 0x6e, 0xe4) };
         PCWSTR pszName = m_Data.UserName ? m_Data.UserName : L"";
         COLORREF Accent;
-        RECT rc = m_rcAvatar;
+        RECT rc = rcIn;
         WCHAR Initial[2] = { 0, 0 };
 
         Accent = Palette[KoNameHash(pszName) % (_countof(Palette) - 1)];
@@ -1131,7 +1176,7 @@ public:
             InflateRect(&rc, 1, 1);
             ShellFrame::FillRoundSmooth(hdc, rc, (float)(rc.right - rc.left) / 2.0f,
                                         Color(LntColorSetSelection, LntBackgroundNormal));
-            rc = m_rcAvatar;
+            rc = rcIn;
         }
         ShellFrame::FillRoundSmooth(hdc, rc, (float)(rc.right - rc.left) / 2.0f, Accent);
         InflateRect(&rc, -1, -1);
@@ -1144,15 +1189,54 @@ public:
         UNREFERENCED_PARAMETER(Ink);
     }
 
+    VOID DrawRail(HDC hdc)
+    {
+        static const PCWSTR Glyphs[] = { L"folder_20_regular", L"image_20_regular", L"settings_20_regular" };
+        COLORREF Back = Color(LntColorSetWindow, LntBackgroundNormal), Ink = Color(LntColorSetWindow, LntForegroundNormal);
+        INT IconSm = Sc(22);
+        RECT rc;
+
+        for (INT i = 0; i < 3; i++)
+        {
+            rc = m_rcRailItem[i];
+            if (m_HotKind == KOH_RAIL && m_HotIndex == i && m_ToolHover)
+                DrawFrame(hdc, rc, L"widgets/button", m_ToolHover, LntColorSetButton);
+            DrawGlyph(hdc, Glyphs[i], rc.left, rc.top, IconSm, Ink);
+        }
+        rc = m_rcRailPower;
+        if (m_HotKind == KOH_RAILPOWER && m_ToolHover)
+            DrawFrame(hdc, rc, L"widgets/button", m_ToolHover, LntColorSetButton);
+        DrawGlyph(hdc, L"power_20_regular", rc.left, rc.top, IconSm, Ink);
+        DrawAvatar(hdc, m_rcRailUser, Back, Ink);
+    }
+
+    VOID OpenRailPlace(INT Index)
+    {
+        WCHAR szPath[MAX_PATH];
+        INT csidl = Index == 0 ? CSIDL_PERSONAL : CSIDL_MYPICTURES;
+
+        if (!m_bPinned)
+            Hide();
+        if (Index == 2)
+        {
+            StartMenu2_Execute(NULL, L"ms-settings:");
+            return;
+        }
+        if (SUCCEEDED(SHGetFolderPathW(NULL, csidl, NULL, SHGFP_TYPE_CURRENT, szPath)))
+            StartMenu2_Execute(L"open", szPath);
+    }
+
     VOID DrawHeader(HDC hdc)
     {
         COLORREF Back = Color(LntColorSetHeader, LntBackgroundNormal), Ink = Color(LntColorSetHeader, LntForegroundNormal);
         INT LabelIcon = KoRoundedIconSize(m_FontH);
         RECT rc;
 
+        if (!m_HeaderH)
+            return;
         if (m_Engine->HasFrame(m_Style, L"widgets/plasmoidheading", L"header") == S_OK)
             DrawFrame(hdc, m_rcHeader, L"widgets/plasmoidheading", L"header", LntColorSetHeader, 255, HeadingBorders());
-        DrawAvatar(hdc, Back, Ink);
+        DrawAvatar(hdc, m_rcAvatar, Back, Ink);
         if (m_HotKind == KOH_NAME)
         {
             WCHAR szInfo[MAX_PATH], szHost[MAX_COMPUTERNAME_LENGTH + 1];
@@ -1353,6 +1437,7 @@ public:
         HRGN hClip;
 
         SetBkMode(hdc, TRANSPARENT);
+        DrawRail(hdc);
         DrawHeader(hdc);
         ShellPlasmaPrintChildren(m_hWnd, hdc, Color(LntColorSetView, LntForegroundNormal));
         if (m_Query.IsEmpty())
@@ -1468,6 +1553,26 @@ public:
     {
         *Kind = KOH_NONE;
         *Index = -1;
+        if (PtInRect(&m_rcRail, pt))
+        {
+            if (PtInRect(&m_rcRailUser, pt))
+                *Kind = KOH_AVATAR;
+            else if (PtInRect(&m_rcRailPower, pt))
+                *Kind = KOH_RAILPOWER;
+            else
+            {
+                for (INT i = 0; i < 3; i++)
+                {
+                    if (PtInRect(&m_rcRailItem[i], pt))
+                    {
+                        *Kind = KOH_RAIL;
+                        *Index = i;
+                        break;
+                    }
+                }
+            }
+            return;
+        }
         if (PtInRect(&m_rcAvatar, pt))
             *Kind = KOH_AVATAR;
         else if (PtInRect(&m_rcName, pt))
@@ -1765,6 +1870,12 @@ public:
                 StartMenu2_DoPowerCommand(m_hwndTray, Cmd);
                 break;
             }
+            case KOH_RAIL:
+                OpenRailPlace(Index);
+                break;
+            case KOH_RAILPOWER:
+                ShowSessionMenu();
+                break;
             case KOH_OVERFLOW:
                 ShowSessionMenu();
                 break;
