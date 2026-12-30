@@ -9,6 +9,11 @@
  * REACTOS_STR_INTERNAL_NAME
  * REACTOS_STR_ORIGINAL_FILENAME
  *
+ *
+ * Modifications for VerseOS: Copyright 2026 Verse Corporation.
+ * Change notice 2026-12-30: the product name default became "VerseOS Operating System",
+ * the company name default became "Verse Corporation", and the copyright line names
+ * Verse Corporation for these modifications. Upstream LiberNT terms are unchanged.
  */
 
 #include "winver.h"
@@ -17,11 +22,11 @@
 #include <ntverp.h>
 
 /* Define some defaults (shouldn't be overwritten by applications) */
-#define REACTOS_DEFAULT_STR_COMPANY_NAME    "LiberNT Project"
+#define REACTOS_DEFAULT_STR_COMPANY_NAME    "Verse Corporation"
 #define REACTOS_DEFAULT_STR_DESCRIPTION     "LiberNT Core Component"
 #define REACTOS_DEFAULT_STR_INTERNAL_NAME   ""
-#define REACTOS_DEFAULT_STR_LEGAL_COPYRIGHT "(C) 1996-" COPYRIGHT_YEAR " ReactOS and LiberNT contributors"
-#define REACTOS_DEFAULT_STR_PRODUCT_NAME    "LiberNT Operating System"
+#define REACTOS_DEFAULT_STR_LEGAL_COPYRIGHT "(C) 1996-" COPYRIGHT_YEAR " ReactOS and LiberNT contributors; modifications (C) 2026 Verse Corporation"
+#define REACTOS_DEFAULT_STR_PRODUCT_NAME    "VerseOS Operating System"
 
 /* Set defaults for everything, unless overridden */
 #ifndef REACTOS_FILEVERSION
