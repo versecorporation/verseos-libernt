@@ -42,9 +42,12 @@
 #define INBV_LOGO_BAR_LENGTH        7000
 #define INBV_LOGO_LOOP_CYCLE_MS     2500
 #define INBV_LOGO_MAX_RECTS         8
-#define INBV_LOGO_RED               0xE0
-#define INBV_LOGO_GREEN             0xE0
-#define INBV_LOGO_BLUE              0xE0
+/* VerseOS: the boot progress shape used to draw in bright white over the wordmark. The artwork
+   is now a full screen splash, so it draws in the splash background colour and stays invisible
+   instead of landing on top of the mark as a bright blob. */
+#define INBV_LOGO_RED               0x03
+#define INBV_LOGO_GREEN             0x07
+#define INBV_LOGO_BLUE              0x11
 
 typedef struct _INBV_GOP_RECT
 {
