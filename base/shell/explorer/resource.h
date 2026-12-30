@@ -375,6 +375,8 @@
 #define IDS_SM2_MOVELEFT                   1000
 #define IDS_SM2_MOVERIGHT                  1001
 #define IDS_SM2_UNINSTALL                  1002
+#define IDS_SM2_DEFAULTS                   1003
+#define IDS_SM2_HELP                       1004
 
 /*******************************************************************************\
 |*                              Control Resources                              *|

@@ -958,6 +958,8 @@ SM2ExecRightCmd(int nCmd)
 #ifdef REMOTE_ASSISTANCE
         case SM2C_ASSIST:    StartMenu2_Execute(NULL, L"netassist.exe"); break;
 #endif
+        case SM2C_DEFAULTS:  StartMenu2_Execute(NULL, L"control.exe"); break;
+        case SM2C_HELP:      StartMenu2_Execute(NULL, L"winhlp32.exe"); break;
     }
 }
 
@@ -969,15 +971,16 @@ struct SM2RIGHTDEF
 
 static const SM2RIGHTDEF g_SM2RightDefs[] =
 {
+    /* Windows 7 Places order, top to bottom. */
     { IDS_SM2_DOCUMENTS,       SM2C_DOCUMENTS },
     { IDS_SM2_PICTURES,        SM2C_PICTURES },
     { IDS_SM2_MUSIC,           SM2C_MUSIC },
-    { 0,                       SM2C_GAP },
     { IDS_SM2_GAMES,           SM2C_GAMES },
     { IDS_SM2_COMPUTER,        SM2C_COMPUTER },
-    { 0,                       SM2C_GAP },
     { IDS_SM2_SETTINGS,        SM2C_CONTROL },
     { IDS_SM2_DEVICES,         SM2C_PRINTERS },
+    { IDS_SM2_DEFAULTS,        SM2C_DEFAULTS },
+    { IDS_SM2_HELP,            SM2C_HELP },
 #ifdef REMOTE_ASSISTANCE
     { IDS_SM2_ASSIST,          SM2C_ASSIST },
 #endif
