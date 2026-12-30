@@ -1,0 +1,11 @@
+#include <windef.h>
+#include <winuser.h>
+
+#include "resource.h"
+
+#define REACTOS_STR_FILE_DESCRIPTION  "CompuVerse Recovery CD tools launcher"
+#define REACTOS_STR_INTERNAL_NAME     "cvtools"
+#define REACTOS_STR_ORIGINAL_FILENAME "cvtools.exe"
+#include <libernt/version.rc>
+
+IDI_CVTOOLS ICON "res/cvtools.ico"
