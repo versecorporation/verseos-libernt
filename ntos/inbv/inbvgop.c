@@ -110,9 +110,19 @@ static KEVENT  g_LogoStop;
 static KEVENT  g_LogoDone;
 static BOOLEAN g_LogoReady = FALSE;
 
+/* VerseOS: the boot artwork is a full screen splash, so the old status band and progress shape
+   would paint black rectangles across it. Both stay off when the artwork fills the screen. */
+static BOOLEAN
+InbvGopSplashIsFullScreen(VOID)
+{
+    return g_Logo.Width != 0 && g_Status.Width != 0 && g_Logo.Width >= g_Status.Width;
+}
+
 static VOID
 InbvGopFillStatusBand(VOID)
 {
+    if (InbvGopSplashIsFullScreen())
+        return;
     VidSolidColorFill(0, g_Status.Top, g_Status.Width - 1, g_Status.Top + g_Status.Height - 1, BV_COLOR_BLACK);
 }
 
@@ -374,6 +384,9 @@ InbvGopLogoRasterize(
     const INBV_LOGO_STATE *S = &g_Logo;
     INBV_LOGO_RECT Rects[4];
     ULONG Arm;
+
+    if (InbvGopSplashIsFullScreen())
+        return;
 
     for (Arm = 0; Arm < 2; Arm++)
     {
