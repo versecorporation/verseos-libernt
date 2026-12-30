@@ -1,3 +1,5 @@
+; Modified by Verse Corporation, 2026-12-30: product name changed from LiberNT to VerseOS.
+; LiberNT is Copyright 2026 Ahmed ARIF and contributors, licensed GPL-3.0-or-later (see COPYING).
 [Version]
 Signature = "$Windows NT$"
 ;Signature = "$ReactOS$"
@@ -15,7 +17,7 @@ Windows = "\"
 "Windows\system32\applaunch.exe" = 1
 "Windows\unattend.inf" = 1
 
-; A file listed here keeps its installed copy when Setup upgrades LiberNT,
+; A file listed here keeps its installed copy when Setup upgrades VerseOS,
 ; and is copied only when it is missing.
 [SystemTrees.Preserve]
 "Windows\system.ini" = 1
@@ -535,7 +537,7 @@ system32\diagdata.exe
 DiagnosticData,dir
 
 [Strings]
-cdname      = "LiberNT Installation Media"
-productname = "LiberNT"
+cdname      = "VerseOS Installation Media"
+productname = "VerseOS"
 
 ; EOF
