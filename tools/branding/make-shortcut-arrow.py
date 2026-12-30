@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Draw the shortcut overlay arrow that Windows 11 shows on a shortcut icon.
+"""Draw the shortcut overlay arrow that Windows 7 shows on a shortcut icon.
 
 The Windows 11 icon set this project uses (arnav-kr/windows-11-icons) carries imageres
 icons only, and the shortcut overlay is not one of them: Windows draws it from its own
 shell resources, which that set does not include. So the arrow is drawn here instead,
-to the shape Windows 11 uses: a slim white arrow pointing up and to the right, with a
-thin dark border, sitting in the lower left of the icon square.
+to the shape Windows 7 uses: a short, chunky white arrow pointing up and to the right
+with a solid dark outline, sitting in the lower left of the icon square.
 
 Run with --apply to write it into the shell's shortcut icon resource at the sizes that
 resource already declares.
@@ -21,13 +21,13 @@ def mask(size, ss=8):
     S = size * ss
     im = Image.new("L", (S, S), 0)
     d = ImageDraw.Draw(im)
-    tip = (0.70 * S, 0.16 * S); tail = (0.14 * S, 0.72 * S)
+    tip = (0.68 * S, 0.22 * S); tail = (0.18 * S, 0.70 * S)
     dx, dy = tip[0] - tail[0], tip[1] - tail[1]
     L = math.hypot(dx, dy); ux, uy = dx / L, dy / L; px, py = -uy, ux
-    w = 0.085 * S
+    w = 0.105 * S
     shaft = [(tail[0] + px * w, tail[1] + py * w), (tip[0] + px * w * 0.6, tip[1] + py * w * 0.6),
              (tip[0] - px * w * 0.6, tip[1] - py * w * 0.6), (tail[0] - px * w, tail[1] - py * w)]
-    hw = 0.20 * S; base = (tip[0] - ux * 0.24 * S, tip[1] - uy * 0.24 * S)
+    hw = 0.255 * S; base = (tip[0] - ux * 0.28 * S, tip[1] - uy * 0.28 * S)
     head = [(tip[0], tip[1]), (base[0] + px * hw, base[1] + py * hw), (base[0] - px * hw, base[1] - py * hw)]
     d.polygon(shaft, fill=255); d.polygon(head, fill=255)
     return im
@@ -36,7 +36,7 @@ def mask(size, ss=8):
 def build(size):
     S = size * 8
     m = mask(size)
-    ring = m.filter(ImageFilter.MaxFilter(15))
+    ring = m.filter(ImageFilter.MaxFilter(23))
     out = Image.new("RGBA", (S, S), (0, 0, 0, 0))
     dark = Image.new("RGBA", (S, S), (24, 24, 24, 255)); dark.putalpha(ring)
     white = Image.new("RGBA", (S, S), (255, 255, 255, 255)); white.putalpha(m)
