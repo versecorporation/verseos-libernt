@@ -12,6 +12,10 @@ on:
         description: Build every architecture as Release, sign the amd64 images with SignPath and upload the images, for a build to publish
         type: boolean
         default: false
+      with_tools:
+        description: Build the full-size CompuVerse Recovery CD with the Hiren's and DLC tools payload on it
+        type: boolean
+        default: false
 
 # Every master push has its own group: a shared one refuses a push once 100 runs wait in it
 concurrency:
@@ -189,6 +193,93 @@ jobs:
         echo "IMAGE_TARGETS=$TARGETS" >> "$GITHUB_ENV"
         ninja -C ${{steps.configure.outputs.outdir}} $TARGETS -k0
 
+    # The tools payload is fetched only by the full-size build, and only after the system has
+    # compiled, so a build that fails to compile never pays for the 12 GB of downloads.
+    - name: Fetch the tools payload
+      if: ${{ inputs.with_tools && matrix.compiler == 'clang' && matrix.arch == 'amd64' && matrix.build == 'release' }}
+      run: |
+        set -e
+        mkdir -p "$RUNNER_TEMP/payload"
+        cd "$RUNNER_TEMP"
+        echo "free space before the payload:"; df -h / | tail -1
+
+        curl -fL --retry 3 --retry-delay 10 --retry-all-errors -o hbcd.iso \
+            https://www.hirensbootcd.org/files/HBCD_PE_x64_v2.0.3.iso
+        HBCD=$(stat -c%s hbcd.iso)
+        echo "Hiren's BootCD PE image: $HBCD bytes"
+        [ "$HBCD" = "4728356864" ] || { echo "Hiren's image is not the size the payload was built from"; exit 1; }
+        7z x -y -o"$RUNNER_TEMP/payload/hirens" hbcd.iso -xr'!sources' -xr'!efi' -xr'!boot' > /dev/null
+        rm -f hbcd.iso
+
+        curl -fL --retry 3 --retry-delay 10 --retry-all-errors -o dlc.iso \
+            https://archive.org/download/dlc-boot-2025/DLC_BOOT_2025.iso
+        DLC=$(stat -c%s dlc.iso)
+        echo "DLC Boot image: $DLC bytes"
+        [ "$DLC" = "7392368640" ] || { echo "DLC image is not the size the payload was built from"; exit 1; }
+        mkdir -p "$RUNNER_TEMP/dlcx"
+        7z x -y -o"$RUNNER_TEMP/dlcx" dlc.iso 'DLC1/Programs/Windows/*' 'DLC1/Tools/*' > /dev/null
+        rm -f dlc.iso
+        mv "$RUNNER_TEMP/dlcx/DLC1" "$RUNNER_TEMP/payload/DLC"
+
+        echo "payload on disk:"; du -sh "$RUNNER_TEMP/payload"/*; df -h / | tail -1
+
+    - name: Put the tools payload on the disc
+      if: ${{ inputs.with_tools && matrix.compiler == 'clang' && matrix.arch == 'amd64' && matrix.build == 'release' }}
+      run: |
+        set -e
+        . "$HOME/.local/opt/rosbe/rosbe-env.sh"
+        OUT=${{steps.configure.outputs.outdir}}
+        PAYLOAD="$RUNNER_TEMP/payload"
+
+        # One record per runnable tool, taken from what is actually in the payload.
+        python3 tools/mk-tools-ini.py --payload "$PAYLOAD" --out "$PAYLOAD/TOOLS.INI"
+
+        # The disc is the system image mkisofs already produced, plus the payload, plus the manifest.
+        LIST="$RUNNER_TEMP/bootcd-with-tools.lst"
+        cp "$OUT/image/bootcd.effective.lst" "$LIST"
+        printf 'TOOLS/TOOLS.INI=%s\n' "$PAYLOAD/TOOLS.INI" >> "$LIST"
+        ( cd "$PAYLOAD" && find HIRENS DLC -type f -print0 ) | \
+            while IFS= read -r -d '' f; do printf 'TOOLS/%s=%s\n' "$f" "$PAYLOAD/$f" >> "$LIST"; done
+        echo "path list entries: $(wc -l < "$LIST")"
+
+        # Take the mkisofs command line the build itself uses, and point it at the bigger list.
+        CMD=$(ninja -C "$OUT" -t commands liberntiso | grep -F 'mkisofs' | grep -F -- '-path-list' | tail -1)
+        echo "base command: $CMD"
+        CMD=$(printf '%s' "$CMD" | sed \
+            -e "s#-o [^ ]*CompuVerse\.iso#-o $OUT/CompuVerse-Tools.iso#" \
+            -e "s#-path-list [^ ]*#-path-list $LIST#")
+        echo "tools command: $CMD"
+        rm -f "$OUT/CompuVerse-Tools.iso"
+        eval "$CMD"
+
+        # Verify the result before it goes anywhere: size, a readable ISO, and the tools inside it.
+        ls -l "$OUT/CompuVerse-Tools.iso"
+        python3 - "$OUT/CompuVerse-Tools.iso" <<'PYCHECK'
+        import struct, sys
+        path = sys.argv[1]
+        size = __import__('os').path.getsize(path)
+        with open(path, 'rb') as f:
+            f.seek(16 * 2048)
+            pvd = f.read(2048)
+            f.seek(17 * 2048)
+            term = f.read(2048)
+        if pvd[1:6] != b'CD001':
+            print('not an ISO 9660 image'); sys.exit(1)
+        blocks = struct.unpack_from('<I', pvd, 80)[0]
+        if blocks * 2048 != size:
+            print('volume says %d bytes, file is %d' % (blocks * 2048, size)); sys.exit(1)
+        print('ISO 9660 volume: %d bytes, %d blocks' % (blocks * 2048, blocks))
+        PYCHECK
+
+        7z l "$OUT/CompuVerse-Tools.iso" | grep -E 'TOOLS.(TOOLS.INI|HIRENS|DLC)' | head -10
+        HIRENS=$(7z l "$OUT/CompuVerse-Tools.iso" | grep -c 'TOOLS.HIRENS' || true)
+        DLC=$(7z l "$OUT/CompuVerse-Tools.iso" | grep -c 'TOOLS.DLC' || true)
+        echo "entries listed: HIRENS=$HIRENS DLC=$DLC"
+        [ "$HIRENS" -gt 100 ] && [ "$DLC" -gt 100 ] || { echo "the payload is not in the image"; exit 1; }
+
+        rm -rf "$PAYLOAD"
+        df -h / | tail -1
+
     - name: Collect the files to sign
       if: ${{ env.SIGNPATH == 'true' }}
       run: find ${{steps.configure.outputs.outdir}} -name '*.effective.lst' -print0 | xargs -0 python3 sdk/tools/codesign_image.py --export "$RUNNER_TEMP/unsigned" --root ${{steps.configure.outputs.outdir}}
@@ -286,13 +377,19 @@ jobs:
 
     - name: Name the CD image
       if: ${{ env.LIVE_CD == 'true' && env.BUILD_TYPE != 'debug' }}
-      run: ln -f ${{steps.configure.outputs.outdir}}/LiberNT.iso ${{steps.configure.outputs.outdir}}/LiberNT-${{steps.images.outputs.tag}}.iso
+      run: |
+        cd ${{steps.configure.outputs.outdir}}
+        IMAGE=CompuVerse.iso
+        [ -f CompuVerse-Tools.iso ] && IMAGE=CompuVerse-Tools.iso
+        echo "image=$IMAGE" >> "$GITHUB_ENV"
+        ln -f "$IMAGE" "CompuVerse-${{steps.images.outputs.tag}}.iso"
+        ls -l "CompuVerse-${{steps.images.outputs.tag}}.iso"
 
     - name: Upload the CD image
       if: ${{ env.LIVE_CD == 'true' && env.BUILD_TYPE != 'debug' && env.CCACHE_SEED != 'true' }}
       uses: actions/upload-artifact@v7
       with:
-        path: ${{steps.configure.outputs.outdir}}/LiberNT-${{steps.images.outputs.tag}}.iso
+        path: ${{steps.configure.outputs.outdir}}/CompuVerse-${{steps.images.outputs.tag}}.iso
         archive: false
 
     # The CI server tests the Debug disk image of every architecture; the website's browser demo runs the i386 Release one

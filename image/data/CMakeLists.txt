@@ -250,3 +250,12 @@ add_livecd_shortcut("Notepad"
     WORKDIR "${envvar_homedrive}${envvar_homepath}"
     DESTINATION "${dir_startmenu_accessories}")
 
+# CompuVerse Tools: the launcher for the payload this disc carries. It finds the
+# TOOLS folder by looking for TOOLS.INI on every drive, so no drive letter is
+# baked into this shortcut and the same image works from a USB stick or a drive
+# mounted under any letter.
+add_livecd_shortcut("CompuVerse Tools"
+    "shell:system\\cvtools.exe" ICON_INDEX 0
+    WORKDIR "${envvar_homedrive}${envvar_homepath}"
+    DESTINATION "${dir_allusers_desktop}" "${dir_startmenu_programs}")
+
