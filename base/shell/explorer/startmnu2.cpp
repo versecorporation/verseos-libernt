@@ -3627,8 +3627,11 @@ public:
                 m_dxSlide = Sc(16);
                 break;
             default:
-                x = AlignedLeft(&mi.rcMonitor, Align, w, gap);
-                y = rcTray.top - h - gap;
+                /* Windows 7 placement: the panel opens directly above the Start button and sits on
+                   the top edge of the work area, so it never hangs off the screen corner. */
+                x = Align == LntPanelAlignCenter ? AlignedLeft(&mi.rcMonitor, Align, w, gap)
+                                                 : prcBtn->left;
+                y = mi.rcWork.bottom - h - gap;
                 m_dySlide = Sc(16);
                 break;
         }
