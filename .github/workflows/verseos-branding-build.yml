@@ -96,10 +96,11 @@ jobs:
 
     # Firefox is not in this repository either: the build downloads Mozilla's own win32
     # release, unpacks it, and the image installs the unpacked tree into Program Files.
-    # 52.9 ESR is the newest ESR that starts on this kernel (see tools/branding/FIREFOX.md).
+    # 115 ESR is the newest release that starts on this kernel; the current 162 does not open a
+    # window (see tools/branding/FIREFOX.md).
     - name: Fetch Firefox
       run: |
-        curl -fsSL -o /tmp/firefox.exe "https://archive.mozilla.org/pub/firefox/releases/52.9.0esr/win32/en-US/Firefox%20Setup%2052.9.0esr.exe"
+        curl -fsSL -o /tmp/firefox.exe "https://archive.mozilla.org/pub/firefox/releases/115.47.0esr/win32/en-US/Firefox%20Setup%20115.47.0esr.exe"
         mkdir -p /tmp/firefox
         7z x -y -o/tmp/firefox /tmp/firefox.exe > /dev/null
         if [ -d /tmp/firefox/core ]; then cp -a /tmp/firefox/core/. /tmp/firefox/ && rm -rf /tmp/firefox/core; fi
