@@ -1,3 +1,4 @@
+// VerseOS branding 2026-12-30 (second pass): the desktop and shell icons are Fluent now, rebuild.
 #include "resource.h"
 
 IDI_XML_FILE ICON "res/128.ico"
