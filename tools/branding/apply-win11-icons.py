@@ -22,27 +22,27 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 
 # target .ico -> pack file name (matched case-insensitively anywhere in the pack)
 MAP = {
-    # desktop and shell
-    "dll/win32/shell32/res/icons/4.ico": "folder.ico",
+    # desktop and shell: these come from the real Windows 11 set, by imageres id
+    "dll/win32/shell32/res/icons/4.ico": ("arnav", 3),
     "dll/win32/shell32/res/icons/5.ico": "explorer.ico",
-    "dll/win32/shell32/res/icons/9.ico": "drive.ico",
-    "dll/win32/shell32/res/icons/16.ico": "computerchip.ico",
-    "dll/win32/shell32/res/icons/18.ico": "network.ico",
-    "dll/win32/shell32/res/icons/32.ico": "recyclebinempty.ico",
-    "dll/win32/shell32/res/icons/33.ico": "recyclebinfull.ico",
-    "dll/win32/shell32/res/icons/35.ico": "desktop.ico",
-    "dll/win32/shell32/res/icons/44.ico": "favorites.ico",
-    "dll/win32/shell32/res/icons/137.ico": "controlpanel.ico",
+    "dll/win32/shell32/res/icons/9.ico": ("arnav", 28),
+    "dll/win32/shell32/res/icons/16.ico": ("arnav", 109),
+    "dll/win32/shell32/res/icons/18.ico": ("arnav", 25),
+    "dll/win32/shell32/res/icons/32.ico": ("arnav", 54),
+    "dll/win32/shell32/res/icons/33.ico": ("arnav", 55),
+    "dll/win32/shell32/res/icons/35.ico": ("arnav", 120),
+    "dll/win32/shell32/res/icons/44.ico": ("arnav", 115),
+    "dll/win32/shell32/res/icons/137.ico": ("arnav", 27),
     "base/setup/libernt/res/libernt.ico": "setup.ico",
-    "dll/win32/shell32/res/icons/152.ico": "text.ico",
-    "dll/win32/shell32/res/icons/173.ico": "favorites.ico",
-    "dll/win32/shell32/res/icons/235.ico": "documents.ico",
-    "dll/win32/shell32/res/icons/236.ico": "pictures.ico",
-    "dll/win32/shell32/res/icons/237.ico": "music.ico",
-    "dll/win32/shell32/res/icons/238.ico": "videos.ico",
+    "dll/win32/shell32/res/icons/152.ico": ("arnav", 19),
+    "dll/win32/shell32/res/icons/173.ico": ("arnav", 115),
+    "dll/win32/shell32/res/icons/235.ico": ("arnav", 190),
+    "dll/win32/shell32/res/icons/236.ico": ("arnav", 113),
+    "dll/win32/shell32/res/icons/237.ico": ("arnav", 108),
+    "dll/win32/shell32/res/icons/238.ico": ("arnav", 189),
     "dll/win32/shell32/res/icons/512.ico": "edge.ico",
-    "dll/win32/shell32/res/icons/downloads.ico": "downloads.ico",
-    "dll/win32/windows.storage/res/usersfiles.ico": "user.ico",
+    "dll/win32/shell32/res/icons/downloads.ico": ("arnav", 184),
+    "dll/win32/windows.storage/res/usersfiles.ico": ("arnav", 123),
     # control panel applets
     "dll/cpl/main/resources/keyboard.ico": "keyboard.ico",
     "dll/cpl/input/resources/keyboard.ico": "keyboard.ico",
@@ -119,14 +119,21 @@ def write_ico(path, frames):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--pack", required=True)
+    ap.add_argument("--pack", required=True, help="directory of the fan pack, for applications")
+    ap.add_argument("--real", help="directory of the real Windows 11 imageres set, for the shell")
     ap.add_argument("--apply", action="store_true")
     a = ap.parse_args()
     idx = index_pack(a.pack)
+    real = index_pack(a.real) if a.real else {}
     done = missing_src = missing_dst = 0
     for rel, name in sorted(MAP.items()):
         dst = os.path.join(REPO, rel)
-        src = idx.get(name.lower())
+        if isinstance(name, tuple):          # ("arnav", <imageres id>)
+            src = real.get("imageres_%d.ico" % name[1])
+            if src:
+                name = "imageres_%d.ico" % name[1]
+        else:
+            src = idx.get(name.lower())
         if not os.path.exists(dst):
             print("missing target", rel)
             missing_dst += 1
