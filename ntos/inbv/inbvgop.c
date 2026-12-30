@@ -20,10 +20,12 @@
 #ifndef BI_BITFIELDS
 #define BI_BITFIELDS 3
 #endif
-#define INBV_WORDMARK_SCALE_NUM     2
-#define INBV_WORDMARK_SCALE_DEN     5
-#define INBV_WORDMARK_TOP_VPOS      0.08f
-#define INBV_WORDMARK_BGRT_SAFE_TOP 0.35f
+/* VerseOS: the boot artwork is a full screen splash, not a small wordmark, so it is drawn
+   at its own size, from the top of the screen, and allowed to reach the edges. */
+#define INBV_WORDMARK_SCALE_NUM     1
+#define INBV_WORDMARK_SCALE_DEN     1
+#define INBV_WORDMARK_TOP_VPOS      0.0f
+#define INBV_WORDMARK_BGRT_SAFE_TOP 1.0f
 #define INBV_CENTERMARK_VPOS        0.625f
 
 #define INBV_LOGO_FRAME_MS          15
@@ -265,7 +267,7 @@ InbvGopComputeWordmarkRect(
      * Preserve the logo aspect ratio if an extreme configured scale would
      * overlap the display edge or the firmware-logo safe area.
      */
-    MaxWidth = max((ScreenWidth * 9) / 10, 1UL);
+    MaxWidth = max(ScreenWidth, 1UL);
     SafeBottom = max((ULONG)(ScreenHeight * INBV_WORDMARK_BGRT_SAFE_TOP), 1UL);
     if (DstWidth > MaxWidth)
     {
