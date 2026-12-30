@@ -362,7 +362,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_ACCOUNTTITLE "幫部電腦改名同建立你嘅帳戶"
-    IDS_CONFIGURE_SYSTEM "設定緊 LiberNT..."
+    IDS_CONFIGURE_SYSTEM "設定緊 VerseOS..."
     IDS_CONFIG_FOLDERS "建立緊系統同個人資料夾"
     IDS_CONFIG_DEVICES "安裝緊裝置類別"
     IDS_CONFIG_NETWORK "安裝緊網絡通訊協定"

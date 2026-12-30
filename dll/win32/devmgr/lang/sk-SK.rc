@@ -97,7 +97,7 @@ BEGIN
     IDS_DEV_PHANTOM_RESOLUTION "To fix this problem, reconnect this hardware device to the computer."
     IDS_DEV_SYSTEM_SHUTDOWN "VerseOS cannot gain access to this hardware device because the operating system is in the process of shutting down."
     IDS_DEV_HELD_FOR_EJECT "VerseOS cannot use this hardware device because it has been prepared for safe removal, but it has not been removed from the computer"
-    IDS_DEV_DRIVER_BLOCKED "The software for this device has been blocked from starting because it is known to have problems with LiberNT. Contact the hardware vendor for a new driver."
+    IDS_DEV_DRIVER_BLOCKED "The software for this device has been blocked from starting because it is known to have problems with VerseOS. Contact the hardware vendor for a new driver."
     IDS_DEV_REGISTRY_TOO_LARGE "VerseOS cannot start new hardware devices because the system hive is too large (exceeds the Registry Size Limit)."
     IDS_DEV_SETPROPERTIES_FAILED "VerseOS wasn't able to change the settings of this device."
 END

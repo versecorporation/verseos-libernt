@@ -75,7 +75,7 @@ BEGIN
     4 "Zmiana nazwy komputera"
     5 "Grupa Robocza:"
     6 "Domena:"
-    7 "Nazwa domeny ""%1"" nie odpowiada internetowym specyfikacjom DNS (Domain Name Service), mimo że jest dozwoloną nazwą LiberNT. Musisz użyć serwera VerseOS DNS dla nazw niestandardowych."
+    7 "Nazwa domeny ""%1"" nie odpowiada internetowym specyfikacjom DNS (Domain Name Service), mimo że jest dozwoloną nazwą VerseOS. Musisz użyć serwera VerseOS DNS dla nazw niestandardowych."
     8 "Nazwa domeny ""%1"" nie jest poprawnie sformatowana. Kropki (.) są używane do oddzielenia domen. Nazwa każdej domeny jest ograniczona do 63 znaków. Przykład: domena-1.libernt.com."
     10 "Nowa nazwa komputera ""%1"" jest za długa. Nazwa nie może być dłuższa niż 63 znaków."
     11 "Wprowadzona nowa nazwa komputera nie jest sformatowana poprawnie. Standardowe nazwy mogą zawierać litery (a-z, A-Z), cyfry (0-9), i łączniki (-), ale nie mogą zawierać spacji ani kropek (.). Nazwa nie może składać się wyłącznie z cyfr."

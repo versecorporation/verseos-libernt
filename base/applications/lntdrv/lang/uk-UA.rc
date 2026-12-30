@@ -77,7 +77,7 @@ BEGIN
     IDS_FINISH "&Готово"
     IDS_DEVICES_TITLE "Драйвери для цього ПК"
     IDS_DEVICES_SUBTITLE "Пристрої без драйвера або зі стороннім драйвером, для яких є новіший драйвер у каталозі Microsoft Update. Позначте ті, які потрібно встановити."
-    IDS_ABOUT_MENU "&Про Інсталятор драйверів LiberNT..."
+    IDS_ABOUT_MENU "&Про Інсталятор драйверів VerseOS..."
     IDS_ABOUT_TEXT "Інсталятор драйверів LiberNT\nCopyright (C) 2026 Ahmed ARIF\nПоширюється за ліцензією GNU General Public License версії 3 або пізнішої.\n\nДрайвери завантажуються з Windows Update і каталогу Microsoft Update — служб корпорації Майкрософт.\nWindows Update, Microsoft Update Catalog: Copyright (c) Microsoft Corporation. Усі права захищено.\nКожен пакет драйвера належить його видавцеві й підпорядковується його ліцензійним умовам."
     IDS_INSTALL_TITLE "Установлення драйверів"
     IDS_DONE_TITLE "Готово"

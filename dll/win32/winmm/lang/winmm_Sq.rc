@@ -68,7 +68,7 @@ MCIERR_MISSING_PARAMETER, 	"Komanda e përcaktuar kërkon një parametër. Ju lu
 MCIERR_UNSUPPORTED_FUNCTION, 	"Pajisja MCI që ju jeni duke përdorur nuk ka mbështetjen e komandës së specifikuar."
 MCIERR_FILE_NOT_FOUND, 		"Nuk mund të gjeni skedarin e specifikuar. Sigurohuni që rruga dhe emri dokumentit janë të sakta."
 MCIERR_DEVICE_NOT_READY, 	"Drejtuesi i pjesës nuk është i gatshëm."
-MCIERR_INTERNAL, 		"Një problem i ndodhur në inicializimin e MCI. Provoni të rifilloni LiberNT."
+MCIERR_INTERNAL, 		"Një problem i ndodhur në inicializimin e MCI. Provoni të rifilloni VerseOS."
 MCIERR_DRIVER, 			"Ka një problem me drejtuesin e pajisjes. Drejtuesi ka mbyllur. Gabim, nuk mund të hyni."
 MCIERR_CANNOT_USE_ALL, 		"Nuk mund të përdorni 'të gjithë' si emer të pajisjes me komandën e specifikuar."
 MCIERR_MULTIPLE, 		"Gabimet ndodhen në më shumë se një pajisje. Specifikoni çdo komandën dhe pajisje veçmas për të përcaktuar se cilat pajisje shkaktuan gabim"

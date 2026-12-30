@@ -96,7 +96,7 @@ BEGIN
     IDS_DEV_PHANTOM_RESOLUTION "To fix this problem, reconnect this hardware device to the computer."
     IDS_DEV_SYSTEM_SHUTDOWN "VerseOS nuk mund të kenë akses në këtë pajisje elektronike për shkak se sistemi operativ është në proces mbyllje."
     IDS_DEV_HELD_FOR_EJECT "VerseOS nuk mund të përdorë këtë pajisje elektronike për shkak se ajo është përgatitur për heqje të sigurt, por ajo nuk është hequr nga kompjuteri"
-    IDS_DEV_DRIVER_BLOCKED "Programi për këtë pajisje është bllokuar nga fillimi për shkak se ajo është e njohur që të ketë probleme me LiberNT. Kontaktoni shitësin e pjesës elektronike për komandues të ri."
+    IDS_DEV_DRIVER_BLOCKED "Programi për këtë pajisje është bllokuar nga fillimi për shkak se ajo është e njohur që të ketë probleme me VerseOS. Kontaktoni shitësin e pjesës elektronike për komandues të ri."
     IDS_DEV_REGISTRY_TOO_LARGE "VerseOS nuk mund të fillojë pajisje të reja elektronike për shkak se kosherja e sistemit është shumë e madhe (e kalon Limitin e Masës Registrit."
     IDS_DEV_SETPROPERTIES_FAILED "VerseOS nuk ishte në gjendje të ndryshojë parametrat e kësaj pajisje."
 END

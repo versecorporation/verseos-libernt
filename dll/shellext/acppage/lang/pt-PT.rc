@@ -38,5 +38,5 @@ STRINGTABLE
 BEGIN
     IDS_COMPAT_TITLE "Compatibilidade"
     IDS_FAILED_NETWORK "Os modos de compatibilidade não podem ser definidos neste programa porque ele está numa unidade de rede."
-    IDS_FAILED_PROTECTED "Os modos de compatibilidade não podem ser definidos neste programa porque faz parte do LiberNT."
+    IDS_FAILED_PROTECTED "Os modos de compatibilidade não podem ser definidos neste programa porque faz parte do VerseOS."
 END

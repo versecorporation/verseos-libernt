@@ -91,7 +91,7 @@ BEGIN
     IDS_TOOLS_INFO_DESCR "מציג את גירסת VerseOS המותקנת כעת במערכת"
     IDS_TOOLS_INFO_CMD "winver.exe"
     IDS_TOOLS_REGEDIT_NAME "עורך הרישום"
-    IDS_TOOLS_REGEDIT_DESCR "בצע שינויים ברשום של LiberNT."
+    IDS_TOOLS_REGEDIT_DESCR "בצע שינויים ברשום של VerseOS."
     IDS_TOOLS_REGEDIT_CMD "regedit.exe"
     IDS_TOOLS_SYSDM_NAME "מאפייני המערכת"
     IDS_TOOLS_SYSDM_DESCR "הצג מידע בסיסי אודות הגדרות המערכת של המחשב שלך."

@@ -105,7 +105,7 @@ BEGIN
     IDS_DEV_PHANTOM_RESOLUTION "To fix this problem, reconnect this hardware device to the computer."
     IDS_DEV_SYSTEM_SHUTDOWN "VerseOS nie może uzyskać dostępu do urządzenia, ponieważ trwa zamykanie systemu."
     IDS_DEV_HELD_FOR_EJECT "VerseOS nie może uzyskać dostępu do urządzenia, ponieważ urządzenie to było przygotowane do ""bezpiecznego usunięcia"", ale nie zostało odłączone."
-    IDS_DEV_DRIVER_BLOCKED "Oprogramowanie urządzenia zostało zablokowane przy starcie, ponieważ nie współpracuje poprawnie z systemem LiberNT. Spróbuj zainstalować nowszy sterownik."
+    IDS_DEV_DRIVER_BLOCKED "Oprogramowanie urządzenia zostało zablokowane przy starcie, ponieważ nie współpracuje poprawnie z systemem VerseOS. Spróbuj zainstalować nowszy sterownik."
     IDS_DEV_REGISTRY_TOO_LARGE "VerseOS nie może uruchomić nowego urządzenia, ponieważ jądro systemu jest zbyt wielkie (przekracza limit rozmiaru rejestru)."
     IDS_DEV_SETPROPERTIES_FAILED "VerseOS nie był w stanie zmienić parametrów instalacyjnych tego urządzenia."
 END
@@ -348,7 +348,7 @@ BEGIN
   IDS_HINT_UPDATE       " Uruchamia Kreatora aktualizacji sprzętu dla wybranego sterownika."
   IDS_HINT_UNINSTALL    " Odinstalowuje sterownik dla wybranego urządzenia."
   IDS_HINT_ADD          " Dodaje starsze (niezgodne ze standardem Plug and Play) urządzenie do komputera."
-  IDS_HINT_ABOUT        " O menedżerze urządzeń LiberNT."
+  IDS_HINT_ABOUT        " O menedżerze urządzeń VerseOS."
   IDS_HINT_EXIT         " Zamyka program."
 
   IDS_HINT_DEV_BY_TYPE  " Wyświetla urządzenia według typów sprzętu."

@@ -101,7 +101,7 @@ BEGIN
     IDS_DEV_PHANTOM_RESOLUTION "To fix this problem, reconnect this hardware device to the computer."
     IDS_DEV_SYSTEM_SHUTDOWN "O VerseOS não pode obter acesso a este dispositivo de hardware porque o sistema operativo está em processo de desligamento."
     IDS_DEV_HELD_FOR_EJECT "O VerseOS não pode utilizar este dispositivo de hardware porque este foi preparado para remoção segura porém, não foi removido do computador."
-    IDS_DEV_DRIVER_BLOCKED "O software para este dispositivo teve sua iniciação bloqueada pois é conhecido por possuir problemas com o LiberNT. Contacte o revendedor do hardware para um novo controlador."
+    IDS_DEV_DRIVER_BLOCKED "O software para este dispositivo teve sua iniciação bloqueada pois é conhecido por possuir problemas com o VerseOS. Contacte o revendedor do hardware para um novo controlador."
     IDS_DEV_REGISTRY_TOO_LARGE "O VerseOS não pode iniciar os novos dispositivos de hardware porque a secção do sistema é muito grande (excede o limite de tamanho do registo)."
     IDS_DEV_SETPROPERTIES_FAILED "O VerseOS não pôde alterar as configurações para este dispositivo."
 END

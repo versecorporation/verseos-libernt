@@ -307,7 +307,7 @@ BEGIN
     IDS_HINT_DETAILS " Mostra informações acerca de cada item numa janela."
     IDS_HINT_CUST " Personalizar a vista."
     IDS_HINT_HELP " Mostrar a janela de ajuda."
-    IDS_HINT_ABOUT " Acerca do Gestor de Serviços LiberNT."
+    IDS_HINT_ABOUT " Acerca do Gestor de Serviços VerseOS."
     IDS_HINT_SYS_RESTORE " Repor esta janela no tamanho normal."
     IDS_HINT_SYS_MOVE " Move esta janela."
     IDS_HINT_SYS_SIZE " Reajusta o tamanho desta janela."

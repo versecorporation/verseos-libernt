@@ -41,7 +41,7 @@
 #define OSL_INSTALL_RECORD     4096
 #define OSL_INSTALL_UNDO_DIR   "Rollback\\"
 #define OSL_INSTALL_UNDO_LIST  "Rollback\\rollback.lst"
-#define OSL_INSTALL_UNDO_HEAD  "; LiberNT rollback "
+#define OSL_INSTALL_UNDO_HEAD  "; VerseOS rollback "
 #define OSL_INSTALL_UNDO_END   "; end"
 #define OSL_INSTALL_UNDO_LINE  (OSL_INSTALL_PATH_CHARS + 16)
 #define OSL_INSTALL_UNDO_GROW  0x10000

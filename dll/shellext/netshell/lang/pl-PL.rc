@@ -106,7 +106,7 @@ BEGIN
     LTEXT "Wybierz, czy mają zostać użyte ustawienia typowe czy niestandardowe:", IDC_STATIC, 53, 7, 255, 20
     AUTORADIOBUTTON "Ustawienia typowe", IDC_NETWORK_TYPICAL, 53, 27, 253, 10, WS_TABSTOP | WS_GROUP
     AUTORADIOBUTTON "Ustawienia niestandardowe", IDC_NETWORK_CUSTOM, 53, 73, 253, 10, WS_TABSTOP
-    LTEXT "Tworzy połączenia sieciowe, używając protokołu Klient sieci LiberNT Networks, Udostępniania plików i drukarek w sieciach LiberNT Networks i protokołu transportowego TCP/IP z automatycznym adresowaniem.", IDC_STATIC, 65, 45, 240, 30
+    LTEXT "Tworzy połączenia sieciowe, używając protokołu Klient sieci VerseOS Networks, Udostępniania plików i drukarek w sieciach VerseOS Networks i protokołu transportowego TCP/IP z automatycznym adresowaniem.", IDC_STATIC, 65, 45, 240, 30
     LTEXT "Pozwala na ręczne konfigurowanie składników sieciowych.", IDC_STATIC, 65, 90, 243, 20
 END
 

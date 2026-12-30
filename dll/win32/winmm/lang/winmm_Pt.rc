@@ -69,7 +69,7 @@ MCIERR_MISSING_PARAMETER, 	"O comando especificado requer um parâmetro. Por fav
 MCIERR_UNSUPPORTED_FUNCTION, 	"O dispositivo MCI que você está usando não suporta o comando especificado."
 MCIERR_FILE_NOT_FOUND, 		"Não é possível encontrar o arquivo especificado. Certifique-se que o caminho e o nome do arquivo estão corretos."
 MCIERR_DEVICE_NOT_READY, 	"O driver do dispositivo não está preparado."
-MCIERR_INTERNAL, 		"Um problema ocorreu na inicialização do MCI. Tente reiniciar o LiberNT."
+MCIERR_INTERNAL, 		"Um problema ocorreu na inicialização do MCI. Tente reiniciar o VerseOS."
 MCIERR_DRIVER, 			"Há um problema com o driver do dispositivo. O driver foi fechado. Não é possível acessar o erro."
 MCIERR_CANNOT_USE_ALL, 		"Não é possível usar 'all' como nome do dispositivo com o comando especificado."
 MCIERR_MULTIPLE, 		"Erros ocorreram em mais de um dispositivo. Especifique cada comando e dispositivo separadamente para determinar quais dispositivos causaram o erro."

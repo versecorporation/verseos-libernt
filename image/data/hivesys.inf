@@ -4194,7 +4194,7 @@ WORKSTATION_SERVICE="Estação de trabalho"
 WORKSTATION_SERVICE_DESCRIPTION="Cria e mantém cliente de ligações de rede a servidores remotos."
 
 WUAUSERV_SERVICE="Actualizações automáticas"
-WUAUSERV_SERVICE_DESCRIPTION="Permite a transferência e instalação de actualizações do LiberNT."
+WUAUSERV_SERVICE_DESCRIPTION="Permite a transferência e instalação de actualizações do VerseOS."
 
 ; Keyboard layouts
 ALBANIAN = "Albanês"

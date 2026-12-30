@@ -168,7 +168,7 @@ BEGIN
     IDS_DRIVETITLE "Dove vuoi installare VerseOS?"
     IDS_PROCESSTITLE "Installazione di VerseOS in corso"
     IDS_PROCESSSUBTITLE "L'installazione prepara il disco, copia i file, configura VerseOS e installa il boot loader. Potrebbero volerci alcuni minuti."
-    IDS_ABORTSETUP "VerseOS non è completamente installato nel computer. Se esci ora, dovrai eseguire di nuovo l'installazione per installare LiberNT. Vuoi davvero uscire?"
+    IDS_ABORTSETUP "VerseOS non è completamente installato nel computer. Se esci ora, dovrai eseguire di nuovo l'installazione per installare VerseOS. Vuoi davvero uscire?"
     IDS_ABORTSETUP2 "Interrompere l'installazione?"
     IDS_NO_TXTSETUP_SIF "Impossibile trovare 'txtsetup.sif'.\nL'installazione non può continuare."
     IDS_FINISH_NO_REBOOT "Riavvia il computer per avviare LiberNT. Non avviare di nuovo dal supporto di installazione.\n\nFai clic su Riavvia per riavviare subito il computer.\nFai clic su Rimanda per uscire dall'installazione e riavviare il computer più tardi."
@@ -183,7 +183,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_DISKSUBTITLE "Seleziona una partizione o uno spazio non allocato. Tranne Riduci ed Estendi, i dischi vengono modificati solo dopo il clic su Installa."
-    IDS_ACCOUNTZONESUBTITLE "Con questo account accedi a LiberNT. VerseOS mostra l'ora del fuso orario selezionato."
+    IDS_ACCOUNTZONESUBTITLE "Con questo account accedi a VerseOS. VerseOS mostra l'ora del fuso orario selezionato."
     IDS_READYTITLE "Pronto per l'installazione"
     IDS_READYSUBTITLE "Controlla le tue scelte. I dischi iniziano a essere modificati quando fai clic su Installa."
     IDS_DONETITLE "VerseOS è installato"
@@ -220,17 +220,17 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_DISK_SELECT "Seleziona dove installare LiberNT."
+    IDS_DISK_SELECT "Seleziona dove installare VerseOS."
     IDS_DISK_NO_REGION "Questo spazio è troppo piccolo per una nuova partizione."
     IDS_DISK_NOT_BASIC "Impossibile installare VerseOS in questa partizione. Seleziona una partizione primaria o uno spazio non allocato."
-    IDS_DISK_TOO_SMALL "Questa partizione è troppo piccola per installare LiberNT."
+    IDS_DISK_TOO_SMALL "Questa partizione è troppo piccola per installare VerseOS."
     IDS_DISK_MBR_ON_UEFI "Impossibile installare VerseOS su questa unità. L'unità selezionata ha una tabella delle partizioni MBR. Nei sistemi EFI, VerseOS può essere installato solo su unità GPT."
     IDS_DISK_GPT_ON_BIOS "Impossibile installare VerseOS su questa unità. L'unità selezionata usa lo stile di partizione GPT."
     IDS_DISK_NOT_FIRMWARE "Il firmware di questo computer non vede l'unità selezionata, quindi LiberNT potrebbe non avviarsi da essa.\n\nFai clic su OK per usarla comunque."
     IDS_DISK_NEW_SYSTEM "Per garantire il corretto funzionamento di tutte le funzionalità di VerseOS, l'installazione crea anche partizioni per i file di sistema."
     IDS_DISK_FORMAT_WARN "Se formatti questa partizione, tutti i dati in essa contenuti andranno persi. Esegui prima il backup dei file che vuoi conservare."
     IDS_DISK_FORMAT_NTFS "VerseOS viene installato su NTFS. L'installazione formatta questa partizione e tutti i dati in essa contenuti andranno persi."
-    IDS_DISK_FORMAT_EXISTING "Questa partizione contiene già un'installazione di Windows o LiberNT. L'installazione la formatta e tutti i dati in essa contenuti andranno persi. Seleziona un'altra partizione per conservarla."
+    IDS_DISK_FORMAT_EXISTING "Questa partizione contiene già un'installazione di Windows o VerseOS. L'installazione la formatta e tutti i dati in essa contenuti andranno persi. Seleziona un'altra partizione per conservarla."
     IDS_DISK_ERASE_WARN "Tutte le partizioni dell'unità %lu, e tutti i dati in esse contenuti, vengono eliminate all'avvio dell'installazione."
     IDS_NEWPART_RANGE "&Dimensione in MB (fino a %I64u):"
 END
@@ -354,7 +354,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_ACCOUNTTITLE "Assegna un nome al computer e crea il tuo account"
-    IDS_CONFIGURE_SYSTEM "Configurazione di LiberNT..."
+    IDS_CONFIGURE_SYSTEM "Configurazione di VerseOS..."
     IDS_CONFIG_FOLDERS "Creazione delle cartelle di sistema e del profilo"
     IDS_CONFIG_DEVICES "Installazione delle classi di dispositivi"
     IDS_CONFIG_NETWORK "Installazione dei protocolli di rete"
@@ -541,9 +541,9 @@ BEGIN
     IDS_HOST_PROCESSTITLE "Preparazione dell'installazione di VerseOS"
     IDS_HOST_PROCESSSUBTITLE "L'installazione prepara il disco e il menu di avvio. Il computer si riavvierà al termine."
     IDS_HOST_STEP_SHRINK "Riduzione di %s..."
-    IDS_HOST_STEP_CREATE "Creazione della partizione di LiberNT..."
-    IDS_HOST_STEP_FORMAT "Formattazione della partizione di LiberNT..."
-    IDS_HOST_STEP_COPY "Copia dell'immagine di LiberNT..."
+    IDS_HOST_STEP_CREATE "Creazione della partizione di VerseOS..."
+    IDS_HOST_STEP_FORMAT "Formattazione della partizione di VerseOS..."
+    IDS_HOST_STEP_COPY "Copia dell'immagine di VerseOS..."
     IDS_HOST_STEP_CHECK "Verifica dell'immagine copiata..."
     IDS_HOST_STEP_BOOT "Aggiunta dell'installazione di VerseOS al menu di avvio..."
     IDS_HOST_STEP_STAGE "Preparazione dell'aggiornamento..."
@@ -557,8 +557,8 @@ BEGIN
     IDS_HOST_CANNOTTITLE "Impossibile installare VerseOS da Windows"
     IDS_HOST_NOTMEDIA "Avvia l'installazione dall'immagine di LiberNT: apri il file .iso di LiberNT in Esplora file, quindi esegui setup.exe dall'unità che si apre."
     IDS_HOST_WRONGARCH "Questa immagine di VerseOS è destinata a un'architettura di processore diversa da quella di questo computer. Scarica l'immagine di VerseOS per questo computer."
-    IDS_HOST_NOUEFI "Windows ha avviato questo computer in modalità BIOS legacy. VerseOS può essere installato da Windows solo nei computer che si avviano in modalità UEFI. Avvia invece il computer dall'immagine di LiberNT."
-    IDS_HOST_NOGPT "Windows si trova in un disco che non usa lo stile di partizione GPT. VerseOS può essere installato da Windows solo nei dischi GPT. Avvia invece il computer dall'immagine di LiberNT."
+    IDS_HOST_NOUEFI "Windows ha avviato questo computer in modalità BIOS legacy. VerseOS può essere installato da Windows solo nei computer che si avviano in modalità UEFI. Avvia invece il computer dall'immagine di VerseOS."
+    IDS_HOST_NOGPT "Windows si trova in un disco che non usa lo stile di partizione GPT. VerseOS può essere installato da Windows solo nei dischi GPT. Avvia invece il computer dall'immagine di VerseOS."
     IDS_HOST_NOESP "Impossibile trovare la partizione di sistema EFI che avvia Windows (errore %lu)."
     IDS_HOST_ESPFULL "La partizione di sistema EFI richiede %s di spazio libero per i file di avvio dell'installazione di LiberNT."
     IDS_HOST_SECUREBOOT_TITLE "Disattiva prima l'avvio protetto"

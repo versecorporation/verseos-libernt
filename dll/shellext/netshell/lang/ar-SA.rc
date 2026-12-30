@@ -95,7 +95,7 @@ BEGIN
     LTEXT "اختر ما إذا كنت تريد استخدام الإعدادات النموذجية أو المخصصة:", IDC_STATIC, 53, 7, 240, 20
     AUTORADIOBUTTON "الإعدادات النموذجية", IDC_NETWORK_TYPICAL, 53, 27, 253, 18, WS_TABSTOP | WS_GROUP
     AUTORADIOBUTTON "الإعدادات المخصصة", IDC_NETWORK_CUSTOM, 53, 72, 253, 18, WS_TABSTOP
-    LTEXT "ينشئ اتصالات الشبكة باستخدام عميل شبكات LiberNT ومشاركة الملفات والطابعات لشبكات LiberNT وبروتوكول النقل TCP/IP مع العنونة التلقائية.", IDC_STATIC, 65, 45, 240, 30
+    LTEXT "ينشئ اتصالات الشبكة باستخدام عميل شبكات VerseOS ومشاركة الملفات والطابعات لشبكات VerseOS وبروتوكول النقل TCP/IP مع العنونة التلقائية.", IDC_STATIC, 65, 45, 240, 30
     LTEXT "يتيح لك تكوين مكونات الشبكة يدويًا.", IDC_STATIC, 65, 90, 243, 20
 END
 

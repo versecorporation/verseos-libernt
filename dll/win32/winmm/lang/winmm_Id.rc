@@ -68,7 +68,7 @@ MCIERR_MISSING_PARAMETER, 	"Perintah yang ditetapkan memerlukan parameter. Silah
 MCIERR_UNSUPPORTED_FUNCTION, 	"Device MCI yang anda gunakan tidak mendukung perintah yang ditetapkan."
 MCIERR_FILE_NOT_FOUND, 		"Tidak bisa menemukan file yang ditetapkan. Pastikan path dan nama file sudah benar."
 MCIERR_DEVICE_NOT_READY, 	"Device driver tidak siap."
-MCIERR_INTERNAL, 		"Masalah terjadi dalam menginisialisasi MCI. Coba ulang lagi LiberNT."
+MCIERR_INTERNAL, 		"Masalah terjadi dalam menginisialisasi MCI. Coba ulang lagi VerseOS."
 MCIERR_DRIVER, 			"Ada masalah dengan device driver. Driver sudah ditutup. Tidak bisa mengakses kesalahan."
 MCIERR_CANNOT_USE_ALL, 		"Tidak bisa menggunakan 'all' sebagai nama device dengan perintah yang ditetapkan."
 MCIERR_MULTIPLE, 		"Kesalahan terjadi di lebih dari satu device. Tetapkan setiap perintah dan device secara terpisah untuk menguji device mana yang menyebabkan kesaslahan"

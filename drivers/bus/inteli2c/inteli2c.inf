@@ -595,4 +595,4 @@ LoadOrderGroup = Extended Base
 [Strings]
 LiberNT = "VerseOS Project"
 IntelI2c.DeviceDesc = "Intel Serial I/O I2C Host Controller"
-IntelI2c.ServiceDesc = "LiberNT Intel Serial I/O I2C Driver"
+IntelI2c.ServiceDesc = "VerseOS Intel Serial I/O I2C Driver"

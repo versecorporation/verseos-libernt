@@ -95,7 +95,7 @@ BEGIN
     LTEXT "一般的な設定かカスタム設定のどちらを使うかをお選び下さい:", IDC_STATIC, 53, 7, 240, 20
     AUTORADIOBUTTON "一般的な設定", IDC_NETWORK_TYPICAL, 53, 27, 253, 18, WS_TABSTOP | WS_GROUP
     AUTORADIOBUTTON "カスタム設定", IDC_NETWORK_CUSTOM, 53, 72, 253, 18, WS_TABSTOP
-    LTEXT "LiberNT ネットワークのクライアント、LiberNT ネットワークのファイルとプリンター共有、自動アドレッシングによるTCP/IP通信プロトコルを使ってネットワーク接続を作成します。", IDC_STATIC, 65, 45, 240, 30
+    LTEXT "VerseOS ネットワークのクライアント、VerseOS ネットワークのファイルとプリンター共有、自動アドレッシングによるTCP/IP通信プロトコルを使ってネットワーク接続を作成します。", IDC_STATIC, 65, 45, 240, 30
     LTEXT "手動によるネットワーク コンポーネントの設定を可能にします。", IDC_STATIC, 65, 90, 243, 20
 END
 

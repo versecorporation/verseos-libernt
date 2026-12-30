@@ -94,7 +94,7 @@ BEGIN
     IDS_DEV_PHANTOM_RESOLUTION "To fix this problem, reconnect this hardware device to the computer."
     IDS_DEV_SYSTEM_SHUTDOWN "VerseOS tidak mendapatkan akses terhadap perangkat keras ini karena sistem operasi masih dalam proses penonaktifan."
     IDS_DEV_HELD_FOR_EJECT "VerseOS tidak bisa memakai perangkat keras ini karena telah disiapkan untuk pencabutan secara aman, tapi masih terpasang di komputer"
-    IDS_DEV_DRIVER_BLOCKED "Perangkat lunak untuk perangkat ini telah diblokir dari awal karena ia diketahui mempunyai masalah dengan LiberNT. Hubungi vendor perangkat keras untuk meminta driver baru."
+    IDS_DEV_DRIVER_BLOCKED "Perangkat lunak untuk perangkat ini telah diblokir dari awal karena ia diketahui mempunyai masalah dengan VerseOS. Hubungi vendor perangkat keras untuk meminta driver baru."
     IDS_DEV_REGISTRY_TOO_LARGE "VerseOS tidak bisa memulai perangkat keras baru karena hive sistem terlalu besar (melebihi Batas Ukuran Registri)."
     IDS_DEV_SETPROPERTIES_FAILED "VerseOS tidak bisa mengubah setelan perangkat ini."
 END
@@ -337,7 +337,7 @@ BEGIN
   IDS_HINT_UPDATE       " Meluncurkan penuntun Pembaruan Perangkat Lunak Driver untuk perangkat terpilih."
   IDS_HINT_UNINSTALL    " Membongkar driver untuk perangkat terpilih."
   IDS_HINT_ADD          " Tambahkan perangkat lawas (non-PnP) ke komputer."
-  IDS_HINT_ABOUT        " Tentang Manajer Perangkat LiberNT."
+  IDS_HINT_ABOUT        " Tentang Manajer Perangkat VerseOS."
   IDS_HINT_EXIT         " Keluar program."
 
   IDS_HINT_DEV_BY_TYPE  " Menampilkan jenis perangkat."

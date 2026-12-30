@@ -966,7 +966,7 @@ BEGIN
     IDS_COPY_OF "Zeren kopia"
     IDS_COPY_NAME "%s - Copy"
 
-    IDS_SHLEXEC_NOASSOC "Ez dago programarik konfiguratuta LiberNTen fitxategi mota hau irekitzeko."
+    IDS_SHLEXEC_NOASSOC "Ez dago programarik konfiguratuta VerseOSen fitxategi mota hau irekitzeko."
 
     IDS_FILE_DETAILS "«%s» fitxategi motaren xehetasunak:"
     IDS_FILE_DETAILSADV "Luzapen «%s» duten fitxategiak «%s» motakoak dira. Fitxategien ezarpenak aldatzeko «%s», sakatu Ezarpen aurreratuak"

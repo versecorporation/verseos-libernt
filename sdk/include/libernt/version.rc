@@ -25,7 +25,7 @@
 #define REACTOS_DEFAULT_STR_COMPANY_NAME    "Verse Corporation"
 #define REACTOS_DEFAULT_STR_DESCRIPTION     "VerseOS Core Component"
 #define REACTOS_DEFAULT_STR_INTERNAL_NAME   ""
-#define REACTOS_DEFAULT_STR_LEGAL_COPYRIGHT "(C) 1996-" COPYRIGHT_YEAR " ReactOS and LiberNT contributors; modifications (C) 2026 Verse Corporation"
+#define REACTOS_DEFAULT_STR_LEGAL_COPYRIGHT "(C) 1996-" COPYRIGHT_YEAR " ReactOS and VerseOS contributors; modifications (C) 2026 Verse Corporation"
 #define REACTOS_DEFAULT_STR_PRODUCT_NAME    "VerseOS Operating System"
 
 /* Set defaults for everything, unless overridden */

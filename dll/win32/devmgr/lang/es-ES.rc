@@ -101,7 +101,7 @@ BEGIN
     IDS_DEV_PHANTOM_RESOLUTION "To fix this problem, reconnect this hardware device to the computer."
     IDS_DEV_SYSTEM_SHUTDOWN "VerseOS no puede acceder a este dispositivo de hardware porque el sistema operativo está apagándose."
     IDS_DEV_HELD_FOR_EJECT "VerseOS no puede usar este dispositivo de hardware porque se ha preparado para quitarse de forma segura pero todavía está conectado al equipo."
-    IDS_DEV_DRIVER_BLOCKED "El software para este dispositivo se ha bloqueado al arrancar por dar problemas en LiberNT. Contacte con su fabricante de hardware para obtener un controlador nuevo."
+    IDS_DEV_DRIVER_BLOCKED "El software para este dispositivo se ha bloqueado al arrancar por dar problemas en VerseOS. Contacte con su fabricante de hardware para obtener un controlador nuevo."
     IDS_DEV_REGISTRY_TOO_LARGE "VerseOS no puede iniciar nuevos dispositivos de hardware porque la estructura ocupa demasiado (excede el límite del tamaño del Registro)."
     IDS_DEV_SETPROPERTIES_FAILED "VerseOS no fue capaz de cambiar las propiedades de este dispositivo."
 END
@@ -344,7 +344,7 @@ BEGIN
   IDS_HINT_UPDATE       " Inicia el asistente de actualización de controladores para el dispositivo seleccionado."
   IDS_HINT_UNINSTALL    " Desinstala el controlador del dispositivo seleccionado."
   IDS_HINT_ADD          " Añade un dispositivo antiguo (sin PnP) al equipo."
-  IDS_HINT_ABOUT        " Acerca del administrador de dispositivos de LiberNT."
+  IDS_HINT_ABOUT        " Acerca del administrador de dispositivos de VerseOS."
   IDS_HINT_EXIT         " Salir del programa."
 
   IDS_HINT_DEV_BY_TYPE  " Ordena los dispositivos por tipo de hardware."

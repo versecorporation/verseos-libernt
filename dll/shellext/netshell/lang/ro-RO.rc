@@ -105,7 +105,7 @@ BEGIN
     LTEXT "Alegeți setările obișnuite sau pe cele particularizate:", IDC_STATIC, 53, 7, 240, 20
     AUTORADIOBUTTON "Setări obișnuite", IDC_NETWORK_TYPICAL, 53, 27, 253, 18, WS_TABSTOP | WS_GROUP
     AUTORADIOBUTTON "Setări particularizate", IDC_NETWORK_CUSTOM, 53, 72, 253, 18, WS_TABSTOP
-    LTEXT "Se crează conexiuni de rețea utilizând Clientul pentru rețele LiberNT, Partajarea de fișiere și imprimante pentru rețelele LiberNT și protocolul de transport TCP/IP pentru adresare automată.", IDC_STATIC, 65, 45, 240, 30
+    LTEXT "Se crează conexiuni de rețea utilizând Clientul pentru rețele VerseOS, Partajarea de fișiere și imprimante pentru rețelele VerseOS și protocolul de transport TCP/IP pentru adresare automată.", IDC_STATIC, 65, 45, 240, 30
     LTEXT "Vă permite să configurați manual componentele de rețea.", IDC_STATIC, 65, 90, 243, 20
 END
 

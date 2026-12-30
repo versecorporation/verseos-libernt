@@ -68,7 +68,7 @@ MCIERR_MISSING_PARAMETER, 	"Określone polecenie wymaga parametru. Podaj ten par
 MCIERR_UNSUPPORTED_FUNCTION, 	"Używane urządzenie MCI nie obsługuje określonego polecenia."
 MCIERR_FILE_NOT_FOUND, 		"Nie można znaleźć określonego pliku. Sprawdź, czy ścieżka i nazwa pliku są poprawne."
 MCIERR_DEVICE_NOT_READY, 	"Sterownik urządzenia nie jest gotowy."
-MCIERR_INTERNAL, 		"Wystąpił problem podczas inicjowania MCI. Spróbuj uruchomić ponownie LiberNT."
+MCIERR_INTERNAL, 		"Wystąpił problem podczas inicjowania MCI. Spróbuj uruchomić ponownie VerseOS."
 MCIERR_DRIVER, 			"Wystąpił problem ze sterownikiem tego urządzenia. Sterownik został zamknięty. Nie ma dostępu do informacji o błędach."
 MCIERR_CANNOT_USE_ALL, 		"W określonym poleceniu nie można użyć parametru 'all' jako nazwy urządzenia."
 MCIERR_MULTIPLE, 		"Wystąpił błąd w więcej niż jednym urządzeniu. Określ każde polecenie i urządzenie oddzielnie, aby ustalić, które urządzenie spowodowało błędy."

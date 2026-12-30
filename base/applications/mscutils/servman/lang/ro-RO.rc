@@ -316,7 +316,7 @@ BEGIN
     IDS_HINT_DETAILS " Afișează informații despre fiecare element într-o fereastră."
     IDS_HINT_CUST " Particularizează afișajul."
     IDS_HINT_HELP " Afișează fereastra de ajutor."
-    IDS_HINT_ABOUT " Despre Managerul de servicii LiberNT."
+    IDS_HINT_ABOUT " Despre Managerul de servicii VerseOS."
     IDS_HINT_SYS_RESTORE " Restabilește această fereastră la dimensiunea normală."
     IDS_HINT_SYS_MOVE " Mută fereastra."
     IDS_HINT_SYS_SIZE " Redimensionează fereastra."

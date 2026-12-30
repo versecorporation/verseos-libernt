@@ -361,7 +361,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_ACCOUNTTITLE "为计算机命名并创建你的帐户"
-    IDS_CONFIGURE_SYSTEM "正在配置 LiberNT..."
+    IDS_CONFIGURE_SYSTEM "正在配置 VerseOS..."
     IDS_CONFIG_FOLDERS "正在创建系统和配置文件文件夹"
     IDS_CONFIG_DEVICES "正在安装设备类"
     IDS_CONFIG_NETWORK "正在安装网络协议"

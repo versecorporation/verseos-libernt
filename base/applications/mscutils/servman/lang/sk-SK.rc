@@ -312,7 +312,7 @@ BEGIN
     IDS_HINT_DETAILS " Display information about each item in a window."
     IDS_HINT_CUST " Customizes the view."
     IDS_HINT_HELP " Display help window."
-    IDS_HINT_ABOUT " Čo je Manažér služieb systému LiberNT."
+    IDS_HINT_ABOUT " Čo je Manažér služieb systému VerseOS."
     IDS_HINT_SYS_RESTORE " Obnoví veľkosť tohto okna na normálnu."
     IDS_HINT_SYS_MOVE " Presunie toto okno."
     IDS_HINT_SYS_SIZE " Zmení veľkosť tohto okna."

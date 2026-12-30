@@ -581,5 +581,5 @@ BEGIN
     IDS_HOST_IMAGEPROCESSTITLE "VerseOS wird installiert"
     IDS_HOST_STEP_INSTALLBOOT "VerseOS wird zum Startmenü hinzugefügt..."
     IDS_HOST_INSTALLEDTITLE "VerseOS ist installiert"
-    IDS_HOST_INSTALLED "Setup hat VerseOS installiert. Der Computer startet in wenigen Sekunden neu in LiberNT. Speichern Sie zuerst Ihre Arbeit in anderen Apps, oder wählen Sie Später: VerseOS startet dann beim nächsten Neustart des Computers."
+    IDS_HOST_INSTALLED "Setup hat VerseOS installiert. Der Computer startet in wenigen Sekunden neu in VerseOS. Speichern Sie zuerst Ihre Arbeit in anderen Apps, oder wählen Sie Später: VerseOS startet dann beim nächsten Neustart des Computers."
 END

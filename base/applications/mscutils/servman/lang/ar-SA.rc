@@ -307,7 +307,7 @@ BEGIN
     IDS_HINT_DETAILS " عرض معلومات عن كل عنصر في نافذة."
     IDS_HINT_CUST " تخصيص طريقة العرض."
     IDS_HINT_HELP " عرض نافذة التعليمات."
-    IDS_HINT_ABOUT " حول إدارة خدمات LiberNT."
+    IDS_HINT_ABOUT " حول إدارة خدمات VerseOS."
     IDS_HINT_SYS_RESTORE " استعادة هذه النافذة إلى الحجم العادي."
     IDS_HINT_SYS_MOVE " نقل هذه النافذة."
     IDS_HINT_SYS_SIZE " تغيير حجم هذه النافذة."

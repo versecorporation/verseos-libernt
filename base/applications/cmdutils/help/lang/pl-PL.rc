@@ -28,7 +28,7 @@ HELP [polecenie]\n\n\
     IDS_CHDIR "Wyświetla ścieżkę lub przechodzi do innego katalogu."
     IDS_CHOICE "Przedstawia użytkownikowi kilka możliwości i czeka na wybór."
     IDS_CLS "Czyści ekran."
-    IDS_CMD "Uruchamia kolejne okno konsoli LiberNT."
+    IDS_CMD "Uruchamia kolejne okno konsoli VerseOS."
     IDS_COLOR "Ustawia kolory tła i tekstu w oknie konsoli."
     IDS_COPY "Kopiuje jeden lub więcej plików w inne miejsce."
     IDS_DATE "Wyświetla lub ustawia datę."
@@ -63,7 +63,7 @@ HELP [polecenie]\n\n\
     IDS_TIME "Wyświetla lub zmienia czas systemowy."
     IDS_TITLE "Ustanawia tytuł dla danej sesji CMD.EXE."
     IDS_TYPE "Wyświetla zawartość pliku tekstowego."
-    IDS_VER "Wyświetla wersję systemu LiberNT."
+    IDS_VER "Wyświetla wersję systemu VerseOS."
     IDS_VERIFY "Decyduje czy VerseOS ma sprawdzać poprawność zapisu plików na dysku."
     IDS_VOL "Wyświetla etykietę woluminu na danym napędzie i numer seryjny."
 END

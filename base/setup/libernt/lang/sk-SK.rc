@@ -173,7 +173,7 @@ BEGIN
     IDS_DRIVETITLE "Setup the installation partition and system folder"
     IDS_PROCESSTITLE "Prepare partition, copy files and setup system"
     IDS_PROCESSSUBTITLE "Create and format partition, copy files, install and setup bootloader."
-    IDS_ABORTSETUP "VerseOS is not completely installed on your computer. If you quit Setup now, you will need to run Setup again to install LiberNT. Naozaj skončiť?"
+    IDS_ABORTSETUP "VerseOS is not completely installed on your computer. If you quit Setup now, you will need to run Setup again to install VerseOS. Naozaj skončiť?"
     IDS_ABORTSETUP2 "Prerušiť inštaláciu?"
     IDS_NO_TXTSETUP_SIF "Unable to find 'txtsetup.sif'.\nSetup is unable to continue."
     IDS_FINISH_NO_REBOOT "Setup needs to restart your computer to continue with the second installation step.\n\nClick on Restart to immediately restart your computer.\nClick on Postpone to quit the installer and restart your computer at a later time."
@@ -225,10 +225,10 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_DISK_SELECT "Select where to install LiberNT."
+    IDS_DISK_SELECT "Select where to install VerseOS."
     IDS_DISK_NO_REGION "This space is too small to hold a new partition."
     IDS_DISK_NOT_BASIC "VerseOS cannot be installed on this partition. Select a primary partition or unallocated space."
-    IDS_DISK_TOO_SMALL "This partition is too small to install LiberNT."
+    IDS_DISK_TOO_SMALL "This partition is too small to install VerseOS."
     IDS_DISK_MBR_ON_UEFI "VerseOS cannot be installed to this disk. The selected disk has an MBR partition table. On EFI systems, VerseOS can only be installed to GPT disks."
     IDS_DISK_GPT_ON_BIOS "VerseOS cannot be installed to this disk. The selected disk is of the GPT partition style."
     IDS_DISK_NOT_FIRMWARE "The firmware of this computer does not see the selected drive, so LiberNT may not start from it.\n\nClick OK to use it anyway."
@@ -359,7 +359,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_ACCOUNTTITLE "Name your computer and create your account"
-    IDS_CONFIGURE_SYSTEM "Configuring LiberNT..."
+    IDS_CONFIGURE_SYSTEM "Configuring VerseOS..."
     IDS_CONFIG_FOLDERS "Creating the system and profile folders"
     IDS_CONFIG_DEVICES "Installing the device classes"
     IDS_CONFIG_NETWORK "Installing the network protocols"
@@ -586,5 +586,5 @@ BEGIN
     IDS_HOST_IMAGEPROCESSTITLE "Installing VerseOS"
     IDS_HOST_STEP_INSTALLBOOT "Adding VerseOS to the boot menu..."
     IDS_HOST_INSTALLEDTITLE "VerseOS is installed"
-    IDS_HOST_INSTALLED "Setup installed LiberNT. The computer restarts into VerseOS in a few seconds. Save your work in other apps first, or select Postpone: VerseOS then starts the next time the computer restarts."
+    IDS_HOST_INSTALLED "Setup installed VerseOS. The computer restarts into VerseOS in a few seconds. Save your work in other apps first, or select Postpone: VerseOS then starts the next time the computer restarts."
 END

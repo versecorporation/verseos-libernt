@@ -168,7 +168,7 @@ BEGIN
     IDS_DRIVETITLE "¿Dónde desea instalar VerseOS?"
     IDS_PROCESSTITLE "Instalando VerseOS"
     IDS_PROCESSSUBTITLE "El programa prepara el disco, copia los archivos, configura VerseOS e instala el cargador de arranque. Puede tardar unos minutos."
-    IDS_ABORTSETUP "VerseOS no está completamente instalado en su equipo. Si sale ahora, tendrá que volver a ejecutar el programa de instalación para instalar LiberNT. ¿Desea salir?"
+    IDS_ABORTSETUP "VerseOS no está completamente instalado en su equipo. Si sale ahora, tendrá que volver a ejecutar el programa de instalación para instalar VerseOS. ¿Desea salir?"
     IDS_ABORTSETUP2 "¿Cancelar la instalación?"
     IDS_NO_TXTSETUP_SIF "No se encuentra 'txtsetup.sif'.\nLa instalación no puede continuar."
     IDS_FINISH_NO_REBOOT "Reinicie el equipo para iniciar LiberNT. No vuelva a arrancar desde el medio de instalación.\n\nHaga clic en Reiniciar para reiniciar el equipo ahora.\nHaga clic en Posponer para salir del programa de instalación y reiniciar el equipo más tarde."
@@ -220,17 +220,17 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_DISK_SELECT "Seleccione dónde instalar LiberNT."
+    IDS_DISK_SELECT "Seleccione dónde instalar VerseOS."
     IDS_DISK_NO_REGION "Este espacio es demasiado pequeño para una nueva partición."
     IDS_DISK_NOT_BASIC "No se puede instalar VerseOS en esta partición. Seleccione una partición principal o un espacio sin asignar."
-    IDS_DISK_TOO_SMALL "Esta partición es demasiado pequeña para instalar LiberNT."
+    IDS_DISK_TOO_SMALL "Esta partición es demasiado pequeña para instalar VerseOS."
     IDS_DISK_MBR_ON_UEFI "No se puede instalar VerseOS en esta unidad. La unidad seleccionada tiene una tabla de particiones MBR. En los sistemas EFI, VerseOS solo se puede instalar en unidades GPT."
     IDS_DISK_GPT_ON_BIOS "No se puede instalar VerseOS en esta unidad. La unidad seleccionada usa el estilo de partición GPT."
     IDS_DISK_NOT_FIRMWARE "El firmware de este equipo no ve la unidad seleccionada, por lo que es posible que LiberNT no pueda arrancar desde ella.\n\nHaga clic en Aceptar para usarla de todos modos."
     IDS_DISK_NEW_SYSTEM "Para que todas las funciones de VerseOS funcionen correctamente, el programa también crea particiones para los archivos del sistema."
     IDS_DISK_FORMAT_WARN "Si formatea esta partición, se perderán todos los datos que contiene. Haga antes una copia de seguridad de los archivos que quiera conservar."
     IDS_DISK_FORMAT_NTFS "VerseOS se instala en NTFS. El programa formatea esta partición y se perderán todos los datos que contiene."
-    IDS_DISK_FORMAT_EXISTING "Esta partición ya contiene una instalación de Windows o LiberNT. El programa la formatea y se perderán todos los datos que contiene. Seleccione otra partición para conservarla."
+    IDS_DISK_FORMAT_EXISTING "Esta partición ya contiene una instalación de Windows o VerseOS. El programa la formatea y se perderán todos los datos que contiene. Seleccione otra partición para conservarla."
     IDS_DISK_ERASE_WARN "Todas las particiones de la unidad %lu, y todos sus datos, se eliminan al empezar la instalación."
     IDS_NEWPART_RANGE "&Tamaño en MB (hasta %I64u):"
 END
@@ -354,7 +354,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_ACCOUNTTITLE "Asigne un nombre al equipo y cree su cuenta"
-    IDS_CONFIGURE_SYSTEM "Configurando LiberNT..."
+    IDS_CONFIGURE_SYSTEM "Configurando VerseOS..."
     IDS_CONFIG_FOLDERS "Creando las carpetas del sistema y del perfil"
     IDS_CONFIG_DEVICES "Instalando las clases de dispositivos"
     IDS_CONFIG_NETWORK "Instalando los protocolos de red"
@@ -541,9 +541,9 @@ BEGIN
     IDS_HOST_PROCESSTITLE "Preparando el programa de instalación de VerseOS"
     IDS_HOST_PROCESSSUBTITLE "El programa prepara el disco y el menú de arranque. El equipo se reiniciará cuando termine."
     IDS_HOST_STEP_SHRINK "Reduciendo %s..."
-    IDS_HOST_STEP_CREATE "Creando la partición de LiberNT..."
-    IDS_HOST_STEP_FORMAT "Formateando la partición de LiberNT..."
-    IDS_HOST_STEP_COPY "Copiando la imagen de LiberNT..."
+    IDS_HOST_STEP_CREATE "Creando la partición de VerseOS..."
+    IDS_HOST_STEP_FORMAT "Formateando la partición de VerseOS..."
+    IDS_HOST_STEP_COPY "Copiando la imagen de VerseOS..."
     IDS_HOST_STEP_CHECK "Comprobando la imagen copiada..."
     IDS_HOST_STEP_BOOT "Agregando el programa de instalación de VerseOS al menú de arranque..."
     IDS_HOST_STEP_STAGE "Preparando la actualización..."
@@ -581,5 +581,5 @@ BEGIN
     IDS_HOST_IMAGEPROCESSTITLE "Instalando VerseOS"
     IDS_HOST_STEP_INSTALLBOOT "Agregando VerseOS al menú de arranque..."
     IDS_HOST_INSTALLEDTITLE "VerseOS está instalado"
-    IDS_HOST_INSTALLED "Se instaló LiberNT. El equipo se reiniciará en VerseOS en unos segundos. Guarde antes su trabajo en otras aplicaciones, o seleccione Posponer: VerseOS se iniciará la próxima vez que se reinicie el equipo."
+    IDS_HOST_INSTALLED "Se instaló VerseOS. El equipo se reiniciará en VerseOS en unos segundos. Guarde antes su trabajo en otras aplicaciones, o seleccione Posponer: VerseOS se iniciará la próxima vez que se reinicie el equipo."
 END

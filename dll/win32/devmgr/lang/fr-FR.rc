@@ -93,7 +93,7 @@ BEGIN
     IDS_DEV_PHANTOM_RESOLUTION "Pour résoudre ce problème, reconnectez ce périphérique matériel à l'ordinateur."
     IDS_DEV_SYSTEM_SHUTDOWN "VerseOS ne peut pas accéder à ce matériel parce que le système est en train de s'arrêter."
     IDS_DEV_HELD_FOR_EJECT "VerseOS ne peut pas utiliser ce matériel parce qu'il a été préparé pour être enlevé, mais n'a pas encore été enlevé de l'ordinateur."
-    IDS_DEV_DRIVER_BLOCKED "Le logiciel de ce périphérique a été empéché de démarrer car il est connu pour avoir des problèmes avec LiberNT. Contactez votre vendeur pour obtenir un pilote adéquat."
+    IDS_DEV_DRIVER_BLOCKED "Le logiciel de ce périphérique a été empéché de démarrer car il est connu pour avoir des problèmes avec VerseOS. Contactez votre vendeur pour obtenir un pilote adéquat."
     IDS_DEV_REGISTRY_TOO_LARGE "VerseOS ne peut pas démarrer de nouveaux matériels parce que la base de registre est trop grande (dépasse la taille limite de la base)."
     IDS_DEV_SETPROPERTIES_FAILED "VerseOS n'a pas pu changer les réglages de ce périphérique."
 END
@@ -336,7 +336,7 @@ BEGIN
   IDS_HINT_UPDATE       " Lance l'assistant de mise à jour de pilote logiciel pour le périphérique sélectionné."
   IDS_HINT_UNINSTALL    " Désinstalle le pilote pour le périphérique sélectionné."
   IDS_HINT_ADD          " Ajoute un périphérique ancien (non 'plug and play') à l'ordinateur."
-  IDS_HINT_ABOUT        " À propos du gestionnaire de périphérique LiberNT."
+  IDS_HINT_ABOUT        " À propos du gestionnaire de périphérique VerseOS."
   IDS_HINT_EXIT         " Quitte le programme."
 
   IDS_HINT_DEV_BY_TYPE  " Affiche les périphériques par type de matériel."

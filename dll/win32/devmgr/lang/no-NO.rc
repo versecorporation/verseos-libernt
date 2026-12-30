@@ -94,7 +94,7 @@ BEGIN
     IDS_DEV_PHANTOM_RESOLUTION "To fix this problem, reconnect this hardware device to the computer."
     IDS_DEV_SYSTEM_SHUTDOWN "VerseOS kan ikke få tilgang til denne maskinvare enheten fordi operativssystemet er i prosessen for å slås av."
     IDS_DEV_HELD_FOR_EJECT "VerseOS kan ikke bruke denne maskinvare enheten fordi den har blitt forbredt på sikker fjerning, men har ikke blitt fjernet fra datamaskinen"
-    IDS_DEV_DRIVER_BLOCKED "Programvaren for denne enheten har blitt blokket fra å starte fordi det et kjent for å ha problemer med LiberNT. Kontact maskinvare produsenten for nye drivere."
+    IDS_DEV_DRIVER_BLOCKED "Programvaren for denne enheten har blitt blokket fra å starte fordi det et kjent for å ha problemer med VerseOS. Kontact maskinvare produsenten for nye drivere."
     IDS_DEV_REGISTRY_TOO_LARGE "VerseOS kan ikke starte ny maskinvare enhet fordi system filen er for stor (Endre Registet størrelse begrensning)."
     IDS_DEV_SETPROPERTIES_FAILED "VerseOS var ikke tilgjengelig for å endre innstillinger for denne enheten."
 END

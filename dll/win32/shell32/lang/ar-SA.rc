@@ -830,7 +830,7 @@ BEGIN
 
     /* Warning format system drive dialog strings */
     IDS_NO_FORMAT_TITLE "لا يمكن تهيئة وحدة التخزين هذه"
-    IDS_NO_FORMAT "لا يمكن تهيئة وحدة التخزين هذه! فهي تحتوي على ملفات نظام مهمة لتشغيل LiberNT."
+    IDS_NO_FORMAT "لا يمكن تهيئة وحدة التخزين هذه! فهي تحتوي على ملفات نظام مهمة لتشغيل VerseOS."
 
     /* Run File dialog */
     IDS_RUNDLG_ERROR "تعذّر عرض مربع الحوار تشغيل ملف (خطأ داخلي)"

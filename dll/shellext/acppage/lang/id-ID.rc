@@ -38,5 +38,5 @@ STRINGTABLE
 BEGIN
     IDS_COMPAT_TITLE "Kompatibilitas"
     IDS_FAILED_NETWORK "Mode kompatibilitas tidak bisa disetel pada program ini karena berada pada drive jaringan."
-    IDS_FAILED_PROTECTED "Mode kompatibilitas tidak bisa disetel pada program ini karena ini adalah bagian dari LiberNT."
+    IDS_FAILED_PROTECTED "Mode kompatibilitas tidak bisa disetel pada program ini karena ini adalah bagian dari VerseOS."
 END
