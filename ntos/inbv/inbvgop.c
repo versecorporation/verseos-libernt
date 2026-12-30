@@ -136,7 +136,7 @@ static BOOLEAN InbvGopQueryInfo(PLOADER_PARAMETER_FRAMEBUFFER FbInfo);
 #define INBV_SPINNER_PATCH      56
 #define INBV_SPINNER_RADIUS     17
 #define INBV_SPINNER_CX         512
-#define INBV_SPINNER_CY         430
+#define INBV_SPINNER_CY         470
 #define INBV_SPINNER_FRAME_MS   70
 #define INBV_SPINNER_BG_RED     0
 #define INBV_SPINNER_BG_GREEN   0
