@@ -220,7 +220,7 @@ add_livecd_shortcut("Registry Editor"
 add_livecd_shortcut("Task Manager"
     "shell:system\\taskmgr.exe" ICON_INDEX 0
     DESTINATION "${dir_startmenu_systemtools}")
-add_livecd_shortcut("LntGet"
+add_livecd_shortcut("CompuVerse Package Manager"
     "shell:system\\lntget.exe" ICON_INDEX 0 CMDLINE_ARGS "gui"
     DESTINATION "${dir_startmenu_programs}" "${dir_quicklaunch}")
 add_livecd_shortcut("CompuVerse Driver Installer"

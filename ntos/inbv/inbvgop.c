@@ -200,14 +200,15 @@ InbvGopSpinnerThread(PVOID Context)
         for (Step = 0; Step < INBV_SPINNER_PATCH * INBV_SPINNER_PATCH; Step++)
             Frame[Step] = Background;
 
-        /* A ring of thirty-two dots, with a tail that fades out behind the head */
+        /* A bright ring of thirty-two dots with a brighter head sweeping round it:
+           every dot is drawn, and the fade is gentle so the ring reads as a ring */
         for (Step = 0; Step < INBV_SPINNER_STEPS; Step++)
         {
             Distance = (Step + INBV_SPINNER_STEPS - Head) % INBV_SPINNER_STEPS;
             if (Distance > INBV_SPINNER_STEPS / 2)
-                continue;
+                Distance = INBV_SPINNER_STEPS - Distance;
 
-            Level = 255 - (Distance * 235) / (INBV_SPINNER_STEPS / 2);
+            Level = 255 - (Distance * 45) / (INBV_SPINNER_STEPS / 2);
             Colour = InbvPackColor(FbInfo.RedMask, FbInfo.GreenMask, FbInfo.BlueMask,
                                    RedShift, GreenShift, BlueShift, RedMax, GreenMax, BlueMax,
                                    (UCHAR)Level, (UCHAR)Level, (UCHAR)Level);
@@ -215,11 +216,11 @@ InbvGopSpinnerThread(PVOID Context)
             dx = Half + (INBV_SPINNER_RADIUS * InbvSpinnerCos[Step]) / 4096;
             dy = Half + (INBV_SPINNER_RADIUS * InbvSpinnerSin[Step]) / 4096;
 
-            for (Y = 0; Y < 2; Y++)
+            for (Y = 0; Y < 3; Y++)
             {
                 if (dy + Y >= INBV_SPINNER_PATCH)
                     continue;
-                for (X = 0; X < 2; X++)
+                for (X = 0; X < 3; X++)
                 {
                     if (dx + X >= INBV_SPINNER_PATCH)
                         continue;
