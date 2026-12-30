@@ -81,14 +81,18 @@ jobs:
       with:
         ref: verseos-branding
 
-    # Windows 11 style artwork is not in this repository (personal use only, see
+    # Windows 11 artwork is not in this repository (personal use only, see
     # tools/branding/WINDOWS11-ICONS.md), so the build fetches and applies it here.
-    - name: Apply the Windows 11 icon pack
+    # The shell and desktop icons come from the set extracted from real Windows 11
+    # (imageres_<id>.ico); applications come from the fan pack.
+    - name: Apply the Windows 11 icon packs
       run: |
         curl -fsSL -o /tmp/win11.zip https://codeload.github.com/HaydenReeve/WindowsIcons/zip/refs/heads/main
         unzip -q /tmp/win11.zip -d /tmp/win11
+        curl -fsSL -o /tmp/real11.zip https://codeload.github.com/arnav-kr/windows-11-icons/zip/refs/heads/main
+        unzip -q /tmp/real11.zip -d /tmp/real11
         python3 -m pip install --quiet --user pillow
-        python3 tools/branding/apply-win11-icons.py --pack /tmp/win11 --apply
+        python3 tools/branding/apply-win11-icons.py --pack /tmp/win11 --real /tmp/real11 --apply
 
     - name: Install host build tools
       run: |
