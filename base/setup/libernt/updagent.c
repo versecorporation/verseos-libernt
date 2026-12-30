@@ -33,7 +33,10 @@
 #define PM_STAGE_DONE           (WM_APP + 6)
 #define REMIND_DELAY            (24 * 60 * 60)
 #define FILETIME_SECOND         10000000ULL
-#define DEFAULT_SERVER          L"https://libernt.com/api/update/"
+/* VerseOS: updates come from our own repository. The manifest is a static file in the repo, in
+   the flat shape this client already reads, so nothing has to fake a server. */
+#define DEFAULT_SERVER          L"https://raw.githubusercontent.com/versecorporation/verseos-libernt/master/update/"
+#define ALLOWED_PACKAGE_URL     L"https://github.com/versecorporation/verseos-libernt/releases/download/"
 #define BITS_POLL               500
 #define BITS_NO_PROGRESS        (120 * 1000)
 #define STAGE_SPACE_MARGIN      (64ULL * 1024 * 1024)
@@ -752,6 +755,13 @@ CheckForUpdate(
     Info->Notes = JsonString(Json, "notes", UPDATE_NOTES_MAX);
     Info->Available = JsonBoolean(Json, "available") && Info->TagId != 0 && Info->Url[0] &&
                       Info->Size != 0 && IsSha256(Info->Sha256) && Info->Build > LocalBuild;
+    /* VerseOS: only a package from our own repository is ever installed. A manifest that points
+       anywhere else is ignored, so a wrong or hostile server cannot put a foreign image here. */
+    if (Info->Available && _wcsnicmp(Info->Url, ALLOWED_PACKAGE_URL, ARRAYSIZE(ALLOWED_PACKAGE_URL) - 1) != 0)
+    {
+        DPRINT1("The update manifest points outside our repository (%S); it is not offered\n", Info->Url);
+        Info->Available = FALSE;
+    }
     if (JsonBoolean(Json, "available") && !Info->Available && (!IsSha256(Info->Sha256) || Info->Size == 0))
         DPRINT1("The update server offered tag %lu without a size or SHA-256; it is not offered\n", Info->TagId);
     HeapFree(ProcessHeap, 0, Json);
