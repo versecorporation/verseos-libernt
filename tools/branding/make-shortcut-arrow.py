@@ -11,10 +11,13 @@ Run with --apply to write it into the shell's shortcut icon resource at the size
 resource already declares.
 """
 import argparse, math, os, struct, sys
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 TARGET = "dll/win32/shell32/res/icons/30.ico"
+
+
+VERSE_BLUE = (0, 120, 255)   # the brighter blue of the V mark in the wallpaper
 
 
 def badge(size):
@@ -41,19 +44,24 @@ def mask(b, ss=8):
 
 
 def build(size):
+    """A flat light arrow with a soft shadow, the way Windows 10 and 11 draw the shortcut
+    badge: no hard outline, just enough shadow to lift it off a pale icon."""
     b = badge(size)
     ss = 8
     B = b * ss
     m = mask(b, ss)
-    edge = max(1, int(round(b * 0.14))) * ss
-    ring = m.filter(ImageFilter.MaxFilter(2 * edge + 1))
     arrow = Image.new("RGBA", (B, B), (0, 0, 0, 0))
-    dark = Image.new("RGBA", (B, B), (24, 24, 24, 255)); dark.putalpha(ring)
-    white = Image.new("RGBA", (B, B), (255, 255, 255, 255)); white.putalpha(m)
-    arrow = Image.alpha_composite(arrow, dark)
-    arrow = Image.alpha_composite(arrow, white)
-    arrow = arrow.resize((b, b), Image.LANCZOS)
 
+    soft = m.filter(ImageFilter.GaussianBlur(radius=0.16 * B))
+    shadow = Image.new("RGBA", (B, B), (0, 0, 0, 255))
+    shadow.putalpha(soft.point(lambda v: int(v * 0.85)))
+    arrow = Image.alpha_composite(arrow, ImageChops.offset(shadow, max(1, int(0.06 * B)), max(1, int(0.08 * B))))
+
+    light = Image.new("RGBA", (B, B), VERSE_BLUE + (255,))
+    light.putalpha(m)
+    arrow = Image.alpha_composite(arrow, light)
+
+    arrow = arrow.resize((b, b), Image.LANCZOS)
     out = Image.new("RGBA", (size, size), (0, 0, 0, 0))
     out.paste(arrow, (0, size - b), arrow)
     return out
