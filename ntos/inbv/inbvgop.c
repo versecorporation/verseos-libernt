@@ -110,12 +110,15 @@ static KEVENT  g_LogoStop;
 static KEVENT  g_LogoDone;
 static BOOLEAN g_LogoReady = FALSE;
 
-/* VerseOS: the boot artwork is a full screen splash, so the old status band and progress shape
-   would paint black rectangles across it. Both stay off when the artwork fills the screen. */
+/* VerseOS: the boot artwork is a full screen splash, not a small mark over a black screen.
+   Where it fills the screen there is nothing to animate and nothing to write underneath it,
+   so the progress shape and the status band stay off the artwork altogether. */
+static BOOLEAN g_SplashFullScreen = FALSE;
+
 static BOOLEAN
 InbvGopSplashIsFullScreen(VOID)
 {
-    return g_Logo.Width != 0 && g_Status.Width != 0 && g_Logo.Width >= g_Status.Width;
+    return g_SplashFullScreen;
 }
 
 static VOID
@@ -805,6 +808,10 @@ InbvGopDisplayStatus(
     if (!g_Status.Ready)
         return FALSE;
 
+    /* The splash owns the screen: a status line would be a black band across it */
+    if (InbvGopSplashIsFullScreen())
+        return TRUE;
+
     End = strlen(String);
     while (End != 0 && (String[End - 1] == '\r' || String[End - 1] == '\n' || String[End - 1] == ' '))
         End--;
@@ -868,7 +875,7 @@ VOID
 NTAPI
 InbvGopEraseStatus(VOID)
 {
-    if (!g_Status.Ready)
+    if (!g_Status.Ready || InbvGopSplashIsFullScreen())
         return;
 
     InbvAcquireLock();
@@ -892,7 +899,8 @@ InbvGopClearStatus(VOID)
         return;
 
     InbvAcquireLock();
-    if (InbvIsBootDriverInstalled() && InbvGetDisplayState() == INBV_DISPLAY_STATE_OWNED)
+    if (!InbvGopSplashIsFullScreen() &&
+        InbvIsBootDriverInstalled() && InbvGetDisplayState() == INBV_DISPLAY_STATE_OWNED)
         InbvGopFillStatusBand();
     g_Status.Ready = FALSE;
     Coverage = g_Status.Coverage;
@@ -1376,8 +1384,18 @@ InbvGopHandleBootBitmap(VOID)
     InbvSetTextColor(BV_COLOR_WHITE);
     InbvInstallDisplayStringFilter(InbvGopDisplayFilter);
 
+    /* Is the artwork the whole screen? Then it is a still, and the mark is already in it */
+    {
+        INBV_GOP_RECT SplashRect;
+
+        g_SplashFullScreen = InbvGopComputeWordmarkRect(Width, Height, FbInfo.Dpi, &SplashRect) &&
+                             (SplashRect.Width >= Width - Width / 50) &&
+                             (SplashRect.Height >= Height - Height / 50);
+    }
+
     WordmarkDrawn = InbvGopDrawWordmark(Width, Height, NULL);
-    InbvGopLogoStart(Width, Height);
+    if (!InbvGopSplashIsFullScreen())
+        InbvGopLogoStart(Width, Height);
 
     if (!WordmarkDrawn)
     {
