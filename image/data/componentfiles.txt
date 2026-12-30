@@ -1,5 +1,3 @@
-program files (x86)/internet explorer/iexplore.exe
-program files/internet explorer/iexplore.exe
 windows/apppatch/sysmain.sdb
 windows/boot/pcat/bootmgr
 windows/explorer.exe

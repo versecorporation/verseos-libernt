@@ -148,6 +148,10 @@ add_livecd_shortcut("Finish Setup"
     DESTINATION "${dir_startmenu_programs}"
     FOR preinstall)
 
+add_livecd_shortcut("Firefox"
+    "shell:program files\\firefox\\firefox.exe"
+    ICON "${envvar_systemdrive}\\Program Files\\Firefox\\firefox.exe" ICON_INDEX 0
+    DESTINATION "${dir_startmenu_programs}" "${dir_allusers_desktop}")
 add_livecd_shortcut("Read Me"
     "shell:windows\\readme.txt"
     ICON "${envvar_systemroot}\\system32\\shell32.dll" ICON_INDEX -152
