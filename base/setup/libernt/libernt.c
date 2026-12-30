@@ -809,7 +809,7 @@ PrepareAndDoCopyThread(
         if (pSetupData->bUpgrade)
         {
             Error = HostSetBootManagerFirst(pSetupData->bWindowsFirst);
-            DPRINT1("%S Boot Manager starts first: %lu\n", pSetupData->bWindowsFirst ? L"Windows" : L"LiberNT", Error);
+            DPRINT1("%S Boot Manager starts first: %lu\n", pSetupData->bWindowsFirst ? L"Windows" : L"CompuVerse", Error);
         }
     }
 
@@ -1598,13 +1598,13 @@ wWinMain(
 
     if ((SetupData.bUpgradeOnly || SetupData.USetupData.Upgrade) && FindUpgradeTargets(&SetupData) == 0)
     {
-        DPRINT1("No LiberNT installation to upgrade\n");
+        DPRINT1("No CompuVerse installation to upgrade\n");
         FinishSetup(&SetupData.USetupData);
         return ERROR_NOT_FOUND;
     }
     if (SetupData.bUnattend && SetupData.USetupData.Upgrade && !SelectUnattendedUpgrade(&SetupData))
     {
-        DPRINT1("The LiberNT installation cannot be upgraded unattended\n");
+        DPRINT1("The CompuVerse installation cannot be upgraded unattended\n");
         FinishSetup(&SetupData.USetupData);
         return ERROR_NOT_READY;
     }

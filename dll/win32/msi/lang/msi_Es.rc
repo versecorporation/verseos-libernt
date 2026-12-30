@@ -32,8 +32,8 @@ STRINGTABLE
     14 "característica de:"
     15 "elija qué carpeta contiene %s"
 #ifdef __LIBERNT__
-    34 "Paquete de instalación de VerseOS"
-    35 "VerseOS Installer Patch"
+    34 "Paquete de instalación de CompuVerse"
+    35 "CompuVerse Installer Patch"
     36 "Instalar" //FIXME: add accel
     37 "Reparar" //FIXME: add accel
     38 "Desinstalar" //FIXME: add accel

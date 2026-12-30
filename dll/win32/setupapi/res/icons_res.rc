@@ -1,6 +1,6 @@
-// VerseOS branding 2026-12-30 (Windows 11 icons): rebuild this resource.
-// VerseOS branding 2026-12-30 (second pass): the desktop and shell icons are Fluent now, rebuild.
-// VerseOS branding 2026-12-30: icon and logo resources rebuilt from Fluent System Icons and the VerseOS mark.
+// CompuVerse branding 2026-12-30 (Windows 11 icons): rebuild this resource.
+// CompuVerse branding 2026-12-30 (second pass): the desktop and shell icons are Fluent now, rebuild.
+// CompuVerse branding 2026-12-30: icon and logo resources rebuilt from Fluent System Icons and the CompuVerse mark.
 IDI_SETUPAPI_DISP_ADAPT ICON "res/1.ico"
 IDI_SETUPAPI_MOUSE ICON "res/2.ico"
 IDI_SETUPAPI_KEYBOARD ICON "res/3.ico"

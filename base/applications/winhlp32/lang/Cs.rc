@@ -74,7 +74,7 @@ END
 
 STRINGTABLE
 {
-STID_WINE_HELP, 	"Nápověda VerseOS"
+STID_WINE_HELP, 	"Nápověda CompuVerse"
 STID_WHERROR, 		"CHYBA"
 STID_WARNING,  		"VAROVÁNÍ"
 STID_INFO,  		"Informace"

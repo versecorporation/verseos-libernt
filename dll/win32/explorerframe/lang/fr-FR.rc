@@ -90,7 +90,7 @@ BEGIN
     END
     POPUP "&Aide", FCIDM_MENU_HELP
     BEGIN
-        MENUITEM "À &propos de VerseOS", IDM_HELP_ABOUT
+        MENUITEM "À &propos de CompuVerse", IDM_HELP_ABOUT
     END
 END
 
@@ -344,7 +344,7 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_PARSE_ADDR_ERR_TITLE "Explorateur VerseOS"
+    IDS_PARSE_ADDR_ERR_TITLE "Explorateur CompuVerse"
     IDS_PARSE_ADDR_ERR_TEXT "LiberNT ne parvient pas à trouver '%1'. Vérifiez l'orthographe et réessayer."
 END
 

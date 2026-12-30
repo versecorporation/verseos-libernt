@@ -187,5 +187,5 @@ BEGIN
     IDS_EVENT_FIRST + 28 "Вихід із системи"
     IDS_EVENT_FIRST + 29 "Вхід у систему"
     IDS_EVENT_FIRST + 30 "Провідник"
-    IDS_EVENT_FIRST + 32 "VerseOS"
+    IDS_EVENT_FIRST + 32 "CompuVerse"
 END

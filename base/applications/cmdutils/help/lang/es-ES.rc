@@ -35,7 +35,7 @@ HELP [comando]\n\n\
     IDS_EXIT "Sale del programa CMD.EXE (intérprete de comandos)."
     IDS_FOR "Ejecuta un comando específico en un grupo de archivos."
     IDS_GOTO "Direcciona la ventana del intérprete de comandos a una linea etiquetada en un archivo por lotes."
-    IDS_HELP "Proporciona ayuda sobre los comandos para VerseOS."
+    IDS_HELP "Proporciona ayuda sobre los comandos para CompuVerse."
     IDS_IF "Realiza un proceso condicional en un archivo por lotes."
     IDS_LABEL "Crea, cambia, o borra la etiqueta de volumen de un disco."
     IDS_MD "Crea un directorio."
@@ -59,7 +59,7 @@ HELP [comando]\n\n\
     IDS_TIME "Muestra o cambia la hora del sistema."
     IDS_TITLE "Configura el título de la ventama de la sesión de CMD.EXE."
     IDS_TYPE "Muestra el contenido de un archivo de texto."
-    IDS_VER "Muestra la versión de VerseOS."
-    IDS_VERIFY "Le dice a VerseOS que verifique que cada archivo se escriba. corectamente en el disco."
+    IDS_VER "Muestra la versión de CompuVerse."
+    IDS_VERIFY "Le dice a CompuVerse que verifique que cada archivo se escriba. corectamente en el disco."
     IDS_VOL "Muestra la etiqueta de volumen y el número de serie del disco."
 END

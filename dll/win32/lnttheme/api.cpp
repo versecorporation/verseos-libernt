@@ -217,10 +217,10 @@ LntThemeGetStyleGlass(HLNTSTYLE Style, PCWSTR Image, PULONG Blur96, PULONG Satur
     *Blur96 = 0;
     *Saturation = 100;
     if (!Settings.LoadFile(Style->Root + L"\\plasmarc") ||
-        !Settings.Lookup("LiberNT:Glass", WideToUtf8(Image), Value))
+        !Settings.Lookup("CompuVerse:Glass", WideToUtf8(Image), Value))
         return S_FALSE;
-    Blur = Settings.Number("LiberNT:Glass", WideToUtf8(Image), -1.0);
-    Factor = Settings.Number("LiberNT:Glass", "saturation", 1.0);
+    Blur = Settings.Number("CompuVerse:Glass", WideToUtf8(Image), -1.0);
+    Factor = Settings.Number("CompuVerse:Glass", "saturation", 1.0);
     if (!(Blur >= 0.0 && Blur <= 1024.0) || !(Factor >= 0.0 && Factor <= 10.0))
         return S_FALSE;
     *Blur96 = (ULONG)lround(Blur);
@@ -240,7 +240,7 @@ LntThemeGetStyleRunningDots(HLNTSTYLE Style, PULONG Count)
     *Count = 1;
     if (!Settings.LoadFile(Style->Root + L"\\plasmarc"))
         return S_OK;
-    Value = Settings.Number("LiberNT:Tasks", "running-dots", 1.0);
+    Value = Settings.Number("CompuVerse:Tasks", "running-dots", 1.0);
     if (Value >= 1.0 && Value <= 8.0)
         *Count = (ULONG)Value;
     return S_OK;

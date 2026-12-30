@@ -33,8 +33,8 @@ STRINGTABLE
     14 "Feature von:"
     15 "Wählen Sie das Verzeichnis aus, dass %s enthält."
 #ifdef __LIBERNT__
-    34 "VerseOS Installer Package"
-    35 "VerseOS Installer Patch"
+    34 "CompuVerse Installer Package"
+    35 "CompuVerse Installer Patch"
     36 "&Install"
     37 "Re&pair"
     38 "&Uninstall"

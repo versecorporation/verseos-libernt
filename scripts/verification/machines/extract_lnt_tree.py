@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Extract full Windows/system32 tree from a LiberNT CI image, userland-only."""
+"""Extract full Windows/system32 tree from a CompuVerse CI image, userland-only."""
 import subprocess, time, os, signal, sys
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor

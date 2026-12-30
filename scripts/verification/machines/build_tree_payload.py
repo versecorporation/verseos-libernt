@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the FAT32 tree payload image for the Windows 11 xshell lane.
 
-The image carries the extracted LiberNT system32 tree under /sys32 plus the
+The image carries the extracted CompuVerse system32 tree under /sys32 plus the
 LNTTREE.MRK marker the job prelude probes for. Modeled on valpipe's proven
 payload construction: MBR partition at 1 MiB, FAT32, populated with PyFatFS.
 """

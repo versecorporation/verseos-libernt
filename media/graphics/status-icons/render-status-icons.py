@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-PROJECT:     LiberNT shell
+PROJECT:     CompuVerse shell
 LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 PURPOSE:     Render the package status icons from the Fluent glyphs
 COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

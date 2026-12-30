@@ -256,7 +256,7 @@ E1000QueryInformation(
 
         case OID_GEN_VENDOR_DESCRIPTION:
         {
-            static const char VendorDesc[] = "VerseOS Intel E1000 Driver";
+            static const char VendorDesc[] = "CompuVerse Intel E1000 Driver";
             CopySource = (PVOID)VendorDesc;
             CopyLength = sizeof(VendorDesc);
             break;

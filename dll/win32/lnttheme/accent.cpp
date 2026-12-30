@@ -116,8 +116,8 @@ LoadAccentShift(const Config &Theme, AccentShift &Shift)
     int Light[3], Dark[3];
 
     Shift = AccentShift();
-    if (!Theme.Boolean("LiberNT:Accent", "Follow", false) || !Theme.Lookup("LiberNT:Accent", "Light", Text) ||
-        !ParseLch(Text, Shift.Source[0]) || !Theme.Lookup("LiberNT:Accent", "Dark", Text) ||
+    if (!Theme.Boolean("CompuVerse:Accent", "Follow", false) || !Theme.Lookup("CompuVerse:Accent", "Light", Text) ||
+        !ParseLch(Text, Shift.Source[0]) || !Theme.Lookup("CompuVerse:Accent", "Dark", Text) ||
         !ParseLch(Text, Shift.Source[1]) || !ReadAccentPalette(Light, Dark))
         return false;
     for (int Mode = 0; Mode < 2; Mode++)

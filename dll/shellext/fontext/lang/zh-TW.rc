@@ -19,7 +19,7 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_REACTOS_FONTS_FOLDER "VerseOS 字型資料夾"
+    IDS_REACTOS_FONTS_FOLDER "CompuVerse 字型資料夾"
     IDS_INSTALL_OK "已成功安裝字型。"
     IDS_INSTALL_FAILED "安裝字型失敗。"
     IDS_CONFIRM_DELETE_FONT "您要刪除字型嗎？"

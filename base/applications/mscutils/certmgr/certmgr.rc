@@ -1,5 +1,5 @@
-// VerseOS branding 2026-12-30 (Windows 11 icons): rebuild this resource.
-// VerseOS branding 2026-12-30: icon and logo resources rebuilt from Fluent System Icons and the VerseOS mark.
+// CompuVerse branding 2026-12-30 (Windows 11 icons): rebuild this resource.
+// CompuVerse branding 2026-12-30: icon and logo resources rebuilt from Fluent System Icons and the CompuVerse mark.
 /*
  * PROJECT:     ReactOS Certificate Manager
  * LICENSE:     MIT (https://spdx.org/licenses/MIT)
@@ -12,7 +12,7 @@
 #include <commctrl.h>
 #include "resource.h"
 
-#define REACTOS_STR_FILE_DESCRIPTION  "VerseOS Certificate Manager"
+#define REACTOS_STR_FILE_DESCRIPTION  "CompuVerse Certificate Manager"
 #define REACTOS_STR_INTERNAL_NAME     "certmgr"
 #define REACTOS_STR_ORIGINAL_FILENAME "certmgr.exe"
 #include <libernt/version.rc>

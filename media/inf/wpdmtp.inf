@@ -46,7 +46,7 @@ ServiceBinary  = %12%\wpdmtp.sys
 
 [Strings]
 ; Non-localizable
-LiberNT = "VerseOS Project"
+LiberNT = "CompuVerse Project"
 
 ; Localizable
 GenericMfg            = "(Standard MTP Device)"

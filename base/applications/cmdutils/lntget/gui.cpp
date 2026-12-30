@@ -4536,7 +4536,7 @@ Status RunCatalogGui(SourceManager &source, const std::string &initialQuery)
     UpdateActionButtons(state);
 
     MessageBoxW(window,
-                L"The winget catalog contains applications published for Windows. Some packages may not install or run correctly on VerseOS yet.",
+                L"The winget catalog contains applications published for Windows. Some packages may not install or run correctly on CompuVerse yet.",
                 L"lntget compatibility notice", MB_OK | MB_ICONWARNING);
 
     MSG message{};

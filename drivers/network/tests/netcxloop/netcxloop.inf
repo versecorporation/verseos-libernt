@@ -68,7 +68,7 @@ KmdfService = NetCxLoop, NetCxLoop_WdfSection
 KmdfLibraryVersion = 1.33
 
 [Strings]
-LiberNT = "VerseOS Project"
-DiskName = "VerseOS NetAdapterCx test disk"
-NetCxLoop.DeviceDesc = "VerseOS NetAdapterCx Test Adapter"
-NetCxLoop.ServiceDesc = "VerseOS NetAdapterCx Test Adapter Service"
+LiberNT = "CompuVerse Project"
+DiskName = "CompuVerse NetAdapterCx test disk"
+NetCxLoop.DeviceDesc = "CompuVerse NetAdapterCx Test Adapter"
+NetCxLoop.ServiceDesc = "CompuVerse NetAdapterCx Test Adapter Service"

@@ -3,7 +3,7 @@
 > 翻译说明：本译文由 AI 初译并排版；术语、代码块、链接与锚点已与英文原版核对，中文术语已经人工核对。如有纰漏，请提交 issue 指出；表述以英文版为准。
 
 <p align="center">
-  <img src="../../media/graphics/branding/libernt-banner.png" width="480" alt="LiberNT">
+  <img src="../../media/graphics/branding/libernt-banner.png" width="480" alt="CompuVerse">
 </p>
 
 > [!IMPORTANT]
@@ -37,14 +37,14 @@
 
 <p align="center">
   <a href="https://github.com/sponsors/ahmedarif193">
-    <img src="https://img.shields.io/badge/Sponsor-LiberNT-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor LiberNT">
+    <img src="https://img.shields.io/badge/Sponsor-LiberNT-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor CompuVerse">
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <img width="1000" alt="arm64 上的 LiberNT 桌面" src="../../media/graphics/screenshots/libernt-desktop-arm64.png">
+  <img width="1000" alt="arm64 上的 CompuVerse 桌面" src="../../media/graphics/screenshots/libernt-desktop-arm64.png">
 </p>
 
 <p align="center"><sub>arm64 上的 LiberNT 桌面，运行于 QEMU，构建版本 nt10.0-043-2555</sub></p>

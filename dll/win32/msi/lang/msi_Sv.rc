@@ -32,8 +32,8 @@ STRINGTABLE
     14 "funktion från:"
     15 "välj den mapp som innehåller %s"
 #ifdef __LIBERNT__
-    34 "VerseOS Installer Package"
-    35 "VerseOS Installer Patch"
+    34 "CompuVerse Installer Package"
+    35 "CompuVerse Installer Patch"
     36 "&Install"
     37 "Re&pair"
     38 "&Uninstall"

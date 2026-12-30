@@ -21,7 +21,7 @@ HKR, , Installer32, 0, "wpd_ci.dll,WpdClassInstaller"
 
 [Strings]
 ; Non-localizable
-LiberNT = "VerseOS Project"
+LiberNT = "CompuVerse Project"
 
 ; Localizable
 WpdClassName = "Portable Devices"

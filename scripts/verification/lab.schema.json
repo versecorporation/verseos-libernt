@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "urn:libernt:verification:lab:1",
-  "title": "LiberNT verification lab configuration",
+  "title": "CompuVerse verification lab configuration",
   "type": "object",
   "additionalProperties": false,
   "required": [

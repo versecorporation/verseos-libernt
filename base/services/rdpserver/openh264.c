@@ -98,7 +98,7 @@ static DWORD Download(const WCHAR *name, BOOL secure, BYTE **data, DWORD *size)
     if (!buffer) return ERROR_OUTOFMEMORY;
     path[0] = L'/';
     lstrcpynW(path + 1, name, ARRAYSIZE(path) - 1);
-    session = WinHttpOpen(L"LiberNT", WINHTTP_ACCESS_TYPE_DEFAULT_PROXY, WINHTTP_NO_PROXY_NAME, WINHTTP_NO_PROXY_BYPASS, 0);
+    session = WinHttpOpen(L"CompuVerse", WINHTTP_ACCESS_TYPE_DEFAULT_PROXY, WINHTTP_NO_PROXY_NAME, WINHTTP_NO_PROXY_BYPASS, 0);
     if (session) connection = WinHttpConnect(session, OPENH264_HOST, secure ? INTERNET_DEFAULT_HTTPS_PORT :
                                              INTERNET_DEFAULT_HTTP_PORT, 0);
     if (connection) request = WinHttpOpenRequest(connection, L"GET", path, NULL, WINHTTP_NO_REFERER,

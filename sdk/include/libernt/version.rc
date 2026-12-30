@@ -10,8 +10,8 @@
  * REACTOS_STR_ORIGINAL_FILENAME
  *
  *
- * Modifications for VerseOS: Copyright 2026 Verse Corporation.
- * Change notice 2026-12-30: the product name default became "VerseOS Operating System",
+ * Modifications for CompuVerse: Copyright 2026 Verse Corporation.
+ * Change notice 2026-12-30: the product name default became "CompuVerse Operating System",
  * the company name default became "Verse Corporation", and the copyright line names
  * Verse Corporation for these modifications. Upstream LiberNT terms are unchanged.
  */
@@ -23,10 +23,10 @@
 
 /* Define some defaults (shouldn't be overwritten by applications) */
 #define REACTOS_DEFAULT_STR_COMPANY_NAME    "Verse Corporation"
-#define REACTOS_DEFAULT_STR_DESCRIPTION     "VerseOS Core Component"
+#define REACTOS_DEFAULT_STR_DESCRIPTION     "CompuVerse Core Component"
 #define REACTOS_DEFAULT_STR_INTERNAL_NAME   ""
-#define REACTOS_DEFAULT_STR_LEGAL_COPYRIGHT "(C) 1996-" COPYRIGHT_YEAR " ReactOS and VerseOS contributors; modifications (C) 2026 Verse Corporation"
-#define REACTOS_DEFAULT_STR_PRODUCT_NAME    "VerseOS Operating System"
+#define REACTOS_DEFAULT_STR_LEGAL_COPYRIGHT "(C) 1996-" COPYRIGHT_YEAR " ReactOS and CompuVerse contributors; modifications (C) 2026 Verse Corporation"
+#define REACTOS_DEFAULT_STR_PRODUCT_NAME    "CompuVerse Operating System"
 
 /* Set defaults for everything, unless overridden */
 #ifndef REACTOS_FILEVERSION

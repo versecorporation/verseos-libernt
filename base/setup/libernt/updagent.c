@@ -33,7 +33,7 @@
 #define PM_STAGE_DONE           (WM_APP + 6)
 #define REMIND_DELAY            (24 * 60 * 60)
 #define FILETIME_SECOND         10000000ULL
-/* VerseOS: updates come from our own repository. The manifest is a static file in the repo, in
+/* CompuVerse: updates come from our own repository. The manifest is a static file in the repo, in
    the flat shape this client already reads, so nothing has to fake a server. */
 #define DEFAULT_SERVER          L"https://raw.githubusercontent.com/versecorporation/verseos-libernt/verseos-branding/update/"
 #define ALLOWED_PACKAGE_URL     L"https://github.com/versecorporation/verseos-libernt/releases/download/"
@@ -58,7 +58,7 @@
 #define PM_COMPLETE_DONE        (WM_APP + 8)
 #define UPDATE_NOTES_MAX        (64 * 1024)
 #define UPDATE_RESPONSE_MAX     (256 * 1024)
-#define UPDATE_DESCRIPTION      L"VerseOS Setup"
+#define UPDATE_DESCRIPTION      L"CompuVerse Setup"
 
 typedef enum _UPDATE_PAGE
 {
@@ -755,7 +755,7 @@ CheckForUpdate(
     Info->Notes = JsonString(Json, "notes", UPDATE_NOTES_MAX);
     Info->Available = JsonBoolean(Json, "available") && Info->TagId != 0 && Info->Url[0] &&
                       Info->Size != 0 && IsSha256(Info->Sha256) && Info->Build > LocalBuild;
-    /* VerseOS: only a package from our own repository is ever installed. A manifest that points
+    /* CompuVerse: only a package from our own repository is ever installed. A manifest that points
        anywhere else is ignored, so a wrong or hostile server cannot put a foreign image here. */
     if (Info->Available && _wcsnicmp(Info->Url, ALLOWED_PACKAGE_URL, ARRAYSIZE(ALLOWED_PACKAGE_URL) - 1) != 0)
     {

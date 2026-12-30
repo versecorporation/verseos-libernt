@@ -13,7 +13,7 @@ C_ASSERT(KDNIC_FRAME_SIZE == BASICNET_FRAME_SIZE);
 
 const BASICNET_PLATFORM BasicNetPlatform =
 {
-    "VerseOS Kernel Debug Network Adapter",
+    "CompuVerse Kernel Debug Network Adapter",
     NDIS_MINIPORT_ATTRIBUTES_NDIS_WDM | NDIS_MINIPORT_ATTRIBUTES_SURPRISE_REMOVE_OK,
     NdisInterfaceInternal
 };

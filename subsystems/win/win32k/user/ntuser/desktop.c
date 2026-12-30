@@ -504,7 +504,7 @@ IntQueryNetworkAssistanceKey(OUT PWSTR pwszText,
 #define LIBERNT_BUILD_FLAVOUR L"release"
 #endif
 
-#define LIBERNT_BUILD_HEADING L"VerseOS " LIBERNT_BUILD_FLAVOUR L" build"
+#define LIBERNT_BUILD_HEADING L"CompuVerse " LIBERNT_BUILD_FLAVOUR L" build"
 
 static NTSTATUS
 GetSystemVersionString(OUT PWSTR pwszzVersion,
@@ -515,10 +515,11 @@ GetSystemVersionString(OUT PWSTR pwszzVersion,
     PWCHAR EndBuffer;
 
     /* Safe Mode has one line to show it on, the desktop has two */
-    /* Verse Corporation, 2026-12-30: VerseOS draws no build watermark on the desktop. */
     Status = RtlStringCchCopyW(pwszzVersion,
                                cchDest,
-                               L"");
+                               InSafeMode
+                                   ? LIBERNT_BUILD_HEADING L" " LIBERNT_BUILD_STAMP_W L"\n"
+                                   : LIBERNT_BUILD_HEADING L"\n" LIBERNT_BUILD_STAMP_W L"\n");
     if (!NT_SUCCESS(Status))
     {
         /* General failure, NULL-terminate the string */

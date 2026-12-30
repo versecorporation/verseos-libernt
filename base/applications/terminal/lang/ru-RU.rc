@@ -27,7 +27,7 @@ BEGIN
     IDS_CLOSE_TAB               "Закрыть вкладку"
     IDS_CLOSE_OTHER_TABS        "Закрыть остальные вкладки"
     IDS_CLOSE_TABS_RIGHT        "Закрыть вкладки справа"
-    IDS_COPYRIGHT               "(C) Copyright 2026 VerseOS Team."
+    IDS_COPYRIGHT               "(C) Copyright 2026 CompuVerse Team."
     IDS_VERSION_LINE            "Версия 1.0"
     IDS_DESCRIPTION             "Терминал с поддержкой вкладок для командной строки, PowerShell и оболочек Linux."
     IDS_COPY                    "Копировать"

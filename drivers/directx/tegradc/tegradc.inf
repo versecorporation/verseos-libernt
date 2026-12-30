@@ -45,9 +45,9 @@ ServiceBinary=%12%\tegradc.sys
 LoadOrderGroup=Video
 
 [Strings]
-LiberNT="VerseOS"
+LiberNT="CompuVerse"
 Tegradc.DeviceDesc="Tegra 3 Display (WDDM)"
-Tegradc.ServiceDesc="VerseOS Tegra 3 Display Driver"
+Tegradc.ServiceDesc="CompuVerse Tegra 3 Display Driver"
 REG_MULTI_SZ=0x00010000
 REG_DWORD=0x00010001
 REG_SZ=0x00000000

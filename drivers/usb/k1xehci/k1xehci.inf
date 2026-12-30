@@ -58,7 +58,7 @@ ServiceBinary=%12%\k1xehci.sys
 k1xehci.sys=1
 
 [Strings]
-ProviderName="VerseOS"
+ProviderName="CompuVerse"
 ManufacturerName="SpacemiT"
 DiskName="SpacemiT K1 USB Driver Disk"
 K1_EHCI.DeviceDesc="SpacemiT K1 USB 2.0 Host Controller"

@@ -27,7 +27,7 @@
 
 #define WB_CLASS_NAME L"LiberNTWebBrowser"
 #define WB_PROGRESS_CLASS_NAME L"LiberNTWebBrowserProgress"
-#define WB_USER_AGENT_TEXT "Mozilla/5.0 (Windows NT 10.0; Win64; x64) VerseOS-WebBrowser/1.0"
+#define WB_USER_AGENT_TEXT "Mozilla/5.0 (Windows NT 10.0; Win64; x64) CompuVerse-WebBrowser/1.0"
 #define WB_WIDEN_(Text) L##Text
 #define WB_WIDEN(Text) WB_WIDEN_(Text)
 #define WB_USER_AGENT WB_WIDEN(WB_USER_AGENT_TEXT)

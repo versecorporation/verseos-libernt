@@ -71,7 +71,7 @@ LoadOrderGroup = NDIS
 
 [Strings]
 ; Non-localizable
-ReactOS = "VerseOS Project"
+ReactOS = "CompuVerse Project"
 
 RealtekMfg = "Realtek"
 AcctonMfg = "Accton"
@@ -120,14 +120,14 @@ AcctonEN1207D.DeviceDesc = "Accton EN-1207D (RTL8139) 以太网适配器"
 DLinkDFE538TX.DeviceDesc = "D-Link DFE-538TX (RTL8139) 以太网适配器"
 LevelOneFPC0106TX.DeviceDesc = "LevelOne FPC-0106Tx (RTL8139) 以太网适配器"
 CompaqHNE300.DeviceDesc = "Compaq HNE-300 (RTL8139C) 以太网适配器"
-ReactOS = "VerseOS 项目"
+ReactOS = "CompuVerse 项目"
 AcctonMfg = "Accton"
 DLinkMfg = "D-Link"
 LevelOneMfg = "LevelOne"
 CompaqMfg = "Compaq"
 
 [Strings.0404]
-ReactOS = "VerseOS 專案"
+ReactOS = "CompuVerse 專案"
 AcctonMfg = "Accton"
 DLinkMfg = "D-Link"
 LevelOneMfg = "LevelOne"

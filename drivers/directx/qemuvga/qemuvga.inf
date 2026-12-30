@@ -37,10 +37,10 @@ ServiceBinary=%12%\qemuvga.sys
 LoadOrderGroup=Video
 
 [Strings]
-LiberNT="VerseOS Project"
+LiberNT="CompuVerse Project"
 StdMfg="(Standard display types)"
 QemuVga.DeviceDesc="QEMU Standard VGA (secondary)"
-QemuVga.ServiceDesc="VerseOS QEMU Standard VGA Driver"
+QemuVga.ServiceDesc="CompuVerse QEMU Standard VGA Driver"
 REG_MULTI_SZ=0x00010000
 REG_DWORD=0x00010001
 REG_SZ=0x00000000

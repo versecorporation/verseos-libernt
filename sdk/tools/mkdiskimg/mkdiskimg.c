@@ -1174,7 +1174,7 @@ static void write_vhdx_metadata_entry(unsigned char* entry, const char* item, un
 
 static int write_dynamic_vhdx(FILE* dst, FILE* src, unsigned long long virtual_size)
 {
-    static const char creator[] = "VerseOS mkdiskimg";
+    static const char creator[] = "CompuVerse mkdiskimg";
     unsigned char file_write_guid[16];
     unsigned char data_write_guid[16];
     unsigned char page83[16];

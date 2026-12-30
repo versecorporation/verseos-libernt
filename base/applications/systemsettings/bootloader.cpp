@@ -829,7 +829,7 @@ InstallRemoteDesktopService()
     manager = OpenSCManagerW(NULL, NULL, SC_MANAGER_CONNECT | SC_MANAGER_CREATE_SERVICE);
     if (!manager)
         return GetLastError();
-    service = CreateServiceW(manager, L"LiberNTRDPServer", L"VerseOS RDP Console Server", SERVICE_START,
+    service = CreateServiceW(manager, L"LiberNTRDPServer", L"CompuVerse RDP Console Server", SERVICE_START,
                              SERVICE_WIN32_OWN_PROCESS, SERVICE_AUTO_START, SERVICE_ERROR_NORMAL,
                              (folder + L"rdpserver.exe /service " + folder + L"rdpserver.ini").c_str(),
                              NULL, NULL, NULL, NULL, NULL);

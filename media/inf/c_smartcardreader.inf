@@ -22,7 +22,7 @@ HKR, , IconPath, 0x00010000, "%%SystemRoot%%\System32\setupapi.dll,-25"
 
 [Strings]
 ; Non-localizable
-ReactOS = "VerseOS Project"
+ReactOS = "CompuVerse Project"
 
 ; Localizable
 SmartCardReaderClassName = "Smart card readers"

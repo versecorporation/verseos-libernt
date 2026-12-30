@@ -4,7 +4,7 @@ LANGUAGE LANG_ITALIAN, SUBLANG_NEUTRAL
 
 IDD_SETUPFRAME DIALOGEX 0, 0, 420, 240
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_MINIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "Installazione di VerseOS"
+CAPTION "Installazione di CompuVerse"
 FONT 8, "MS Shell Dlg"
 BEGIN
     LTEXT "", IDC_FRAME_TITLE, 120, 10, 290, 14, SS_NOPREFIX
@@ -96,7 +96,7 @@ BEGIN
     LTEXT "&Fuso orario:", IDC_STATIC, 0, 96, 95, 9
     COMBOBOX IDC_TIMEZONELIST, 100, 94, 190, 120, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
     AUTOCHECKBOX "Regola automaticamente l'ora &legale", IDC_AUTODAYLIGHT, 100, 111, 190, 10, WS_TABSTOP
-    LTEXT "Questo account fa parte del gruppo Administrators. Se lasci vuota la password, VerseOS accede automaticamente a questo account.", IDC_STATIC, 0, 130, 290, 26
+    LTEXT "Questo account fa parte del gruppo Administrators. Se lasci vuota la password, CompuVerse accede automaticamente a questo account.", IDC_STATIC, 0, 130, 290, 26
 END
 
 IDD_READYPAGE DIALOGEX 0, 0, 290, 160
@@ -104,7 +104,7 @@ STYLE DS_SHELLFONT | DS_CONTROL | WS_CHILD
 FONT 8, "MS Shell Dlg"
 BEGIN
     EDITTEXT IDC_READY_SUMMARY, 0, 0, 290, 90, ES_MULTILINE | ES_READONLY | WS_VSCROLL | NOT WS_TABSTOP
-    LTEXT "VerseOS è in fase di sviluppo attivo. Usalo per valutazioni e test, non come sistema operativo principale. Può danneggiare i tuoi dati o il tuo hardware.", IDC_READY_WARNING, 0, 97, 290, 28
+    LTEXT "CompuVerse è in fase di sviluppo attivo. Usalo per valutazioni e test, non come sistema operativo principale. Può danneggiare i tuoi dati o il tuo hardware.", IDC_READY_WARNING, 0, 97, 290, 28
     AUTOCHECKBOX "Ho &capito e ho eseguito il backup dei dati che voglio conservare.", IDC_CONFIRM_INSTALL, 0, 132, 290, 20, BS_MULTILINE | BS_TOP | WS_TABSTOP
 END
 
@@ -164,11 +164,11 @@ BEGIN
     IDS_EXTEND_BUTTON "E&stendi"
     IDS_RESIZE_PENDING "Ci sono modifiche alle partizioni in attesa. Riduzione ed estensione hanno effetto subito, quindi eseguile prima di creare, eliminare o formattare partizioni."
     IDS_RESIZE_FAILED "Impossibile ridimensionare la partizione."
-    IDS_CAPTION "Installazione di VerseOS"
-    IDS_DRIVETITLE "Dove vuoi installare VerseOS?"
-    IDS_PROCESSTITLE "Installazione di VerseOS in corso"
-    IDS_PROCESSSUBTITLE "L'installazione prepara il disco, copia i file, configura VerseOS e installa il boot loader. Potrebbero volerci alcuni minuti."
-    IDS_ABORTSETUP "VerseOS non è completamente installato nel computer. Se esci ora, dovrai eseguire di nuovo l'installazione per installare VerseOS. Vuoi davvero uscire?"
+    IDS_CAPTION "Installazione di CompuVerse"
+    IDS_DRIVETITLE "Dove vuoi installare CompuVerse?"
+    IDS_PROCESSTITLE "Installazione di CompuVerse in corso"
+    IDS_PROCESSSUBTITLE "L'installazione prepara il disco, copia i file, configura CompuVerse e installa il boot loader. Potrebbero volerci alcuni minuti."
+    IDS_ABORTSETUP "CompuVerse non è completamente installato nel computer. Se esci ora, dovrai eseguire di nuovo l'installazione per installare CompuVerse. Vuoi davvero uscire?"
     IDS_ABORTSETUP2 "Interrompere l'installazione?"
     IDS_NO_TXTSETUP_SIF "Impossibile trovare 'txtsetup.sif'.\nL'installazione non può continuare."
     IDS_FINISH_NO_REBOOT "Riavvia il computer per avviare LiberNT. Non avviare di nuovo dal supporto di installazione.\n\nFai clic su Riavvia per riavviare subito il computer.\nFai clic su Rimanda per uscire dall'installazione e riavviare il computer più tardi."
@@ -183,11 +183,11 @@ END
 STRINGTABLE
 BEGIN
     IDS_DISKSUBTITLE "Seleziona una partizione o uno spazio non allocato. Tranne Riduci ed Estendi, i dischi vengono modificati solo dopo il clic su Installa."
-    IDS_ACCOUNTZONESUBTITLE "Con questo account accedi a VerseOS. VerseOS mostra l'ora del fuso orario selezionato."
+    IDS_ACCOUNTZONESUBTITLE "Con questo account accedi a CompuVerse. CompuVerse mostra l'ora del fuso orario selezionato."
     IDS_READYTITLE "Pronto per l'installazione"
     IDS_READYSUBTITLE "Controlla le tue scelte. I dischi iniziano a essere modificati quando fai clic su Installa."
-    IDS_DONETITLE "VerseOS è installato"
-    IDS_ABORTTITLE "VerseOS non è stato installato"
+    IDS_DONETITLE "CompuVerse è installato"
+    IDS_ABORTTITLE "CompuVerse non è stato installato"
     IDS_DONE_REBOOT "Il computer si riavvierà tra pochi secondi per avviare LiberNT. Non avviare di nuovo dal supporto di installazione.\n\nFai clic su Riavvia per riavviare ora."
     IDS_ABORT_REBOOT "L'installazione non è stata completata. Il computer si riavvierà tra pochi secondi.\n\nFai clic su Riavvia per riavviare ora."
     IDS_BACKBTN "&Indietro"
@@ -220,17 +220,17 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_DISK_SELECT "Seleziona dove installare VerseOS."
+    IDS_DISK_SELECT "Seleziona dove installare CompuVerse."
     IDS_DISK_NO_REGION "Questo spazio è troppo piccolo per una nuova partizione."
-    IDS_DISK_NOT_BASIC "Impossibile installare VerseOS in questa partizione. Seleziona una partizione primaria o uno spazio non allocato."
-    IDS_DISK_TOO_SMALL "Questa partizione è troppo piccola per installare VerseOS."
-    IDS_DISK_MBR_ON_UEFI "Impossibile installare VerseOS su questa unità. L'unità selezionata ha una tabella delle partizioni MBR. Nei sistemi EFI, VerseOS può essere installato solo su unità GPT."
-    IDS_DISK_GPT_ON_BIOS "Impossibile installare VerseOS su questa unità. L'unità selezionata usa lo stile di partizione GPT."
+    IDS_DISK_NOT_BASIC "Impossibile installare CompuVerse in questa partizione. Seleziona una partizione primaria o uno spazio non allocato."
+    IDS_DISK_TOO_SMALL "Questa partizione è troppo piccola per installare CompuVerse."
+    IDS_DISK_MBR_ON_UEFI "Impossibile installare CompuVerse su questa unità. L'unità selezionata ha una tabella delle partizioni MBR. Nei sistemi EFI, CompuVerse può essere installato solo su unità GPT."
+    IDS_DISK_GPT_ON_BIOS "Impossibile installare CompuVerse su questa unità. L'unità selezionata usa lo stile di partizione GPT."
     IDS_DISK_NOT_FIRMWARE "Il firmware di questo computer non vede l'unità selezionata, quindi LiberNT potrebbe non avviarsi da essa.\n\nFai clic su OK per usarla comunque."
-    IDS_DISK_NEW_SYSTEM "Per garantire il corretto funzionamento di tutte le funzionalità di VerseOS, l'installazione crea anche partizioni per i file di sistema."
+    IDS_DISK_NEW_SYSTEM "Per garantire il corretto funzionamento di tutte le funzionalità di CompuVerse, l'installazione crea anche partizioni per i file di sistema."
     IDS_DISK_FORMAT_WARN "Se formatti questa partizione, tutti i dati in essa contenuti andranno persi. Esegui prima il backup dei file che vuoi conservare."
-    IDS_DISK_FORMAT_NTFS "VerseOS viene installato su NTFS. L'installazione formatta questa partizione e tutti i dati in essa contenuti andranno persi."
-    IDS_DISK_FORMAT_EXISTING "Questa partizione contiene già un'installazione di Windows o VerseOS. L'installazione la formatta e tutti i dati in essa contenuti andranno persi. Seleziona un'altra partizione per conservarla."
+    IDS_DISK_FORMAT_NTFS "CompuVerse viene installato su NTFS. L'installazione formatta questa partizione e tutti i dati in essa contenuti andranno persi."
+    IDS_DISK_FORMAT_EXISTING "Questa partizione contiene già un'installazione di Windows o CompuVerse. L'installazione la formatta e tutti i dati in essa contenuti andranno persi. Seleziona un'altra partizione per conservarla."
     IDS_DISK_ERASE_WARN "Tutte le partizioni dell'unità %lu, e tutti i dati in esse contenuti, vengono eliminate all'avvio dell'installazione."
     IDS_NEWPART_RANGE "&Dimensione in MB (fino a %I64u):"
 END
@@ -249,25 +249,25 @@ BEGIN
     IDS_READY_LANGUAGE "Lingua e area geografica: %s"
     IDS_READY_KEYBOARD "Tastiera: %s"
     IDS_LANGUAGETITLE "Scegli la lingua e la tastiera"
-    IDS_LANGUAGESUBTITLE "L'installazione e VerseOS usano questa lingua e il suo formato per date, ore, numeri e valuta."
+    IDS_LANGUAGESUBTITLE "L'installazione e CompuVerse usano questa lingua e il suo formato per date, ore, numeri e valuta."
 END
 
 STRINGTABLE
 BEGIN
-    IDS_INSTALL_FAILED "Impossibile installare VerseOS"
+    IDS_INSTALL_FAILED "Impossibile installare CompuVerse"
     IDS_INSTALL_STEP_FAILED "%s\nIl passaggio non è riuscito con lo stato 0x%08lx."
     IDS_FORMAT_FAILED "Impossibile formattare %s come %s.\n%s"
     IDS_CHECK_FAILED "Sono stati trovati errori su %s che non è stato possibile correggere (stato 0x%08lx). L'installazione continua."
     IDS_SETUPLIB_MISSING "Impossibile caricare %s. Esegui libernt.exe dalla cartella che contiene la sua cartella system32 e txtsetup.sif."
-    IDS_SETUP_ON_LIBERNT "VerseOS is running on this computer. To install VerseOS, start the computer from the VerseOS image. To upgrade this installation, use VerseOS Update."
+    IDS_SETUP_ON_LIBERNT "CompuVerse is running on this computer. To install CompuVerse, start the computer from the CompuVerse image. To upgrade this installation, use CompuVerse Update."
 END
 
 STRINGTABLE
 BEGIN
     IDS_OOBE_REGIONTITLE "Scegli la lingua e la tastiera"
-    IDS_OOBE_REGIONSUBTITLE "VerseOS usa questa lingua, il suo formato per date, ore, numeri e valuta e questa tastiera per digitare."
+    IDS_OOBE_REGIONSUBTITLE "CompuVerse usa questa lingua, il suo formato per date, ore, numeri e valuta e questa tastiera per digitare."
     IDS_APPSTITLE "Componenti necessari alla maggior parte dei programmi"
-    IDS_APPSSUBTITLE "VerseOS li scarica dai rispettivi editori e li installa per tutti gli account."
+    IDS_APPSSUBTITLE "CompuVerse li scarica dai rispettivi editori e li installa per tutti gli account."
     IDS_APPS_COL_NAME "Componente"
     IDS_APPS_COL_SOURCE "Scaricato da"
     IDS_APPS_INSTALLED "%s (installato)"
@@ -281,7 +281,7 @@ BEGIN
     IDS_PKGQ_CANCELLED "Skipped"
     IDS_PKGQ_SUMMARY "%lu of %lu installed"
     IDS_PKGQ_ACTIVE "%lu in progress"
-    IDS_OOBE_FINISHTITLE "Preparazione di VerseOS"
+    IDS_OOBE_FINISHTITLE "Preparazione di CompuVerse"
     IDS_OOBE_FINISHSUBTITLE "Potrebbero volerci alcuni minuti. Non spegnere il computer."
     IDS_OOBE_APPLY_REGION "Applicazione di lingua e tastiera..."
     IDS_OOBE_APPLY_TIMEZONE "Impostazione del fuso orario..."
@@ -294,7 +294,7 @@ BEGIN
     IDS_OOBE_ACCOUNT_FAILED "LiberNT non è riuscito a creare l'account (errore %lu). LiberNT accede invece all'account predefinito Utente."
     IDS_OOBE_UNKNOWN_ERROR "Errore sconosciuto"
     IDS_OOBE_STORAGETITLE "Usa tutto lo spazio di archiviazione"
-    IDS_OOBE_STORAGESUBTITLE "VerseOS può espandere l'unità C: fino a occupare il dispositivo di archiviazione da cui viene eseguito."
+    IDS_OOBE_STORAGESUBTITLE "CompuVerse può espandere l'unità C: fino a occupare il dispositivo di archiviazione da cui viene eseguito."
     IDS_OOBE_STORAGE_INFO "L'unità C: è di %I64u MB con %I64u MB liberi. Il resto del dispositivo di archiviazione non è ancora usato."
     IDS_OOBE_EXPAND_FAILED "LiberNT non è riuscito a espandere l'unità C: (codice di uscita di lntexpandstorage: %lu). La configurazione continua; puoi riprovare più tardi con lntexpandstorage nel Prompt dei comandi."
     IDS_OOBE_APPS_SPACE "I componenti selezionati richiedono circa %lu MB. L'unità C: ha %I64u MB liberi."
@@ -354,7 +354,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_ACCOUNTTITLE "Assegna un nome al computer e crea il tuo account"
-    IDS_CONFIGURE_SYSTEM "Configurazione di VerseOS..."
+    IDS_CONFIGURE_SYSTEM "Configurazione di CompuVerse..."
     IDS_CONFIG_FOLDERS "Creazione delle cartelle di sistema e del profilo"
     IDS_CONFIG_DEVICES "Installazione delle classi di dispositivi"
     IDS_CONFIG_NETWORK "Installazione dei protocolli di rete"
@@ -395,7 +395,7 @@ BEGIN
     LTEXT "", IDC_TYPE_WINSIZE, 12, 57, 136, 9, SS_NOPREFIX
     RTEXT "", IDC_TYPE_LNTSIZE, 148, 57, 136, 9, SS_NOPREFIX
     LTEXT "Avvia per impostazione predefinita:", IDC_TYPE_DEFAULT_LABEL, 12, 73, 62, 9
-    AUTORADIOBUTTON "&VerseOS", IDC_TYPE_DEFAULT_LIBERNT, 76, 72, 70, 10, WS_GROUP | WS_TABSTOP
+    AUTORADIOBUTTON "&CompuVerse", IDC_TYPE_DEFAULT_LIBERNT, 76, 72, 70, 10, WS_GROUP | WS_TABSTOP
     AUTORADIOBUTTON "", IDC_TYPE_DEFAULT_WINDOWS, 150, 72, 120, 10
     ICON "", IDC_TYPE_WARNICON, 12, 87, 10, 10, SS_ICON | SS_REALSIZEIMAGE
     LTEXT "", IDC_TYPE_WARNING, 28, 87, 262, 36, SS_NOPREFIX
@@ -405,7 +405,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_TYPETITLE "Tipo di installazione"
-    IDS_TYPESUBTITLE "Scegli come VerseOS condivide questo computer."
+    IDS_TYPESUBTITLE "Scegli come CompuVerse condivide questo computer."
     IDS_TYPE_FOUND "In questo computer è presente %s su %s."
     IDS_TYPE_ALONGSIDE "Installa LiberNT &accanto a %s"
     IDS_TYPE_SPLITSIZE "%s: %s"
@@ -421,7 +421,7 @@ BEGIN
     IDS_TYPE_WINDOWS10 "Windows 10"
     IDS_TYPE_WINDOWS "Windows"
     IDS_READY_DEFAULTOS "Avvio predefinito: %s"
-    IDS_TYPE_LIBERNT "VerseOS"
+    IDS_TYPE_LIBERNT "CompuVerse"
 END
 
 IDD_UPGRADEPAGE DIALOGEX 0, 0, 290, 160
@@ -433,29 +433,29 @@ BEGIN
     AUTORADIOBUTTON "", IDC_UPGRADE_NEW, 0, 36, 290, 10, WS_GROUP | WS_TABSTOP
     LTEXT "", IDC_UPGRADE_NOTE, 0, 56, 290, 44, SS_NOPREFIX
     LTEXT "Avvia per impostazione predefinita:", IDC_UPGRADE_DEFAULT_LABEL, 0, 105, 74, 9
-    AUTORADIOBUTTON "&VerseOS", IDC_UPGRADE_DEFAULT_LIBERNT, 76, 104, 70, 10, WS_GROUP | WS_TABSTOP
+    AUTORADIOBUTTON "&CompuVerse", IDC_UPGRADE_DEFAULT_LIBERNT, 76, 104, 70, 10, WS_GROUP | WS_TABSTOP
     AUTORADIOBUTTON "", IDC_UPGRADE_DEFAULT_WINDOWS, 150, 104, 140, 10
     LTEXT "", IDC_UPGRADE_WARNING, 0, 118, 290, 40, SS_NOPREFIX
 END
 
 STRINGTABLE
 BEGIN
-    IDS_UPGRADETITLE "Aggiorna VerseOS"
-    IDS_UPGRADESUBTITLE "VerseOS è già installato in questo computer."
-    IDS_UPGRADE_NEW_INSTALL "&Personalizzata: installa una nuova copia di VerseOS (avanzata)"
-    IDS_UPGRADE_NEW_COPY "&Non aggiornare: configura invece questa copia di VerseOS"
+    IDS_UPGRADETITLE "Aggiorna CompuVerse"
+    IDS_UPGRADESUBTITLE "CompuVerse è già installato in questo computer."
+    IDS_UPGRADE_NEW_INSTALL "&Personalizzata: installa una nuova copia di CompuVerse (avanzata)"
+    IDS_UPGRADE_NEW_COPY "&Non aggiornare: configura invece questa copia di CompuVerse"
     IDS_UPGRADE_ENTRY "%s - %s"
-    IDS_UPGRADE_EARLIER "una build precedente di VerseOS"
+    IDS_UPGRADE_EARLIER "una build precedente di CompuVerse"
     IDS_UPGRADE_NOTE "L'aggiornamento sostituisce i file di sistema di LiberNT con questa versione e mantiene i tuoi file, le app installate, gli account utente e le impostazioni.\n\nQuesta versione: %s"
     IDS_UPGRADE_HIBERNATED "LiberNT su %s è in ibernazione, quindi non può essere aggiornato in sicurezza. Avvialo, arrestalo completamente, quindi avvia di nuovo l'installazione."
     IDS_UPGRADE_READYTITLE "Pronto per l'aggiornamento"
-    IDS_UPGRADE_READYSUBTITLE "Controlla la tua scelta. L'aggiornamento di VerseOS inizia quando fai clic su Aggiorna."
+    IDS_UPGRADE_READYSUBTITLE "Controlla la tua scelta. L'aggiornamento di CompuVerse inizia quando fai clic su Aggiorna."
     IDS_UPGRADEBTN "&Aggiorna"
     IDS_READY_UPGRADE "LiberNT su %s viene aggiornato da %s a %s."
-    IDS_READY_UPGRADE_KEEP "I tuoi file, le app, gli account utente e le impostazioni vengono mantenuti. I file di sistema di VerseOS, le voci di registro del sistema e il boot loader vengono sostituiti. Nessuna partizione viene creata, eliminata o formattata."
-    IDS_UPGRADE_PROCESSTITLE "Aggiornamento di VerseOS in corso"
+    IDS_READY_UPGRADE_KEEP "I tuoi file, le app, gli account utente e le impostazioni vengono mantenuti. I file di sistema di CompuVerse, le voci di registro del sistema e il boot loader vengono sostituiti. Nessuna partizione viene creata, eliminata o formattata."
+    IDS_UPGRADE_PROCESSTITLE "Aggiornamento di CompuVerse in corso"
     IDS_UPGRADE_PROCESSSUBTITLE "L'installazione sostituisce i file di sistema, aggiorna il registro e installa il boot loader. I tuoi file, le app e le impostazioni vengono mantenuti. Potrebbero volerci alcuni minuti."
-    IDS_UPGRADE_DONETITLE "VerseOS è stato aggiornato"
+    IDS_UPGRADE_DONETITLE "CompuVerse è stato aggiornato"
 END
 
 IDD_UPDATECHECKPAGE DIALOGEX 0, 0, 290, 160
@@ -485,19 +485,19 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_UPDATE_CHECKTITLE "Aggiornamento di VerseOS"
-    IDS_UPDATE_CHECKSUBTITLE "VerseOS cerca una versione più recente."
+    IDS_UPDATE_CHECKTITLE "Aggiornamento di CompuVerse"
+    IDS_UPDATE_CHECKSUBTITLE "CompuVerse cerca una versione più recente."
     IDS_UPDATE_CHECKING "Ricerca di aggiornamenti in corso..."
-    IDS_UPDATE_UNKNOWNBUILD "VerseOS non può cercare aggiornamenti perché il numero della build installata è sconosciuto."
+    IDS_UPDATE_UNKNOWNBUILD "CompuVerse non può cercare aggiornamenti perché il numero della build installata è sconosciuto."
     IDS_UPDATE_UPTODATE "LiberNT è aggiornato (build %lu)."
     IDS_UPDATE_CHECKFAILED "LiberNT non è riuscito a cercare aggiornamenti (errore 0x%08lx). Controlla la connessione di rete e riprova più tardi."
-    IDS_UPDATE_TITLE "È disponibile un aggiornamento di VerseOS"
+    IDS_UPDATE_TITLE "È disponibile un aggiornamento di CompuVerse"
     IDS_UPDATE_SUBTITLE "%s (aggiornamento %lu)"
     IDS_UPDATE_SIZE "Dimensioni del download: %s"
     IDS_UPDATE_DOWNLOADBTN "&Scarica"
     IDS_UPDATE_LATERBTN "Riavvia &più tardi"
     IDS_UPDATE_DOWNLOADTITLE "Preparazione dell'aggiornamento"
-    IDS_UPDATE_DOWNLOADSUBTITLE "Puoi continuare a usare il computer mentre VerseOS scarica e prepara l'aggiornamento."
+    IDS_UPDATE_DOWNLOADSUBTITLE "Puoi continuare a usare il computer mentre CompuVerse scarica e prepara l'aggiornamento."
     IDS_UPDATE_DOWNLOADING "Download di %s"
     IDS_UPDATE_DOWNLOADED "%s di %s"
     IDS_UPDATE_VERIFYING "Verifica del download di %s"
@@ -505,12 +505,12 @@ BEGIN
     IDS_UPDATE_PREPARING "Preparazione del riavvio nell'installazione per %s"
     IDS_UPDATE_STAGEFAILED "Impossibile preparare l'aggiornamento (errore 0x%08lx)."
     IDS_UPDATE_READYTITLE "Riavvia per installare l'aggiornamento"
-    IDS_UPDATE_READYSUBTITLE "VerseOS installa l'aggiornamento durante il riavvio."
+    IDS_UPDATE_READYSUBTITLE "CompuVerse installa l'aggiornamento durante il riavvio."
     IDS_UPDATE_READYTEXT "%s è pronto. Al riavvio del computer, LiberNT lo installa prima di avviarsi, mantiene i tuoi file, le app e le impostazioni, e si riavvia un'altra volta per completare. Ci vogliono alcuni minuti.\n\nSalva il tuo lavoro prima di riavviare."
-    IDS_UPDATE_NOTIFYTITLE "Aggiornamento di VerseOS disponibile"
+    IDS_UPDATE_NOTIFYTITLE "Aggiornamento di CompuVerse disponibile"
     IDS_UPDATE_NOTIFYTEXT "%s è disponibile. Seleziona questa notifica per vedere le novità e scaricarlo."
     IDS_UPDATE_NOTIFYSTAGED "%s è pronto per l'installazione. Riavvia il computer per installarlo."
-    IDS_UPDATE_COMPLETETITLE "Completamento dell'aggiornamento di VerseOS"
+    IDS_UPDATE_COMPLETETITLE "Completamento dell'aggiornamento di CompuVerse"
     IDS_UPDATE_COMPLETESUBTITLE "I tuoi file, le app e le impostazioni vengono mantenuti. Il computer si riavvierà al termine."
     IDS_UPDATE_COMPLETE_REGISTRY "Aggiornamento delle impostazioni di sistema"
     IDS_UPDATE_COMPLETE_COMPONENTS "Configurazione dei componenti di sistema"
@@ -524,8 +524,8 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_HOST_STARTTITLE "Installa o aggiorna VerseOS"
-    IDS_HOST_STARTSUBTITLE "VerseOS è già installato in questo computer."
+    IDS_HOST_STARTTITLE "Installa o aggiorna CompuVerse"
+    IDS_HOST_STARTSUBTITLE "CompuVerse è già installato in questo computer."
     IDS_HOST_INSTALLNEW "&Installa una nuova copia di LiberNT accanto a %s"
     IDS_HOST_UPGRADENOTE "L'aggiornamento sostituisce i file di sistema di LiberNT con questa versione e mantiene i tuoi file, le app installate, gli account utente e le impostazioni. Il computer si riavvia e LiberNT installa l'aggiornamento durante l'avvio.\n\nQuesta versione: %s"
     IDS_HOST_INSTALLNOTE "%s cede parte del suo spazio a una nuova partizione e il computer si riavvia nell'installazione di LiberNT, che vi installa LiberNT.\n\nQuesta versione: %s"
@@ -538,33 +538,33 @@ BEGIN
     IDS_HOST_READY_PREPARED "LiberNT viene installato nella partizione di %s preparata in precedenza dall'installazione."
     IDS_HOST_READY_RESTART "L'installazione copia l'immagine di LiberNT (%s) in quella partizione, quindi riavvia il computer nell'installazione di LiberNT, che vi installa LiberNT. Fino ad allora non cambia nient'altro."
     IDS_HOST_READY_UPGRADE "L'installazione copia l'immagine di LiberNT (%s) nella partizione di LiberNT e riavvia il computer. LiberNT installa l'aggiornamento durante l'avvio e lo completa quando accede un amministratore."
-    IDS_HOST_PROCESSTITLE "Preparazione dell'installazione di VerseOS"
+    IDS_HOST_PROCESSTITLE "Preparazione dell'installazione di CompuVerse"
     IDS_HOST_PROCESSSUBTITLE "L'installazione prepara il disco e il menu di avvio. Il computer si riavvierà al termine."
     IDS_HOST_STEP_SHRINK "Riduzione di %s..."
-    IDS_HOST_STEP_CREATE "Creazione della partizione di VerseOS..."
-    IDS_HOST_STEP_FORMAT "Formattazione della partizione di VerseOS..."
-    IDS_HOST_STEP_COPY "Copia dell'immagine di VerseOS..."
+    IDS_HOST_STEP_CREATE "Creazione della partizione di CompuVerse..."
+    IDS_HOST_STEP_FORMAT "Formattazione della partizione di CompuVerse..."
+    IDS_HOST_STEP_COPY "Copia dell'immagine di CompuVerse..."
     IDS_HOST_STEP_CHECK "Verifica dell'immagine copiata..."
-    IDS_HOST_STEP_BOOT "Aggiunta dell'installazione di VerseOS al menu di avvio..."
+    IDS_HOST_STEP_BOOT "Aggiunta dell'installazione di CompuVerse al menu di avvio..."
     IDS_HOST_STEP_STAGE "Preparazione dell'aggiornamento..."
     IDS_HOST_PROGRESS "%I64u MB di %I64u MB"
-    IDS_HOST_DONETITLE "L'installazione di VerseOS è pronta"
-    IDS_HOST_DONE "L'installazione è stata preparata. Il computer si riavvierà nell'installazione di VerseOS tra pochi secondi. Salva prima il tuo lavoro nelle altre app oppure seleziona Rimanda: l'installazione di VerseOS si avvierà al prossimo riavvio del computer."
+    IDS_HOST_DONETITLE "L'installazione di CompuVerse è pronta"
+    IDS_HOST_DONE "L'installazione è stata preparata. Il computer si riavvierà nell'installazione di CompuVerse tra pochi secondi. Salva prima il tuo lavoro nelle altre app oppure seleziona Rimanda: l'installazione di CompuVerse si avvierà al prossimo riavvio del computer."
     IDS_HOST_UPGRADEDONETITLE "L'aggiornamento è pronto"
-    IDS_HOST_UPGRADEDONE "L'aggiornamento è stato preparato. Il computer si riavvierà tra pochi secondi e VerseOS installerà l'aggiornamento durante l'avvio. Salva prima il tuo lavoro nelle altre app oppure seleziona Rimanda: l'aggiornamento inizierà al prossimo riavvio del computer."
-    IDS_HOST_FAILEDTITLE "Impossibile preparare VerseOS"
+    IDS_HOST_UPGRADEDONE "L'aggiornamento è stato preparato. Il computer si riavvierà tra pochi secondi e CompuVerse installerà l'aggiornamento durante l'avvio. Salva prima il tuo lavoro nelle altre app oppure seleziona Rimanda: l'aggiornamento inizierà al prossimo riavvio del computer."
+    IDS_HOST_FAILEDTITLE "Impossibile preparare CompuVerse"
     IDS_HOST_FAILED "L'installazione si è interrotta a questo passaggio: %s\n\nErrore %lu (0x%08lx)."
-    IDS_HOST_CANNOTTITLE "Impossibile installare VerseOS da Windows"
+    IDS_HOST_CANNOTTITLE "Impossibile installare CompuVerse da Windows"
     IDS_HOST_NOTMEDIA "Avvia l'installazione dall'immagine di LiberNT: apri il file .iso di LiberNT in Esplora file, quindi esegui setup.exe dall'unità che si apre."
-    IDS_HOST_WRONGARCH "Questa immagine di VerseOS è destinata a un'architettura di processore diversa da quella di questo computer. Scarica l'immagine di VerseOS per questo computer."
-    IDS_HOST_NOUEFI "Windows ha avviato questo computer in modalità BIOS legacy. VerseOS può essere installato da Windows solo nei computer che si avviano in modalità UEFI. Avvia invece il computer dall'immagine di VerseOS."
-    IDS_HOST_NOGPT "Windows si trova in un disco che non usa lo stile di partizione GPT. VerseOS può essere installato da Windows solo nei dischi GPT. Avvia invece il computer dall'immagine di VerseOS."
+    IDS_HOST_WRONGARCH "Questa immagine di CompuVerse è destinata a un'architettura di processore diversa da quella di questo computer. Scarica l'immagine di CompuVerse per questo computer."
+    IDS_HOST_NOUEFI "Windows ha avviato questo computer in modalità BIOS legacy. CompuVerse può essere installato da Windows solo nei computer che si avviano in modalità UEFI. Avvia invece il computer dall'immagine di CompuVerse."
+    IDS_HOST_NOGPT "Windows si trova in un disco che non usa lo stile di partizione GPT. CompuVerse può essere installato da Windows solo nei dischi GPT. Avvia invece il computer dall'immagine di CompuVerse."
     IDS_HOST_NOESP "Impossibile trovare la partizione di sistema EFI che avvia Windows (errore %lu)."
     IDS_HOST_ESPFULL "La partizione di sistema EFI richiede %s di spazio libero per i file di avvio dell'installazione di LiberNT."
     IDS_HOST_SECUREBOOT_TITLE "Disattiva prima l'avvio protetto"
-    IDS_HOST_SECUREBOOT "L'avvio protetto è attivo. Il boot loader di VerseOS non è firmato per l'avvio protetto, quindi questo computer si rifiuterebbe di avviarlo. Disattiva l'avvio protetto nelle impostazioni del firmware, avvia Windows, quindi avvia di nuovo l'installazione."
+    IDS_HOST_SECUREBOOT "L'avvio protetto è attivo. Il boot loader di CompuVerse non è firmato per l'avvio protetto, quindi questo computer si rifiuterebbe di avviarlo. Disattiva l'avvio protetto nelle impostazioni del firmware, avvia Windows, quindi avvia di nuovo l'installazione."
     IDS_HOST_FIRMWAREBTN "Riavvia nelle impostazioni del firmware"
-    IDS_HOST_PENDING_TITLE "L'installazione di VerseOS è pronta per continuare"
+    IDS_HOST_PENDING_TITLE "L'installazione di CompuVerse è pronta per continuare"
     IDS_HOST_PENDING "L'installazione ha già preparato una partizione di %s per LiberNT in questo computer. Continua per copiare di nuovo l'immagine e riavviare nell'installazione di LiberNT, oppure annulla la preparazione per restituire lo spazio a %s."
     IDS_HOST_CONTINUEBTN "Continua l'installazione"
     IDS_HOST_UNDOBTN "Annulla la preparazione"
@@ -578,8 +578,8 @@ BEGIN
     IDS_HOST_CHECKINGSIZE "Windows sta verificando quanto spazio %s può cedere a LiberNT..."
     IDS_HOST_IMAGENOTE "%s cede parte del suo spazio a una nuova partizione e l'installazione vi installa LiberNT da questa immagine. Il computer si riavvia quindi in LiberNT.\n\nQuesta versione: %s"
     IDS_HOST_READY_IMAGE "L'installazione installa LiberNT dall'immagine (%s) in quella partizione, lo aggiunge al menu di avvio, quindi riavvia il computer in LiberNT."
-    IDS_HOST_IMAGEPROCESSTITLE "Installazione di VerseOS in corso"
-    IDS_HOST_STEP_INSTALLBOOT "Aggiunta di VerseOS al menu di avvio..."
-    IDS_HOST_INSTALLEDTITLE "VerseOS è installato"
-    IDS_HOST_INSTALLED "VerseOS è stato installato. Il computer si riavvierà in VerseOS tra pochi secondi. Salva prima il tuo lavoro nelle altre app oppure seleziona Rimanda: VerseOS si avvierà al prossimo riavvio del computer."
+    IDS_HOST_IMAGEPROCESSTITLE "Installazione di CompuVerse in corso"
+    IDS_HOST_STEP_INSTALLBOOT "Aggiunta di CompuVerse al menu di avvio..."
+    IDS_HOST_INSTALLEDTITLE "CompuVerse è installato"
+    IDS_HOST_INSTALLED "CompuVerse è stato installato. Il computer si riavvierà in CompuVerse tra pochi secondi. Salva prima il tuo lavoro nelle altre app oppure seleziona Rimanda: CompuVerse si avvierà al prossimo riavvio del computer."
 END

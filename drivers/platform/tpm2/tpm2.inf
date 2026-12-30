@@ -42,7 +42,7 @@ ServiceBinary = %12%\tpm2.sys
 LoadOrderGroup = Extended Base
 
 [Strings]
-LiberNT = "VerseOS Project"
+LiberNT = "CompuVerse Project"
 Tpm2.DeviceDesc = "Trusted Platform Module 2.0"
-Tpm2.ServiceDesc = "VerseOS TPM 2.0 Driver"
+Tpm2.ServiceDesc = "CompuVerse TPM 2.0 Driver"
 SecurityDevicesClassName = "Security devices"

@@ -320,7 +320,7 @@ ReadBackdrop(HLNTSTYLE Style, const RECT *Screen, Backdrop &Target)
     InterlockedIncrement(&g_BackdropReads);
     Settings.LoadFile(Style->Root + L"\\plasmarc");
     Target.Mode = ReadFit();
-    Target.Dims = Settings.Boolean("LiberNT:Glass", "wallpaper-dim", false);
+    Target.Dims = Settings.Boolean("CompuVerse:Glass", "wallpaper-dim", false);
     if (Target.Mode == Fit::Span)
     {
         SetRect(&Target.Area, GetSystemMetrics(SM_XVIRTUALSCREEN), GetSystemMetrics(SM_YVIRTUALSCREEN),
@@ -466,21 +466,21 @@ LntThemeGetAdaptiveGlass(HLNTSTYLE Style, PCWSTR Image, ULONG Luma, COLORREF *Ti
         return S_FALSE;
     for (UINT Index = 0; Index < _countof(Keys); Index++)
     {
-        if (!Settings.Lookup("LiberNT:Glass", Keys[Index], Text))
+        if (!Settings.Lookup("CompuVerse:Glass", Keys[Index], Text))
             return S_FALSE;
-        Value[Index] = Settings.Number("LiberNT:Glass", Keys[Index], 0.0);
+        Value[Index] = Settings.Number("CompuVerse:Glass", Keys[Index], 0.0);
     }
     Level = Luma / 1000.0;
-    Value[2] = Settings.Number("LiberNT:Glass", WideToUtf8(Image) + "-a0", Value[2]);
-    Value[3] = Settings.Number("LiberNT:Glass", WideToUtf8(Image) + "-a1", Value[3]);
-    Thickness = Settings.Number("LiberNT:Glass", WideToUtf8(Image) + "-k", 1.0);
+    Value[2] = Settings.Number("CompuVerse:Glass", WideToUtf8(Image) + "-a0", Value[2]);
+    Value[3] = Settings.Number("CompuVerse:Glass", WideToUtf8(Image) + "-a1", Value[3]);
+    Thickness = Settings.Number("CompuVerse:Glass", WideToUtf8(Image) + "-k", 1.0);
     Opacity = (std::min)(0.97, (std::max)(0.0, (Value[2] + (Value[3] - Value[2]) * Level) * Thickness));
     {
         AccentShift Shift;
 
         LoadAccentShift(Settings, Shift);
-        *Tint = OklchToRgb(Value[0] + (Value[1] - Value[0]) * Level, Settings.Number("LiberNT:Glass", "tint-chroma", 0.0),
-                           ShiftHue(Shift, Settings.Number("LiberNT:Glass", "tint-hue", 0.0)));
+        *Tint = OklchToRgb(Value[0] + (Value[1] - Value[0]) * Level, Settings.Number("CompuVerse:Glass", "tint-chroma", 0.0),
+                           ShiftHue(Shift, Settings.Number("CompuVerse:Glass", "tint-hue", 0.0)));
         int R = GetRValue(*Tint), G = GetGValue(*Tint), B = GetBValue(*Tint);
 
         if (TintSurface(R, G, B))

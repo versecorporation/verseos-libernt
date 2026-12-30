@@ -11,7 +11,7 @@
 
 LANGUAGE LANG_NEUTRAL, SUBLANG_NEUTRAL
 
-#define REACTOS_STR_FILE_DESCRIPTION    "VerseOS Mount Volume Command"
+#define REACTOS_STR_FILE_DESCRIPTION    "CompuVerse Mount Volume Command"
 #define REACTOS_STR_INTERNAL_NAME       "mountvol"
 #define REACTOS_STR_ORIGINAL_FILENAME   "mountvol.exe"
 #include <libernt/version.rc>

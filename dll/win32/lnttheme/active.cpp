@@ -246,7 +246,7 @@ LntThemeGetShellColors(PLNT_SHELL_COLORS Colors)
                 ShiftConfigColors(Shift, Source);
             for (const auto &Entry : Fields)
             {
-                if (Source.ColorValue("LiberNT:Shell", Entry.Name, Value))
+                if (Source.ColorValue("CompuVerse:Shell", Entry.Name, Value))
                     Colors->*Entry.Field = ToColorRef(Value);
             }
             for (auto Surface : Surfaces)
@@ -259,28 +259,28 @@ LntThemeGetShellColors(PLNT_SHELL_COLORS Colors)
         }
         Colors->Dark = GetRValue(Colors->Window) * 299 + GetGValue(Colors->Window) * 587 +
                        GetBValue(Colors->Window) * 114 < 128000;
-        Colors->SpecSelection = Source.Boolean("LiberNT:Shell", "SpecSelection", false);
-        Colors->SidebarWidth = (LONG)std::lround(Source.Number("LiberNT:Shell", "SidebarWidth", 248));
-        Colors->CaptionHeight = (LONG)std::lround(Source.Number("LiberNT:Shell", "CaptionHeight", 48));
-        Colors->PaneRadius = (LONG)std::lround(Source.Number("LiberNT:Shell", "PaneRadius", 8));
-        Colors->CaptionGlass = Source.Boolean("LiberNT:Shell", "CaptionGlass", true);
-        Colors->GlassTextContrast = (LONG)std::lround(Source.Number("LiberNT:Shell", "GlassTextContrast", 8));
+        Colors->SpecSelection = Source.Boolean("CompuVerse:Shell", "SpecSelection", false);
+        Colors->SidebarWidth = (LONG)std::lround(Source.Number("CompuVerse:Shell", "SidebarWidth", 248));
+        Colors->CaptionHeight = (LONG)std::lround(Source.Number("CompuVerse:Shell", "CaptionHeight", 48));
+        Colors->PaneRadius = (LONG)std::lround(Source.Number("CompuVerse:Shell", "PaneRadius", 8));
+        Colors->CaptionGlass = Source.Boolean("CompuVerse:Shell", "CaptionGlass", true);
+        Colors->GlassTextContrast = (LONG)std::lround(Source.Number("CompuVerse:Shell", "GlassTextContrast", 8));
         Colors->GlassTextContrast = Colors->GlassTextContrast < 0 ? 0 : (std::min)(Colors->GlassTextContrast, 32L);
         Colors->InputGlassFillOpacity = Colors->InputGlassStrokeOpacity = 0;
-        if (Source.ColorValue("LiberNT:Shell", "InputGlassFill", Value))
+        if (Source.ColorValue("CompuVerse:Shell", "InputGlassFill", Value))
         {
             Colors->InputGlassFill = ToColorRef(Value);
             Colors->InputGlassFillOpacity = (LONG)std::lround(Value.A * 255.0);
         }
-        if (Source.ColorValue("LiberNT:Shell", "InputGlassStroke", Value))
+        if (Source.ColorValue("CompuVerse:Shell", "InputGlassStroke", Value))
         {
             Colors->InputGlassStroke = ToColorRef(Value);
             Colors->InputGlassStrokeOpacity = (LONG)std::lround(Value.A * 255.0);
         }
-        Colors->SchemeSelection = !Source.HasGroup("LiberNT:Shell") && !Source.HasGroup("LiberNT:Accent");
-        Colors->AccentFromSystem = Source.Boolean("LiberNT:Shell", "AccentFromSystem", false) ||
-                                   Source.Boolean("LiberNT:Accent", "Follow", false);
-        if (Source.Boolean("LiberNT:Shell", "AccentFromSystem", false))
+        Colors->SchemeSelection = !Source.HasGroup("CompuVerse:Shell") && !Source.HasGroup("CompuVerse:Accent");
+        Colors->AccentFromSystem = Source.Boolean("CompuVerse:Shell", "AccentFromSystem", false) ||
+                                   Source.Boolean("CompuVerse:Accent", "Follow", false);
+        if (Source.Boolean("CompuVerse:Shell", "AccentFromSystem", false))
         {
             BYTE Palette[32];
             DWORD Size = sizeof(Palette);

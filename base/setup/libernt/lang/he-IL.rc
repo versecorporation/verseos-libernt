@@ -6,7 +6,7 @@ LANGUAGE LANG_HEBREW, SUBLANG_DEFAULT
 
 IDD_SETUPFRAME DIALOGEX 0, 0, 420, 240
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_MINIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "VerseOS Setup"
+CAPTION "CompuVerse Setup"
 FONT 8, "MS Shell Dlg"
 BEGIN
     LTEXT "", IDC_FRAME_TITLE, 120, 10, 290, 14, SS_NOPREFIX
@@ -98,7 +98,7 @@ BEGIN
     LTEXT "&Time zone:", IDC_STATIC, 0, 96, 95, 9
     COMBOBOX IDC_TIMEZONELIST, 100, 94, 190, 120, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
     AUTOCHECKBOX "Adjust for &daylight saving time automatically", IDC_AUTODAYLIGHT, 100, 111, 190, 10, WS_TABSTOP
-    LTEXT "This account is a member of the Administrators group. If you leave the password empty, VerseOS signs in to it automatically.", IDC_STATIC, 0, 130, 290, 26
+    LTEXT "This account is a member of the Administrators group. If you leave the password empty, CompuVerse signs in to it automatically.", IDC_STATIC, 0, 130, 290, 26
 END
 
 IDD_READYPAGE DIALOGEX 0, 0, 290, 160
@@ -106,7 +106,7 @@ STYLE DS_SHELLFONT | DS_CONTROL | WS_CHILD
 FONT 8, "MS Shell Dlg"
 BEGIN
     EDITTEXT IDC_READY_SUMMARY, 0, 0, 290, 90, ES_MULTILINE | ES_READONLY | WS_VSCROLL | NOT WS_TABSTOP
-    LTEXT "VerseOS is under active development. Use it for evaluation and testing, not as your main operating system. It may corrupt your data or damage your hardware.", IDC_READY_WARNING, 0, 97, 290, 28
+    LTEXT "CompuVerse is under active development. Use it for evaluation and testing, not as your main operating system. It may corrupt your data or damage your hardware.", IDC_READY_WARNING, 0, 97, 290, 28
     AUTOCHECKBOX "I &understand, and I have backed up the data I want to keep.", IDC_CONFIRM_INSTALL, 0, 132, 290, 20, BS_MULTILINE | BS_TOP | WS_TABSTOP
 END
 
@@ -166,11 +166,11 @@ BEGIN
     IDS_EXTEND_BUTTON "E&xtend"
     IDS_RESIZE_PENDING "Partition changes are waiting to be applied. Shrink and extend take effect immediately, so do them before creating, deleting or formatting partitions."
     IDS_RESIZE_FAILED "The partition could not be resized."
-    IDS_CAPTION "התקנת VerseOS"
+    IDS_CAPTION "התקנת CompuVerse"
     IDS_DRIVETITLE "Setup the installation partition and system folder"
     IDS_PROCESSTITLE "Setup partition, copy files and setup system"
     IDS_PROCESSSUBTITLE "Create and format partition, copy files, install and setup bootloader."
-    IDS_ABORTSETUP "VerseOS is not completely installed on your computer. If you quit Setup now, you will need to run Setup again to install VerseOS. Really quit?"
+    IDS_ABORTSETUP "CompuVerse is not completely installed on your computer. If you quit Setup now, you will need to run Setup again to install CompuVerse. Really quit?"
     IDS_ABORTSETUP2 "לבטל את ההתקנה?"
     IDS_NO_TXTSETUP_SIF "Unable to find 'txtsetup.sif'.\nSetup is unable to continue."
     IDS_FINISH_NO_REBOOT "Setup needs to restart your computer to continue with the second installation step.\n\nClick on Restart to immediately restart your computer.\nClick on Postpone to quit the installer and restart your computer at a later time."
@@ -185,11 +185,11 @@ END
 STRINGTABLE
 BEGIN
     IDS_DISKSUBTITLE "Select a partition or unallocated space. Except for Shrink and Extend, Setup changes your disks only after you click Install."
-    IDS_ACCOUNTZONESUBTITLE "You sign in to VerseOS with this account. VerseOS shows the time of the zone you select."
+    IDS_ACCOUNTZONESUBTITLE "You sign in to CompuVerse with this account. CompuVerse shows the time of the zone you select."
     IDS_READYTITLE "Ready to install"
     IDS_READYSUBTITLE "Review your choices. Setup starts changing your disks when you click Install."
-    IDS_DONETITLE "VerseOS is installed"
-    IDS_ABORTTITLE "VerseOS was not installed"
+    IDS_DONETITLE "CompuVerse is installed"
+    IDS_ABORTTITLE "CompuVerse was not installed"
     IDS_DONE_REBOOT "Your computer restarts in a few seconds to start LiberNT. Do not start from the installation media again.\n\nClick Restart to restart now."
     IDS_ABORT_REBOOT "Setup did not finish. Your computer restarts in a few seconds.\n\nClick Restart to restart now."
     IDS_BACKBTN "&Back"
@@ -222,17 +222,17 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_DISK_SELECT "Select where to install VerseOS."
+    IDS_DISK_SELECT "Select where to install CompuVerse."
     IDS_DISK_NO_REGION "This space is too small to hold a new partition."
-    IDS_DISK_NOT_BASIC "VerseOS cannot be installed on this partition. Select a primary partition or unallocated space."
-    IDS_DISK_TOO_SMALL "This partition is too small to install VerseOS."
-    IDS_DISK_MBR_ON_UEFI "VerseOS cannot be installed to this disk. The selected disk has an MBR partition table. On EFI systems, VerseOS can only be installed to GPT disks."
-    IDS_DISK_GPT_ON_BIOS "VerseOS cannot be installed to this disk. The selected disk is of the GPT partition style."
+    IDS_DISK_NOT_BASIC "CompuVerse cannot be installed on this partition. Select a primary partition or unallocated space."
+    IDS_DISK_TOO_SMALL "This partition is too small to install CompuVerse."
+    IDS_DISK_MBR_ON_UEFI "CompuVerse cannot be installed to this disk. The selected disk has an MBR partition table. On EFI systems, CompuVerse can only be installed to GPT disks."
+    IDS_DISK_GPT_ON_BIOS "CompuVerse cannot be installed to this disk. The selected disk is of the GPT partition style."
     IDS_DISK_NOT_FIRMWARE "The firmware of this computer does not see the selected drive, so LiberNT may not start from it.\n\nClick OK to use it anyway."
-    IDS_DISK_NEW_SYSTEM "To make sure that all VerseOS features work correctly, Setup also creates partitions for system files."
+    IDS_DISK_NEW_SYSTEM "To make sure that all CompuVerse features work correctly, Setup also creates partitions for system files."
     IDS_DISK_FORMAT_WARN "If you format this partition, all data stored on it will be lost. Back up any files you want to keep first."
-    IDS_DISK_FORMAT_NTFS "VerseOS is installed on NTFS. Setup formats this partition, and all data stored on it will be lost."
-    IDS_DISK_FORMAT_EXISTING "This partition already contains a Windows or VerseOS installation. Setup formats it, and all data stored on it will be lost. Select another partition to keep it."
+    IDS_DISK_FORMAT_NTFS "CompuVerse is installed on NTFS. Setup formats this partition, and all data stored on it will be lost."
+    IDS_DISK_FORMAT_EXISTING "This partition already contains a Windows or CompuVerse installation. Setup formats it, and all data stored on it will be lost. Select another partition to keep it."
     IDS_DISK_ERASE_WARN "All partitions on Drive %lu, and all data stored on them, are deleted when the installation starts."
     IDS_NEWPART_RANGE "&Size in MB (up to %I64u):"
 END
@@ -251,25 +251,25 @@ BEGIN
     IDS_READY_LANGUAGE "Language and region: %s"
     IDS_READY_KEYBOARD "Keyboard and input method: %s"
     IDS_LANGUAGETITLE "Choose your language, keyboard and input method"
-    IDS_LANGUAGESUBTITLE "Setup and VerseOS use this language, and its format for dates, times, numbers and currency."
+    IDS_LANGUAGESUBTITLE "Setup and CompuVerse use this language, and its format for dates, times, numbers and currency."
 END
 
 STRINGTABLE
 BEGIN
-    IDS_INSTALL_FAILED "VerseOS could not be installed"
+    IDS_INSTALL_FAILED "CompuVerse could not be installed"
     IDS_INSTALL_STEP_FAILED "%s\nThe step failed with status 0x%08lx."
     IDS_FORMAT_FAILED "Setup could not format %s as %s.\n%s"
     IDS_CHECK_FAILED "Setup found errors on %s that it could not repair (status 0x%08lx). Setup continues."
     IDS_SETUPLIB_MISSING "Setup cannot load %s. Run libernt.exe from the folder that holds its system32 folder and txtsetup.sif."
-    IDS_SETUP_ON_LIBERNT "VerseOS is running on this computer. To install VerseOS, start the computer from the VerseOS image. To upgrade this installation, use VerseOS Update."
+    IDS_SETUP_ON_LIBERNT "CompuVerse is running on this computer. To install CompuVerse, start the computer from the CompuVerse image. To upgrade this installation, use CompuVerse Update."
 END
 
 STRINGTABLE
 BEGIN
     IDS_OOBE_REGIONTITLE "Choose your language, keyboard and input method"
-    IDS_OOBE_REGIONSUBTITLE "VerseOS uses this language, its format for dates, times, numbers and currency, and the selected keyboard and input method for typing."
+    IDS_OOBE_REGIONSUBTITLE "CompuVerse uses this language, its format for dates, times, numbers and currency, and the selected keyboard and input method for typing."
     IDS_APPSTITLE "Get the components most programs need"
-    IDS_APPSSUBTITLE "VerseOS downloads them from their publishers and installs them for every account."
+    IDS_APPSSUBTITLE "CompuVerse downloads them from their publishers and installs them for every account."
     IDS_APPS_COL_NAME "Component"
     IDS_APPS_COL_SOURCE "Downloaded from"
     IDS_APPS_INSTALLED "%s (מותקן)"
@@ -283,7 +283,7 @@ BEGIN
     IDS_PKGQ_CANCELLED "Skipped"
     IDS_PKGQ_SUMMARY "%lu of %lu installed"
     IDS_PKGQ_ACTIVE "%lu in progress"
-    IDS_OOBE_FINISHTITLE "Getting VerseOS ready"
+    IDS_OOBE_FINISHTITLE "Getting CompuVerse ready"
     IDS_OOBE_FINISHSUBTITLE "This can take a few minutes. Keep your computer on."
     IDS_OOBE_APPLY_REGION "Applying your language, keyboard and input method..."
     IDS_OOBE_APPLY_TIMEZONE "Setting the time zone..."
@@ -296,7 +296,7 @@ BEGIN
     IDS_OOBE_ACCOUNT_FAILED "LiberNT could not create your account (error %lu). LiberNT signs in to the built-in User account instead."
     IDS_OOBE_UNKNOWN_ERROR "Unknown error"
     IDS_OOBE_STORAGETITLE "Use all of your storage"
-    IDS_OOBE_STORAGESUBTITLE "VerseOS can grow drive C: to fill the storage device it runs from."
+    IDS_OOBE_STORAGESUBTITLE "CompuVerse can grow drive C: to fill the storage device it runs from."
     IDS_OOBE_STORAGE_INFO "Drive C: is %I64u MB with %I64u MB free. The rest of the storage device is not used yet."
     IDS_OOBE_EXPAND_FAILED "LiberNT could not expand drive C: (lntexpandstorage exit code %lu). Setup continues; you can try again later with lntexpandstorage in Command Prompt."
     IDS_OOBE_APPS_SPACE "The selected components need about %lu MB. Drive C: has %I64u MB free."
@@ -356,7 +356,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_ACCOUNTTITLE "Name your computer and create your account"
-    IDS_CONFIGURE_SYSTEM "Configuring VerseOS..."
+    IDS_CONFIGURE_SYSTEM "Configuring CompuVerse..."
     IDS_CONFIG_FOLDERS "Creating the system and profile folders"
     IDS_CONFIG_DEVICES "Installing the device classes"
     IDS_CONFIG_NETWORK "Installing the network protocols"
@@ -397,7 +397,7 @@ BEGIN
     LTEXT "", IDC_TYPE_WINSIZE, 12, 57, 136, 9, SS_NOPREFIX
     RTEXT "", IDC_TYPE_LNTSIZE, 148, 57, 136, 9, SS_NOPREFIX
     LTEXT "Start by default:", IDC_TYPE_DEFAULT_LABEL, 12, 73, 62, 9
-    AUTORADIOBUTTON "&VerseOS", IDC_TYPE_DEFAULT_LIBERNT, 76, 72, 70, 10, WS_GROUP | WS_TABSTOP
+    AUTORADIOBUTTON "&CompuVerse", IDC_TYPE_DEFAULT_LIBERNT, 76, 72, 70, 10, WS_GROUP | WS_TABSTOP
     AUTORADIOBUTTON "", IDC_TYPE_DEFAULT_WINDOWS, 150, 72, 120, 10
     ICON "", IDC_TYPE_WARNICON, 12, 87, 10, 10, SS_ICON | SS_REALSIZEIMAGE
     LTEXT "", IDC_TYPE_WARNING, 28, 87, 262, 36, SS_NOPREFIX
@@ -407,7 +407,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_TYPETITLE "Installation type"
-    IDS_TYPESUBTITLE "Choose how VerseOS shares this computer."
+    IDS_TYPESUBTITLE "Choose how CompuVerse shares this computer."
     IDS_TYPE_FOUND "This computer has %s on %s."
     IDS_TYPE_ALONGSIDE "Install LiberNT &alongside %s"
     IDS_TYPE_SPLITSIZE "%s: %s"
@@ -423,7 +423,7 @@ BEGIN
     IDS_TYPE_WINDOWS10 "Windows 10"
     IDS_TYPE_WINDOWS "Windows"
     IDS_READY_DEFAULTOS "Starts by default: %s"
-    IDS_TYPE_LIBERNT "VerseOS"
+    IDS_TYPE_LIBERNT "CompuVerse"
 END
 
 IDD_UPGRADEPAGE DIALOGEX 0, 0, 290, 160
@@ -435,29 +435,29 @@ BEGIN
     AUTORADIOBUTTON "", IDC_UPGRADE_NEW, 0, 36, 290, 10, WS_GROUP | WS_TABSTOP
     LTEXT "", IDC_UPGRADE_NOTE, 0, 56, 290, 44, SS_NOPREFIX
     LTEXT "Start by default:", IDC_UPGRADE_DEFAULT_LABEL, 0, 105, 74, 9
-    AUTORADIOBUTTON "&VerseOS", IDC_UPGRADE_DEFAULT_LIBERNT, 76, 104, 70, 10, WS_GROUP | WS_TABSTOP
+    AUTORADIOBUTTON "&CompuVerse", IDC_UPGRADE_DEFAULT_LIBERNT, 76, 104, 70, 10, WS_GROUP | WS_TABSTOP
     AUTORADIOBUTTON "", IDC_UPGRADE_DEFAULT_WINDOWS, 150, 104, 140, 10
     LTEXT "", IDC_UPGRADE_WARNING, 0, 118, 290, 40, SS_NOPREFIX
 END
 
 STRINGTABLE
 BEGIN
-    IDS_UPGRADETITLE "Upgrade VerseOS"
-    IDS_UPGRADESUBTITLE "VerseOS is already installed on this computer."
-    IDS_UPGRADE_NEW_INSTALL "&Custom: install a new copy of VerseOS (advanced)"
-    IDS_UPGRADE_NEW_COPY "&Don't upgrade: set up this copy of VerseOS instead"
+    IDS_UPGRADETITLE "Upgrade CompuVerse"
+    IDS_UPGRADESUBTITLE "CompuVerse is already installed on this computer."
+    IDS_UPGRADE_NEW_INSTALL "&Custom: install a new copy of CompuVerse (advanced)"
+    IDS_UPGRADE_NEW_COPY "&Don't upgrade: set up this copy of CompuVerse instead"
     IDS_UPGRADE_ENTRY "%s - %s"
-    IDS_UPGRADE_EARLIER "an earlier VerseOS build"
+    IDS_UPGRADE_EARLIER "an earlier CompuVerse build"
     IDS_UPGRADE_NOTE "Upgrade replaces the LiberNT system files with this version and keeps your files, the apps you installed, the user accounts and the settings.\n\nThis version: %s"
     IDS_UPGRADE_HIBERNATED "LiberNT on %s is hibernated, so it cannot be upgraded safely. Start it, shut it down fully, then start Setup again."
     IDS_UPGRADE_READYTITLE "Ready to upgrade"
-    IDS_UPGRADE_READYSUBTITLE "Review your choice. Setup starts upgrading VerseOS when you click Upgrade."
+    IDS_UPGRADE_READYSUBTITLE "Review your choice. Setup starts upgrading CompuVerse when you click Upgrade."
     IDS_UPGRADEBTN "&Upgrade"
     IDS_READY_UPGRADE "LiberNT on %s is upgraded from %s to %s."
-    IDS_READY_UPGRADE_KEEP "Your files, apps, user accounts and settings are kept. The VerseOS system files, the registry entries of the system and the bootloader are replaced. No partition is created, deleted or formatted."
-    IDS_UPGRADE_PROCESSTITLE "Upgrading VerseOS"
+    IDS_READY_UPGRADE_KEEP "Your files, apps, user accounts and settings are kept. The CompuVerse system files, the registry entries of the system and the bootloader are replaced. No partition is created, deleted or formatted."
+    IDS_UPGRADE_PROCESSTITLE "Upgrading CompuVerse"
     IDS_UPGRADE_PROCESSSUBTITLE "Setup replaces the system files, updates the registry and installs the bootloader. Your files, apps and settings are kept. This can take a few minutes."
-    IDS_UPGRADE_DONETITLE "VerseOS is upgraded"
+    IDS_UPGRADE_DONETITLE "CompuVerse is upgraded"
 END
 
 IDD_UPDATECHECKPAGE DIALOGEX 0, 0, 290, 160
@@ -487,19 +487,19 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_UPDATE_CHECKTITLE "VerseOS Update"
-    IDS_UPDATE_CHECKSUBTITLE "VerseOS looks for a newer version."
+    IDS_UPDATE_CHECKTITLE "CompuVerse Update"
+    IDS_UPDATE_CHECKSUBTITLE "CompuVerse looks for a newer version."
     IDS_UPDATE_CHECKING "Checking for updates..."
-    IDS_UPDATE_UNKNOWNBUILD "אין אפשרות לבדוק אם קיימים עדכונים עבור VerseOS מכיוון שמספר הגירסה המותקנת אינו ידוע."
+    IDS_UPDATE_UNKNOWNBUILD "אין אפשרות לבדוק אם קיימים עדכונים עבור CompuVerse מכיוון שמספר הגירסה המותקנת אינו ידוע."
     IDS_UPDATE_UPTODATE "LiberNT is up to date (build %lu)."
     IDS_UPDATE_CHECKFAILED "LiberNT could not check for updates (error 0x%08lx). Check the network connection and try again later."
-    IDS_UPDATE_TITLE "A VerseOS update is available"
+    IDS_UPDATE_TITLE "A CompuVerse update is available"
     IDS_UPDATE_SUBTITLE "%s (update %lu)"
     IDS_UPDATE_SIZE "Download size: %s"
     IDS_UPDATE_DOWNLOADBTN "&Download"
     IDS_UPDATE_LATERBTN "Restart &later"
     IDS_UPDATE_DOWNLOADTITLE "Getting the update ready"
-    IDS_UPDATE_DOWNLOADSUBTITLE "You can keep using your computer while VerseOS downloads and prepares the update."
+    IDS_UPDATE_DOWNLOADSUBTITLE "You can keep using your computer while CompuVerse downloads and prepares the update."
     IDS_UPDATE_DOWNLOADING "Downloading %s"
     IDS_UPDATE_DOWNLOADED "%s of %s"
     IDS_UPDATE_VERIFYING "Checking the download of %s"
@@ -507,12 +507,12 @@ BEGIN
     IDS_UPDATE_PREPARING "Preparing the restart into Setup for %s"
     IDS_UPDATE_STAGEFAILED "The update could not be prepared (error 0x%08lx)."
     IDS_UPDATE_READYTITLE "Restart to install the update"
-    IDS_UPDATE_READYSUBTITLE "VerseOS installs the update while it restarts."
+    IDS_UPDATE_READYSUBTITLE "CompuVerse installs the update while it restarts."
     IDS_UPDATE_READYTEXT "%s is ready. When your computer restarts, LiberNT installs it before it starts, keeps your files, apps and settings, and restarts once more to finish. This takes a few minutes.\n\nSave your work before you restart."
-    IDS_UPDATE_NOTIFYTITLE "VerseOS update available"
+    IDS_UPDATE_NOTIFYTITLE "CompuVerse update available"
     IDS_UPDATE_NOTIFYTEXT "%s is available. Select this notification to see what is new and download it."
     IDS_UPDATE_NOTIFYSTAGED "%s is ready to install. Restart your computer to install it."
-    IDS_UPDATE_COMPLETETITLE "Finishing the VerseOS update"
+    IDS_UPDATE_COMPLETETITLE "Finishing the CompuVerse update"
     IDS_UPDATE_COMPLETESUBTITLE "Your files, apps and settings are kept. Your computer restarts when this is done."
     IDS_UPDATE_COMPLETE_REGISTRY "Updating system settings"
     IDS_UPDATE_COMPLETE_COMPONENTS "Configuring system components"
@@ -526,8 +526,8 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_HOST_STARTTITLE "Install or upgrade VerseOS"
-    IDS_HOST_STARTSUBTITLE "VerseOS is already installed on this computer."
+    IDS_HOST_STARTTITLE "Install or upgrade CompuVerse"
+    IDS_HOST_STARTSUBTITLE "CompuVerse is already installed on this computer."
     IDS_HOST_INSTALLNEW "&Install a new copy of LiberNT alongside %s"
     IDS_HOST_UPGRADENOTE "Upgrade replaces the LiberNT system files with this version and keeps your files, the apps you installed, the user accounts and the settings. The computer restarts, and LiberNT installs the upgrade while it starts.\n\nThis version: %s"
     IDS_HOST_INSTALLNOTE "%s gives part of its space to a new partition, and the computer restarts into LiberNT Setup, which installs LiberNT there.\n\nThis version: %s"
@@ -540,33 +540,33 @@ BEGIN
     IDS_HOST_READY_PREPARED "LiberNT is installed in the %s partition that Setup prepared earlier."
     IDS_HOST_READY_RESTART "Setup copies the LiberNT image (%s) to that partition, then restarts the computer into LiberNT Setup, which installs LiberNT there. Until then, nothing else changes."
     IDS_HOST_READY_UPGRADE "Setup copies the LiberNT image (%s) to the LiberNT partition and restarts the computer. LiberNT installs the upgrade while it starts, and finishes it when an administrator signs in."
-    IDS_HOST_PROCESSTITLE "Preparing VerseOS Setup"
+    IDS_HOST_PROCESSTITLE "Preparing CompuVerse Setup"
     IDS_HOST_PROCESSSUBTITLE "Setup prepares the disk and the boot menu. The computer restarts when this is done."
     IDS_HOST_STEP_SHRINK "Shrinking %s..."
-    IDS_HOST_STEP_CREATE "Creating the VerseOS partition..."
-    IDS_HOST_STEP_FORMAT "Formatting the VerseOS partition..."
-    IDS_HOST_STEP_COPY "Copying the VerseOS image..."
+    IDS_HOST_STEP_CREATE "Creating the CompuVerse partition..."
+    IDS_HOST_STEP_FORMAT "Formatting the CompuVerse partition..."
+    IDS_HOST_STEP_COPY "Copying the CompuVerse image..."
     IDS_HOST_STEP_CHECK "Checking the copied image..."
-    IDS_HOST_STEP_BOOT "Adding VerseOS Setup to the boot menu..."
+    IDS_HOST_STEP_BOOT "Adding CompuVerse Setup to the boot menu..."
     IDS_HOST_STEP_STAGE "Preparing the upgrade..."
     IDS_HOST_PROGRESS "%I64u MB of %I64u MB"
-    IDS_HOST_DONETITLE "VerseOS Setup is ready"
-    IDS_HOST_DONE "Setup prepared the installation. The computer restarts into VerseOS Setup in a few seconds. Save your work in other apps first, or select Postpone: VerseOS Setup then starts the next time the computer restarts."
+    IDS_HOST_DONETITLE "CompuVerse Setup is ready"
+    IDS_HOST_DONE "Setup prepared the installation. The computer restarts into CompuVerse Setup in a few seconds. Save your work in other apps first, or select Postpone: CompuVerse Setup then starts the next time the computer restarts."
     IDS_HOST_UPGRADEDONETITLE "The upgrade is ready"
-    IDS_HOST_UPGRADEDONE "Setup prepared the upgrade. The computer restarts in a few seconds, and VerseOS installs the upgrade while it starts. Save your work in other apps first, or select Postpone: the upgrade then starts the next time the computer restarts."
-    IDS_HOST_FAILEDTITLE "Setup could not prepare VerseOS"
+    IDS_HOST_UPGRADEDONE "Setup prepared the upgrade. The computer restarts in a few seconds, and CompuVerse installs the upgrade while it starts. Save your work in other apps first, or select Postpone: the upgrade then starts the next time the computer restarts."
+    IDS_HOST_FAILEDTITLE "Setup could not prepare CompuVerse"
     IDS_HOST_FAILED "Setup stopped at this step: %s\n\nError %lu (0x%08lx)."
-    IDS_HOST_CANNOTTITLE "VerseOS cannot be installed from Windows"
+    IDS_HOST_CANNOTTITLE "CompuVerse cannot be installed from Windows"
     IDS_HOST_NOTMEDIA "Start Setup from the LiberNT image: open the LiberNT .iso file in File Explorer, then run setup.exe from the drive that opens."
-    IDS_HOST_WRONGARCH "This VerseOS image is made for another processor architecture than this computer. Download the VerseOS image made for this computer."
-    IDS_HOST_NOUEFI "Windows started this computer in legacy BIOS mode. Setup can install VerseOS from Windows only on computers that start in UEFI mode. Start the computer from the VerseOS image instead."
-    IDS_HOST_NOGPT "Windows is on a disk that does not use the GPT partition style. Setup can install VerseOS from Windows only on GPT disks. Start the computer from the VerseOS image instead."
+    IDS_HOST_WRONGARCH "This CompuVerse image is made for another processor architecture than this computer. Download the CompuVerse image made for this computer."
+    IDS_HOST_NOUEFI "Windows started this computer in legacy BIOS mode. Setup can install CompuVerse from Windows only on computers that start in UEFI mode. Start the computer from the CompuVerse image instead."
+    IDS_HOST_NOGPT "Windows is on a disk that does not use the GPT partition style. Setup can install CompuVerse from Windows only on GPT disks. Start the computer from the CompuVerse image instead."
     IDS_HOST_NOESP "Setup cannot find the EFI system partition that starts Windows (error %lu)."
     IDS_HOST_ESPFULL "The EFI system partition needs %s of free space for the LiberNT Setup boot files."
     IDS_HOST_SECUREBOOT_TITLE "Turn off Secure Boot first"
-    IDS_HOST_SECUREBOOT "Secure Boot is on. The VerseOS boot loader is not signed for Secure Boot, so this computer would refuse to start it. Turn off Secure Boot in the firmware settings, start Windows, then start Setup again."
+    IDS_HOST_SECUREBOOT "Secure Boot is on. The CompuVerse boot loader is not signed for Secure Boot, so this computer would refuse to start it. Turn off Secure Boot in the firmware settings, start Windows, then start Setup again."
     IDS_HOST_FIRMWAREBTN "Restart to the firmware settings"
-    IDS_HOST_PENDING_TITLE "VerseOS Setup is ready to continue"
+    IDS_HOST_PENDING_TITLE "CompuVerse Setup is ready to continue"
     IDS_HOST_PENDING "Setup already prepared a %s partition for LiberNT on this computer. Continue to copy the image again and restart into LiberNT Setup, or undo the preparation to give the space back to %s."
     IDS_HOST_CONTINUEBTN "Continue the installation"
     IDS_HOST_UNDOBTN "Undo the preparation"
@@ -580,8 +580,8 @@ BEGIN
     IDS_HOST_CHECKINGSIZE "Windows is checking how much space %s can give to LiberNT..."
     IDS_HOST_IMAGENOTE "%s gives part of its space to a new partition, and Setup installs LiberNT there from this image. The computer then restarts into LiberNT.\n\nThis version: %s"
     IDS_HOST_READY_IMAGE "Setup installs LiberNT from the image (%s) into that partition and adds it to the boot menu, then restarts the computer into LiberNT."
-    IDS_HOST_IMAGEPROCESSTITLE "Installing VerseOS"
-    IDS_HOST_STEP_INSTALLBOOT "Adding VerseOS to the boot menu..."
-    IDS_HOST_INSTALLEDTITLE "VerseOS is installed"
-    IDS_HOST_INSTALLED "Setup installed VerseOS. The computer restarts into VerseOS in a few seconds. Save your work in other apps first, or select Postpone: VerseOS then starts the next time the computer restarts."
+    IDS_HOST_IMAGEPROCESSTITLE "Installing CompuVerse"
+    IDS_HOST_STEP_INSTALLBOOT "Adding CompuVerse to the boot menu..."
+    IDS_HOST_INSTALLEDTITLE "CompuVerse is installed"
+    IDS_HOST_INSTALLED "Setup installed CompuVerse. The computer restarts into CompuVerse in a few seconds. Save your work in other apps first, or select Postpone: CompuVerse then starts the next time the computer restarts."
 END

@@ -16,8 +16,8 @@
 
 #ifdef LIBERPY_TEST_BUILD
 
-#define LIBERPY_PROFILE_DESC  L"VerseOS Pinyin Test TIP"
-#define LIBERPY_CLSID_DESC    L"VerseOS Simplified Chinese Pinyin TIP (Test)"
+#define LIBERPY_PROFILE_DESC  L"CompuVerse Pinyin Test TIP"
+#define LIBERPY_CLSID_DESC    L"CompuVerse Simplified Chinese Pinyin TIP (Test)"
 
 #define LIBERPY_CLSID_STR     L"{9B41E8A2-7D35-4C19-8F64-2A10E5D7C391}"
 #define LIBERPY_PROFILE_STR   L"{4C82F3B1-6E90-4A57-B123-8D6E4F90A218}"
@@ -36,8 +36,8 @@
 
 #else
 
-#define LIBERPY_PROFILE_DESC  L"VerseOS 拼音输入法"
-#define LIBERPY_CLSID_DESC    L"VerseOS Simplified Chinese Pinyin TIP"
+#define LIBERPY_PROFILE_DESC  L"CompuVerse 拼音输入法"
+#define LIBERPY_CLSID_DESC    L"CompuVerse Simplified Chinese Pinyin TIP"
 
 #define LIBERPY_CLSID_STR     LIBERPY_PROD_CLSID_STR
 #define LIBERPY_PROFILE_STR   LIBERPY_PROD_PROFILE_STR

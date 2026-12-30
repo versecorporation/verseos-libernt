@@ -890,7 +890,7 @@ ReadInstalledRelease(std::wstring &version, ULONG &build)
     CloseHandle(file);
     text[read] = '\0';
 
-    if (strncmp(text, "; VerseOS ", 10) == 0)
+    if (strncmp(text, "; CompuVerse ", 10) == 0)
     {
         line = text + 10;
         end = strpbrk(line, "\r\n");

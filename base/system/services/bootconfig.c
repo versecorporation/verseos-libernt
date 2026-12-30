@@ -93,7 +93,7 @@ ScmShowDisabledDriver(
 {
     PWSTR Text = Parameter;
 
-    MessageBoxW(NULL, Text, L"LiberNT", MB_OK | MB_ICONWARNING | MB_SERVICE_NOTIFICATION | MB_SETFOREGROUND);
+    MessageBoxW(NULL, Text, L"CompuVerse", MB_OK | MB_ICONWARNING | MB_SERVICE_NOTIFICATION | MB_SETFOREGROUND);
     HeapFree(GetProcessHeap(), 0, Text);
     return 0;
 }
@@ -143,9 +143,9 @@ ScmReportDisabledDriver(VOID)
     if (Text == NULL)
         return;
     if (FAILED(StringCchPrintfW(Text, 1024,
-                                L"LiberNT could not start last time because the driver %s stopped it "
+                                L"CompuVerse could not start last time because the driver %s stopped it "
                                 L"(stop code 0x%08lX).\n\n"
-                                L"LiberNT disabled the %s service so it could start. The devices that use "
+                                L"CompuVerse disabled the %s service so it could start. The devices that use "
                                 L"this driver do not work until it is updated or removed.\n\n"
                                 L"To try the driver again, set the Start value of the service back to %lu.",
                                 Driver, BugCheckCode, Service, PreviousStart)))

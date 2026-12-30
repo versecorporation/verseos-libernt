@@ -701,7 +701,7 @@ CreateHoverMenu(
         L"System Configuration",
         L"Hardware Diagnostics",
         L"Network Connections",
-        L"Shut Down VerseOS"
+        L"Shut Down CompuVerse"
     };
     HMENU Menu = CreatePopupMenu();
     UINT i;

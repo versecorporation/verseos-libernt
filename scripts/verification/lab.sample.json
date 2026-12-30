@@ -13,7 +13,7 @@
       "arch": "amd64",
       "version": "replace-with-libernt-commit-or-build",
       "disposable": true,
-      "description": "LiberNT VM placeholder; the null adapter only records jobs",
+      "description": "CompuVerse VM placeholder; the null adapter only records jobs",
       "tools": {
         "sqlite": {"version": "example-only", "path": "mptester.exe"},
         "fs": {"version": "example-only", "path": "FileSystemTest.exe"},
@@ -44,7 +44,7 @@
   "targets": {
     "libernt": {
       "machine": "dryrun-libernt",
-      "description": "LiberNT guest target"
+      "description": "CompuVerse guest target"
     },
     "windows11": {
       "machine": "dryrun-windows",

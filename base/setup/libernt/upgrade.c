@@ -117,7 +117,7 @@ IsLiberNtKernel(
                                    Translation[0], Translation[1])) &&
         VerQueryValueW(Data, Key, (PVOID*)&Product, &Length) && Length)
     {
-        Found = (wcsstr(Product, L"LiberNT") != NULL);
+        Found = (wcsstr(Product, L"CompuVerse") != NULL);
     }
 
     HeapFree(ProcessHeap, 0, Data);
@@ -157,7 +157,7 @@ AddUpgradeTarget(
     {
         LoadStringW(pSetupData->hInstance, IDS_UPGRADE_EARLIER, Target->Version, ARRAYSIZE(Target->Version));
     }
-    DPRINT1("LiberNT found on %S: %S\n", Volume->Info.DeviceName, Target->Version);
+    DPRINT1("CompuVerse found on %S: %S\n", Volume->Info.DeviceName, Target->Version);
 }
 
 ULONG

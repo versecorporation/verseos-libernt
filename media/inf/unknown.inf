@@ -23,14 +23,14 @@ HKR, , Icon,           0, "-18"
 
 [Strings]
 ; Non-localizable
-ReactOS = "VerseOS Project"
+ReactOS = "CompuVerse Project"
 
 ; Localizable
 UnknownClassName = "Other Devices"
 
 [Strings.0404]
 UnknownClassName = "其他裝置"
-ReactOS = "VerseOS 專案"
+ReactOS = "CompuVerse 專案"
 
 [Strings.0405]
 UnknownClassName = "Ostatní zařízení"
@@ -61,7 +61,7 @@ UnknownClassName = "Інші пристрої"
 
 [Strings.0804]
 UnknownClassName = "其它设备"
-ReactOS = "VerseOS 项目"
+ReactOS = "CompuVerse 项目"
 
 [Strings.0816]
 UnknownClassName = "Outros dispositivos"

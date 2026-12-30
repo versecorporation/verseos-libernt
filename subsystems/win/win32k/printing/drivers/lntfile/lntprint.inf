@@ -13,7 +13,7 @@ DriverVer = 12/08/2026,1.0.0.0
 %LiberNT% = LiberNT
 
 [LiberNT]
-"VerseOS Print to File" = LNTFILE
+"CompuVerse Print to File" = LNTFILE
 
 [LNTFILE]
 CopyFiles       = LNTFILE_Files
@@ -37,5 +37,5 @@ lntfile.dll   = 1
 lntfileui.dll = 1
 
 [Strings]
-LiberNT  = "VerseOS"
-DiskName = "VerseOS Printer Driver Files"
+LiberNT  = "CompuVerse"
+DiskName = "CompuVerse Printer Driver Files"

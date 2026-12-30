@@ -135,7 +135,7 @@ HKR, , TypesSupported,   0x00010001, 7
 smsc95xx.sys = 1
 
 [Strings]
-LiberNT                = "VerseOS Team"
+LiberNT                = "CompuVerse Team"
 SMSC                   = "SMSC/Microchip"
 LAN95xx.DeviceDesc     = "SMSC LAN95xx USB 2.0 Ethernet Adapter"
 LAN951x.DeviceDesc     = "LAN9512/LAN9514 USB 2.0 to Ethernet 10/100 Adapter"

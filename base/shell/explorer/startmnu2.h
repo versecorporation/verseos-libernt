@@ -13,8 +13,6 @@ enum SM2RCMD
 #ifdef REMOTE_ASSISTANCE
     SM2C_ASSIST,
 #endif
-    SM2C_DEFAULTS,
-    SM2C_HELP,
     SM2C_RUN,
     SM2C_GAP
 };

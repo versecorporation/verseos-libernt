@@ -269,10 +269,10 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_PROGRESS_INFO_START "يحاول VerseOS بدء الخدمة التالية"
-    IDS_PROGRESS_INFO_STOP "يحاول VerseOS إيقاف الخدمة التالية"
-    IDS_PROGRESS_INFO_PAUSE "يحاول VerseOS إيقاف الخدمة التالية مؤقتًا"
-    IDS_PROGRESS_INFO_RESUME "يحاول VerseOS استئناف الخدمة التالية"
+    IDS_PROGRESS_INFO_START "يحاول CompuVerse بدء الخدمة التالية"
+    IDS_PROGRESS_INFO_STOP "يحاول CompuVerse إيقاف الخدمة التالية"
+    IDS_PROGRESS_INFO_PAUSE "يحاول CompuVerse إيقاف الخدمة التالية مؤقتًا"
+    IDS_PROGRESS_INFO_RESUME "يحاول CompuVerse استئناف الخدمة التالية"
     IDS_CREATE_SUCCESS "تم إنشاء الخدمة بنجاح"
     IDS_DELETE_SUCCESS "تم حذف الخدمة بنجاح"
     IDS_CREATE_REQ "الحقول المميزة بعلامة\nالنجمة إلزامية"
@@ -307,7 +307,7 @@ BEGIN
     IDS_HINT_DETAILS " عرض معلومات عن كل عنصر في نافذة."
     IDS_HINT_CUST " تخصيص طريقة العرض."
     IDS_HINT_HELP " عرض نافذة التعليمات."
-    IDS_HINT_ABOUT " حول إدارة خدمات VerseOS."
+    IDS_HINT_ABOUT " حول إدارة خدمات CompuVerse."
     IDS_HINT_SYS_RESTORE " استعادة هذه النافذة إلى الحجم العادي."
     IDS_HINT_SYS_MOVE " نقل هذه النافذة."
     IDS_HINT_SYS_SIZE " تغيير حجم هذه النافذة."
@@ -319,7 +319,7 @@ END
 /* Application title */
 STRINGTABLE
 BEGIN
-    IDS_APPNAME "إدارة خدمات VerseOS"
+    IDS_APPNAME "إدارة خدمات CompuVerse"
     IDS_APPAUTHORS "Copyright (C) 2005-2007 by Ged Murphy (gedmurphy@reactos.org)"
 END
 

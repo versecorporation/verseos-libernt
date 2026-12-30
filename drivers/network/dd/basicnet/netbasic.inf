@@ -96,6 +96,6 @@ ServiceBinary  = %12%\basicnet.sys
 LoadOrderGroup = NDIS
 
 [Strings]
-LiberNT = "VerseOS Project"
+LiberNT = "CompuVerse Project"
 BasicMfg = "(Standard Ethernet adapters)"
 BasicNet.DeviceDesc = "Basic Ethernet Adapter"

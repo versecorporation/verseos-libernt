@@ -36,7 +36,7 @@ ServiceBinary = %12%\appleagx.sys
 LoadOrderGroup = Extended Base
 
 [Strings]
-LiberNT = "VerseOS Project"
+LiberNT = "CompuVerse Project"
 StdMfg = "(Standard system devices)"
 AppleAgx.DeviceDesc = "Apple Graphics Processor"
 AppleAgx.ServiceDesc = "Apple Graphics Driver"

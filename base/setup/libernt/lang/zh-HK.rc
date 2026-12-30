@@ -12,7 +12,7 @@ LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_HONGKONG
 
 IDD_SETUPFRAME DIALOGEX 0, 0, 420, 240
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_MINIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "VerseOS 安裝程式"
+CAPTION "CompuVerse 安裝程式"
 FONT 8, "MS Shell Dlg"
 BEGIN
     LTEXT "", IDC_FRAME_TITLE, 120, 10, 290, 14, SS_NOPREFIX
@@ -104,7 +104,7 @@ BEGIN
     LTEXT "時區(&T):", IDC_STATIC, 0, 96, 95, 9
     COMBOBOX IDC_TIMEZONELIST, 100, 94, 190, 120, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
     AUTOCHECKBOX "自動跟夏令時間調校(&D)", IDC_AUTODAYLIGHT, 100, 111, 190, 10, WS_TABSTOP
-    LTEXT "呢個帳戶屬於 Administrators 群組。如果密碼留空唔填，VerseOS 開機嗰陣就會自動登入呢個帳戶。", IDC_STATIC, 0, 130, 290, 26
+    LTEXT "呢個帳戶屬於 Administrators 群組。如果密碼留空唔填，CompuVerse 開機嗰陣就會自動登入呢個帳戶。", IDC_STATIC, 0, 130, 290, 26
 END
 
 IDD_READYPAGE DIALOGEX 0, 0, 290, 160
@@ -112,7 +112,7 @@ STYLE DS_SHELLFONT | DS_CONTROL | WS_CHILD
 FONT 8, "MS Shell Dlg"
 BEGIN
     EDITTEXT IDC_READY_SUMMARY, 0, 0, 290, 90, ES_MULTILINE | ES_READONLY | WS_VSCROLL | NOT WS_TABSTOP
-    LTEXT "VerseOS 仲喺度積極開發緊，只適合用嚟評估同測試，千祈唔好當做主力操作系統咁用，如果唔係有機會整壞你啲資料或者硬件。", IDC_READY_WARNING, 0, 97, 290, 28
+    LTEXT "CompuVerse 仲喺度積極開發緊，只適合用嚟評估同測試，千祈唔好當做主力操作系統咁用，如果唔係有機會整壞你啲資料或者硬件。", IDC_READY_WARNING, 0, 97, 290, 28
     AUTOCHECKBOX "我明白，亦都已經備份好要留低嘅資料(&U)。", IDC_CONFIRM_INSTALL, 0, 132, 290, 20, BS_MULTILINE | BS_TOP | WS_TABSTOP
 END
 
@@ -172,11 +172,11 @@ BEGIN
     IDS_EXTEND_BUTTON "延伸(&X)"
     IDS_RESIZE_PENDING "仲有未套用嘅分割區改動。「縮細」同「延伸」會即刻生效，所以請喺新增、刪除或者格式化分割區之前做咗先。"
     IDS_RESIZE_FAILED "改唔到呢個分割區嘅大細。"
-    IDS_CAPTION "VerseOS 安裝程式"
-    IDS_DRIVETITLE "你想將 VerseOS 裝落邊度？"
-    IDS_PROCESSTITLE "安裝緊 VerseOS"
-    IDS_PROCESSSUBTITLE "安裝程式準備緊隻磁碟、複製緊檔案、設定緊 VerseOS 同埋安裝開機載入程式，可能要等幾分鐘。"
-    IDS_ABORTSETUP "VerseOS 仲未喺你部電腦度裝完。如果而家退出安裝程式，下次就要重新行過安裝程式先裝到 VerseOS。真係要退出？"
+    IDS_CAPTION "CompuVerse 安裝程式"
+    IDS_DRIVETITLE "你想將 CompuVerse 裝落邊度？"
+    IDS_PROCESSTITLE "安裝緊 CompuVerse"
+    IDS_PROCESSSUBTITLE "安裝程式準備緊隻磁碟、複製緊檔案、設定緊 CompuVerse 同埋安裝開機載入程式，可能要等幾分鐘。"
+    IDS_ABORTSETUP "CompuVerse 仲未喺你部電腦度裝完。如果而家退出安裝程式，下次就要重新行過安裝程式先裝到 CompuVerse。真係要退出？"
     IDS_ABORTSETUP2 "中止安裝？"
     IDS_NO_TXTSETUP_SIF "搵唔到「txtsetup.sif」。\n安裝程式繼續唔到。"
     IDS_FINISH_NO_REBOOT "請重新啟動部電腦嚟啟動 LiberNT，唔好再用安裝媒體開機。\n\n撳「重新啟動」即刻重啟部電腦。\n撳「遲啲先」退出安裝程式，遲啲自己再重啟。"
@@ -191,11 +191,11 @@ END
 STRINGTABLE
 BEGIN
     IDS_DISKSUBTITLE "揀個分割區或者未分配空間。除咗「縮細」同「延伸」之外，安裝程式要等你撳「安裝」之後先會改動你隻磁碟。"
-    IDS_ACCOUNTZONESUBTITLE "你會用呢個帳戶登入 VerseOS，系統亦會跟呢個時區顯示時間。"
+    IDS_ACCOUNTZONESUBTITLE "你會用呢個帳戶登入 CompuVerse，系統亦會跟呢個時區顯示時間。"
     IDS_READYTITLE "準備好安裝"
     IDS_READYSUBTITLE "請核對清楚你揀嘅設定。一撳「安裝」，安裝程式就會開始改動你隻磁碟。"
-    IDS_DONETITLE "VerseOS 已經裝好"
-    IDS_ABORTTITLE "VerseOS 未裝好"
+    IDS_DONETITLE "CompuVerse 已經裝好"
+    IDS_ABORTTITLE "CompuVerse 未裝好"
     IDS_DONE_REBOOT "部電腦會喺幾秒後重新啟動並進入 LiberNT，唔好再用安裝媒體開機。\n\n想即刻重啟就撳「重新啟動」。"
     IDS_ABORT_REBOOT "安裝未完成，部電腦會喺幾秒後重新啟動。\n\n想即刻重啟就撳「重新啟動」。"
     IDS_BACKBTN "上一步(&B)"
@@ -228,17 +228,17 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_DISK_SELECT "請揀將 VerseOS 裝落邊度。"
+    IDS_DISK_SELECT "請揀將 CompuVerse 裝落邊度。"
     IDS_DISK_NO_REGION "呢塊空間太細，開唔到新分割區。"
-    IDS_DISK_NOT_BASIC "VerseOS 裝唔到落呢個分割區。請揀主要分割區或者未分配空間。"
-    IDS_DISK_TOO_SMALL "呢個分割區太細，裝唔到 VerseOS。"
-    IDS_DISK_MBR_ON_UEFI "VerseOS 裝唔到落呢隻磁碟。你揀嗰隻磁碟用緊 MBR 分割表；喺 EFI 電腦上面，VerseOS 只可以裝落 GPT 磁碟。"
-    IDS_DISK_GPT_ON_BIOS "VerseOS 裝唔到落呢隻磁碟。你揀嗰隻磁碟用緊 GPT 分割形式。"
+    IDS_DISK_NOT_BASIC "CompuVerse 裝唔到落呢個分割區。請揀主要分割區或者未分配空間。"
+    IDS_DISK_TOO_SMALL "呢個分割區太細，裝唔到 CompuVerse。"
+    IDS_DISK_MBR_ON_UEFI "CompuVerse 裝唔到落呢隻磁碟。你揀嗰隻磁碟用緊 MBR 分割表；喺 EFI 電腦上面，CompuVerse 只可以裝落 GPT 磁碟。"
+    IDS_DISK_GPT_ON_BIOS "CompuVerse 裝唔到落呢隻磁碟。你揀嗰隻磁碟用緊 GPT 分割形式。"
     IDS_DISK_NOT_FIRMWARE "部電腦嘅韌體認唔到你揀嗰隻磁碟機，所以 LiberNT 未必可以由嗰度開機。\n\n如果照用，請撳「確定」。"
-    IDS_DISK_NEW_SYSTEM "為咗確保 VerseOS 所有功能正常運作，安裝程式亦會幫系統檔案開埋所需嘅分割區。"
+    IDS_DISK_NEW_SYSTEM "為咗確保 CompuVerse 所有功能正常運作，安裝程式亦會幫系統檔案開埋所需嘅分割區。"
     IDS_DISK_FORMAT_WARN "一旦格式化呢個分割區，入面儲低嘅資料就會全部清晒。有要留低嘅檔案請先備份好。"
-    IDS_DISK_FORMAT_NTFS "VerseOS 會裝喺 NTFS 上面。安裝程式會格式化呢個分割區，入面嘅資料會全部清晒。"
-    IDS_DISK_FORMAT_EXISTING "呢個分割區入面已經裝咗 Windows 或者 VerseOS。安裝程式會將佢格式化，入面嘅資料會全部清晒。想保留佢嘅話，請揀另一個分割區。"
+    IDS_DISK_FORMAT_NTFS "CompuVerse 會裝喺 NTFS 上面。安裝程式會格式化呢個分割區，入面嘅資料會全部清晒。"
+    IDS_DISK_FORMAT_EXISTING "呢個分割區入面已經裝咗 Windows 或者 CompuVerse。安裝程式會將佢格式化，入面嘅資料會全部清晒。想保留佢嘅話，請揀另一個分割區。"
     IDS_DISK_ERASE_WARN "一開始安裝，磁碟機 %lu 上面所有分割區同入面儲低嘅資料都會全部剷走。"
     IDS_NEWPART_RANGE "容量 (MB，最多 %I64u)(&S):"
 END
@@ -257,25 +257,25 @@ BEGIN
     IDS_READY_LANGUAGE "語言同地區: %s"
     IDS_READY_KEYBOARD "鍵盤同輸入法: %s"
     IDS_LANGUAGETITLE "揀你用嘅語言、鍵盤同輸入法"
-    IDS_LANGUAGESUBTITLE "安裝程式同 VerseOS 都會用呢種語言，同埋佢嘅日期、時間、數字、貨幣格式。"
+    IDS_LANGUAGESUBTITLE "安裝程式同 CompuVerse 都會用呢種語言，同埋佢嘅日期、時間、數字、貨幣格式。"
 END
 
 STRINGTABLE
 BEGIN
-    IDS_INSTALL_FAILED "裝唔到 VerseOS"
+    IDS_INSTALL_FAILED "裝唔到 CompuVerse"
     IDS_INSTALL_STEP_FAILED "%s\n呢步失敗咗，狀態碼係 0x%08lx。"
     IDS_FORMAT_FAILED "安裝程式無法將 %s 格式化做 %s。\n%s"
     IDS_CHECK_FAILED "安裝程式喺 %s 搵到修唔返嘅錯誤 (狀態碼 0x%08lx)，但會繼續安裝。"
     IDS_SETUPLIB_MISSING "安裝程式載入唔到 %s。請喺裝住 system32 資料夾同 txtsetup.sif 嗰個資料夾入面行 libernt.exe。"
-    IDS_SETUP_ON_LIBERNT "VerseOS is running on this computer. To install VerseOS, start the computer from the VerseOS image. To upgrade this installation, use VerseOS Update."
+    IDS_SETUP_ON_LIBERNT "CompuVerse is running on this computer. To install CompuVerse, start the computer from the CompuVerse image. To upgrade this installation, use CompuVerse Update."
 END
 
 STRINGTABLE
 BEGIN
     IDS_OOBE_REGIONTITLE "揀你用嘅語言、鍵盤同輸入法"
-    IDS_OOBE_REGIONSUBTITLE "VerseOS 會用呢種語言同佢嘅日期、時間、數字、貨幣格式，亦會用所揀嘅鍵盤同輸入法嚟打字。"
+    IDS_OOBE_REGIONSUBTITLE "CompuVerse 會用呢種語言同佢嘅日期、時間、數字、貨幣格式，亦會用所揀嘅鍵盤同輸入法嚟打字。"
     IDS_APPSTITLE "下載大部份程式都會用到嘅組件"
-    IDS_APPSSUBTITLE "VerseOS 會直接由發佈者度下載呢啲組件，再幫所有帳戶裝好。"
+    IDS_APPSSUBTITLE "CompuVerse 會直接由發佈者度下載呢啲組件，再幫所有帳戶裝好。"
     IDS_APPS_COL_NAME "組件"
     IDS_APPS_COL_SOURCE "下載來源"
     IDS_APPS_INSTALLED "%s (已安裝)"
@@ -289,7 +289,7 @@ BEGIN
     IDS_PKGQ_CANCELLED "Skipped"
     IDS_PKGQ_SUMMARY "%lu of %lu installed"
     IDS_PKGQ_ACTIVE "%lu in progress"
-    IDS_OOBE_FINISHTITLE "準備緊 VerseOS"
+    IDS_OOBE_FINISHTITLE "準備緊 CompuVerse"
     IDS_OOBE_FINISHSUBTITLE "呢步可能要幾分鐘，請唔好熄機。"
     IDS_OOBE_APPLY_REGION "套用緊你揀嘅語言、鍵盤同輸入法..."
     IDS_OOBE_APPLY_TIMEZONE "設定緊時區..."
@@ -302,7 +302,7 @@ BEGIN
     IDS_OOBE_ACCOUNT_FAILED "LiberNT 建立唔到你嘅帳戶 (錯誤 %lu)，會改為登入內置嘅 User 帳戶。"
     IDS_OOBE_UNKNOWN_ERROR "未知錯誤"
     IDS_OOBE_STORAGETITLE "用盡成隻儲存裝置嘅空間"
-    IDS_OOBE_STORAGESUBTITLE "VerseOS 可以將 C: 磁碟機加大，用盡成隻儲存裝置未用嘅空間。"
+    IDS_OOBE_STORAGESUBTITLE "CompuVerse 可以將 C: 磁碟機加大，用盡成隻儲存裝置未用嘅空間。"
     IDS_OOBE_STORAGE_INFO "C: 磁碟機而家係 %I64u MB，仲有 %I64u MB 空位；隻儲存裝置淨低嘅空間仲未用。"
     IDS_OOBE_EXPAND_FAILED "LiberNT 延伸唔到 C: 磁碟機 (lntexpandstorage 結束代碼 %lu)。設定會照常繼續；你可以遲啲喺「命令提示字元」行 lntexpandstorage 再試。"
     IDS_OOBE_APPS_SPACE "揀咗嘅組件大約要 %lu MB，而 C: 磁碟機有 %I64u MB 空位。"
@@ -362,7 +362,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_ACCOUNTTITLE "幫部電腦改名同建立你嘅帳戶"
-    IDS_CONFIGURE_SYSTEM "設定緊 VerseOS..."
+    IDS_CONFIGURE_SYSTEM "設定緊 CompuVerse..."
     IDS_CONFIG_FOLDERS "建立緊系統同個人資料夾"
     IDS_CONFIG_DEVICES "安裝緊裝置類別"
     IDS_CONFIG_NETWORK "安裝緊網絡通訊協定"
@@ -403,7 +403,7 @@ BEGIN
     LTEXT "", IDC_TYPE_WINSIZE, 12, 57, 136, 9, SS_NOPREFIX
     RTEXT "", IDC_TYPE_LNTSIZE, 148, 57, 136, 9, SS_NOPREFIX
     LTEXT "預設開機:", IDC_TYPE_DEFAULT_LABEL, 12, 73, 62, 9
-    AUTORADIOBUTTON "VerseOS(&L)", IDC_TYPE_DEFAULT_LIBERNT, 76, 72, 70, 10, WS_GROUP | WS_TABSTOP
+    AUTORADIOBUTTON "CompuVerse(&L)", IDC_TYPE_DEFAULT_LIBERNT, 76, 72, 70, 10, WS_GROUP | WS_TABSTOP
     AUTORADIOBUTTON "", IDC_TYPE_DEFAULT_WINDOWS, 150, 72, 120, 10
     ICON "", IDC_TYPE_WARNICON, 12, 87, 10, 10, SS_ICON | SS_REALSIZEIMAGE
     LTEXT "", IDC_TYPE_WARNING, 28, 87, 262, 36, SS_NOPREFIX
@@ -413,7 +413,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_TYPETITLE "安裝方式"
-    IDS_TYPESUBTITLE "揀 VerseOS 點樣同呢部電腦共用空間。"
+    IDS_TYPESUBTITLE "揀 CompuVerse 點樣同呢部電腦共用空間。"
     IDS_TYPE_FOUND "呢部電腦嘅 %s 上面裝咗 %s。"
     IDS_TYPE_ALONGSIDE "同 %s 並存安裝 LiberNT(&A)"
     IDS_TYPE_SPLITSIZE "%s: %s"
@@ -429,7 +429,7 @@ BEGIN
     IDS_TYPE_WINDOWS10 "Windows 10"
     IDS_TYPE_WINDOWS "Windows"
     IDS_READY_DEFAULTOS "預設開機: %s"
-    IDS_TYPE_LIBERNT "VerseOS"
+    IDS_TYPE_LIBERNT "CompuVerse"
 END
 
 IDD_UPGRADEPAGE DIALOGEX 0, 0, 290, 160
@@ -441,29 +441,29 @@ BEGIN
     AUTORADIOBUTTON "", IDC_UPGRADE_NEW, 0, 36, 290, 10, WS_GROUP | WS_TABSTOP
     LTEXT "", IDC_UPGRADE_NOTE, 0, 56, 290, 44, SS_NOPREFIX
     LTEXT "預設開機:", IDC_UPGRADE_DEFAULT_LABEL, 0, 105, 74, 9
-    AUTORADIOBUTTON "VerseOS(&L)", IDC_UPGRADE_DEFAULT_LIBERNT, 76, 104, 70, 10, WS_GROUP | WS_TABSTOP
+    AUTORADIOBUTTON "CompuVerse(&L)", IDC_UPGRADE_DEFAULT_LIBERNT, 76, 104, 70, 10, WS_GROUP | WS_TABSTOP
     AUTORADIOBUTTON "", IDC_UPGRADE_DEFAULT_WINDOWS, 150, 104, 140, 10
     LTEXT "", IDC_UPGRADE_WARNING, 0, 118, 290, 40, SS_NOPREFIX
 END
 
 STRINGTABLE
 BEGIN
-    IDS_UPGRADETITLE "升級 VerseOS"
-    IDS_UPGRADESUBTITLE "呢部電腦已經裝咗 VerseOS。"
-    IDS_UPGRADE_NEW_INSTALL "自訂：全新安裝另一份 VerseOS (進階)(&C)"
-    IDS_UPGRADE_NEW_COPY "唔升級：改為設定呢份 VerseOS(&D)"
+    IDS_UPGRADETITLE "升級 CompuVerse"
+    IDS_UPGRADESUBTITLE "呢部電腦已經裝咗 CompuVerse。"
+    IDS_UPGRADE_NEW_INSTALL "自訂：全新安裝另一份 CompuVerse (進階)(&C)"
+    IDS_UPGRADE_NEW_COPY "唔升級：改為設定呢份 CompuVerse(&D)"
     IDS_UPGRADE_ENTRY "%s - %s"
-    IDS_UPGRADE_EARLIER "較舊嘅 VerseOS 版本"
+    IDS_UPGRADE_EARLIER "較舊嘅 CompuVerse 版本"
     IDS_UPGRADE_NOTE "升級會將 LiberNT 嘅系統檔案換成呢個版本，同時留返你啲檔案、裝過嘅程式、用戶帳戶同設定。\n\n呢個版本: %s"
     IDS_UPGRADE_HIBERNATED "%s 上面嘅 LiberNT 休眠緊，唔能夠安全升級。請先開入去徹底關機，再重新行安裝程式。"
     IDS_UPGRADE_READYTITLE "準備好升級"
-    IDS_UPGRADE_READYSUBTITLE "請核對清楚你嘅選擇。一撳「升級」，安裝程式就會開始升級 VerseOS。"
+    IDS_UPGRADE_READYSUBTITLE "請核對清楚你嘅選擇。一撳「升級」，安裝程式就會開始升級 CompuVerse。"
     IDS_UPGRADEBTN "升級(&U)"
     IDS_READY_UPGRADE "將 %s 上面嘅 LiberNT 由 %s 升級做 %s。"
-    IDS_READY_UPGRADE_KEEP "你啲檔案、程式、用戶帳戶同設定都會留低；只會換走 VerseOS 系統檔案、系統登錄項目同開機載入程式，唔會新增、刪除或者格式化任何分割區。"
-    IDS_UPGRADE_PROCESSTITLE "升級緊 VerseOS"
+    IDS_READY_UPGRADE_KEEP "你啲檔案、程式、用戶帳戶同設定都會留低；只會換走 CompuVerse 系統檔案、系統登錄項目同開機載入程式，唔會新增、刪除或者格式化任何分割區。"
+    IDS_UPGRADE_PROCESSTITLE "升級緊 CompuVerse"
     IDS_UPGRADE_PROCESSSUBTITLE "安裝程式換緊系統檔案、更新緊登錄檔同安裝開機載入程式，你啲檔案、程式同設定都會留低，可能要等幾分鐘。"
-    IDS_UPGRADE_DONETITLE "VerseOS 已經升級好"
+    IDS_UPGRADE_DONETITLE "CompuVerse 已經升級好"
 END
 
 IDD_UPDATECHECKPAGE DIALOGEX 0, 0, 290, 160
@@ -493,19 +493,19 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_UPDATE_CHECKTITLE "VerseOS 更新"
-    IDS_UPDATE_CHECKSUBTITLE "VerseOS 搵緊有冇新版本。"
+    IDS_UPDATE_CHECKTITLE "CompuVerse 更新"
+    IDS_UPDATE_CHECKSUBTITLE "CompuVerse 搵緊有冇新版本。"
     IDS_UPDATE_CHECKING "檢查緊更新..."
-    IDS_UPDATE_UNKNOWNBUILD "由於唔知道已安裝嘅組建編號，VerseOS 檢查唔到更新。"
+    IDS_UPDATE_UNKNOWNBUILD "由於唔知道已安裝嘅組建編號，CompuVerse 檢查唔到更新。"
     IDS_UPDATE_UPTODATE "LiberNT 已經係最新版本 (組建 %lu)。"
     IDS_UPDATE_CHECKFAILED "LiberNT 檢查唔到更新 (錯誤 0x%08lx)。請檢查網絡連線，遲啲再試。"
-    IDS_UPDATE_TITLE "有新嘅 VerseOS 更新"
+    IDS_UPDATE_TITLE "有新嘅 CompuVerse 更新"
     IDS_UPDATE_SUBTITLE "%s (更新 %lu)"
     IDS_UPDATE_SIZE "下載大細: %s"
     IDS_UPDATE_DOWNLOADBTN "下載(&D)"
     IDS_UPDATE_LATERBTN "遲啲先重新啟動(&L)"
     IDS_UPDATE_DOWNLOADTITLE "準備緊更新"
-    IDS_UPDATE_DOWNLOADSUBTITLE "VerseOS 下載同準備更新嗰陣，你可以照常使用電腦。"
+    IDS_UPDATE_DOWNLOADSUBTITLE "CompuVerse 下載同準備更新嗰陣，你可以照常使用電腦。"
     IDS_UPDATE_DOWNLOADING "下載緊 %s"
     IDS_UPDATE_DOWNLOADED "%s / %s"
     IDS_UPDATE_VERIFYING "核對緊下載返嚟嘅 %s"
@@ -513,12 +513,12 @@ BEGIN
     IDS_UPDATE_PREPARING "準備緊重啟進入 %s 嘅安裝程式"
     IDS_UPDATE_STAGEFAILED "準備唔到呢個更新 (錯誤 0x%08lx)。"
     IDS_UPDATE_READYTITLE "重新啟動嚟裝更新"
-    IDS_UPDATE_READYSUBTITLE "VerseOS 會喺重新啟動嗰陣裝好更新。"
+    IDS_UPDATE_READYSUBTITLE "CompuVerse 會喺重新啟動嗰陣裝好更新。"
     IDS_UPDATE_READYTEXT "%s 已經準備好。部電腦一重新啟動，LiberNT 就會喺開機前裝好佢，留返你啲檔案、程式同設定，再重啟多一次就搞掂，大約要幾分鐘。\n\n重啟之前請先儲好手頭上嘅嘢。"
-    IDS_UPDATE_NOTIFYTITLE "有 VerseOS 更新可用"
+    IDS_UPDATE_NOTIFYTITLE "有 CompuVerse 更新可用"
     IDS_UPDATE_NOTIFYTEXT "%s 已經有得裝。撳呢個通知可以睇下有咩新嘢同埋下載。"
     IDS_UPDATE_NOTIFYSTAGED "%s 已經準備好，重新啟動部電腦就會安裝。"
-    IDS_UPDATE_COMPLETETITLE "完成緊 VerseOS 更新"
+    IDS_UPDATE_COMPLETETITLE "完成緊 CompuVerse 更新"
     IDS_UPDATE_COMPLETESUBTITLE "你啲檔案、程式同設定都會留低，搞掂之後部電腦會重新啟動。"
     IDS_UPDATE_COMPLETE_REGISTRY "更新緊系統設定"
     IDS_UPDATE_COMPLETE_COMPONENTS "設定緊系統組件"
@@ -532,8 +532,8 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_HOST_STARTTITLE "安裝或者升級 VerseOS"
-    IDS_HOST_STARTSUBTITLE "呢部電腦已經裝咗 VerseOS。"
+    IDS_HOST_STARTTITLE "安裝或者升級 CompuVerse"
+    IDS_HOST_STARTSUBTITLE "呢部電腦已經裝咗 CompuVerse。"
     IDS_HOST_INSTALLNEW "同 %s 並存全新安裝一份 LiberNT(&I)"
     IDS_HOST_UPGRADENOTE "升級會將 LiberNT 嘅系統檔案換成呢個版本，同時留返你啲檔案、裝過嘅程式、用戶帳戶同設定。部電腦會重新啟動，LiberNT 會喺開機嗰陣裝好升級。\n\n呢個版本: %s"
     IDS_HOST_INSTALLNOTE "%s 會分一部份空間出嚟開新分割區，跟住部電腦會重啟進入 LiberNT 安裝程式，將 LiberNT 裝落嗰度。\n\n呢個版本: %s"
@@ -546,33 +546,33 @@ BEGIN
     IDS_HOST_READY_PREPARED "LiberNT 會裝落安裝程式之前準備好嘅 %s 分割區。"
     IDS_HOST_READY_RESTART "安裝程式會將 LiberNT 映像 (%s) 複製過去嗰個分割區，再重啟電腦進入 LiberNT 安裝程式完成安裝；喺呢步之前唔會郁其他嘢。"
     IDS_HOST_READY_UPGRADE "安裝程式會將 LiberNT 映像 (%s) 複製去 LiberNT 分割區並重啟電腦；LiberNT 會喺開機嗰陣裝好升級，等管理員登入時收尾。"
-    IDS_HOST_PROCESSTITLE "準備緊 VerseOS 安裝程式"
+    IDS_HOST_PROCESSTITLE "準備緊 CompuVerse 安裝程式"
     IDS_HOST_PROCESSSUBTITLE "安裝程式準備緊隻磁碟同開機選單，搞掂之後部電腦會重新啟動。"
     IDS_HOST_STEP_SHRINK "縮細緊 %s..."
-    IDS_HOST_STEP_CREATE "開緊 VerseOS 分割區..."
-    IDS_HOST_STEP_FORMAT "格式化緊 VerseOS 分割區..."
-    IDS_HOST_STEP_COPY "複製緊 VerseOS 映像..."
+    IDS_HOST_STEP_CREATE "開緊 CompuVerse 分割區..."
+    IDS_HOST_STEP_FORMAT "格式化緊 CompuVerse 分割區..."
+    IDS_HOST_STEP_COPY "複製緊 CompuVerse 映像..."
     IDS_HOST_STEP_CHECK "核對緊複製好嘅映像..."
-    IDS_HOST_STEP_BOOT "將 VerseOS 安裝程式加入緊開機選單..."
+    IDS_HOST_STEP_BOOT "將 CompuVerse 安裝程式加入緊開機選單..."
     IDS_HOST_STEP_STAGE "準備緊升級..."
     IDS_HOST_PROGRESS "%I64u MB / %I64u MB"
-    IDS_HOST_DONETITLE "VerseOS 安裝程式已經準備好"
-    IDS_HOST_DONE "安裝準備已經搞掂，部電腦會喺幾秒後重啟進入 VerseOS 安裝程式。請先儲好其他程式入面嘅嘢，或者揀「遲啲先」，留返下次重啟電腦時先進入 VerseOS 安裝程式。"
+    IDS_HOST_DONETITLE "CompuVerse 安裝程式已經準備好"
+    IDS_HOST_DONE "安裝準備已經搞掂，部電腦會喺幾秒後重啟進入 CompuVerse 安裝程式。請先儲好其他程式入面嘅嘢，或者揀「遲啲先」，留返下次重啟電腦時先進入 CompuVerse 安裝程式。"
     IDS_HOST_UPGRADEDONETITLE "升級已經準備好"
     IDS_HOST_UPGRADEDONE "升級準備已經搞掂，部電腦會喺幾秒後重新啟動，並喺開機嗰陣裝好升級。請先儲好其他程式入面嘅嘢，或者揀「遲啲先」，留返下次重啟電腦時先開始升級。"
-    IDS_HOST_FAILEDTITLE "安裝程式準備唔到 VerseOS"
+    IDS_HOST_FAILEDTITLE "安裝程式準備唔到 CompuVerse"
     IDS_HOST_FAILED "安裝程式喺呢一步停咗: %s\n\n錯誤 %lu (0x%08lx)。"
-    IDS_HOST_CANNOTTITLE "喺 Windows 入面裝唔到 VerseOS"
+    IDS_HOST_CANNOTTITLE "喺 Windows 入面裝唔到 CompuVerse"
     IDS_HOST_NOTMEDIA "請由 LiberNT 映像啟動安裝程式：喺「檔案總管」打開 LiberNT 嘅 .iso 檔，再喺掛載出嚟嘅磁碟機入面行 setup.exe。"
-    IDS_HOST_WRONGARCH "呢個 VerseOS 映像係俾另一種處理器架構用嘅，同呢部電腦唔夾。請下載啱呢部電腦用嘅 VerseOS 映像。"
-    IDS_HOST_NOUEFI "Windows 用緊舊式 BIOS 模式啟動呢部電腦；由 Windows 直接裝 VerseOS 只支援用 UEFI 模式開機嘅電腦。請改用 VerseOS 映像直接開機安裝。"
-    IDS_HOST_NOGPT "Windows 所在嗰隻磁碟唔係用 GPT 分割形式；由 Windows 直接裝 VerseOS 只支援 GPT 磁碟。請改用 VerseOS 映像直接開機安裝。"
+    IDS_HOST_WRONGARCH "呢個 CompuVerse 映像係俾另一種處理器架構用嘅，同呢部電腦唔夾。請下載啱呢部電腦用嘅 CompuVerse 映像。"
+    IDS_HOST_NOUEFI "Windows 用緊舊式 BIOS 模式啟動呢部電腦；由 Windows 直接裝 CompuVerse 只支援用 UEFI 模式開機嘅電腦。請改用 CompuVerse 映像直接開機安裝。"
+    IDS_HOST_NOGPT "Windows 所在嗰隻磁碟唔係用 GPT 分割形式；由 Windows 直接裝 CompuVerse 只支援 GPT 磁碟。請改用 CompuVerse 映像直接開機安裝。"
     IDS_HOST_NOESP "安裝程式搵唔到用嚟啟動 Windows 嘅 EFI 系統分割區 (錯誤 %lu)。"
     IDS_HOST_ESPFULL "EFI 系統分割區需要有 %s 空位先放得落 LiberNT 安裝程式嘅開機檔案。"
     IDS_HOST_SECUREBOOT_TITLE "請先熄咗安全啟動 (Secure Boot)"
-    IDS_HOST_SECUREBOOT "安全啟動 (Secure Boot) 開咗。VerseOS 開機載入程式未有 Secure Boot 簽署，部電腦會拒絕啟動佢。請入韌體設定熄咗 Secure Boot，開返入 Windows 之後再行安裝程式。"
+    IDS_HOST_SECUREBOOT "安全啟動 (Secure Boot) 開咗。CompuVerse 開機載入程式未有 Secure Boot 簽署，部電腦會拒絕啟動佢。請入韌體設定熄咗 Secure Boot，開返入 Windows 之後再行安裝程式。"
     IDS_HOST_FIRMWAREBTN "重啟進入韌體設定"
-    IDS_HOST_PENDING_TITLE "可以繼續執行 VerseOS 安裝程式"
+    IDS_HOST_PENDING_TITLE "可以繼續執行 CompuVerse 安裝程式"
     IDS_HOST_PENDING "安裝程式之前已經喺呢部電腦幫 LiberNT 準備好個 %s 分割區。你可以繼續重新複製映像並重啟進入 LiberNT 安裝程式，或者還原之前嘅準備，將空間俾返 %s。"
     IDS_HOST_CONTINUEBTN "繼續安裝"
     IDS_HOST_UNDOBTN "還原準備"
@@ -586,8 +586,8 @@ BEGIN
     IDS_HOST_CHECKINGSIZE "Windows 檢查緊 %s 可以騰出幾多空間俾 LiberNT..."
     IDS_HOST_IMAGENOTE "%s 會分一部份空間出嚟開新分割區，安裝程式會直接由呢個映像將 LiberNT 裝落去，然後重啟進入 LiberNT。\n\n呢個版本: %s"
     IDS_HOST_READY_IMAGE "安裝程式會由映像 (%s) 將 LiberNT 裝落嗰個分割區同加入開機選單，跟住重啟電腦進入 LiberNT。"
-    IDS_HOST_IMAGEPROCESSTITLE "安裝緊 VerseOS"
-    IDS_HOST_STEP_INSTALLBOOT "將 VerseOS 加入緊開機選單..."
-    IDS_HOST_INSTALLEDTITLE "VerseOS 已經裝好"
-    IDS_HOST_INSTALLED "安裝程式已經裝好 VerseOS，部電腦會喺幾秒後重啟進入 VerseOS。請先儲好其他程式入面嘅嘢，或者揀「遲啲先」，留返下次重啟電腦時先進入 VerseOS。"
+    IDS_HOST_IMAGEPROCESSTITLE "安裝緊 CompuVerse"
+    IDS_HOST_STEP_INSTALLBOOT "將 CompuVerse 加入緊開機選單..."
+    IDS_HOST_INSTALLEDTITLE "CompuVerse 已經裝好"
+    IDS_HOST_INSTALLED "安裝程式已經裝好 CompuVerse，部電腦會喺幾秒後重啟進入 CompuVerse。請先儲好其他程式入面嘅嘢，或者揀「遲啲先」，留返下次重啟電腦時先進入 CompuVerse。"
 END

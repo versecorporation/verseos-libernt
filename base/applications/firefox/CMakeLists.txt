@@ -1,4 +1,4 @@
-# VerseOS: Firefox ships with this image instead of the Simple Web Browser.
+# CompuVerse: Firefox ships with this image instead of the Simple Web Browser.
 #
 # Firefox is redistributed unmodified under the Mozilla Public License, so nothing here
 # rebuilds or rebrands it: the build downloads Mozilla's own win32 release, unpacks it,
@@ -23,7 +23,7 @@ if(DEFINED ENV{FIREFOX_DIR} AND EXISTS "$ENV{FIREFOX_DIR}/firefox.exe")
         endif()
     endforeach()
     list(LENGTH _firefox_files _firefox_count)
-    message(STATUS "VerseOS: shipping Firefox, ${_firefox_count} files from $ENV{FIREFOX_DIR}")
+    message(STATUS "CompuVerse: shipping Firefox, ${_firefox_count} files from $ENV{FIREFOX_DIR}")
 else()
-    message(WARNING "VerseOS: FIREFOX_DIR is not set, the image ships without a browser")
+    message(WARNING "CompuVerse: FIREFOX_DIR is not set, the image ships without a browser")
 endif()

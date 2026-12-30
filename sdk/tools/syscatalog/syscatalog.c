@@ -345,7 +345,7 @@ static void load_key(signer_t *signer, const char *name)
 
 static void put_name(blob_t *blob)
 {
-    static const char name[] = "VerseOS system files";
+    static const char name[] = "CompuVerse system files";
     size_t sequence = der_open(blob, DER_SEQUENCE), set = der_open(blob, DER_SET), pair = der_open(blob, DER_SEQUENCE);
 
     der_oid(blob, "2.5.4.3");

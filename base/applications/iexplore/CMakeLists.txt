@@ -10,6 +10,6 @@ add_executable(iexplore
     iexplore.rc)
 set_module_type(iexplore win32gui UNICODE)
 add_importlibs(iexplore winhttp comctl32 comdlg32 shlwapi user32 gdi32 shell32 msvcrt kernel32)
-# VerseOS: the Simple Web Browser is not shipped. Firefox is the browser on this image;
+# CompuVerse: the Simple Web Browser is not shipped. Firefox is the browser on this image;
 # the code still builds so the tree stays a clean fork of upstream.
 # add_cd_file(TARGET iexplore DESTINATION "Program Files/Internet Explorer" FOR all)

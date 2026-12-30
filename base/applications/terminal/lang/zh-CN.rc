@@ -27,7 +27,7 @@ BEGIN
     IDS_CLOSE_TAB               "关闭选项卡"
     IDS_CLOSE_OTHER_TABS        "关闭其他选项卡"
     IDS_CLOSE_TABS_RIGHT        "关闭右侧选项卡"
-    IDS_COPYRIGHT               "(C) 版权所有 2026 VerseOS Team。"
+    IDS_COPYRIGHT               "(C) 版权所有 2026 CompuVerse Team。"
     IDS_VERSION_LINE            "版本 1.0"
     IDS_DESCRIPTION             "适用于命令提示符、PowerShell 和 Linux shell 的选项卡式终端。"
     IDS_COPY                    "复制"

@@ -407,7 +407,7 @@ void schedule_timeout(LONG seconds)
 static void print_banner(void)
 {
 #ifdef __LIBERNT__
-    const WCHAR *header = L"VerseOS Script Host";
+    const WCHAR *header = L"CompuVerse Script Host";
 #else
     const char * (CDECL *wine_get_version)(void);
     WCHAR header[64];

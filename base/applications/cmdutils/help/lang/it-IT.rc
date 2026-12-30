@@ -29,7 +29,7 @@ HELP [command]\n\n\
     IDS_EXIT "Esce dall'interprete dei comandi."
     IDS_FOR "Esegue un comando per ognuno dei file indicati."
     IDS_GOTO "Salta a una etichetta durante l'esecuzione di un batch."
-    IDS_HELP "Fornisce informazioni sui comandi di VerseOS."
+    IDS_HELP "Fornisce informazioni sui comandi di CompuVerse."
     IDS_IF "Esegue elaborazioni condizionali in un batch."
     IDS_LABEL "Crea, modifica, o cancella l'etichetta di un disco."
     IDS_MD "Crea una cartella."
@@ -53,7 +53,7 @@ HELP [command]\n\n\
     IDS_TIME "Visualizza o modifica l'ora di sistema."
     IDS_TITLE "Imposta il titolo della finestra per una sessione di CMD.EXE."
     IDS_TYPE "Visualizza il contenuto di un file di testo."
-    IDS_VER "Visualizza la versione di VerseOS."
-    IDS_VERIFY "Richiede che VerseOS verifichi che i file siano scritti correttamente su disco."
+    IDS_VER "Visualizza la versione di CompuVerse."
+    IDS_VERIFY "Richiede che CompuVerse verifichi che i file siano scritti correttamente su disco."
     IDS_VOL "Visualizza l'etichetta del volume e il numero di serie del disco."
 END

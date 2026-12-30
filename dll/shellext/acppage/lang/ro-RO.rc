@@ -46,6 +46,6 @@ STRINGTABLE
 BEGIN
     IDS_COMPAT_TITLE "Compatibilitate"
     IDS_FAILED_NETWORK "Modurile de compatibilitate nu pot fi setate pentru acest program pentru că este un disc de rețea."
-    IDS_FAILED_PROTECTED "Modurile de compatibilitate nu pot fi setate pentru acest program deoarece este parte din VerseOS."
+    IDS_FAILED_PROTECTED "Modurile de compatibilitate nu pot fi setate pentru acest program deoarece este parte din CompuVerse."
 END
 

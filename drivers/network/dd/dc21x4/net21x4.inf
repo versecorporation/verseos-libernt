@@ -176,7 +176,7 @@ DC21145.DeviceDesc="Intel 21145-based PCI сетевой адаптер"
 DC21140_VPC.DeviceDesc="Intel 21140-based PCI сетевой адаптер (эмуляция)"
 
 [Strings.0804]
-ReactOS = "VerseOS 团队"
+ReactOS = "CompuVerse 团队"
 NA = "网络地址"
 SD = "速度和双工"
 Auto = "自动"
@@ -188,7 +188,7 @@ DC21145.DeviceDesc = "基于 Intel 21145 的 PCI 以太网适配器"
 DC21140_VPC.DeviceDesc = "基于 Intel 21140 的 PCI 以太网适配器 (模拟)"
 
 [Strings.0404]
-ReactOS = "VerseOS 團隊"
+ReactOS = "CompuVerse 團隊"
 NA = "網路位址"
 SD = "速度與雙工"
 Auto = "自動"

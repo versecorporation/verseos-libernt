@@ -163,9 +163,9 @@ ErrorControl = 1
 ServiceBinary = %12%\ac97.sys
 
 [Strings]
-LiberNT = "VerseOS"
+LiberNT = "CompuVerse"
 Intel = "Intel"
-Disk = "VerseOS Installation Media"
+Disk = "CompuVerse Installation Media"
 AC97.DeviceDesc = "AC'97 Audio Controller"
 AC97.ServiceDesc = "AC'97 Audio Driver"
 Proxy = "{17CCA71B-ECD7-11D0-B908-00A0C9223196}"

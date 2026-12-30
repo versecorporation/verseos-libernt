@@ -703,7 +703,7 @@ def create_overlay(base_image, overlay):
 
 def payload_args():
     """Optional read/write FAT payload drive, attached when XSHELL_PAYLOAD_IMAGE
-    names an existing host image. Used to deliver large trees (e.g. the LiberNT
+    names an existing host image. Used to deliver large trees (e.g. the CompuVerse
     system32 set) at block-device speed instead of reverse-xshell upload."""
     image = os.environ.get("XSHELL_PAYLOAD_IMAGE", "").strip()
     if not image or not Path(image).exists():

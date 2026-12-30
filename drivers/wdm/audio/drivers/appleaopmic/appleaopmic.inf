@@ -75,12 +75,12 @@ HKR,,FriendlyName,,%AppleAopMic.TopologyName%
 appleaopmic.sys=1
 
 [Strings]
-LiberNT="VerseOS"
+LiberNT="CompuVerse"
 AppleAopMic.DeviceDesc="Apple Built-in Microphones"
-AppleAopMic.ServiceDesc="VerseOS Apple AOP Microphone Driver"
+AppleAopMic.ServiceDesc="CompuVerse Apple AOP Microphone Driver"
 AppleAopMic.WaveName="Microphone Array"
 AppleAopMic.TopologyName="Microphone Array Topology"
-DiskName="VerseOS Installation Media"
+DiskName="CompuVerse Installation Media"
 Proxy.CLSID="{17CCA71B-ECD7-11D0-B908-00A0C9223196}"
 KSCATEGORY_AUDIO="{6994AD04-93EF-11D0-A3CC-00A0C9223196}"
 KSCATEGORY_CAPTURE="{65E8773D-8F56-11D0-A3B9-00A0C9223196}"

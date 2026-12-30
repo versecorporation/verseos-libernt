@@ -51,7 +51,7 @@ def build_wim(work):
     for name in ["Windows/system32/ntdll.dll", "Windows/system32/kernel32.dll", "Windows/System32/config/SYSTEM"]:
         (source / name).write_bytes(b"test\n")
     wim = work / "boot.wim"
-    run(tools / "wimage", "capture", source, wim, "LiberNT", "test", "--boot")
+    run(tools / "wimage", "capture", source, wim, "CompuVerse", "test", "--boot")
     return wim
 
 
@@ -88,7 +88,7 @@ def build_iso(work, efisys, bcd):
     (tree / "medium/sentinel.bin").write_bytes(bytes(2 * 1024 * 1024))
     iso = work / "ramdisk-medium.iso"
     run(tools / "mkisofs", "-quiet", "-o", iso, "-iso-level", "4", "-relaxed-filenames",
-        "-volid", "LiberNT", "-volset", "LiberNT",
+        "-volid", "CompuVerse", "-volset", "CompuVerse",
         "-eltorito-platform", "efi", "-eltorito-boot", "loader/efisys.bin", "-no-emul-boot",
         "-hide", "boot.catalog", "-duplicates-once", "-no-cache-inodes", "-graft-points", tree)
     return iso

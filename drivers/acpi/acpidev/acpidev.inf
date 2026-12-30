@@ -35,6 +35,6 @@ ServiceBinary = %12%\acpidev.sys
 LoadOrderGroup = Extended Base
 
 [Strings]
-LiberNT = "VerseOS Project"
+LiberNT = "CompuVerse Project"
 AcpiDev.DeviceDesc = "ACPI Devices driver"
-AcpiDev.ServiceDesc = "VerseOS ACPI Devices Driver"
+AcpiDev.ServiceDesc = "CompuVerse ACPI Devices Driver"

@@ -1,4 +1,4 @@
-// VerseOS branding 2026-12-30: icon and logo resources rebuilt from Fluent System Icons and the VerseOS mark.
+// CompuVerse branding 2026-12-30: icon and logo resources rebuilt from Fluent System Icons and the CompuVerse mark.
 /* SPDX-License-Identifier: GPL-3.0-or-later
  * SPDX-FileCopyrightText: 2026 Ahmed ARIF <arif193@gmail.com>
  */
@@ -7,7 +7,7 @@
 #include <winuser.h>
 #include "resource.h"
 
-#define REACTOS_STR_FILE_DESCRIPTION  "VerseOS DWM Settings"
+#define REACTOS_STR_FILE_DESCRIPTION  "CompuVerse DWM Settings"
 #define REACTOS_STR_INTERNAL_NAME     "dwmsettings"
 #define REACTOS_STR_ORIGINAL_FILENAME "dwmsettings.exe"
 #include <libernt/version.rc>

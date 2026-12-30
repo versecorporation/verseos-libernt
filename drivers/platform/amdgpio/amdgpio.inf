@@ -43,6 +43,6 @@ ServiceBinary = %12%\amdgpio.sys
 LoadOrderGroup = Extended Base
 
 [Strings]
-LiberNT = "VerseOS Project"
+LiberNT = "CompuVerse Project"
 AmdGpio.DeviceDesc = "AMD GPIO controller"
-AmdGpio.ServiceDesc = "VerseOS AMD GPIO Driver"
+AmdGpio.ServiceDesc = "CompuVerse AMD GPIO Driver"

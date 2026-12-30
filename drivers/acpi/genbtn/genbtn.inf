@@ -35,6 +35,6 @@ ServiceBinary = %12%\genbtn.sys
 LoadOrderGroup = Extended Base
 
 [Strings]
-LiberNT = "VerseOS Project"
+LiberNT = "CompuVerse Project"
 GenBtn.DeviceDesc = "ACPI Generic Buttons"
-GenBtn.ServiceDesc = "VerseOS ACPI Generic Button Driver"
+GenBtn.ServiceDesc = "CompuVerse ACPI Generic Button Driver"

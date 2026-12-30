@@ -589,7 +589,7 @@ end:
 
 static const char* renderer_string(void)
 {
-    return "VerseOS SW Implementation";
+    return "CompuVerse SW Implementation";
 }
 
 static inline void PUT_PIXEL_8(BYTE* Buffer, BYTE Value)

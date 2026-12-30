@@ -72,7 +72,7 @@ END
 
 STRINGTABLE
 {
-STID_WINE_HELP, 	"Справка VerseOS"
+STID_WINE_HELP, 	"Справка CompuVerse"
 STID_WHERROR, 		"ОШИБКА"
 STID_WARNING,  		"ВНИМАНИЕ"
 STID_INFO,  		"Информация"

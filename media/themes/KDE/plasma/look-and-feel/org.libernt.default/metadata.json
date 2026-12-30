@@ -8,7 +8,7 @@
             }
         ],
         "Category": "",
-        "Description": "LiberNT default: the Earzu layout in the LiberNT dark palette",
+        "Description": "CompuVerse default: the Earzu layout in the CompuVerse dark palette",
         "Id": "org.libernt.default",
         "License": "GPL-2.0-or-later",
         "Name": "Earzu Dark 2",

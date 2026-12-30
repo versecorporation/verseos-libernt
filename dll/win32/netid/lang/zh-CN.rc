@@ -15,7 +15,7 @@ CAPTION "计算机名"
 FONT 9, "宋体"
 BEGIN
     ICON IDI_COMPNAME, IDC_STATIC, 4, 3, 26, 24, SS_ICON
-    LTEXT "VerseOS 使用以下信息在网络中标识这台计算机。", IDC_STATIC, 40, 5, 204, 20
+    LTEXT "CompuVerse 使用以下信息在网络中标识这台计算机。", IDC_STATIC, 40, 5, 204, 20
     LTEXT "计算机描述：", IDC_STATIC, 7, 40, 90, 9
     EDITTEXT IDC_COMPDESC, 98, 38, 146, 13, WS_CHILD | WS_VISIBLE | WS_TABSTOP
     LTEXT "完整的计算机名：", IDC_STATIC, 7, 68, 85, 9

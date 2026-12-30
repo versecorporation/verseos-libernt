@@ -1014,14 +1014,14 @@ void
 SendOutput(WL_RESOURCE *Output)
 {
     WlSend(Output, WL_OUTPUT_EVENT_GEOMETRY, 0, 0, (int32_t)(ScreenWidth * 254 / 960),
-           (int32_t)(ScreenHeight * 254 / 960), 0, "LiberNT", "Desktop", 0);
+           (int32_t)(ScreenHeight * 254 / 960), 0, "CompuVerse", "Desktop", 0);
     WlSend(Output, WL_OUTPUT_EVENT_MODE, 3, ScreenWidth, ScreenHeight, 60000);
     if (Output->Version >= 2)
         WlSend(Output, WL_OUTPUT_EVENT_SCALE, 1);
     if (Output->Version >= 4)
     {
         WlSend(Output, WL_OUTPUT_EVENT_NAME, "LiberNT-1");
-        WlSend(Output, WL_OUTPUT_EVENT_DESCRIPTION, "VerseOS desktop");
+        WlSend(Output, WL_OUTPUT_EVENT_DESCRIPTION, "CompuVerse desktop");
     }
     if (Output->Version >= 2)
         WlSend(Output, WL_OUTPUT_EVENT_DONE);

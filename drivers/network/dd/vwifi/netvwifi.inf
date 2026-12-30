@@ -73,7 +73,7 @@ HKR, , TypesSupported,   0x00010001, 7
 vwifi.sys = 1
 
 [Strings]
-LiberNT          = "VerseOS Team"
-vwifi.DeviceDesc = "VerseOS Virtual Native 802.11 Adapter"
-vwifi.ServiceDesc = "VerseOS Virtual WiFi Driver"
-DiskName         = "VerseOS Virtual WiFi Driver Installation Disk"
+LiberNT          = "CompuVerse Team"
+vwifi.DeviceDesc = "CompuVerse Virtual Native 802.11 Adapter"
+vwifi.ServiceDesc = "CompuVerse Virtual WiFi Driver"
+DiskName         = "CompuVerse Virtual WiFi Driver Installation Disk"

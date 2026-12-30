@@ -467,7 +467,7 @@ static UINT32 ShowRemoteDisplay(AGENT_ATTACH_REQUEST *request, ULONG *consoleSta
     info.pszzCompatibleIds = hardwareIds;
     info.CapabilityFlags = SWDeviceCapabilitiesRemovable | SWDeviceCapabilitiesSilentInstall |
                            SWDeviceCapabilitiesDriverRequired;
-    info.pszDeviceDescription = L"VerseOS Remote Display Adapter";
+    info.pszDeviceDescription = L"CompuVerse Remote Display Adapter";
     ResetEvent(RemoteDisplayReady);
     if (AdoptedDisplay)
     {

@@ -25,6 +25,6 @@ PnpLockdown = 1
 AddService = , 0x00000002
 
 [Strings]
-LiberNT = "VerseOS Project"
+LiberNT = "CompuVerse Project"
 Microsoft = "Microsoft"
 Pluton.DeviceDesc = "Microsoft Pluton Security Processor"

@@ -78,30 +78,30 @@ END
 
 IDD_NETWORKINITPAGE DIALOGEX 0, 0, 317, 143
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "إعداد VerseOS"
+CAPTION "إعداد CompuVerse"
 FONT 8, "MS Shell Dlg"
 BEGIN
     ICON IDI_NET_SETUP, IDC_STATIC, 21, 10, 20, 20
-    LTEXT "يرجى الانتظار بينما يثبّت VerseOS مكونات الشبكة.", IDC_STATIC, 53, 7, 240, 20
+    LTEXT "يرجى الانتظار بينما يثبّت CompuVerse مكونات الشبكة.", IDC_STATIC, 53, 7, 240, 20
     CONTROL "", IDC_INSTALL_PROGRESS, "msctls_progress32", PBS_SMOOTH | WS_CHILD | WS_VISIBLE | WS_BORDER, 21, 58, 275, 11
 END
 
 IDD_NETWORKSETTINGSPAGE DIALOGEX 0, 0, 317, 143
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "إعداد VerseOS"
+CAPTION "إعداد CompuVerse"
 FONT 8, "MS Shell Dlg"
 BEGIN
     ICON IDI_NET_SETUP, IDC_STATIC, 21, 10, 20, 20
     LTEXT "اختر ما إذا كنت تريد استخدام الإعدادات النموذجية أو المخصصة:", IDC_STATIC, 53, 7, 240, 20
     AUTORADIOBUTTON "الإعدادات النموذجية", IDC_NETWORK_TYPICAL, 53, 27, 253, 18, WS_TABSTOP | WS_GROUP
     AUTORADIOBUTTON "الإعدادات المخصصة", IDC_NETWORK_CUSTOM, 53, 72, 253, 18, WS_TABSTOP
-    LTEXT "ينشئ اتصالات الشبكة باستخدام عميل شبكات VerseOS ومشاركة الملفات والطابعات لشبكات VerseOS وبروتوكول النقل TCP/IP مع العنونة التلقائية.", IDC_STATIC, 65, 45, 240, 30
+    LTEXT "ينشئ اتصالات الشبكة باستخدام عميل شبكات CompuVerse ومشاركة الملفات والطابعات لشبكات CompuVerse وبروتوكول النقل TCP/IP مع العنونة التلقائية.", IDC_STATIC, 65, 45, 240, 30
     LTEXT "يتيح لك تكوين مكونات الشبكة يدويًا.", IDC_STATIC, 65, 90, 243, 20
 END
 
 IDD_NETWORKCOMPONENTPAGE DIALOGEX 0, 0, 317, 143
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "إعداد VerseOS"
+CAPTION "إعداد CompuVerse"
 FONT 8, "MS Shell Dlg"
 BEGIN
     LTEXT "للجهاز:", IDC_STATIC, 33, 2, 100, 20
@@ -116,7 +116,7 @@ END
 
 IDD_NETWORKDOMAINPAGE DIALOGEX 0, 0, 317, 143
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "إعداد VerseOS"
+CAPTION "إعداد CompuVerse"
 FONT 8, "MS Shell Dlg"
 BEGIN
     LTEXT "هل تريد أن يكون هذا الكمبيوتر عضوًا في مجال؟\n\
@@ -184,6 +184,6 @@ BEGIN
     IDS_NETWORKCOMPONENTSUBTITLE "حدد مكونات الشبكة المستخدمة على الكمبيوتر. لإضافة مكونات جديدة، انقر فوق تثبيت."
     IDS_NETWORKDOMAINTITLE "مجموعة العمل أو مجال الشبكة"
     IDS_NETWORKDOMAINSUBTITLE "حدد طريقة استخدام الكمبيوتر - كجزء من مجموعة عمل أو كجزء من مجال شبكة."
-    IDS_REACTOS_SETUP "إعداد VerseOS"
+    IDS_REACTOS_SETUP "إعداد CompuVerse"
     IDS_WZD_DOMAIN_NAME "لا يمكن متابعة الإعداد حتى\nتُدخل اسم المجال\nأو مجموعة العمل."
 END

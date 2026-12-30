@@ -1,12 +1,12 @@
-// VerseOS branding 2026-12-30 (Windows 11 icons): rebuild this resource.
-// VerseOS branding 2026-12-30: icon and logo resources rebuilt from Fluent System Icons and the VerseOS mark.
+// CompuVerse branding 2026-12-30 (Windows 11 icons): rebuild this resource.
+// CompuVerse branding 2026-12-30: icon and logo resources rebuilt from Fluent System Icons and the CompuVerse mark.
 #include <windef.h>
 #include <winuser.h>
 #include <commctrl.h>
 
 #include "resource.h"
 
-#define REACTOS_STR_FILE_DESCRIPTION  "VerseOS Service Manager"
+#define REACTOS_STR_FILE_DESCRIPTION  "CompuVerse Service Manager"
 #define REACTOS_STR_INTERNAL_NAME     "services"
 #define REACTOS_STR_ORIGINAL_FILENAME "servman.exe"
 #include <libernt/version.rc>

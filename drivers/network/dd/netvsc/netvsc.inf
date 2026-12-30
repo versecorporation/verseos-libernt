@@ -43,6 +43,6 @@ ServiceBinary = %12%\netvsc.sys
 LoadOrderGroup = NDIS
 
 [Strings]
-ReactOS = "VerseOS Project"
+ReactOS = "CompuVerse Project"
 MicrosoftMfg = "Microsoft"
 NetVsc.DeviceDesc = "Microsoft Hyper-V Network Adapter"

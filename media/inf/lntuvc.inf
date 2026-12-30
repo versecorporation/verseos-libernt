@@ -66,7 +66,7 @@ LoadOrderGroup = Base
 
 [Strings]
 ; Non-localizable
-LiberNT = "VerseOS Project"
+LiberNT = "CompuVerse Project"
 MediaCategories = "SYSTEM\CurrentControlSet\Control\MediaCategories"
 
 ; Localizable

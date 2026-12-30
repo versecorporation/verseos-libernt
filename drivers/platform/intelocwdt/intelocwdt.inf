@@ -35,6 +35,6 @@ ServiceBinary = %12%\intelocwdt.sys
 LoadOrderGroup = Extended Base
 
 [Strings]
-LiberNT = "VerseOS Project"
+LiberNT = "CompuVerse Project"
 IntelWdt.DeviceDesc = "Intel Watchdog Timer"
-IntelWdt.ServiceDesc = "VerseOS Intel Watchdog Timer Driver"
+IntelWdt.ServiceDesc = "CompuVerse Intel Watchdog Timer Driver"

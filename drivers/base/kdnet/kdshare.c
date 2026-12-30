@@ -48,7 +48,7 @@ KdpSharePublish(
     _In_ PHYSICAL_ADDRESS Address)
 {
     static const WCHAR Hardware[] = L"root\\kdnic\0";
-    static const WCHAR Description[] = L"VerseOS Kernel Debug Network Adapter";
+    static const WCHAR Description[] = L"CompuVerse Kernel Debug Network Adapter";
     UNICODE_STRING Name = RTL_CONSTANT_STRING(KDNIC_SHARE_VALUE);
     HANDLE Services, Key;
     NTSTATUS Status;

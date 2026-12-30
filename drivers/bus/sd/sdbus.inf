@@ -165,8 +165,8 @@ HKR, , TypesSupported, %REG_DWORD%, 7
 ; Strings
 ;
 [Strings]
-ROS                     = "VerseOS"
-DiskName                = "VerseOS SD Bus Driver Installation Disk"
+ROS                     = "CompuVerse"
+DiskName                = "CompuVerse SD Bus Driver Installation Disk"
 SDHostClassName         = "SD Host Controllers"
 GenManufacturer         = "(Standard SD Host Controllers)"
 ServiceDesc             = "SD Bus Driver"

@@ -57,7 +57,7 @@ AddService = , 0x00000002
 
 [Strings]
 ; Non-localizable
-ReactOS = "VerseOS Project"
+ReactOS = "CompuVerse Project"
 
 ; Localizable
 ComputerClassName = "Computer"
@@ -76,7 +76,7 @@ GenericMfg = "(標準電腦)"
 acpipic_up.DeviceDesc = "ACPI 單處理器 PC"
 acpi_arm64.DeviceDesc = "ACPI ARM64 型電腦"
 e_isa_up.DeviceDesc = "標準單處理器 PC"
-ReactOS = "VerseOS 專案"
+ReactOS = "CompuVerse 專案"
 acpiapic.DeviceDesc = "ACPI APIC 型電腦"
 acpiapic_amd64.DeviceDesc = "ACPI x64 型電腦"
 
@@ -143,7 +143,7 @@ GenericMfg = "(通用计算机)"
 acpipic_up.DeviceDesc = "ACPI 单处理器 PC"
 acpi_arm64.DeviceDesc = "基于 ACPI ARM64 的电脑"
 e_isa_up.DeviceDesc = "标准单处理器 PC"
-ReactOS = "VerseOS 项目"
+ReactOS = "CompuVerse 项目"
 acpiapic.DeviceDesc = "基于 ACPI APIC 的电脑"
 acpiapic_amd64.DeviceDesc = "基于 ACPI x64 的电脑"
 

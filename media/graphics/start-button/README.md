@@ -1,10 +1,4 @@
-The three PNGs here now carry the white and blue V from the desktop wallpaper, cut out
-of `modules/wallpapers/BlueHorizon.png` by `tools/branding/make-start-button.py`, which
-places it in the same box the older artwork used so the button keeps its size and
-margins. The `reactos-start-*.svg` files below are the previous artwork, kept for
-reference; they no longer produce what ships.
-
-The three `reactos-start-*.svg` files were the supplied Start button artwork:
+The three `reactos-start-*.svg` files are the supplied Start button artwork:
 `color` for normal, `hover` for hot, and `pressed` while clicked or the menu is open.
 
 `render.js` produces the transparent PNG resources consumed by Explorer's WIC

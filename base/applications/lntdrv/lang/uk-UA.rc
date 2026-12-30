@@ -2,7 +2,7 @@ LANGUAGE LANG_UKRAINIAN, SUBLANG_DEFAULT
 
 IDD_FRAME DIALOGEX 0, 0, 600, 330
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_MINIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "Інсталятор драйверів VerseOS"
+CAPTION "Інсталятор драйверів CompuVerse"
 FONT 8, "MS Shell Dlg"
 BEGIN
     LTEXT "", IDC_FRAME_TITLE, 120, 10, 470, 14, SS_NOPREFIX
@@ -69,7 +69,7 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_CAPTION "Інсталятор драйверів VerseOS"
+    IDS_CAPTION "Інсталятор драйверів CompuVerse"
     IDS_BACK "&Назад"
     IDS_NEXT "&Далі"
     IDS_CANCEL "Скасувати"
@@ -77,13 +77,13 @@ BEGIN
     IDS_FINISH "&Готово"
     IDS_DEVICES_TITLE "Драйвери для цього ПК"
     IDS_DEVICES_SUBTITLE "Пристрої без драйвера або зі стороннім драйвером, для яких є новіший драйвер у каталозі Microsoft Update. Позначте ті, які потрібно встановити."
-    IDS_ABOUT_MENU "&Про Інсталятор драйверів VerseOS..."
+    IDS_ABOUT_MENU "&Про Інсталятор драйверів CompuVerse..."
     IDS_ABOUT_TEXT "Інсталятор драйверів LiberNT\nCopyright (C) 2026 Ahmed ARIF\nПоширюється за ліцензією GNU General Public License версії 3 або пізнішої.\n\nДрайвери завантажуються з Windows Update і каталогу Microsoft Update — служб корпорації Майкрософт.\nWindows Update, Microsoft Update Catalog: Copyright (c) Microsoft Corporation. Усі права захищено.\nКожен пакет драйвера належить його видавцеві й підпорядковується його ліцензійним умовам."
     IDS_INSTALL_TITLE "Установлення драйверів"
     IDS_DONE_TITLE "Готово"
     IDS_DONE_SUBTITLE "Результат для кожного пристрою."
     IDS_HISTORY_TITLE "Драйвери, установлені з каталогу"
-    IDS_HISTORY_SUBTITLE "Усі зміни, виконані Інсталятором драйверів VerseOS на цьому ПК, від найновіших."
+    IDS_HISTORY_SUBTITLE "Усі зміни, виконані Інсталятором драйверів CompuVerse на цьому ПК, від найновіших."
     IDS_COL_DEVICE "Пристрій"
     IDS_COL_VERSION "Версія"
     IDS_COL_DRIVER "Драйвер"
@@ -118,14 +118,14 @@ BEGIN
     IDS_ACTION_FAILED "Не вдалося виконати зміну: %1"
     IDS_HISTORY_WORKING "Виконується..."
     IDS_ADMIN_REQUIRED "Для встановлення й вилучення драйверів потрібні права адміністратора."
-    IDS_ADMIN_RESTART "Перезапустити Інсталятор драйверів VerseOS від імені адміністратора?"
+    IDS_ADMIN_RESTART "Перезапустити Інсталятор драйверів CompuVerse від імені адміністратора?"
     IDS_WORKER_FAILED "Не вдалося запустити робочий потік: %1"
     IDS_ERROR_CHECKSUM "Завантажений файл не відповідає контрольній сумі, опублікованій у каталозі."
     IDS_ERROR_SERVER "Каталог Microsoft Update повернув неочікувану відповідь."
     IDS_ERROR_CANCELLED "Скасовано."
     IDS_ERROR_NOT_BETTER "Уже встановлений драйвер краще підходить для цього пристрою."
     IDS_ERROR_NO_COMPAT "У пакеті немає драйвера для цього пристрою на цьому ПК."
-    IDS_ERROR_FORMAT "Сторінка каталогу Microsoft Update змінилася й не може бути прочитана. Інсталятор драйверів VerseOS потребує оновлення."
+    IDS_ERROR_FORMAT "Сторінка каталогу Microsoft Update змінилася й не може бути прочитана. Інсталятор драйверів CompuVerse потребує оновлення."
     IDS_ERROR_PROGRAM "Пакет із каталогу є програмою, а не пакетом драйвера. Запустіть її самостійно, якщо довіряєте їй."
     IDS_ERROR_ALREADY "Цей драйвер уже встановлено."
     IDS_ERROR_NOT_NEWER "Установлений драйвер новіший за цей."

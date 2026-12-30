@@ -125,7 +125,7 @@ class LaneLock:
                 handle.write(self.token)
             self.acquired = True
         except FileExistsError as exc:
-            raise ValpipeError(f"LiberNT guest lane lock is held: {self.path}") from exc
+            raise ValpipeError(f"CompuVerse guest lane lock is held: {self.path}") from exc
         except OSError as exc:
             raise ValpipeError(f"cannot create lane lock {self.path}: {exc}") from exc
 
@@ -202,7 +202,7 @@ class SerialWatch:
         if match:
             guest_seconds = float(match.group(1))
         elapsed = time.monotonic() - self.start
-        if self.boot_loader_seconds is None and "LiberNT OS Loader" in clean:
+        if self.boot_loader_seconds is None and "CompuVerse OS Loader" in clean:
             self.boot_loader_seconds = elapsed
             self.boot_loader_guest_seconds = guest_seconds
         if "APPLAUNCH_BEGIN" in clean and self.applaunch_begin_seconds is None:
@@ -754,7 +754,7 @@ def validate_prerequisites(args):
         raise ValpipeError(f"kit directory missing: {args.kit}")
     if not args.image.is_file():
         raise ValpipeError(
-            f"LiberNT image missing: {args.image}; pass --image or restore the CI master"
+            f"CompuVerse image missing: {args.image}; pass --image or restore the CI master"
         )
     if args.timeout < 10:
         raise ValpipeError("--timeout must be at least 10 seconds")
@@ -806,7 +806,7 @@ def create_blkdebug_scratch(workdir, scratch_path, size_mib):
     """Create a partitioned FAT scratch image carrying a discovery marker.
 
     The layout mirrors the payload disk (MBR, FAT32 at the same offset) because
-    that is the layout LiberNT's USB storage path is proven to enumerate. The
+    that is the layout CompuVerse's USB storage path is proven to enumerate. The
     guest job discovers the disk by scanning drive letters for SCRATCH.MRK
     rather than guessing enumeration order.
     """

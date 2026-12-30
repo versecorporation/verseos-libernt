@@ -35,8 +35,8 @@ ServiceBinary=%12%\rdpvdd.sys
 LoadOrderGroup=Video
 
 [Strings]
-LiberNT="VerseOS"
+LiberNT="CompuVerse"
 StdMfg="(Standard display types)"
-RdpVdd.DeviceDesc="VerseOS Remote Display Adapter"
-RdpVdd.ServiceDesc="VerseOS Remote Display Driver"
+RdpVdd.DeviceDesc="CompuVerse Remote Display Adapter"
+RdpVdd.ServiceDesc="CompuVerse Remote Display Driver"
 REG_SZ=0x00000000

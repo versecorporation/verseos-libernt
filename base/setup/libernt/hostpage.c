@@ -28,7 +28,7 @@
 #define HOST_ESP_MARGIN         (256ULL * 1024ULL)
 #define HOST_RESTART_STEPS      300
 #define HOST_RESTART_TIMER      1
-#define HOST_PARTITION_LABEL    L"LiberNT"
+#define HOST_PARTITION_LABEL    L"CompuVerse"
 #define HOST_STORAGE_VOLUME_ERRORS 42008
 #define PM_HOST_STEP            (WM_APP + 0x300)
 #define PM_HOST_PROGRESS        (WM_APP + 0x301)
@@ -309,7 +309,7 @@ CheckSource(
     {
         if (Path[0])
             ReleaseSourceSystemFile(Path);
-        HostLog(L"Setup was not started from a LiberNT image (%s)", Host.SourceRoot);
+        HostLog(L"Setup was not started from a CompuVerse image (%s)", Host.SourceRoot);
         HostProblem(NULL, IDS_HOST_NOTMEDIA);
         return FALSE;
     }
@@ -1507,7 +1507,7 @@ RunAutomatic(
     {
         if (Host.LiberNTCount == 0)
         {
-            HostLog(L"No VerseOS installation to upgrade");
+            HostLog(L"No CompuVerse installation to upgrade");
             return ERROR_NOT_FOUND;
         }
         Host.Selected = 0;

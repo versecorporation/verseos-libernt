@@ -1,7 +1,7 @@
 > [English](../../README.md) | [中文](../zh-CN/README.md) | [Français](../fr-FR/README.md) | [Español](../es-ES/README.md) | [日本語](../ja-JP/README.md) | [العربية](../ar-MA/README.md) | **Українська**
 
 <p align="center">
-  <img src="../../media/graphics/branding/libernt-banner.png" width="480" alt="LiberNT">
+  <img src="../../media/graphics/branding/libernt-banner.png" width="480" alt="CompuVerse">
 </p>
 
 > [!IMPORTANT]
@@ -35,14 +35,14 @@
 
 <p align="center">
   <a href="https://github.com/sponsors/ahmedarif193">
-    <img src="https://img.shields.io/badge/Sponsor-LiberNT-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Підтримати LiberNT">
+    <img src="https://img.shields.io/badge/Sponsor-LiberNT-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Підтримати CompuVerse">
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <img width="1000" alt="Робочий стіл LiberNT на arm64" src="../../media/graphics/screenshots/libernt-desktop-arm64.png">
+  <img width="1000" alt="Робочий стіл CompuVerse на arm64" src="../../media/graphics/screenshots/libernt-desktop-arm64.png">
 </p>
 
 <p align="center"><sub>Робочий стіл LiberNT на arm64, зі збірки nt10.0-043-2555 у QEMU</sub></p>

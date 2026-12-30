@@ -41,7 +41,7 @@
 #define OSL_INSTALL_RECORD     4096
 #define OSL_INSTALL_UNDO_DIR   "Rollback\\"
 #define OSL_INSTALL_UNDO_LIST  "Rollback\\rollback.lst"
-#define OSL_INSTALL_UNDO_HEAD  "; VerseOS rollback "
+#define OSL_INSTALL_UNDO_HEAD  "; CompuVerse rollback "
 #define OSL_INSTALL_UNDO_END   "; end"
 #define OSL_INSTALL_UNDO_LINE  (OSL_INSTALL_PATH_CHARS + 16)
 #define OSL_INSTALL_UNDO_GROW  0x10000
@@ -1636,7 +1636,7 @@ OslUndoInstall(
 
     FwPrint(L"INSTALL: the update did not finish; restoring the %lu files it changed.\r\n", Install->Backups.Count);
     Install->Stage = "rollback";
-    Install->Activity = L"Restoring the previous VerseOS";
+    Install->Activity = L"Restoring the previous CompuVerse";
     Install->TotalBytes = Install->Backups.Count;
     OslRestoreFiles(Install);
 
@@ -2055,7 +2055,7 @@ OslInstallImage(
     if (Name)
         RtlStringCbCopyNA(Install->StageRoot, sizeof(Install->StageRoot), ImagePath, Name + 1 - ImagePath);
     Install->Percent = MAXULONG;
-    Install->Activity = L"Installing VerseOS";
+    Install->Activity = L"Installing CompuVerse";
     Install->Buffer = FwAllocatePages(OSL_INSTALL_CHUNK);
 
     Status = NtfsBlMount(OsDevice);

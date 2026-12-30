@@ -11,7 +11,7 @@ LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
 
 IDD_SETUPFRAME DIALOGEX 0, 0, 420, 240
 STYLE DS_SHELLFONT | DS_MODALFRAME | WS_MINIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
-CAPTION "VerseOS 설치"
+CAPTION "CompuVerse 설치"
 FONT 8, "MS Shell Dlg"
 BEGIN
     LTEXT "", IDC_FRAME_TITLE, 120, 10, 290, 14, SS_NOPREFIX
@@ -103,7 +103,7 @@ BEGIN
     LTEXT "표준 시간대(&T):", IDC_STATIC, 0, 96, 95, 9
     COMBOBOX IDC_TIMEZONELIST, 100, 94, 190, 120, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
     AUTOCHECKBOX "일광 절약 시간제에 맞춰 자동으로 시계 조정(&D)", IDC_AUTODAYLIGHT, 100, 111, 190, 10, WS_TABSTOP
-    LTEXT "이 계정은 Administrators 그룹의 구성원입니다. 암호를 비워 두면 VerseOS 시작 시 자동으로 로그인합니다.", IDC_STATIC, 0, 130, 290, 26
+    LTEXT "이 계정은 Administrators 그룹의 구성원입니다. 암호를 비워 두면 CompuVerse 시작 시 자동으로 로그인합니다.", IDC_STATIC, 0, 130, 290, 26
 END
 
 IDD_READYPAGE DIALOGEX 0, 0, 290, 160
@@ -111,7 +111,7 @@ STYLE DS_SHELLFONT | DS_CONTROL | WS_CHILD
 FONT 8, "MS Shell Dlg"
 BEGIN
     EDITTEXT IDC_READY_SUMMARY, 0, 0, 290, 90, ES_MULTILINE | ES_READONLY | WS_VSCROLL | NOT WS_TABSTOP
-    LTEXT "VerseOS는 현재 활발히 개발 중입니다. 평가 및 테스트 용도로만 사용하고 주 운영 체제로 사용하지 마세요. 데이터 손실이나 하드웨어 손상이 발생할 수 있습니다.", IDC_READY_WARNING, 0, 97, 290, 28
+    LTEXT "CompuVerse는 현재 활발히 개발 중입니다. 평가 및 테스트 용도로만 사용하고 주 운영 체제로 사용하지 마세요. 데이터 손실이나 하드웨어 손상이 발생할 수 있습니다.", IDC_READY_WARNING, 0, 97, 290, 28
     AUTOCHECKBOX "내용을 이해했으며 보관할 데이터를 백업했습니다(&U).", IDC_CONFIRM_INSTALL, 0, 132, 290, 20, BS_MULTILINE | BS_TOP | WS_TABSTOP
 END
 
@@ -171,11 +171,11 @@ BEGIN
     IDS_EXTEND_BUTTON "확장(&X)"
     IDS_RESIZE_PENDING "적용 대기 중인 파티션 변경 사항이 있습니다. 축소와 확장은 즉시 적용되므로 파티션을 만들거나 삭제하거나 포맷하기 전에 먼저 수행하세요."
     IDS_RESIZE_FAILED "파티션 크기를 변경할 수 없습니다."
-    IDS_CAPTION "VerseOS 설치"
-    IDS_DRIVETITLE "VerseOS를 어디에 설치하시겠습니까?"
-    IDS_PROCESSTITLE "VerseOS 설치 중"
-    IDS_PROCESSSUBTITLE "디스크를 준비하고, 파일을 복사하고, VerseOS를 구성한 다음 부트 로더를 설치합니다. 몇 분 정도 걸릴 수 있습니다."
-    IDS_ABORTSETUP "VerseOS 설치가 아직 완료되지 않았습니다. 지금 설치 프로그램을 종료하면 VerseOS를 설치하기 위해 설치 프로그램을 다시 실행해야 합니다. 종료하시겠습니까?"
+    IDS_CAPTION "CompuVerse 설치"
+    IDS_DRIVETITLE "CompuVerse를 어디에 설치하시겠습니까?"
+    IDS_PROCESSTITLE "CompuVerse 설치 중"
+    IDS_PROCESSSUBTITLE "디스크를 준비하고, 파일을 복사하고, CompuVerse를 구성한 다음 부트 로더를 설치합니다. 몇 분 정도 걸릴 수 있습니다."
+    IDS_ABORTSETUP "CompuVerse 설치가 아직 완료되지 않았습니다. 지금 설치 프로그램을 종료하면 CompuVerse를 설치하기 위해 설치 프로그램을 다시 실행해야 합니다. 종료하시겠습니까?"
     IDS_ABORTSETUP2 "설치를 중단하시겠습니까?"
     IDS_NO_TXTSETUP_SIF "'txtsetup.sif'를 찾을 수 없습니다.\n설치를 계속할 수 없습니다."
     IDS_FINISH_NO_REBOOT "LiberNT를 시작하려면 컴퓨터를 다시 시작하세요. 설치 미디어로 다시 부팅하지 마세요.\n\n지금 바로 다시 시작하려면 [다시 시작]을 클릭하세요.\n설치 프로그램을 종료하고 나중에 다시 시작하려면 [나중에]를 클릭하세요."
@@ -190,11 +190,11 @@ END
 STRINGTABLE
 BEGIN
     IDS_DISKSUBTITLE "파티션이나 할당되지 않은 공간을 선택하세요. 축소와 확장을 제외한 디스크 변경은 [설치]를 클릭한 후에 수행됩니다."
-    IDS_ACCOUNTZONESUBTITLE "이 계정으로 VerseOS에 로그인하며, 선택한 표준 시간대의 시간이 표시됩니다."
+    IDS_ACCOUNTZONESUBTITLE "이 계정으로 CompuVerse에 로그인하며, 선택한 표준 시간대의 시간이 표시됩니다."
     IDS_READYTITLE "설치 준비 완료"
     IDS_READYSUBTITLE "선택한 항목을 확인하세요. [설치]를 클릭하면 디스크 변경이 시작됩니다."
-    IDS_DONETITLE "VerseOS 설치 완료"
-    IDS_ABORTTITLE "VerseOS가 설치되지 않음"
+    IDS_DONETITLE "CompuVerse 설치 완료"
+    IDS_ABORTTITLE "CompuVerse가 설치되지 않음"
     IDS_DONE_REBOOT "LiberNT를 시작하기 위해 몇 초 후 컴퓨터가 다시 시작됩니다. 설치 미디어로 다시 부팅하지 마세요.\n\n지금 다시 시작하려면 [다시 시작]을 클릭하세요."
     IDS_ABORT_REBOOT "설치가 완료되지 않았습니다. 몇 초 후 컴퓨터가 다시 시작됩니다.\n\n지금 다시 시작하려면 [다시 시작]을 클릭하세요."
     IDS_BACKBTN "이전(&B)"
@@ -227,17 +227,17 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_DISK_SELECT "VerseOS를 설치할 위치를 선택하세요."
+    IDS_DISK_SELECT "CompuVerse를 설치할 위치를 선택하세요."
     IDS_DISK_NO_REGION "이 공간은 너무 작아 새 파티션을 만들 수 없습니다."
-    IDS_DISK_NOT_BASIC "이 파티션에는 VerseOS를 설치할 수 없습니다. 주 파티션이나 할당되지 않은 공간을 선택하세요."
-    IDS_DISK_TOO_SMALL "이 파티션은 너무 작아 VerseOS를 설치할 수 없습니다."
-    IDS_DISK_MBR_ON_UEFI "선택한 디스크가 MBR 파티션 테이블을 사용하므로 VerseOS를 설치할 수 없습니다. EFI 시스템에서는 GPT 디스크에만 설치할 수 있습니다."
-    IDS_DISK_GPT_ON_BIOS "선택한 디스크가 GPT 파티션 형식이므로 VerseOS를 설치할 수 없습니다."
+    IDS_DISK_NOT_BASIC "이 파티션에는 CompuVerse를 설치할 수 없습니다. 주 파티션이나 할당되지 않은 공간을 선택하세요."
+    IDS_DISK_TOO_SMALL "이 파티션은 너무 작아 CompuVerse를 설치할 수 없습니다."
+    IDS_DISK_MBR_ON_UEFI "선택한 디스크가 MBR 파티션 테이블을 사용하므로 CompuVerse를 설치할 수 없습니다. EFI 시스템에서는 GPT 디스크에만 설치할 수 있습니다."
+    IDS_DISK_GPT_ON_BIOS "선택한 디스크가 GPT 파티션 형식이므로 CompuVerse를 설치할 수 없습니다."
     IDS_DISK_NOT_FIRMWARE "컴퓨터 펌웨어에서 선택한 드라이브를 인식하지 못하므로 해당 드라이브로 LiberNT가 부팅되지 않을 수 있습니다.\n\n그래도 사용하려면 [확인]을 클릭하세요."
-    IDS_DISK_NEW_SYSTEM "VerseOS의 모든 기능이 정상적으로 작동하도록 시스템 파일용 파티션도 함께 생성됩니다."
+    IDS_DISK_NEW_SYSTEM "CompuVerse의 모든 기능이 정상적으로 작동하도록 시스템 파일용 파티션도 함께 생성됩니다."
     IDS_DISK_FORMAT_WARN "이 파티션을 포맷하면 저장된 모든 데이터가 삭제됩니다. 보관할 파일은 먼저 백업하세요."
-    IDS_DISK_FORMAT_NTFS "VerseOS는 NTFS에 설치됩니다. 설치 프로그램이 이 파티션을 포맷하며 저장된 모든 데이터가 삭제됩니다."
-    IDS_DISK_FORMAT_EXISTING "이 파티션에는 이미 Windows 또는 VerseOS가 설치되어 있습니다. 포맷하면 모든 데이터가 삭제됩니다. 유지하려면 다른 파티션을 선택하세요."
+    IDS_DISK_FORMAT_NTFS "CompuVerse는 NTFS에 설치됩니다. 설치 프로그램이 이 파티션을 포맷하며 저장된 모든 데이터가 삭제됩니다."
+    IDS_DISK_FORMAT_EXISTING "이 파티션에는 이미 Windows 또는 CompuVerse가 설치되어 있습니다. 포맷하면 모든 데이터가 삭제됩니다. 유지하려면 다른 파티션을 선택하세요."
     IDS_DISK_ERASE_WARN "설치가 시작되면 드라이브 %lu의 모든 파티션과 저장된 데이터가 모두 삭제됩니다."
     IDS_NEWPART_RANGE "크기(MB, 최대 %I64u)(&S):"
 END
@@ -256,25 +256,25 @@ BEGIN
     IDS_READY_LANGUAGE "언어 및 국가/지역: %s"
     IDS_READY_KEYBOARD "키보드: %s"
     IDS_LANGUAGETITLE "언어 및 키보드 선택"
-    IDS_LANGUAGESUBTITLE "설치 프로그램과 VerseOS에서 이 언어와 해당 날짜, 시간, 숫자 및 통화 형식을 사용합니다."
+    IDS_LANGUAGESUBTITLE "설치 프로그램과 CompuVerse에서 이 언어와 해당 날짜, 시간, 숫자 및 통화 형식을 사용합니다."
 END
 
 STRINGTABLE
 BEGIN
-    IDS_INSTALL_FAILED "VerseOS를 설치하지 못했습니다"
+    IDS_INSTALL_FAILED "CompuVerse를 설치하지 못했습니다"
     IDS_INSTALL_STEP_FAILED "%s\n이 단계가 상태 코드 0x%08lx로 실패했습니다."
     IDS_FORMAT_FAILED "%s 파티션을 %s 형식으로 포맷하지 못했습니다.\n%s"
     IDS_CHECK_FAILED "%s에서 복구할 수 없는 오류를 발견했습니다(상태 0x%08lx). 설치를 계속합니다."
     IDS_SETUPLIB_MISSING "%s 파일을 로드할 수 없습니다. system32 폴더와 txtsetup.sif가 있는 폴더에서 libernt.exe를 실행하세요."
-    IDS_SETUP_ON_LIBERNT "VerseOS is running on this computer. To install VerseOS, start the computer from the VerseOS image. To upgrade this installation, use VerseOS Update."
+    IDS_SETUP_ON_LIBERNT "CompuVerse is running on this computer. To install CompuVerse, start the computer from the CompuVerse image. To upgrade this installation, use CompuVerse Update."
 END
 
 STRINGTABLE
 BEGIN
     IDS_OOBE_REGIONTITLE "언어 및 키보드 선택"
-    IDS_OOBE_REGIONSUBTITLE "VerseOS에서 이 언어와 날짜, 시간, 숫자 및 통화 형식을 사용하며, 입력 시 이 키보드를 사용합니다."
+    IDS_OOBE_REGIONSUBTITLE "CompuVerse에서 이 언어와 날짜, 시간, 숫자 및 통화 형식을 사용하며, 입력 시 이 키보드를 사용합니다."
     IDS_APPSTITLE "대부분의 프로그램에 필요한 구성 요소 받기"
-    IDS_APPSSUBTITLE "VerseOS가 게시자로부터 직접 다운로드하여 모든 계정에서 사용할 수 있도록 설치합니다."
+    IDS_APPSSUBTITLE "CompuVerse가 게시자로부터 직접 다운로드하여 모든 계정에서 사용할 수 있도록 설치합니다."
     IDS_APPS_COL_NAME "구성 요소"
     IDS_APPS_COL_SOURCE "다운로드 출처"
     IDS_APPS_INSTALLED "%s (설치됨)"
@@ -288,7 +288,7 @@ BEGIN
     IDS_PKGQ_CANCELLED "Skipped"
     IDS_PKGQ_SUMMARY "%lu of %lu installed"
     IDS_PKGQ_ACTIVE "%lu in progress"
-    IDS_OOBE_FINISHTITLE "VerseOS 준비 중"
+    IDS_OOBE_FINISHTITLE "CompuVerse 준비 중"
     IDS_OOBE_FINISHSUBTITLE "몇 분 정도 걸릴 수 있습니다. 컴퓨터 전원을 끄지 마세요."
     IDS_OOBE_APPLY_REGION "언어 및 키보드 적용 중..."
     IDS_OOBE_APPLY_TIMEZONE "표준 시간대 설정 중..."
@@ -361,7 +361,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_ACCOUNTTITLE "컴퓨터 이름 지정 및 계정 만들기"
-    IDS_CONFIGURE_SYSTEM "VerseOS 구성 중..."
+    IDS_CONFIGURE_SYSTEM "CompuVerse 구성 중..."
     IDS_CONFIG_FOLDERS "시스템 및 프로필 폴더 만드는 중"
     IDS_CONFIG_DEVICES "장치 클래스 설치 중"
     IDS_CONFIG_NETWORK "네트워크 프로토콜 설치 중"
@@ -402,7 +402,7 @@ BEGIN
     LTEXT "", IDC_TYPE_WINSIZE, 12, 57, 136, 9, SS_NOPREFIX
     RTEXT "", IDC_TYPE_LNTSIZE, 148, 57, 136, 9, SS_NOPREFIX
     LTEXT "기본 부팅:", IDC_TYPE_DEFAULT_LABEL, 12, 73, 62, 9
-    AUTORADIOBUTTON "VerseOS(&L)", IDC_TYPE_DEFAULT_LIBERNT, 76, 72, 70, 10, WS_GROUP | WS_TABSTOP
+    AUTORADIOBUTTON "CompuVerse(&L)", IDC_TYPE_DEFAULT_LIBERNT, 76, 72, 70, 10, WS_GROUP | WS_TABSTOP
     AUTORADIOBUTTON "", IDC_TYPE_DEFAULT_WINDOWS, 150, 72, 120, 10
     ICON "", IDC_TYPE_WARNICON, 12, 87, 10, 10, SS_ICON | SS_REALSIZEIMAGE
     LTEXT "", IDC_TYPE_WARNING, 28, 87, 262, 36, SS_NOPREFIX
@@ -412,7 +412,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_TYPETITLE "설치 유형"
-    IDS_TYPESUBTITLE "이 컴퓨터에서 VerseOS와 공간을 공유할 방식을 선택하세요."
+    IDS_TYPESUBTITLE "이 컴퓨터에서 CompuVerse와 공간을 공유할 방식을 선택하세요."
     IDS_TYPE_FOUND "이 컴퓨터의 %s에 %s이(가) 설치되어 있습니다."
     IDS_TYPE_ALONGSIDE "%s와(과) 함께 LiberNT 설치(&A)"
     IDS_TYPE_SPLITSIZE "%s: %s"
@@ -428,7 +428,7 @@ BEGIN
     IDS_TYPE_WINDOWS10 "Windows 10"
     IDS_TYPE_WINDOWS "Windows"
     IDS_READY_DEFAULTOS "기본 부팅: %s"
-    IDS_TYPE_LIBERNT "VerseOS"
+    IDS_TYPE_LIBERNT "CompuVerse"
 END
 
 IDD_UPGRADEPAGE DIALOGEX 0, 0, 290, 160
@@ -440,29 +440,29 @@ BEGIN
     AUTORADIOBUTTON "", IDC_UPGRADE_NEW, 0, 36, 290, 10, WS_GROUP | WS_TABSTOP
     LTEXT "", IDC_UPGRADE_NOTE, 0, 56, 290, 44, SS_NOPREFIX
     LTEXT "기본 부팅:", IDC_UPGRADE_DEFAULT_LABEL, 0, 105, 74, 9
-    AUTORADIOBUTTON "VerseOS(&L)", IDC_UPGRADE_DEFAULT_LIBERNT, 76, 104, 70, 10, WS_GROUP | WS_TABSTOP
+    AUTORADIOBUTTON "CompuVerse(&L)", IDC_UPGRADE_DEFAULT_LIBERNT, 76, 104, 70, 10, WS_GROUP | WS_TABSTOP
     AUTORADIOBUTTON "", IDC_UPGRADE_DEFAULT_WINDOWS, 150, 104, 140, 10
     LTEXT "", IDC_UPGRADE_WARNING, 0, 118, 290, 40, SS_NOPREFIX
 END
 
 STRINGTABLE
 BEGIN
-    IDS_UPGRADETITLE "VerseOS 업그레이드"
-    IDS_UPGRADESUBTITLE "이 컴퓨터에는 이미 VerseOS가 설치되어 있습니다."
-    IDS_UPGRADE_NEW_INSTALL "사용자 지정: 새 VerseOS 복사본 설치(고급)(&C)"
-    IDS_UPGRADE_NEW_COPY "업그레이드 안 함: 대신 이 VerseOS 복사본 설정(&D)"
+    IDS_UPGRADETITLE "CompuVerse 업그레이드"
+    IDS_UPGRADESUBTITLE "이 컴퓨터에는 이미 CompuVerse가 설치되어 있습니다."
+    IDS_UPGRADE_NEW_INSTALL "사용자 지정: 새 CompuVerse 복사본 설치(고급)(&C)"
+    IDS_UPGRADE_NEW_COPY "업그레이드 안 함: 대신 이 CompuVerse 복사본 설정(&D)"
     IDS_UPGRADE_ENTRY "%s - %s"
-    IDS_UPGRADE_EARLIER "이전 VerseOS 빌드"
+    IDS_UPGRADE_EARLIER "이전 CompuVerse 빌드"
     IDS_UPGRADE_NOTE "업그레이드하면 파일, 설치한 앱, 사용자 계정 및 설정을 유지하면서 LiberNT 시스템 파일을 이 버전으로 교체합니다.\n\n이 버전: %s"
     IDS_UPGRADE_HIBERNATED "%s의 LiberNT가 최대 절전 모드이므로 안전하게 업그레이드할 수 없습니다. 부팅하여 완전히 종료한 다음 설치 프로그램을 다시 실행하세요."
     IDS_UPGRADE_READYTITLE "업그레이드 준비 완료"
-    IDS_UPGRADE_READYSUBTITLE "선택 사항을 확인하세요. [업그레이드]를 클릭하면 VerseOS 업그레이드가 시작됩니다."
+    IDS_UPGRADE_READYSUBTITLE "선택 사항을 확인하세요. [업그레이드]를 클릭하면 CompuVerse 업그레이드가 시작됩니다."
     IDS_UPGRADEBTN "업그레이드(&U)"
     IDS_READY_UPGRADE "%s의 LiberNT를 %s에서 %s(으)로 업그레이드합니다."
-    IDS_READY_UPGRADE_KEEP "파일, 앱, 사용자 계정 및 설정은 유지됩니다. VerseOS 시스템 파일, 시스템 레지스트리 항목 및 부트 로더만 교체되며 파티션은 생성, 삭제 또는 포맷되지 않습니다."
-    IDS_UPGRADE_PROCESSTITLE "VerseOS 업그레이드 중"
+    IDS_READY_UPGRADE_KEEP "파일, 앱, 사용자 계정 및 설정은 유지됩니다. CompuVerse 시스템 파일, 시스템 레지스트리 항목 및 부트 로더만 교체되며 파티션은 생성, 삭제 또는 포맷되지 않습니다."
+    IDS_UPGRADE_PROCESSTITLE "CompuVerse 업그레이드 중"
     IDS_UPGRADE_PROCESSSUBTITLE "시스템 파일을 교체하고 레지스트리를 업데이트하며 부트 로더를 설치합니다. 파일, 앱 및 설정은 유지됩니다. 몇 분 정도 걸릴 수 있습니다."
-    IDS_UPGRADE_DONETITLE "VerseOS 업그레이드 완료"
+    IDS_UPGRADE_DONETITLE "CompuVerse 업그레이드 완료"
 END
 
 IDD_UPDATECHECKPAGE DIALOGEX 0, 0, 290, 160
@@ -492,19 +492,19 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_UPDATE_CHECKTITLE "VerseOS 업데이트"
-    IDS_UPDATE_CHECKSUBTITLE "더 새로운 버전의 VerseOS를 확인합니다."
+    IDS_UPDATE_CHECKTITLE "CompuVerse 업데이트"
+    IDS_UPDATE_CHECKSUBTITLE "더 새로운 버전의 CompuVerse를 확인합니다."
     IDS_UPDATE_CHECKING "업데이트 확인 중..."
-    IDS_UPDATE_UNKNOWNBUILD "설치된 빌드 번호를 알 수 없어 VerseOS에서 업데이트를 확인할 수 없습니다."
+    IDS_UPDATE_UNKNOWNBUILD "설치된 빌드 번호를 알 수 없어 CompuVerse에서 업데이트를 확인할 수 없습니다."
     IDS_UPDATE_UPTODATE "LiberNT가 최신 상태입니다(빌드 %lu)."
     IDS_UPDATE_CHECKFAILED "업데이트를 확인하지 못했습니다(오류 0x%08lx). 네트워크 연결을 확인하고 나중에 다시 시도하세요."
-    IDS_UPDATE_TITLE "VerseOS 업데이트 사용 가능"
+    IDS_UPDATE_TITLE "CompuVerse 업데이트 사용 가능"
     IDS_UPDATE_SUBTITLE "%s (업데이트 %lu)"
     IDS_UPDATE_SIZE "다운로드 크기: %s"
     IDS_UPDATE_DOWNLOADBTN "다운로드(&D)"
     IDS_UPDATE_LATERBTN "나중에 다시 시작(&L)"
     IDS_UPDATE_DOWNLOADTITLE "업데이트 준비 중"
-    IDS_UPDATE_DOWNLOADSUBTITLE "VerseOS가 업데이트를 다운로드하고 준비하는 동안 컴퓨터를 계속 사용할 수 있습니다."
+    IDS_UPDATE_DOWNLOADSUBTITLE "CompuVerse가 업데이트를 다운로드하고 준비하는 동안 컴퓨터를 계속 사용할 수 있습니다."
     IDS_UPDATE_DOWNLOADING "%s 다운로드 중"
     IDS_UPDATE_DOWNLOADED "%s / %s"
     IDS_UPDATE_VERIFYING "다운로드한 %s 확인 중"
@@ -512,12 +512,12 @@ BEGIN
     IDS_UPDATE_PREPARING "%s 설치를 위한 다시 시작 준비 중"
     IDS_UPDATE_STAGEFAILED "업데이트를 준비하지 못했습니다(오류 0x%08lx)."
     IDS_UPDATE_READYTITLE "업데이트를 설치하려면 다시 시작"
-    IDS_UPDATE_READYSUBTITLE "다시 시작하는 동안 VerseOS가 업데이트를 설치합니다."
+    IDS_UPDATE_READYSUBTITLE "다시 시작하는 동안 CompuVerse가 업데이트를 설치합니다."
     IDS_UPDATE_READYTEXT "%s 준비가 완료되었습니다. 컴퓨터를 다시 시작하면 시작 전에 업데이트를 설치하고 파일, 앱 및 설정을 유지한 채 한 번 더 다시 시작하여 완료합니다. 몇 분 정도 걸립니다.\n\n다시 시작하기 전에 작업 내용을 저장하세요."
-    IDS_UPDATE_NOTIFYTITLE "VerseOS 업데이트 사용 가능"
+    IDS_UPDATE_NOTIFYTITLE "CompuVerse 업데이트 사용 가능"
     IDS_UPDATE_NOTIFYTEXT "%s 업데이트가 있습니다. 이 알림을 선택하여 새로운 기능을 확인하고 다운로드하세요."
     IDS_UPDATE_NOTIFYSTAGED "%s 설치 준비가 완료되었습니다. 컴퓨터를 다시 시작하여 설치하세요."
-    IDS_UPDATE_COMPLETETITLE "VerseOS 업데이트 마무리 중"
+    IDS_UPDATE_COMPLETETITLE "CompuVerse 업데이트 마무리 중"
     IDS_UPDATE_COMPLETESUBTITLE "파일, 앱 및 설정은 유지됩니다. 완료되면 컴퓨터가 다시 시작됩니다."
     IDS_UPDATE_COMPLETE_REGISTRY "시스템 설정 업데이트 중"
     IDS_UPDATE_COMPLETE_COMPONENTS "시스템 구성 요소 설정 중"
@@ -531,8 +531,8 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_HOST_STARTTITLE "VerseOS 설치 또는 업그레이드"
-    IDS_HOST_STARTSUBTITLE "이 컴퓨터에는 이미 VerseOS가 설치되어 있습니다."
+    IDS_HOST_STARTTITLE "CompuVerse 설치 또는 업그레이드"
+    IDS_HOST_STARTSUBTITLE "이 컴퓨터에는 이미 CompuVerse가 설치되어 있습니다."
     IDS_HOST_INSTALLNEW "%s와(과) 함께 새 LiberNT 복사본 설치(&I)"
     IDS_HOST_UPGRADENOTE "업그레이드하면 파일, 설치한 앱, 사용자 계정 및 설정을 유지하면서 LiberNT 시스템 파일을 이 버전으로 교체합니다. 컴퓨터가 다시 시작되며 시작하는 동안 업그레이드를 설치합니다.\n\n이 버전: %s"
     IDS_HOST_INSTALLNOTE "%s 공간의 일부로 새 파티션을 만든 뒤 컴퓨터를 LiberNT 설치 프로그램으로 다시 시작하여 그곳에 LiberNT를 설치합니다.\n\n이 버전: %s"
@@ -545,33 +545,33 @@ BEGIN
     IDS_HOST_READY_PREPARED "이전에 준비해 둔 %s 파티션에 LiberNT를 설치합니다."
     IDS_HOST_READY_RESTART "LiberNT 이미지(%s)를 해당 파티션에 복사한 뒤 컴퓨터를 LiberNT 설치 프로그램으로 다시 시작하여 설치합니다. 그전까지는 다른 항목이 변경되지 않습니다."
     IDS_HOST_READY_UPGRADE "LiberNT 이미지(%s)를 LiberNT 파티션에 복사하고 컴퓨터를 다시 시작합니다. 시작하는 동안 업그레이드를 설치하고 관리자가 로그인할 때 마무리합니다."
-    IDS_HOST_PROCESSTITLE "VerseOS 설치 준비 중"
+    IDS_HOST_PROCESSTITLE "CompuVerse 설치 준비 중"
     IDS_HOST_PROCESSSUBTITLE "디스크와 부트 메뉴를 준비합니다. 완료되면 컴퓨터가 다시 시작됩니다."
     IDS_HOST_STEP_SHRINK "%s 축소 중..."
-    IDS_HOST_STEP_CREATE "VerseOS 파티션 만드는 중..."
-    IDS_HOST_STEP_FORMAT "VerseOS 파티션 포맷 중..."
-    IDS_HOST_STEP_COPY "VerseOS 이미지 복사 중..."
+    IDS_HOST_STEP_CREATE "CompuVerse 파티션 만드는 중..."
+    IDS_HOST_STEP_FORMAT "CompuVerse 파티션 포맷 중..."
+    IDS_HOST_STEP_COPY "CompuVerse 이미지 복사 중..."
     IDS_HOST_STEP_CHECK "복사된 이미지 확인 중..."
-    IDS_HOST_STEP_BOOT "부트 메뉴에 VerseOS 설치 추가 중..."
+    IDS_HOST_STEP_BOOT "부트 메뉴에 CompuVerse 설치 추가 중..."
     IDS_HOST_STEP_STAGE "업그레이드 준비 중..."
     IDS_HOST_PROGRESS "%I64u MB / %I64u MB"
-    IDS_HOST_DONETITLE "VerseOS 설치 준비 완료"
-    IDS_HOST_DONE "설치 준비가 완료되었습니다. 몇 초 후 컴퓨터가 VerseOS 설치 프로그램으로 다시 시작됩니다. 다른 앱의 작업을 먼저 저장하거나, [나중에]를 선택하여 다음에 다시 시작할 때 진행하세요."
+    IDS_HOST_DONETITLE "CompuVerse 설치 준비 완료"
+    IDS_HOST_DONE "설치 준비가 완료되었습니다. 몇 초 후 컴퓨터가 CompuVerse 설치 프로그램으로 다시 시작됩니다. 다른 앱의 작업을 먼저 저장하거나, [나중에]를 선택하여 다음에 다시 시작할 때 진행하세요."
     IDS_HOST_UPGRADEDONETITLE "업그레이드 준비 완료"
     IDS_HOST_UPGRADEDONE "업그레이드 준비가 완료되었습니다. 몇 초 후 컴퓨터가 다시 시작되며 시작하는 동안 업그레이드를 설치합니다. 다른 앱의 작업을 먼저 저장하거나, [나중에]를 선택하여 다음에 다시 시작할 때 진행하세요."
-    IDS_HOST_FAILEDTITLE "VerseOS를 준비하지 못했습니다"
+    IDS_HOST_FAILEDTITLE "CompuVerse를 준비하지 못했습니다"
     IDS_HOST_FAILED "다음 단계에서 설치가 중단되었습니다: %s\n\n오류 %lu (0x%08lx)."
-    IDS_HOST_CANNOTTITLE "Windows에서 VerseOS를 설치할 수 없습니다"
+    IDS_HOST_CANNOTTITLE "Windows에서 CompuVerse를 설치할 수 없습니다"
     IDS_HOST_NOTMEDIA "LiberNT 이미지에서 설치 프로그램을 실행하세요. 파일 탐색기에서 LiberNT .iso 파일을 열고 마운트된 드라이브에서 setup.exe를 실행하세요."
-    IDS_HOST_WRONGARCH "이 VerseOS 이미지는 현재 컴퓨터와 다른 프로세서 아키텍처용입니다. 이 컴퓨터에 맞는 VerseOS 이미지를 다운로드하세요."
-    IDS_HOST_NOUEFI "Windows가 레거시 BIOS 모드로 부팅되었습니다. Windows에서의 설치는 UEFI 모드로 부팅된 컴퓨터에서만 지원됩니다. VerseOS 이미지로 직접 부팅하여 설치하세요."
-    IDS_HOST_NOGPT "Windows가 설치된 디스크가 GPT 파티션 형식이 아닙니다. Windows에서의 설치는 GPT 디스크에서만 지원됩니다. VerseOS 이미지로 직접 부팅하여 설치하세요."
+    IDS_HOST_WRONGARCH "이 CompuVerse 이미지는 현재 컴퓨터와 다른 프로세서 아키텍처용입니다. 이 컴퓨터에 맞는 CompuVerse 이미지를 다운로드하세요."
+    IDS_HOST_NOUEFI "Windows가 레거시 BIOS 모드로 부팅되었습니다. Windows에서의 설치는 UEFI 모드로 부팅된 컴퓨터에서만 지원됩니다. CompuVerse 이미지로 직접 부팅하여 설치하세요."
+    IDS_HOST_NOGPT "Windows가 설치된 디스크가 GPT 파티션 형식이 아닙니다. Windows에서의 설치는 GPT 디스크에서만 지원됩니다. CompuVerse 이미지로 직접 부팅하여 설치하세요."
     IDS_HOST_NOESP "Windows를 부팅하는 EFI 시스템 파티션을 찾을 수 없습니다(오류 %lu)."
     IDS_HOST_ESPFULL "EFI 시스템 파티션에 LiberNT 설치 부팅 파일을 위한 %s의 여유 공간이 필요합니다."
     IDS_HOST_SECUREBOOT_TITLE "먼저 보안 부팅(Secure Boot)을 끄세요"
-    IDS_HOST_SECUREBOOT "보안 부팅(Secure Boot)이 켜져 있습니다. VerseOS 부트 로더는 보안 부팅용으로 서명되지 않았으므로 컴퓨터에서 부팅을 거부합니다. 펌웨어 설정에서 보안 부팅을 끄고 Windows를 시작한 다음 설치 프로그램을 다시 실행하세요."
+    IDS_HOST_SECUREBOOT "보안 부팅(Secure Boot)이 켜져 있습니다. CompuVerse 부트 로더는 보안 부팅용으로 서명되지 않았으므로 컴퓨터에서 부팅을 거부합니다. 펌웨어 설정에서 보안 부팅을 끄고 Windows를 시작한 다음 설치 프로그램을 다시 실행하세요."
     IDS_HOST_FIRMWAREBTN "펌웨어 설정으로 다시 시작"
-    IDS_HOST_PENDING_TITLE "VerseOS 설치를 계속할 수 있습니다"
+    IDS_HOST_PENDING_TITLE "CompuVerse 설치를 계속할 수 있습니다"
     IDS_HOST_PENDING "이미 이 컴퓨터에 LiberNT용 %s 파티션이 준비되어 있습니다. 이미지를 다시 복사하고 LiberNT 설치 프로그램으로 다시 시작하거나, 준비 작업을 취소하여 공간을 %s에 돌려줄 수 있습니다."
     IDS_HOST_CONTINUEBTN "설치 계속"
     IDS_HOST_UNDOBTN "준비 취소"
@@ -585,8 +585,8 @@ BEGIN
     IDS_HOST_CHECKINGSIZE "Windows에서 %s 드라이브가 LiberNT에 할당할 수 있는 공간을 확인하는 중..."
     IDS_HOST_IMAGENOTE "%s 공간의 일부로 새 파티션을 만들고 이 이미지에서 해당 파티션에 LiberNT를 설치한 뒤 LiberNT로 다시 시작합니다.\n\n이 버전: %s"
     IDS_HOST_READY_IMAGE "이미지(%s)에서 해당 파티션에 LiberNT를 설치하고 부트 메뉴에 추가한 뒤 컴퓨터를 LiberNT로 다시 시작합니다."
-    IDS_HOST_IMAGEPROCESSTITLE "VerseOS 설치 중"
-    IDS_HOST_STEP_INSTALLBOOT "부트 메뉴에 VerseOS 추가 중..."
-    IDS_HOST_INSTALLEDTITLE "VerseOS 설치 완료"
-    IDS_HOST_INSTALLED "VerseOS가 설치되었습니다. 몇 초 후 컴퓨터가 VerseOS로 다시 시작됩니다. 다른 앱의 작업을 먼저 저장하거나, [나중에]를 선택하여 다음에 컴퓨터를 다시 시작할 때 시작하세요."
+    IDS_HOST_IMAGEPROCESSTITLE "CompuVerse 설치 중"
+    IDS_HOST_STEP_INSTALLBOOT "부트 메뉴에 CompuVerse 추가 중..."
+    IDS_HOST_INSTALLEDTITLE "CompuVerse 설치 완료"
+    IDS_HOST_INSTALLED "CompuVerse가 설치되었습니다. 몇 초 후 컴퓨터가 CompuVerse로 다시 시작됩니다. 다른 앱의 작업을 먼저 저장하거나, [나중에]를 선택하여 다음에 컴퓨터를 다시 시작할 때 시작하세요."
 END

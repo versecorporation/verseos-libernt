@@ -464,7 +464,7 @@ OslMain(VOID)
 #ifndef OSL_HAS_LIBERNT_DEBUGGER
     if (Debugger == KdBootLibernt)
     {
-        FwPrint(L"This image was built without the LiberNT debugger.\r\n");
+        FwPrint(L"This image was built without the CompuVerse debugger.\r\n");
         return;
     }
 #endif
@@ -483,7 +483,7 @@ OslMain(VOID)
     if (!FwDebugEnabled && OslDebugRequested(Options))
     {
         FwDebugEnable();
-        FwDebugAnnounce("VerseOS OS Loader", FALSE);
+        FwDebugAnnounce("CompuVerse OS Loader", FALSE);
     }
     FwDebugScreen = OslHasDebugPort(Options, "SCREEN");
 
@@ -671,7 +671,7 @@ BlMain(VOID)
 {
     PUCHAR Stack;
 
-    FwDebugAnnounce("VerseOS OS Loader", FALSE);
+    FwDebugAnnounce("CompuVerse OS Loader", FALSE);
     OslTrace("OS loader: describing the platform");
     OslArchInitialize();
 

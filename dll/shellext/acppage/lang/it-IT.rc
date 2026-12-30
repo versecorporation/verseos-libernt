@@ -40,5 +40,5 @@ STRINGTABLE
 BEGIN
     IDS_COMPAT_TITLE "Compatibilità"
     IDS_FAILED_NETWORK "Le modalità di compatibilità non possono essere impostate su questo programma perchè è su una risorsa di rete."
-    IDS_FAILED_PROTECTED "Le modalità di compatibilità non possono essere impostate su questo programma perchè fa parte di VerseOS."
+    IDS_FAILED_PROTECTED "Le modalità di compatibilità non possono essere impostate su questo programma perchè fa parte di CompuVerse."
 END

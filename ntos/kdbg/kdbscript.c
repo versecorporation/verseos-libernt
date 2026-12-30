@@ -175,7 +175,7 @@ KdbpCmdVersion(
     UNREFERENCED_PARAMETER(Argc);
     UNREFERENCED_PARAMETER(Argv);
 
-    KdbpPrint("LiberNT %lu.%lu build %lu, kernel at %p, %u processors, debugger on processor %lu\n",
+    KdbpPrint("CompuVerse %lu.%lu build %lu, kernel at %p, %u processors, debugger on processor %lu\n",
               NtMajorVersion,
               NtMinorVersion,
               NtBuildNumber & 0xFFFF,

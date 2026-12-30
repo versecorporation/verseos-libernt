@@ -45,7 +45,7 @@ LoadOrderGroup=Extended Base
 brcml2intc.sys=1
 
 [Strings]
-LiberNT="VerseOS Project"
+LiberNT="CompuVerse Project"
 BrcmL2.DeviceDesc="Broadcom Always-On L2 Interrupt Controller"
-BrcmL2.ServiceDesc="VerseOS Broadcom L2 Interrupt Controller Driver"
-DiskName="VerseOS Installation Media"
+BrcmL2.ServiceDesc="CompuVerse Broadcom L2 Interrupt Controller Driver"
+DiskName="CompuVerse Installation Media"

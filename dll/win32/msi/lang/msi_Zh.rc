@@ -35,8 +35,8 @@ STRINGTABLE
     14 "功能来自:"
     15 "选择包含 %s 的文件夹"
 #ifdef __LIBERNT__
-    34 "VerseOS Installer 软件包" // zh-TW/HK: ReactOS 安裝套件
-    35 "VerseOS Installer 修补程序"
+    34 "CompuVerse Installer 软件包" // zh-TW/HK: ReactOS 安裝套件
+    35 "CompuVerse Installer 修补程序"
     36 "安装" // zh-TW/HK: 安裝 //FIXME: add accel
     37 "修复" // zh-TW/HK: 修復 //FIXME: add accel
     38 "卸载" // zh-TW/HK: 解除安裝 //FIXME: add accel
@@ -356,8 +356,8 @@ STRINGTABLE
     IDS_TEMP_WRITEINIVALUES "檔案: [1]， 區段: [2]， 機碼: [3]，值: [4]"
     IDS_TEMP_WRITEREGISTRYVALUES "機碼: [1]，名稱: [2]，值: [3]"
     100 "新增資料夾"
-    34 "VerseOS Installer 封裝"
-    35 "VerseOS Installer 修補程式"
+    34 "CompuVerse Installer 封裝"
+    35 "CompuVerse Installer 修補程式"
     36 "安裝(&I)"
     37 "修復(&P)"
     38 "解除安裝(&U)"

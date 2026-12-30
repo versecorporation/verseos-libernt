@@ -22,7 +22,7 @@ from pathlib import Path
 try:
     import libernt_checks
 except ImportError as exc:
-    print(f"Cannot load LiberNT checks: {exc}. Check CPPCHECKDATA_DIR.", file=sys.stderr)
+    print(f"Cannot load CompuVerse checks: {exc}. Check CPPCHECKDATA_DIR.", file=sys.stderr)
     sys.exit(2)
 
 HERE = Path(__file__).resolve().parent
@@ -244,5 +244,5 @@ if __name__ == "__main__":
     try:
         sys.exit(main())
     except (OSError, ValueError, KeyError, TypeError, subprocess.CalledProcessError) as exc:
-        print(f"Cannot run LiberNT checks: {exc}", file=sys.stderr)
+        print(f"Cannot run CompuVerse checks: {exc}", file=sys.stderr)
         sys.exit(2)

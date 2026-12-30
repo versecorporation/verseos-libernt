@@ -81,7 +81,7 @@ if(ARCH STREQUAL "arm64")
         message(STATUS "ARM64: RPi boot files validated (${_rpi_file_count} files)")
     endif()
 
-    option(NINTENDO_SWITCH_SUPPORT "Include the Tegra drivers and build the Nintendo Switch SD card that boots LiberNT from hekate" OFF)
+    option(NINTENDO_SWITCH_SUPPORT "Include the Tegra drivers and build the Nintendo Switch SD card that boots CompuVerse from hekate" OFF)
 
     if(NINTENDO_SWITCH_SUPPORT)
         set(NINTENDO_SWITCH_BOOT_DIR "${_ARM64_BOOT_MEDIA_DIR}/nintendo-switch")

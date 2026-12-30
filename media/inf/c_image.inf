@@ -31,14 +31,14 @@ HKR,,Installer32, 0,"sti_ci.dll,ClassInstall"
 
 [Strings]
 ; Non-localizable
-ReactOS = "VerseOS Project"
+ReactOS = "CompuVerse Project"
 
 ; Localizable
 ImageClassName = "Image"
 
 [Strings.0404]
 ImageClassName = "圖像"
-ReactOS = "VerseOS 專案"
+ReactOS = "CompuVerse 專案"
 
 [Strings.0a]
 ImageClassName = "Imagen"
@@ -62,5 +62,5 @@ ImageClassName = "Imagem"
 ImageClassName = "圖像"
 
 [Strings.0804]
-ReactOS = "VerseOS 项目"
+ReactOS = "CompuVerse 项目"
 ImageClassName = "图像"

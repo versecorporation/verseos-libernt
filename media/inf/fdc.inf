@@ -64,7 +64,7 @@ AddService = , 0x00000002
 
 [Strings]
 ; Non-localizable
-ReactOS = "VerseOS Project"
+ReactOS = "CompuVerse Project"
 
 ; Localizable
 FDCClassName = "Floppy disk controllers"
@@ -77,7 +77,7 @@ FDCClassName = "軟碟控制器"
 
 GenericMfg = "(標準軟碟控制器)"
 *PNP0700.DeviceDesc = "標準軟碟控制器"
-ReactOS = "VerseOS 專案"
+ReactOS = "CompuVerse 專案"
 
 [Strings.0405]
 FDCClassName = "Řadiče disketových jednotek"
@@ -166,7 +166,7 @@ GenericMfg = "(Standartiniai diskelių įrenginių valdikliai)"
 [Strings.0804]
 GenericMfg = "(通用软盘控制器)"
 *PNP0700.DeviceDesc = "通用软盘控制器"
-ReactOS = "VerseOS 项目"
+ReactOS = "CompuVerse 项目"
 FDCClassName = "软盘控制器"
 
 [Strings.0816]

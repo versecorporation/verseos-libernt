@@ -54,6 +54,6 @@ ServiceBinary = %12%\intelgpio.sys
 LoadOrderGroup = Extended Base
 
 [Strings]
-LiberNT = "VerseOS Project"
+LiberNT = "CompuVerse Project"
 IntelGpio.DeviceDesc = "Intel Serial I/O GPIO Host Controller"
-IntelGpio.ServiceDesc = "VerseOS Intel GPIO Controller Driver"
+IntelGpio.ServiceDesc = "CompuVerse Intel GPIO Controller Driver"

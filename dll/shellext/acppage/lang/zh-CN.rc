@@ -47,5 +47,5 @@ STRINGTABLE
 BEGIN
     IDS_COMPAT_TITLE "兼容性"
     IDS_FAILED_NETWORK "无法在上面设置兼容模式，因为这个程序在网络驱动器上。"
-    IDS_FAILED_PROTECTED "无法在上面设置兼容模式，因为这个程序是 VerseOS 的一部分。"
+    IDS_FAILED_PROTECTED "无法在上面设置兼容模式，因为这个程序是 CompuVerse 的一部分。"
 END

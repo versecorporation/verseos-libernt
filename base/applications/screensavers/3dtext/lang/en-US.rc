@@ -69,7 +69,7 @@ END
 STRINGTABLE
 BEGIN
     IDS_NAME                "3D Text"
-    IDS_DEFAULT_TEXT        "VerseOS"
+    IDS_DEFAULT_TEXT        "CompuVerse"
     IDS_STYLE_FIRST         "None"
     IDS_STYLE_FIRST + 1     "Spin"
     IDS_STYLE_FIRST + 2     "See-saw"

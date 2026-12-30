@@ -70,7 +70,7 @@ ServiceBinary = %12%\cmbatt.sys
 
 [Strings]
 ; Non-localizable
-ReactOS = "VerseOS Project"
+ReactOS = "CompuVerse Project"
 
 REG_BINARY = 1
 
@@ -87,7 +87,7 @@ BatteryClassName = "電池"
 GenericMfg = "(標準電池)"
 ACPI\PNP0C0A.DeviceDesc = "ACPI 相容控制模式電池"
 ACPI\ACPI0003.DeviceDesc = "交流配接器"
-ReactOS = "VerseOS 專案"
+ReactOS = "CompuVerse 專案"
 
 [Strings.0405]
 BatteryClassName = "Baterie"
@@ -165,7 +165,7 @@ BatteryClassName = "电池"
 GenericMfg = "(通用电池)"
 ACPI\PNP0C0A.DeviceDesc = "ACPI 兼容控制模式电池"
 ACPI\ACPI0003.DeviceDesc = "交流适配器"
-ReactOS = "VerseOS 项目"
+ReactOS = "CompuVerse 项目"
 
 [Strings.0816]
 BatteryClassName = "Baterias"

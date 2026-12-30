@@ -64,7 +64,7 @@ def classify(path):
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("kit", type=Path)
-    ap.add_argument("--system", required=True, help="OS/build or exact LiberNT SHA")
+    ap.add_argument("--system", required=True, help="OS/build or exact CompuVerse SHA")
     ap.add_argument(
         "--expect", nargs="+", required=True, help="run-id/mode, e.g. wal/wal"
     )

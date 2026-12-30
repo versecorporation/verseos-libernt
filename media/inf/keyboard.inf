@@ -106,7 +106,7 @@ LoadOrderGroup = Keyboard Class
 
 [Strings]
 ; Non-localizable
-ReactOS = "VerseOS Project"
+ReactOS = "CompuVerse Project"
 
 ; Localizable
 KeyboardClassName = "Keyboards"
@@ -122,7 +122,7 @@ KeyboardClassName = "鍵盤"
 
 StdMfg = "(標準鍵盤)"
 HID.KeyboardDevice    = "HID 鍵盤"
-ReactOS = "VerseOS 專案"
+ReactOS = "CompuVerse 專案"
 *PNP0303.DeviceDesc = "標準 101/102 鍵或 Microsoft 自然 PS/2 鍵盤"
 *PNP030B.DeviceDesc = "PC/AT 加強型 PS/2 鍵盤 (101/102 鍵)"
 LocationOverride = "插入鍵盤連接埠"
@@ -222,7 +222,7 @@ KeyboardClassName = "键盘"
 HID.KeyboardDevice = "HID 键盘"
 
 StdMfg = "(标准键盘)"
-ReactOS = "VerseOS 项目"
+ReactOS = "CompuVerse 项目"
 *PNP0303.DeviceDesc = "标准 101/102 键或 Microsoft 自然 PS/2 键盘"
 *PNP030B.DeviceDesc = "PC/AT 增强型 PS/2 键盘 (101/102 键)"
 LocationOverride = "插入键盘端口"

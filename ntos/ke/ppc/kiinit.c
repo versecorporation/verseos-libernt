@@ -156,7 +156,7 @@ KiPpcSystemStartup(_Inout_ PLOADER_PARAMETER_BLOCK LoaderBlock)
 
     if (!KiPpcInstallVectors())
         KiPpcStartupStop(KiPpcStartupVectorFailure);
-    KiPpcConsoleWrite("LiberNT PowerPC kernel: vectors installed\n", 42);
+    KiPpcConsoleWrite("CompuVerse PowerPC kernel: vectors installed\n", 42);
     KiPpcIdentifyProcessor(LoaderBlock);
 
     KeSetDmaIoCoherency(1);

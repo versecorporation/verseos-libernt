@@ -32,8 +32,8 @@ STRINGTABLE
     14 "Şuradan özellik:"
     15 "%s içeren dizini seçiniz."
 #ifdef __LIBERNT__
-    34 "VerseOS Yükleyicisi Paketi"
-    35 "VerseOS Installer Patch"
+    34 "CompuVerse Yükleyicisi Paketi"
+    35 "CompuVerse Installer Patch"
     36 "Yükle" //FIXME: add accel
     37 "Onar" //FIXME: add accel
     38 "Kaldır" //FIXME: add accel

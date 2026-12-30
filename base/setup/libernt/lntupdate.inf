@@ -1,5 +1,5 @@
 ; Modified by Verse Corporation, 2026-12-30: the upstream LiberNT updater is disabled
-; (Enabled=0) so a VerseOS installation is never offered a LiberNT replacement image.
+; (Enabled=0) so a CompuVerse installation is never offered a LiberNT replacement image.
 ; The server value and the updater code path are left unchanged.
 ; LiberNT is Copyright 2026 Ahmed ARIF and contributors, GPL-3.0-or-later (see COPYING).
 [Version]

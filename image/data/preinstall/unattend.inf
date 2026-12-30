@@ -10,7 +10,7 @@ DestinationDiskNumber = 0
 DestinationPartitionNumber = 1
 InstallationDirectory=Windows
 
-FullName="VerseOS User"
+FullName="CompuVerse User"
 ComputerName="LIBERNT"
 
 ; TimeZone is set GMT as default

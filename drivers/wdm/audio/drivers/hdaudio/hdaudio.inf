@@ -71,8 +71,8 @@ ErrorControl = 1
 ServiceBinary = %12%\hdaudio.sys
 
 [Strings]
-LiberNT = "VerseOS"
+LiberNT = "CompuVerse"
 Generic = "(Generic system devices)"
-Disk = "VerseOS Installation Media"
+Disk = "CompuVerse Installation Media"
 HdAudio.DeviceDesc = "High Definition Audio Device"
 HdAudio.ServiceDesc = "High Definition Audio Function Driver"

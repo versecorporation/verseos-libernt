@@ -343,8 +343,8 @@ ROSDATA VSC_LPWSTR extended_key_names[] = {
   { 0x53, L"Delete" },
   { 0x54, L"<LiberNT>" },
   { 0x55, L"Help" },
-  { 0x56, L"Left VerseOS" },
-  { 0x5b, L"Right VerseOS" },
+  { 0x56, L"Left CompuVerse" },
+  { 0x5b, L"Right CompuVerse" },
   { 0, NULL },
 };
 

@@ -157,9 +157,9 @@ BEGIN
     ICON "", IDC_ABOUT_ICON, 7, 55, 21, 20
     LTEXT "", IDC_ABOUT_APPNAME, 35, 55, 200, 10, SS_NOPREFIX
     LTEXT "", IDC_ABOUT_VERSION, 35, 65, 250, 10, SS_NOPREFIX
-    LTEXT "حقوق النشر 2026 فريق VerseOS", IDC_STATIC, 35, 75, 200, 10
+    LTEXT "حقوق النشر 2026 فريق CompuVerse", IDC_STATIC, 35, 75, 200, 10
     LTEXT "", IDC_ABOUT_OTHERSTUFF, 35, 90, 180, 20, SS_NOPREFIX
-    LTEXT "إصدار VerseOS هذا مسجل باسم:", IDC_ABOUT_REG_TO, 35, 115, 180, 10
+    LTEXT "إصدار CompuVerse هذا مسجل باسم:", IDC_ABOUT_REG_TO, 35, 115, 180, 10
     LTEXT "", IDC_ABOUT_REG_USERNAME, 45, 125, 180, 10, SS_NOPREFIX
     LTEXT "", IDC_ABOUT_REG_ORGNAME, 45, 135, 180, 10, SS_NOPREFIX
     LTEXT "", IDC_STATIC, 35, 147, 235, 1, SS_ETCHEDHORZ
@@ -183,7 +183,7 @@ CAPTION "تشغيل"
 FONT 8, "MS Shell Dlg"
 BEGIN
     ICON "", IDC_RUNDLG_ICON, 7, 11, 18, 20, WS_VISIBLE
-    LTEXT "اكتب اسم برنامج أو مجلد أو مستند أو مورد إنترنت، وسيفتحه VerseOS لك.", 12289, 36, 11, 185, 18
+    LTEXT "اكتب اسم برنامج أو مجلد أو مستند أو مورد إنترنت، وسيفتحه CompuVerse لك.", 12289, 36, 11, 185, 18
     LTEXT "&فتح:", 12305, 7, 39, 24, 10
     CONTROL "", IDC_RUNDLG_EDITPATH, "COMBOBOX", WS_TABSTOP | WS_GROUP | WS_VSCROLL | WS_VISIBLE | CBS_AUTOHSCROLL | CBS_DROPDOWN, 36, 37, 184, 100
     DEFPUSHBUTTON "موافق", IDOK, 36, 70, 59, 14
@@ -432,7 +432,7 @@ BEGIN
     GROUPBOX "المهام", -1, 7, 10, 249, 40
     CONTROL "", IDC_FOLDER_OPTIONS_TASKICON, "Static", SS_ICON | WS_CHILD | WS_VISIBLE, 14, 20, 21, 20
     AUTORADIOBUTTON "إظهار المهام الشائعة في ال&مجلدات", IDC_FOLDER_OPTIONS_COMMONTASKS, 40, 20, 210, 10, WS_TABSTOP | WS_GROUP
-    AUTORADIOBUTTON "استخدام مجلدات VerseOS ال&كلاسيكية", IDC_FOLDER_OPTIONS_CLASSICFOLDERS, 40, 32, 210, 10
+    AUTORADIOBUTTON "استخدام مجلدات CompuVerse ال&كلاسيكية", IDC_FOLDER_OPTIONS_CLASSICFOLDERS, 40, 32, 210, 10
     GROUPBOX "استعراض المجلدات", -1, 7, 60, 249, 40, WS_TABSTOP
     CONTROL "", IDC_FOLDER_OPTIONS_FOLDERICON, "Static", SS_ICON | WS_CHILD | WS_VISIBLE, 14, 70, 21, 20
     AUTORADIOBUTTON "فتح كل مجلد في ن&فس النافذة", IDC_FOLDER_OPTIONS_SAMEWINDOW, 40, 70, 210, 10, WS_TABSTOP | WS_GROUP
@@ -505,7 +505,7 @@ STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUPWINDOW | WS_VISIBLE | WS_CLIPSIBLIN
 CAPTION "التشغيل التلقائي"
 FONT 8, "MS Shell Dlg"
 BEGIN
-    LTEXT "&حدد نوع محتوى، ثم اختر إجراءً ينفّذه VerseOS تلقائيًا عند استخدام هذا النوع في هذا الجهاز:", 1000, 7, 7, 215, 20
+    LTEXT "&حدد نوع محتوى، ثم اختر إجراءً ينفّذه CompuVerse تلقائيًا عند استخدام هذا النوع في هذا الجهاز:", 1000, 7, 7, 215, 20
     CONTROL "", 1001, "COMBOBOXEX32", WS_TABSTOP | 0x00000043, 7, 27, 212, 200
     GROUPBOX "الإجراءات", -1, 7, 45, 212, 146
     AUTORADIOBUTTON "حدد إجراءً لت&نفيذه:", 1005, 14, 54, 202, 10, WS_GROUP
@@ -521,7 +521,7 @@ FONT 8, "MS Shell Dlg"
 BEGIN
     ICON "", 1000, 5, 7, 21, 20
     LTEXT "يحتوي هذا القرص أو الجهاز على أكثر من نوع واحد من المحتوى.", 1001, 32, 7, 191, 20
-    LTEXT "ما الذي تريد أن يفعله VerseOS؟", 1002, 32, 31, 188, 8
+    LTEXT "ما الذي تريد أن يفعله CompuVerse؟", 1002, 32, 31, 188, 8
     CONTROL "", 1003, "SYSLISTVIEW32", WS_BORDER | WS_TABSTOP | 0x0000C04D, 32, 43, 188, 139
     DEFPUSHBUTTON "موافق", IDOK, 96, 186, 60, 14
     PUSHBUTTON "إلغاء الأمر", IDCANCEL, 160, 186, 60, 14
@@ -533,10 +533,10 @@ CAPTION "محتوى مختلط"
 FONT 8, "MS Shell Dlg"
 BEGIN
     ICON "", 1000, 5, 7, 21, 20
-    LTEXT "يمكن لـ VerseOS تنفيذ نفس الإجراء في كل مرة تُدرج فيها قرصًا أو توصل جهازًا يحتوي على هذا النوع من الملفات:", 1001, 30, 7, 193, 20
+    LTEXT "يمكن لـ CompuVerse تنفيذ نفس الإجراء في كل مرة تُدرج فيها قرصًا أو توصل جهازًا يحتوي على هذا النوع من الملفات:", 1001, 30, 7, 193, 20
     ICON "", 1005, 32, 27, 11, 10, SS_REALSIZECONTROL
     EDITTEXT 1006, 49, 28, 177, 14, ES_AUTOHSCROLL | ES_READONLY | NOT WS_BORDER | NOT WS_TABSTOP
-    LTEXT "ما الذي تريد أن يفعله VerseOS؟", 1002, 32, 41, 190, 8
+    LTEXT "ما الذي تريد أن يفعله CompuVerse؟", 1002, 32, 41, 190, 8
     CONTROL "", 1003, "SYSLISTVIEW32", WS_BORDER | WS_TABSTOP | 0x0000C04D, 32, 55, 188, 112
     AUTOCHECKBOX "تنفيذ الإجراء المحدد دائمًا.", 1004, 32, 171, 190, 10
     DEFPUSHBUTTON "موافق", IDOK, 96, 185, 60, 14
@@ -549,8 +549,8 @@ CAPTION "التشغيل التلقائي"
 FONT 8, "MS Shell Dlg"
 BEGIN
     ICON "", 1000, 5, 7, 21, 20
-    LTEXT "يمكن لـ VerseOS تنفيذ نفس الإجراء في كل مرة توصل فيها هذا الجهاز.", 1001, 32, 7, 190, 22
-    LTEXT "&ما الذي تريد أن يفعله VerseOS؟", 1002, 32, 31, 190, 8
+    LTEXT "يمكن لـ CompuVerse تنفيذ نفس الإجراء في كل مرة توصل فيها هذا الجهاز.", 1001, 32, 7, 190, 22
+    LTEXT "&ما الذي تريد أن يفعله CompuVerse؟", 1002, 32, 31, 190, 8
     CONTROL "", 1003, "SYSLISTVIEW32", WS_BORDER | WS_TABSTOP | 0x0000C04D, 32, 43, 187, 96
     AUTOCHECKBOX "&تنفيذ الإجراء المحدد دائمًا", 1004, 32, 143, 190, 8
     DEFPUSHBUTTON "موافق", IDOK, 94, 160, 60, 14
@@ -830,7 +830,7 @@ BEGIN
 
     /* Warning format system drive dialog strings */
     IDS_NO_FORMAT_TITLE "لا يمكن تهيئة وحدة التخزين هذه"
-    IDS_NO_FORMAT "لا يمكن تهيئة وحدة التخزين هذه! فهي تحتوي على ملفات نظام مهمة لتشغيل VerseOS."
+    IDS_NO_FORMAT "لا يمكن تهيئة وحدة التخزين هذه! فهي تحتوي على ملفات نظام مهمة لتشغيل CompuVerse."
 
     /* Run File dialog */
     IDS_RUNDLG_ERROR "تعذّر عرض مربع الحوار تشغيل ملف (خطأ داخلي)"
@@ -920,8 +920,8 @@ BEGIN
 
     /* Friendly File Type Names */
     IDS_DIRECTORY "مجلد"
-    IDS_BAT_FILE "ملف دفعي لـ VerseOS"
-    IDS_CMD_FILE "برنامج نصي للأوامر لـ VerseOS"
+    IDS_BAT_FILE "ملف دفعي لـ CompuVerse"
+    IDS_CMD_FILE "برنامج نصي للأوامر لـ CompuVerse"
     IDS_COM_FILE "تطبيق DOS"
     IDS_CPL_FILE "عنصر لوحة التحكم"
     IDS_CUR_FILE "مؤشر"
@@ -969,7 +969,7 @@ BEGIN
     IDS_COPY_OF "نسخة من"
     IDS_COPY_NAME "%s - Copy"
 
-    IDS_SHLEXEC_NOASSOC "لا يوجد برنامج VerseOS مكوّن لفتح هذا النوع من الملفات."
+    IDS_SHLEXEC_NOASSOC "لا يوجد برنامج CompuVerse مكوّن لفتح هذا النوع من الملفات."
 
     IDS_FILE_DETAILS "تفاصيل الملحق '%s'"
     IDS_FILE_DETAILSADV "الملفات ذات الملحق '%s' من النوع '%s'. لتغيير الإعدادات التي تؤثر على كل ملفات '%s'، انقر فوق خيارات متقدمة."

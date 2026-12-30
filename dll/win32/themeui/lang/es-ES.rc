@@ -16,8 +16,8 @@ BEGIN
     IDS_PUMPKIN "Calabaza"
     IDS_RAIN "Días de lluvia"
     IDS_RWB "Rojo, Blanco y Azul"
-    IDS_CLASSIC "VerseOS clásico"
-    IDS_STANDARD "VerseOS estándar"
+    IDS_CLASSIC "CompuVerse clásico"
+    IDS_STANDARD "CompuVerse estándar"
     IDS_ROSE "Rosa"
     IDS_SAND "Arenisca" //Desert
     IDS_SLATE "Pizarra"

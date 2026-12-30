@@ -269,10 +269,10 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_PROGRESS_INFO_START "VerseOS sta avviando il seguente servizio"
-    IDS_PROGRESS_INFO_STOP "VerseOS sta fermando il seguente servizio"
-    IDS_PROGRESS_INFO_PAUSE "VerseOS sta cercando di sospendere il seguente servizio"
-    IDS_PROGRESS_INFO_RESUME "VerseOS sta cercando di ripristinare il seguente servizio"
+    IDS_PROGRESS_INFO_START "CompuVerse sta avviando il seguente servizio"
+    IDS_PROGRESS_INFO_STOP "CompuVerse sta fermando il seguente servizio"
+    IDS_PROGRESS_INFO_PAUSE "CompuVerse sta cercando di sospendere il seguente servizio"
+    IDS_PROGRESS_INFO_RESUME "CompuVerse sta cercando di ripristinare il seguente servizio"
     IDS_CREATE_SUCCESS "Servizio creato regolarmente"
     IDS_DELETE_SUCCESS "Servizio rimosso"
     IDS_CREATE_REQ "I campi marcati con un asterisco\nsono obbligatori"
@@ -307,7 +307,7 @@ BEGIN
     IDS_HINT_DETAILS " Visualizza le informazioni degli elementi."
     IDS_HINT_CUST " Personalizza la vista."
     IDS_HINT_HELP " Visualizza Aiuto."
-    IDS_HINT_ABOUT " Informazioni su VerseOS Gestione servizi."
+    IDS_HINT_ABOUT " Informazioni su CompuVerse Gestione servizi."
     IDS_HINT_SYS_RESTORE " Ripristina la dimensione normale della finestra."
     IDS_HINT_SYS_MOVE " Muova la finestra."
     IDS_HINT_SYS_SIZE " Modifica la dimensione della finestra."
@@ -319,7 +319,7 @@ END
 /* Application title */
 STRINGTABLE
 BEGIN
-    IDS_APPNAME "Gestione dei servizi di VerseOS"
+    IDS_APPNAME "Gestione dei servizi di CompuVerse"
     IDS_APPAUTHORS "Copyright (C) 2005-2007 by Ged Murphy (gedmurphy@reactos.org)"
 END
 

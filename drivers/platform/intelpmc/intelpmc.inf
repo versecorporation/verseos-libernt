@@ -35,6 +35,6 @@ ServiceBinary = %12%\intelpmc.sys
 LoadOrderGroup = Extended Base
 
 [Strings]
-LiberNT = "VerseOS Project"
+LiberNT = "CompuVerse Project"
 IntelPmc.DeviceDesc = "Intel Power Management Controller"
-IntelPmc.ServiceDesc = "VerseOS Intel Power Management Controller Driver"
+IntelPmc.ServiceDesc = "CompuVerse Intel Power Management Controller Driver"

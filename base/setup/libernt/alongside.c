@@ -309,7 +309,7 @@ PlanPreparedInstall(
     pSetupData->bPrepared = TRUE;
     InstallPartition = Prepared;
     TypeState.Planned = TRUE;
-    DPRINT1("LiberNT is installed in the partition prepared from Windows on %S\n", Prepared->Volume->Info.DeviceName);
+    DPRINT1("CompuVerse is installed in the partition prepared from Windows on %S\n", Prepared->Volume->Info.DeviceName);
     return TRUE;
 }
 

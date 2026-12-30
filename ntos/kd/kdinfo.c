@@ -410,7 +410,7 @@ KdpInfoBuildSystem(VOID)
     ULONG Length = 0;
 
     KdpInfoAppend(KdpInfoText, sizeof(KdpInfoText), &Length,
-                  "os=LiberNT %s\nbuild=%s\nrevision=%s\nnt=%lu.%lu.%lu\narchitecture=%u\n"
+                  "os=CompuVerse %s\nbuild=%s\nrevision=%s\nnt=%lu.%lu.%lu\narchitecture=%u\n"
                   "processors=%lu\nmemory_mb=%lu\nuptime=%lu\n",
                   KERNEL_VERSION_STR, NtBuildLab, KERNEL_VERSION_COMMIT_HASH,
                   SharedUserData->NtMajorVersion, SharedUserData->NtMinorVersion, NtBuildNumber & 0xFFFF,

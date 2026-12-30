@@ -344,7 +344,7 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_PARSE_ADDR_ERR_TITLE "VerseOS Intéző"
+    IDS_PARSE_ADDR_ERR_TITLE "CompuVerse Intéző"
     IDS_PARSE_ADDR_ERR_TEXT "A LiberNT Intéző nem találja a következőt: '%1'. Ellenőrizze az elgépeléseket és próbálja újra."
 END
 

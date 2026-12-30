@@ -41,7 +41,7 @@ LoadOrderGroup = Extended Base
 
 [Strings]
 ; Non-localizable
-LiberNT = "VerseOS Project"
+LiberNT = "CompuVerse Project"
 
 ; Localizable
 GenericMfg = "(Standard system devices)"

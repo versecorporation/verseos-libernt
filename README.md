@@ -1,7 +1,7 @@
 > **English** | [中文](translations/zh-CN/README.md) | [Français](translations/fr-FR/README.md) | [Español](translations/es-ES/README.md) | [日本語](translations/ja-JP/README.md) | [العربية](translations/ar-MA/README.md) | [Українська](translations/uk-UA/README.md)
 
 <p align="center">
-  <img src="media/graphics/branding/libernt-banner.png" width="480" alt="LiberNT">
+  <img src="media/graphics/branding/libernt-banner.png" width="480" alt="CompuVerse">
 </p>
 
 > [!IMPORTANT]
@@ -35,14 +35,14 @@
 
 <p align="center">
   <a href="https://github.com/sponsors/ahmedarif193">
-    <img src="https://img.shields.io/badge/Sponsor-LiberNT-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor LiberNT">
+    <img src="https://img.shields.io/badge/Sponsor-LiberNT-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor CompuVerse">
   </a>
 </p>
 
 ---
 
 <p align="center">
-  <img width="1000" alt="The LiberNT desktop on arm64" src="media/graphics/screenshots/libernt-desktop-arm64.png">
+  <img width="1000" alt="The CompuVerse desktop on arm64" src="media/graphics/screenshots/libernt-desktop-arm64.png">
 </p>
 
 <p align="center"><sub>The LiberNT desktop on arm64, from build nt10.0-043-2555 in QEMU</sub></p>

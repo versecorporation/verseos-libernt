@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-PROJECT:     LiberNT Common Dialogs
+PROJECT:     CompuVerse Common Dialogs
 LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 PURPOSE:     Render the expand and collapse chevron icons from the Fluent glyphs
-COPYRIGHT:   Copyright 2026 LiberNT
+COPYRIGHT:   Copyright 2026 CompuVerse
 """
 
 import math

@@ -108,7 +108,7 @@ ServiceBinary = %12%\hdaudbus.sys
 LoadOrderGroup = Extended Base
 
 [Strings]
-LiberNT = "VerseOS"
-Disk = "VerseOS Installation Media"
+LiberNT = "CompuVerse"
+Disk = "CompuVerse Installation Media"
 HdAudio.DeviceDesc = "High Definition Audio Controller"
 HdAudBus.ServiceDesc = "High Definition Audio Bus Driver"

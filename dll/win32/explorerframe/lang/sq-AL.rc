@@ -91,7 +91,7 @@ BEGIN
     END
     POPUP "&Ndihmë", FCIDM_MENU_HELP
     BEGIN
-        MENUITEM "&Rreth VerseOS", IDM_HELP_ABOUT
+        MENUITEM "&Rreth CompuVerse", IDM_HELP_ABOUT
     END
 END
 
@@ -345,7 +345,7 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_PARSE_ADDR_ERR_TITLE "VerseOS Explorer"
+    IDS_PARSE_ADDR_ERR_TITLE "CompuVerse Explorer"
     IDS_PARSE_ADDR_ERR_TEXT "LiberNT Explorer cannot find '%1'. Check the spelling and try again."
 END
 

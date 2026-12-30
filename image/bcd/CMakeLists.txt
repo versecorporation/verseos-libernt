@@ -45,9 +45,9 @@ set(BCD_OS_ENTRY "{${BOOTLOADER_ID_NAMESPACE}}")
 set(BCD_DEFAULT_ENTRY "${BCD_OS_ENTRY}")
 set(BCD_DISPLAY_ORDER "\"${BCD_OS_ENTRY}\"")
 set(BCD_HTTP_ENTRY "")
-string(UUID BOOTLOADER_DISK_ID NAMESPACE ${BOOTLOADER_ID_NAMESPACE} NAME "LiberNT disk" TYPE SHA1)
-string(UUID BOOTLOADER_ESP_ID NAMESPACE ${BOOTLOADER_ID_NAMESPACE} NAME "LiberNT EFI system partition" TYPE SHA1)
-string(UUID BOOTLOADER_SYSTEM_ID NAMESPACE ${BOOTLOADER_ID_NAMESPACE} NAME "LiberNT system partition" TYPE SHA1)
+string(UUID BOOTLOADER_DISK_ID NAMESPACE ${BOOTLOADER_ID_NAMESPACE} NAME "CompuVerse disk" TYPE SHA1)
+string(UUID BOOTLOADER_ESP_ID NAMESPACE ${BOOTLOADER_ID_NAMESPACE} NAME "CompuVerse EFI system partition" TYPE SHA1)
+string(UUID BOOTLOADER_SYSTEM_ID NAMESPACE ${BOOTLOADER_ID_NAMESPACE} NAME "CompuVerse system partition" TYPE SHA1)
 
 function(bootloader_guid_bytes _out _guid)
     string(REPLACE "-" "" _hex "${_guid}")
@@ -83,7 +83,7 @@ endfunction()
 function(bootloader_bcd_store _directory)
     set(BCD_SCREEN_ENTRY "")
     if(BOOTLOADER_SCREEN_LOG_ENTRY AND NOT BCD_WINPE_ELEMENT)
-        string(UUID _screen_id NAMESPACE ${BOOTLOADER_ID_NAMESPACE} NAME "LiberNT screen boot log" TYPE SHA1)
+        string(UUID _screen_id NAMESPACE ${BOOTLOADER_ID_NAMESPACE} NAME "CompuVerse screen boot log" TYPE SHA1)
         set(_screen_id "{${_screen_id}}")
         string(APPEND BCD_DISPLAY_ORDER ",\"${_screen_id}\"")
         set(_object "BCD,\"BCD00000000\\Objects\\${_screen_id}")
@@ -91,7 +91,7 @@ function(bootloader_bcd_store _directory)
 ${_object}\\Description\",\"Type\",0x00010001,0x10200003
 ${_object}\\Elements\\11000001\",\"Element\",0x1,${BCD_LOADER_DEVICE}
 ${_object}\\Elements\\12000002\",\"Element\",,\"${BCD_LOADER_PATH}\"
-${_object}\\Elements\\12000004\",\"Element\",,\"LiberNT (screen boot log)\"
+${_object}\\Elements\\12000004\",\"Element\",,\"CompuVerse (screen boot log)\"
 ${_object}\\Elements\\12000005\",\"Element\",,\"en-US\"
 ${_object}\\Elements\\16000009\",\"Element\",0x1,00
 ${_object}\\Elements\\16000060\",\"Element\",0x1,01
@@ -267,7 +267,7 @@ function(bootloader_media _target _directory _image)
             -P ${CMAKE_CURRENT_SOURCE_DIR}/medialist.cmake
         COMMAND native-mkisofs -quiet -o ${_image}
             -iso-level 4 -relaxed-filenames
-            -publisher "LiberNT Project" -preparer "LiberNT Project" -volid LiberNT -volset LiberNT
+            -publisher "CompuVerse Project" -preparer "CompuVerse Project" -volid LiberNT -volset LiberNT
             ${_bios_boot_options}
             -eltorito-platform efi -eltorito-boot efi/efisys.bin -no-emul-boot
             -hide boot.catalog
@@ -321,7 +321,7 @@ function(bootloader_http_boot_entry _options)
     endif()
 
     if(BOOTLOADER_HTTP_BOOT AND BOOTLOADER_HTTP_BOOT_URL AND NOT BOOTLOADER_HTTP_SYNC)
-        string(UUID _http_entry NAMESPACE ${BOOTLOADER_ID_NAMESPACE} NAME "LiberNT HTTP boot" TYPE SHA1)
+        string(UUID _http_entry NAMESPACE ${BOOTLOADER_ID_NAMESPACE} NAME "CompuVerse HTTP boot" TYPE SHA1)
         set(_http_entry "{${_http_entry}}")
         bootloader_ramdisk_device(_http_device "")
         set(_http_options "RDRAMSIZE=${BOOTLOADER_MEDIA_RAMDISK_EXTRA} HTTPBOOTURL=${BOOTLOADER_HTTP_BOOT_URL}")
@@ -402,7 +402,7 @@ if(_standard_signature)
     bootloader_http_boot_entry("${BCD_LOAD_OPTIONS}")
 
     if(BOOTLOADER_HTTP_IMAGE_URL AND NOT BOOTLOADER_HTTP_SYNC)
-        string(UUID _image_entry NAMESPACE ${BOOTLOADER_ID_NAMESPACE} NAME "LiberNT HTTP disk image" TYPE SHA1)
+        string(UUID _image_entry NAMESPACE ${BOOTLOADER_ID_NAMESPACE} NAME "CompuVerse HTTP disk image" TYPE SHA1)
         set(_image_entry "{${_image_entry}}")
         string(LENGTH "${_zero},${_zero}," _image_parent_offset)
         string(SUBSTRING "${BCD_OS_DEVICE}" ${_image_parent_offset} -1 _image_parent)
@@ -417,7 +417,7 @@ if(_standard_signature)
 ${_object}\\Description\",\"Type\",0x00010001,0x10200003
 ${_object}\\Elements\\11000001\",\"Element\",0x1,${BCD_BOOT_DEVICE}
 ${_object}\\Elements\\12000002\",\"Element\",,\"\\EFI\\LiberNT\\Boot\\${BOOTLOADER_OS_LOADER}\"
-${_object}\\Elements\\12000004\",\"Element\",,\"LiberNT (HTTP disk image)\"
+${_object}\\Elements\\12000004\",\"Element\",,\"CompuVerse (HTTP disk image)\"
 ${_object}\\Elements\\12000005\",\"Element\",,\"en-US\"
 ${_object}\\Elements\\14000006\",\"Element\",0x10000,\"{6efb52bf-1766-41db-a6b3-0ee5eff72bd7}\"
 ${_object}\\Elements\\16000009\",\"Element\",0x1,00

@@ -136,19 +136,11 @@ set(dir_startmenu_systemtools   "${dir_startmenu_accessories}/System Tools")
 set(dir_quicklaunch             "reactos/system32/config/systemprofile/AppData/Roaming/Microsoft/Internet Explorer/Quick Launch")
 
 cmdenvvar(envvar_systemdrive "SystemDrive" TRUE)
-cmdenvvar(envvar_archdir     "PROCESSOR_ARCHITECTURE:x86=I386" TRUE)
-add_livecd_shortcut("Install VerseOS"
-    "shell:system\\cmd.exe"
-    CMDLINE_ARGS "/D /E:ON /C \"start ${envvar_systemdrive}\\${envvar_archdir}\\libernt.exe\""
-    ICON "${envvar_systemdrive}\\${ARCH}\\libernt.exe"
-    MINIMIZE
-    DESTINATION "${dir_allusers_desktop}")
-add_livecd_shortcut("Finish Setup"
-    "shell:system\\oobe\\oobe.exe" ICON_INDEX 0
-    DESTINATION "${dir_startmenu_programs}"
-    FOR preinstall)
+# CompuVerse Recovery CD: this disc is a tools disc. It carries no setup program and no
+# shortcut that offers to install anything, so the shortcut generation that used to point at
+# libernt.exe is gone, together with the cursor set that came with the previous branding.
 
-# VerseOS pointer scheme: jepriCreations' Windows 11 Cursors Concept, both themes.
+# CompuVerse pointer scheme: jepriCreations' Windows 11 Cursors Concept, both themes.
 # The artwork is committed under media/cursors with the author's terms in its README;
 # the licence allows sharing the pack with credit. The files are installed as
 # <theme>-<role>.<ext> so both themes can live in one directory.
@@ -172,7 +164,7 @@ add_livecd_shortcut("Read Me"
     "shell:windows\\readme.txt"
     ICON "${envvar_systemroot}\\system32\\shell32.dll" ICON_INDEX -152
     DESTINATION "${dir_allusers_desktop}")
-add_livecd_shortcut("LiberNT Explorer"
+add_livecd_shortcut("CompuVerse Explorer"
     "shell:windows\\explorer.exe" ICON_INDEX 1
     WORKDIR "${envvar_homedrive}${envvar_homepath}"
     DESTINATION "${dir_startmenu_programs}" "${dir_quicklaunch}")
@@ -230,7 +222,7 @@ add_livecd_shortcut("Task Manager"
 add_livecd_shortcut("LntGet"
     "shell:system\\lntget.exe" ICON_INDEX 0 CMDLINE_ARGS "gui"
     DESTINATION "${dir_startmenu_programs}" "${dir_quicklaunch}")
-add_livecd_shortcut("VerseOS Driver Installer"
+add_livecd_shortcut("CompuVerse Driver Installer"
     "shell:system\\lntdrv.exe" ICON_INDEX 0
     DESTINATION "${dir_startmenu_systemtools}")
 add_livecd_shortcut("Optional Components"

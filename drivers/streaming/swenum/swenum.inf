@@ -53,8 +53,8 @@ ServiceBinary = %12%\swenum.sys
 LoadOrderGroup = Extended Base
 
 [Strings]
-LiberNT = "VerseOS"
+LiberNT = "CompuVerse"
 Generic = "(Standard system devices)"
-Disk = "VerseOS Installation Media"
+Disk = "CompuVerse Installation Media"
 Swenum.DeviceDesc = "Plug and Play Software Device Enumerator"
 Swenum.ServiceDesc = "Software Bus Driver"

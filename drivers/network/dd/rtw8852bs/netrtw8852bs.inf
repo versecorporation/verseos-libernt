@@ -74,7 +74,7 @@ HKR, , TypesSupported,   0x00010001, 7
 rtw8852bs.sys = 1
 
 [Strings]
-LiberNT         = "VerseOS Team"
+LiberNT         = "CompuVerse Team"
 rtw.DeviceDesc  = "Realtek RTL8852BS 802.11ax SDIO WiFi Adapter"
-rtw.ServiceDesc = "VerseOS Realtek RTL8852BS SDIO WiFi Driver"
-DiskName        = "VerseOS Realtek RTL8852BS SDIO WiFi Driver Installation Disk"
+rtw.ServiceDesc = "CompuVerse Realtek RTL8852BS SDIO WiFi Driver"
+DiskName        = "CompuVerse Realtek RTL8852BS SDIO WiFi Driver Installation Disk"

@@ -601,7 +601,7 @@ BEGIN
     IDS_FILTER_OPEN "Pictures|*.lpaint;*.psd;*.png;*.jpg;*.jpeg;*.jpe;*.jfif;*.bmp;*.dib;*.gif;*.tif;*.tiff;*.ico;*.emf;*.wmf|All files|*.*|"
     IDS_FILTER_SAVE "Paint file with layers (*.lpaint)|*.lpaint|PNG (*.png)|*.png|JPEG (*.jpg)|*.jpg|BMP (*.bmp)|*.bmp|GIF (*.gif)|*.gif|TIFF (*.tif)|*.tif|Photoshop (*.psd)|*.psd|"
     IDS_FILTER_EXPORT "PNG (*.png)|*.png|JPEG (*.jpg)|*.jpg|BMP (*.bmp)|*.bmp|GIF (*.gif)|*.gif|TIFF (*.tif)|*.tif|Photoshop (*.psd)|*.psd|"
-    IDS_ABOUT "Paint for VerseOS"
+    IDS_ABOUT "Paint for CompuVerse"
     IDS_REPLACE """%s"" already exists. Do you want to replace it?"
     IDS_TOOL_ELLIPSE "Ellipse select (M)"
     IDS_TOOL_POLYGON "Polygon select (L)"

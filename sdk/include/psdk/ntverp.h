@@ -163,9 +163,9 @@
 // Company and Trademarks
 //
 #define VER_COMPANYNAME_STR                 \
-    "VerseOS Project"
+    "CompuVerse Project"
 #define VER_PRODUCTNAME_STR                 \
-    "VerseOS Operating System"
+    "CompuVerse Operating System"
 #define VER_LEGALTRADEMARKS_STR             \
     "ReactOS is a registered trademark of ReactOS Deutschland e.V."
 

@@ -16,8 +16,8 @@ BEGIN
     IDS_PUMPKIN "Giallo cromo scuro"
     IDS_RAIN "Grigio antracite"
     IDS_RWB "Red, White, and Blue"
-    IDS_CLASSIC "VerseOS classico"
-    IDS_STANDARD "VerseOS Standard"
+    IDS_CLASSIC "CompuVerse classico"
+    IDS_STANDARD "CompuVerse Standard"
     IDS_ROSE "Rosa"
     IDS_SAND "Sabbia" //Desert
     IDS_SLATE "Lavagna"

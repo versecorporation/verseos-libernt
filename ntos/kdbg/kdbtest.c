@@ -53,7 +53,7 @@ static BOOLEAN KdbpTestBreakPointUsed[KDB_TEST_MAX_BREAKPOINTS];
 /* Memory the memory and breakpoint commands are pointed at */
 static UCHAR KdbpTestBytes[64];
 static UCHAR KdbpTestCopy[64];
-static WCHAR KdbpTestWide[] = L"LiberNT";
+static WCHAR KdbpTestWide[] = L"CompuVerse";
 static PVOID KdbpTestPointers[2];
 static CHAR KdbpTestScriptText[] = "echo KDBTEST-S1\n\necho KDBTEST-S2\n";
 static LIST_ENTRY KdbpTestListHead;
@@ -322,7 +322,7 @@ static
 VOID
 KdbpTestPrepareMemory(VOID)
 {
-    static const CHAR Text[] = "LiberNT";
+    static const CHAR Text[] = "CompuVerse";
     ULONG Index;
 
     for (Index = 0; Index < sizeof(KdbpTestBytes); Index++)
@@ -481,7 +481,7 @@ KdbpTestMemory(VOID)
     KdbpTestFormat(Line, "da 0x%p", &Bytes[32]);
     KdbpTestCommand(Line, "\"LiberNT\"", NULL);
     KdbpTestFormat(Line, "da 0x%p 3", &Bytes[32]);
-    KdbpTestCommand(Line, "\"Lib\"", "LiberNT");
+    KdbpTestCommand(Line, "\"Lib\"", "CompuVerse");
     KdbpTestFormat(Line, "du 0x%p", KdbpTestWide);
     KdbpTestCommand(Line, "\"LiberNT\"", NULL);
     KdbpTestFormat(Line, "dps 0x%p 1", KdbpTestPointers);
@@ -851,7 +851,7 @@ KdbpTestScripts(VOID)
                   "script ran both lines");
     KdbpTestCommand("script 1 4", "cannot be read", NULL);
 
-    KdbpTestCommand("version", "LiberNT", NULL);
+    KdbpTestCommand("version", "CompuVerse", NULL);
     KdbpTestCommand("log", "transcript", NULL);
     KdbpTestCommand("log zz", "not on, off, clear or show", NULL);
     KdbpTestCommand("kdbtest_no_such_command", "not something that can be typed", NULL);

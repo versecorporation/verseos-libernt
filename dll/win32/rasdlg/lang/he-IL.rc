@@ -67,7 +67,7 @@ BEGIN
     AUTOCHECKBOX "Allow older MS-CHAP version for &Win 95 servers", 200, 46, 162, 198, 10, BS_TOP | BS_MULTILINE
     AUTOCHECKBOX "M&icrosoft CHAP Version 2 (MS-CHAP v2)", 1492, 28, 176, 200, 10, BS_TOP | BS_MULTILINE
     CONTROL "", -1, "STATIC", SS_LEFTNOWORDWRAP | SS_SUNKEN | WS_GROUP, 28, 189, 208, 1
-    AUTOCHECKBOX "&For MS-CHAP based protocols, automatically use my VerseOS logon name and password (and domain if any)", 1549, 28, 195, 213, 24, BS_TOP | BS_MULTILINE
+    AUTOCHECKBOX "&For MS-CHAP based protocols, automatically use my CompuVerse logon name and password (and domain if any)", 1549, 28, 195, 213, 24, BS_TOP | BS_MULTILINE
     DEFPUSHBUTTON "אישור", 1, 127, 232, 60, 14
     PUSHBUTTON "ביטול", 2, 192, 232, 60, 14
 END
@@ -161,7 +161,7 @@ STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUPWINDOW | WS_VISIBLE | WS_CAPTION
 CAPTION "חיוג וניתוק אוטומטי"
 FONT 8, "MS Shell Dlg"
 BEGIN
-    LTEXT "VerseOS can automatically dial and hang up devices depending on how much information is being sent and received.", 1085, 9, 7, 253, 30
+    LTEXT "CompuVerse can automatically dial and hang up devices depending on how much information is being sent and received.", 1085, 9, 7, 253, 30
     GROUPBOX "חיוג אוטומטי", -1, 6, 38, 249, 71
     LTEXT "Dial another line when this connection meets both of the following conditions:", 1083, 16, 51, 237, 16, NOT WS_GROUP
     LTEXT "פעיל לפחות:", -1, 16, 73, 100, 8
@@ -624,7 +624,7 @@ BEGIN
     AUTORADIOBUTTON "A&dvanced (custom settings)", 1541, 14, 102, 198, 8, BS_NOTIFY
     LTEXT "&Validate my identity as follows:", 1537, 26, 29, 187, 8, NOT WS_GROUP
     COMBOBOX 1178, 26, 40, 184, 78, CBS_DROPDOWNLIST | CBS_AUTOHSCROLL | WS_VSCROLL | NOT WS_TABSTOP
-    AUTOCHECKBOX "A&utomatically use my VerseOS logon name and password (and domain if any)", 1174, 26, 58, 184, 20, BS_TOP | BS_MULTILINE
+    AUTOCHECKBOX "A&utomatically use my CompuVerse logon name and password (and domain if any)", 1174, 26, 58, 184, 20, BS_TOP | BS_MULTILINE
     AUTOCHECKBOX "Requ&ire data encryption (disconnect if none)", 1169, 26, 82, 183, 10, BS_TOP | BS_MULTILINE
     LTEXT "Using these settings requires a knowledge of security protocols.", 1539, 15, 114, 134, 20
     PUSHBUTTON "&Settings...", 1180, 151, 115, 60, 14
@@ -681,7 +681,7 @@ BEGIN
     GROUPBOX "Dialing options", 1289, 7, 2, 213, 64
     AUTOCHECKBOX "&Display progress while connecting", 1284, 16, 14, 201, 10
     AUTOCHECKBOX "&Prompt for name and password, certificate, etc.", 1554, 16, 27, 201, 10
-    AUTOCHECKBOX "Include &VerseOS logon domain", 1555, 16, 39, 201, 10
+    AUTOCHECKBOX "Include &CompuVerse logon domain", 1555, 16, 39, 201, 10
     AUTOCHECKBOX "Prompt for phone &number", 1285, 16, 52, 200, 10, BS_TOP | BS_MULTILINE
     GROUPBOX "Redialing options", 1290, 6, 72, 213, 79
     LTEXT "&Redial attempts:", 1300, 16, 87, 123, 8
@@ -879,7 +879,7 @@ STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUPWINDOW | WS_CAPTION
 CAPTION "Connect %1"
 FONT 8, "MS Shell Dlg"
 BEGIN
-    LTEXT "VerseOS was unable to connect to the network using the user name and password you provided. Please re-enter the user name and password.", 1396, 7, 6, 206, 36
+    LTEXT "CompuVerse was unable to connect to the network using the user name and password you provided. Please re-enter the user name and password.", 1396, 7, 6, 206, 36
     LTEXT "&User name:", 1399, 8, 51, 49, 8
     EDITTEXT 1394, 66, 46, 143, 14, ES_AUTOHSCROLL
     LTEXT "&Password:", 1397, 8, 70, 49, 8, NOT WS_GROUP
@@ -895,7 +895,7 @@ STYLE DS_SHELLFONT | DS_MODALFRAME | WS_POPUPWINDOW | WS_CAPTION
 CAPTION "Connect %1"
 FONT 8, "MS Shell Dlg"
 BEGIN
-    LTEXT "VerseOS was unable to connect to the network using the user name and password you provided. Please re-enter the user name and password.", 1396, 7, 6, 209, 26
+    LTEXT "CompuVerse was unable to connect to the network using the user name and password you provided. Please re-enter the user name and password.", 1396, 7, 6, 209, 26
     LTEXT "&User name:", 1399, 7, 72, 44, 8
     EDITTEXT 1394, 97, 69, 115, 14, ES_AUTOHSCROLL
     LTEXT "&Password:", 1397, 7, 90, 45, 8, NOT WS_GROUP
@@ -1272,7 +1272,7 @@ STYLE DS_SHELLFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
 CAPTION "New Connection Wizard"
 FONT 8, "MS Shell Dlg"
 BEGIN
-    LTEXT "Type the name of your service in the following text box. If you leave the text box blank, VerseOS will automatically detect and configure your service when you connect.", -1, 10, 7, 301, 25
+    LTEXT "Type the name of your service in the following text box. If you leave the text box blank, CompuVerse will automatically detect and configure your service when you connect.", -1, 10, 7, 301, 25
     LTEXT "&Service name (optional):", -1, 22, 32, 229, 8
     EDITTEXT 1593, 22, 44, 275, 14, ES_AUTOHSCROLL
 END
@@ -1297,7 +1297,7 @@ BEGIN
     AUTORADIOBUTTON "A&dvanced (custom settings)", 1541, 14, 100, 197, 8, BS_NOTIFY
     LTEXT "&Validate my identity as follows:", 1537, 26, 29, 183, 8, NOT WS_GROUP
     COMBOBOX 1178, 26, 40, 184, 78, CBS_DROPDOWNLIST | CBS_AUTOHSCROLL | WS_VSCROLL | NOT WS_TABSTOP
-    AUTOCHECKBOX "A&utomatically use my VerseOS logon name and password (and domain if any)", 1174, 26, 59, 182, 20, BS_TOP | BS_MULTILINE
+    AUTOCHECKBOX "A&utomatically use my CompuVerse logon name and password (and domain if any)", 1174, 26, 59, 182, 20, BS_TOP | BS_MULTILINE
     AUTOCHECKBOX "Requ&ire data encryption (disconnect if none)", 1169, 26, 83, 182, 10, BS_TOP | BS_MULTILINE
     LTEXT "Using these settings requires a knowledge of security protocols.", 1539, 26, 111, 136, 20
     PUSHBUTTON "&Settings...", 1180, 151, 134, 60, 14
@@ -1456,7 +1456,7 @@ BEGIN
     LTEXT "&Host name or IP address of destination (such as libernt.com or 145.52.0.1):", 1430, 7, 5, 217, 18
     EDITTEXT 1427, 7, 25, 215, 14, ES_AUTOHSCROLL
     GROUPBOX "First connect", 1431, 9, 48, 213, 78
-    LTEXT "VerseOS can first connect the public network, such as the Internet, before trying to establish this virtual connection.", 1432, 17, 63, 199, 24
+    LTEXT "CompuVerse can first connect the public network, such as the Internet, before trying to establish this virtual connection.", 1432, 17, 63, 199, 24
     AUTOCHECKBOX "&Dial another connection first:", 1428, 19, 89, 183, 10
     COMBOBOX 1429, 29, 103, 182, 87, CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | NOT WS_TABSTOP
     AUTOCHECKBOX "Sho&w icon in notification area when connected", 1120, 10, 192, 213, 13
@@ -1470,7 +1470,7 @@ BEGIN
     GROUPBOX "Dialing options", 1289, 8, 7, 214, 56
     AUTOCHECKBOX "&Display progress while connecting", 1284, 16, 17, 199, 10
     AUTOCHECKBOX "&Prompt for name and password, certificate, etc.", 1554, 16, 32, 199, 10
-    AUTOCHECKBOX "Include &VerseOS logon domain", 1555, 16, 47, 178, 10
+    AUTOCHECKBOX "Include &CompuVerse logon domain", 1555, 16, 47, 178, 10
     GROUPBOX "Redialing options", 1290, 8, 68, 214, 89
     LTEXT "&Redial attempts:", 1300, 16, 81, 121, 8
     EDITTEXT 1287, 140, 77, 70, 14, ES_AUTOHSCROLL | ES_NUMBER
@@ -1495,7 +1495,7 @@ STYLE DS_SHELLFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
 CAPTION "New Connection Wizard"
 FONT 8, "MS Shell Dlg"
 BEGIN
-    LTEXT "VerseOS can automatically dial the initial connection to the Internet or other public network, before establishing the virtual connection.", -1, 10, 6, 275, 24
+    LTEXT "CompuVerse can automatically dial the initial connection to the Internet or other public network, before establishing the virtual connection.", -1, 10, 6, 275, 24
     AUTORADIOBUTTON "&Do not dial the initial connection.", 1509, 32, 31, 271, 10, BS_TOP | BS_MULTILINE | NOT WS_TABSTOP
     AUTORADIOBUTTON "&Automatically dial this initial connection:", 1510, 32, 45, 269, 10, BS_TOP | BS_MULTILINE | NOT WS_TABSTOP
     COMBOBOX 1435, 43, 62, 253, 87, CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | NOT WS_TABSTOP
@@ -1797,7 +1797,7 @@ BEGIN
     AUTORADIOBUTTON "&Allow virtual private connections", 7053, 29, 63, 265, 10, BS_TOP | BS_MULTILINE | WS_GROUP
     AUTORADIOBUTTON "&Do not allow virtual private connections", 7054, 29, 78, 265, 10, BS_TOP | BS_MULTILINE | NOT WS_TABSTOP
     LTEXT "Do you want to allow virtual private connections to this computer?", -1, 17, 49, 275, 8
-    LTEXT " If you allow VPN connections, VerseOS will modify the Internet Connection Firewall to allow your computer to send and receive VPN packets.", -1, 10, 25, 293, 25
+    LTEXT " If you allow VPN connections, CompuVerse will modify the Internet Connection Firewall to allow your computer to send and receive VPN packets.", -1, 10, 25, 293, 25
 END
 
 7055 DIALOGEX 0, 0, 317, 143

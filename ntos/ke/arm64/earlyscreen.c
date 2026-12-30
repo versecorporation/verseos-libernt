@@ -244,7 +244,7 @@ KiArm64EarlyScreenInitialize(
     KiEarlyScreenRow = 0;
     KiEarlyScreenColumn = 0;
 
-    KiEarlyScreenPrint("LiberNT kernel started: early screen console %lux%lu stride %lu masks %08lx/%08lx/%08lx\n",
+    KiEarlyScreenPrint("CompuVerse kernel started: early screen console %lux%lu stride %lu masks %08lx/%08lx/%08lx\n",
                        KiEarlyScreenWidth, KiEarlyScreenHeight, KiEarlyScreenStride,
                        FrameBuffer->RedMask, FrameBuffer->GreenMask, FrameBuffer->BlueMask);
     KiEarlyScreenPrint("options: %s\n", LoaderBlock->LoadOptions);

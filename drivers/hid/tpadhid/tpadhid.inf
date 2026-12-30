@@ -45,7 +45,7 @@ ServiceBinary = %12%\mouclass.sys
 LoadOrderGroup = Pointer Class
 
 [Strings]
-LiberNT = "VerseOS Project"
+LiberNT = "CompuVerse Project"
 StdMfg = "(Standard mice)"
 TpadHid.DeviceDesc = "HID Precision Touchpad"
-TpadHid.ServiceDesc = "VerseOS HID Precision Touchpad Driver"
+TpadHid.ServiceDesc = "CompuVerse HID Precision Touchpad Driver"

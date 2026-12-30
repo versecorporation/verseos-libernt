@@ -38,9 +38,9 @@ ServiceBinary = %12%\acpiplat.sys
 LoadOrderGroup = Extended Base
 
 [Strings]
-LiberNT = "VerseOS Project"
+LiberNT = "CompuVerse Project"
 PowerResource.DeviceDesc = "ACPI Power Resource"
 PowerButton.DeviceDesc = "ACPI Power Button"
 SleepButton.DeviceDesc = "ACPI Sleep Button"
 PlatformResource.DeviceDesc = "ACPI Motherboard Resource"
-AcpiPlat.ServiceDesc = "VerseOS ACPI Platform Device Driver"
+AcpiPlat.ServiceDesc = "CompuVerse ACPI Platform Device Driver"

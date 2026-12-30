@@ -71,10 +71,10 @@ if(WIM)
                 file(CREATE_LINK "${_source}" "${_destination}" COPY_ON_ERROR)
             endif()
         endforeach()
-        set(_install_image "--add-image=LiberNT Installation=${INSTALL_STAGE}")
+        set(_install_image "--add-image=CompuVerse Installation=${INSTALL_STAGE}")
     endif()
     execute_process(
-        COMMAND "${WIMAGE}" capture "${STAGE}" "${WIM}" "LiberNT" --compress=xpress --boot --threads=${_threads} ${_install_image}
+        COMMAND "${WIMAGE}" capture "${STAGE}" "${WIM}" "CompuVerse" --compress=xpress --boot --threads=${_threads} ${_install_image}
         RESULT_VARIABLE _result
         OUTPUT_VARIABLE _log
         ERROR_VARIABLE _log)

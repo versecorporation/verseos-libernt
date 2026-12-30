@@ -20,7 +20,7 @@
 #ifndef BI_BITFIELDS
 #define BI_BITFIELDS 3
 #endif
-/* VerseOS: the boot artwork is a full screen splash, not a small wordmark, so it is drawn
+/* CompuVerse: the boot artwork is a full screen splash, not a small wordmark, so it is drawn
    at its own size, from the top of the screen, and allowed to reach the edges. */
 #define INBV_WORDMARK_SCALE_NUM     1
 #define INBV_WORDMARK_SCALE_DEN     1
@@ -42,7 +42,7 @@
 #define INBV_LOGO_BAR_LENGTH        7000
 #define INBV_LOGO_LOOP_CYCLE_MS     2500
 #define INBV_LOGO_MAX_RECTS         8
-/* VerseOS: the boot progress shape used to draw in bright white over the wordmark. The artwork
+/* CompuVerse: the boot progress shape used to draw in bright white over the wordmark. The artwork
    is now a full screen splash, so it draws in the splash background colour and stays invisible
    instead of landing on top of the mark as a bright blob. */
 #define INBV_LOGO_RED               0x03
@@ -110,7 +110,7 @@ static KEVENT  g_LogoStop;
 static KEVENT  g_LogoDone;
 static BOOLEAN g_LogoReady = FALSE;
 
-/* VerseOS: the boot artwork is a full screen splash, not a small mark over a black screen.
+/* CompuVerse: the boot artwork is a full screen splash, not a small mark over a black screen.
    Where it fills the screen there is nothing to animate and nothing to write underneath it,
    so the progress shape and the status band stay off the artwork altogether. */
 static BOOLEAN g_SplashFullScreen = FALSE;
@@ -1399,7 +1399,7 @@ InbvGopHandleBootBitmap(VOID)
 
     if (!WordmarkDrawn)
     {
-        static const CHAR LoadingMsg[] = "LiberNT";
+        static const CHAR LoadingMsg[] = "CompuVerse";
         ULONG CharW;
         ULONG msgPx;
         ULONG x;

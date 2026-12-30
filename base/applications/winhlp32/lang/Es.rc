@@ -75,7 +75,7 @@ END
 
 STRINGTABLE
 {
-STID_WINE_HELP,        "Ayuda de VerseOS"
+STID_WINE_HELP,        "Ayuda de CompuVerse"
 STID_WHERROR,          "ERROR"
 STID_WARNING,          "ADVERTENCIA"
 STID_INFO,             "Información"

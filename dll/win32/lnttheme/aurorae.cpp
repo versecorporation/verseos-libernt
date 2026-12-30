@@ -107,15 +107,15 @@ OpenAurorae(const std::wstring &Name)
         std::string Value;
         Color Tint;
 
-        Result->Glass = Rc.Lookup("LiberNT:Glass", "blur", Value);
-        Result->GlassBlur = Rc.Number("LiberNT:Glass", "blur", Result->Glass ? 0 : AURORAE_DEFAULT_BLUR);
-        Result->GlassSaturation = Rc.Number("LiberNT:Glass", "saturation", 1.0);
-        Result->GlassTinted = Rc.ColorValue("LiberNT:Glass", "tint", Tint);
+        Result->Glass = Rc.Lookup("CompuVerse:Glass", "blur", Value);
+        Result->GlassBlur = Rc.Number("CompuVerse:Glass", "blur", Result->Glass ? 0 : AURORAE_DEFAULT_BLUR);
+        Result->GlassSaturation = Rc.Number("CompuVerse:Glass", "saturation", 1.0);
+        Result->GlassTinted = Rc.ColorValue("CompuVerse:Glass", "tint", Tint);
         Result->GlassTint = Result->GlassTinted ? ToColorRef(Tint) : 0;
-        Result->GlassOpacity = Rc.Number("LiberNT:Glass", "opacity", -1.0);
+        Result->GlassOpacity = Rc.Number("CompuVerse:Glass", "opacity", -1.0);
     }
-    Result->ChromeBarHeight = Rc.Number("LiberNT:ChromeBar", "BarHeight", 0);
-    Result->ChromeButtonHeight = Rc.Number("LiberNT:ChromeBar", "ButtonHeight", 0);
+    Result->ChromeBarHeight = Rc.Number("CompuVerse:ChromeBar", "BarHeight", 0);
+    Result->ChromeButtonHeight = Rc.Number("CompuVerse:ChromeBar", "ButtonHeight", 0);
     return Result.release();
 }
 

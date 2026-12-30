@@ -804,7 +804,7 @@ add_custom_command(
         ${_preinstall_system_partition_sectors}
         ${_preinstall_system_partition_start}
         ${_preinstall_ntfs_sectors_per_cluster}
-        LiberNT
+        CompuVerse
     COMMAND native-ntfsimg
         --short-names
         --addfiles
@@ -863,7 +863,7 @@ add_custom_target(liberntramimg
         -DHIDDEN_SECTORS=${_preinstall_system_partition_start}
         -DSECTORS_PER_CLUSTER=${_preinstall_ntfs_sectors_per_cluster}
         -DFREE_MB=${LIBERNT_RAM_IMAGE_FREE_MB}
-        -DLABEL=LiberNT
+        -DLABEL=CompuVerse
         -P ${REACTOS_SOURCE_DIR}/sdk/cmake/format_ram_partition.cmake
     COMMAND native-ntfsimg
         --short-names
@@ -994,7 +994,7 @@ add_custom_command(
         ${_preinstall_vhd_partition_sectors}
         ${_preinstall_system_partition_start}
         ${_preinstall_ntfs_sectors_per_cluster}
-        LiberNT
+        CompuVerse
     COMMAND native-ntfsimg
         --short-names
         --addfiles

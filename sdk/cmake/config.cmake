@@ -286,14 +286,14 @@ cmake_dependent_option(ENABLE_FFMPEG
                        "Build the H.264 and AAC Media Foundation decoders against the LGPL FFmpeg payload" ON
                        "ARCH STREQUAL i386 OR ARCH STREQUAL amd64 OR ARCH STREQUAL arm64;CMAKE_C_COMPILER_ID STREQUAL Clang;NOT MSVC" OFF)
 cmake_dependent_option(FFMPEG_FROM_SOURCE
-                       "Build the LGPL FFmpeg libraries from the ffmpeg feed instead of using the LiberNT release payload." OFF
+                       "Build the LGPL FFmpeg libraries from the ffmpeg feed instead of using the CompuVerse release payload." OFF
                        "ENABLE_FFMPEG" OFF)
 
 cmake_dependent_option(ENABLE_RDPSERVER
                        "Build the Remote Desktop server with OpenSSL and FreeRDP" OFF
                        "ARCH STREQUAL i386 OR ARCH STREQUAL amd64 OR ARCH STREQUAL arm64;NOT MSVC" OFF)
 cmake_dependent_option(RDPSERVER_FROM_SOURCE
-                       "Build OpenSSL and FreeRDP from the openssl and freerdp feeds instead of using the LiberNT release payload." OFF
+                       "Build OpenSSL and FreeRDP from the openssl and freerdp feeds instead of using the CompuVerse release payload." OFF
                        "ENABLE_RDPSERVER" OFF)
 
 # TODO: build WinUI 3; its compositor, input and messaging libraries have no LiberNT version
@@ -400,7 +400,7 @@ set(USE_DUMMY_PSEH FALSE CACHE BOOL
 set(REACTOS_TARGET_NT "0xA00" CACHE STRING
 "Target NT version (0xA00 or later)")
 if(REACTOS_TARGET_NT LESS 0xA00)
-    message(FATAL_ERROR "LiberNT requires NT 10 or later")
+    message(FATAL_ERROR "CompuVerse requires NT 10 or later")
 endif()
 
 set(REACTOS_WDDM_LEVEL "3.2" CACHE STRING

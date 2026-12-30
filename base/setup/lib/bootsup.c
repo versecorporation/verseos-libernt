@@ -234,7 +234,7 @@ InstallMbrBootCodeToDisk(
 #define EFI_LOAD_OPTION_MAX             4096
 #define EFI_BOOT_ORDER_MAX              512
 #define EFI_BOOT_OPTION_SEARCH_MAX      0x1000
-#define EFI_BOOT_MANAGER_DESCRIPTION    L"VerseOS Boot Manager"
+#define EFI_BOOT_MANAGER_DESCRIPTION    L"CompuVerse Boot Manager"
 #define EFI_WINDOWS_BOOT_MANAGER_FILE   L"\\EFI\\Microsoft\\Boot\\bootmgfw.efi"
 #define EFI_HOST_SETUP_DIRECTORY        L"EFI\\LiberNT\\Setup"
 #define EFI_HOST_SETUP_MANAGER_FILE     L"\\EFI\\LiberNT\\Setup\\bootmgfw.efi"

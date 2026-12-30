@@ -35,6 +35,6 @@ ServiceBinary = %12%\acpitime.sys
 LoadOrderGroup = Extended Base
 
 [Strings]
-LiberNT = "VerseOS Project"
+LiberNT = "CompuVerse Project"
 AcpiTime.DeviceDesc = "ACPI Wake Alarm"
-AcpiTime.ServiceDesc = "VerseOS ACPI Time and Alarm Driver"
+AcpiTime.ServiceDesc = "CompuVerse ACPI Time and Alarm Driver"

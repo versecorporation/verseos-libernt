@@ -1271,7 +1271,7 @@ WINE_DEFAULT_DEBUG_CHANNEL(shell);
 
 const char * const SHELL_Authors[] =
 {
-    "Copyright 2026 VerseOS Team",
+    "Copyright 2026 CompuVerse Team",
     "Copyright 1993-"COPYRIGHT_YEAR" WINE team",
     "Copyright 1998-"COPYRIGHT_YEAR" ReactOS Team",
 #ifdef ENABLE_FEX_ARM64EC
@@ -2362,7 +2362,7 @@ static INT_PTR CALLBACK AboutDlgProc( HWND hWnd, UINT msg, WPARAM wParam, LPARAM
 {
 #ifdef __LIBERNT__
 
-    static const WCHAR szLogoCopyright[] = L"\u00A9 2026 LiberNT Team & Contributors";
+    static const WCHAR szLogoCopyright[] = L"\u00A9 2026 CompuVerse Team & Contributors";
     static HWND    hWndAuthors;
 
     switch (msg)

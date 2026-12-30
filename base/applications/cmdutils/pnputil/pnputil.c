@@ -272,7 +272,7 @@ GetDriverKeyString(
 static VOID
 PrintHeader(VOID)
 {
-    ConPuts(StdOut, L"LiberNT PnP Utility\n\n");
+    ConPuts(StdOut, L"CompuVerse PnP Utility\n\n");
 }
 
 static BOOL

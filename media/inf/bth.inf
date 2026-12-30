@@ -87,7 +87,7 @@ AddService = , 0x00000002
 
 [Strings]
 ; Non-localizable
-ReactOS = "VerseOS Project"
+ReactOS = "CompuVerse Project"
 
 ; Localizable
 BTUSB.DeviceDesc="Generic USB Bluetooth Radio"
@@ -104,7 +104,7 @@ BluetoothClassName="Bluetooth Radios"
 [Strings.0404]
 BTUSB.DeviceDesc="標準 USB 藍牙無線電"
 BluetoothClassName="藍牙無線電"
-ReactOS = "VerseOS 專案"
+ReactOS = "CompuVerse 專案"
 BthMini.DeviceDesc = "一般藍牙無線電"
 BthAuth.DeviceDesc = "藍牙配對要求"
 BthLeDevice.DeviceDesc = "藍牙 LE 裝置"
@@ -144,7 +144,7 @@ BluetoothClassName="Bluetooth Radyoları"
 
 [Strings.0804]
 BTUSB.DeviceDesc="通用 USB 蓝牙无线电"
-ReactOS = "VerseOS 项目"
+ReactOS = "CompuVerse 项目"
 BthMini.DeviceDesc = "通用蓝牙无线电"
 BthAuth.DeviceDesc = "蓝牙配对请求"
 BthLeDevice.DeviceDesc = "蓝牙 LE 设备"

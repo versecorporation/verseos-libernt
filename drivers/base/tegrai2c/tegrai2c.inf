@@ -43,7 +43,7 @@ LoadOrderGroup=Extended Base
 tegrai2c.sys=1
 
 [Strings]
-ProviderName="VerseOS"
+ProviderName="CompuVerse"
 ManufacturerName="NVIDIA"
 DiskName="Tegra I2C Driver Disk"
 TEGRAI2C.DeviceDesc="Tegra I2C controller"

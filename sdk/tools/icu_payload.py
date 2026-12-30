@@ -77,7 +77,7 @@ BEGIN
     BLOCK "040904B0"
     BEGIN
       VALUE "CompanyName", "Unicode, Inc."
-      VALUE "FileDescription", "ICU for LiberNT"
+      VALUE "FileDescription", "ICU for CompuVerse"
       VALUE "FileVersion", "72.1.0.2"
       VALUE "InternalName", "icu"
       VALUE "OriginalFilename", "icu.dll"
@@ -141,10 +141,10 @@ def write_msi(root, arch, release, version, output, work):
     wxs = work / "icu.wxs"
     wxs.write_text(f'''<?xml version="1.0" encoding="utf-8"?>
 <Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
-  <Product Id="*" Name="LiberNT ICU {release}" Language="1033" Version="{version}"
-           Manufacturer="LiberNT" UpgradeCode="{upgrade}">
+  <Product Id="*" Name="CompuVerse ICU {release}" Language="1033" Version="{version}"
+           Manufacturer="CompuVerse" UpgradeCode="{upgrade}">
     <Package InstallerVersion="500" Compressed="yes" InstallScope="perMachine"/>
-    <MajorUpgrade DowngradeErrorMessage="A newer LiberNT ICU is already installed."/>
+    <MajorUpgrade DowngradeErrorMessage="A newer CompuVerse ICU is already installed."/>
     <Media Id="1" Cabinet="icu.cab" EmbedCab="yes"/>
     <Directory Id="TARGETDIR" Name="SourceDir">
       <Directory Id="{folder}">
@@ -165,7 +165,7 @@ def write_msi(root, arch, release, version, output, work):
 ''')
     subprocess.run(["wixl", "-a", wixl_arch, "-o", str(output), str(wxs)], check=True)
     if arch == "arm64":
-        subprocess.run(["msibuild", str(output), "-s", f"LiberNT ICU {release}", "LiberNT",
+        subprocess.run(["msibuild", str(output), "-s", f"CompuVerse ICU {release}", "CompuVerse",
                         template, "{" + str(uuid.uuid4()).upper() + "}"], check=True)
 
 

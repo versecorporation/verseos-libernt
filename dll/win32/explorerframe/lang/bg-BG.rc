@@ -326,7 +326,7 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_PARSE_ADDR_ERR_TITLE "VerseOS Explorer"
+    IDS_PARSE_ADDR_ERR_TITLE "CompuVerse Explorer"
     IDS_PARSE_ADDR_ERR_TEXT "LiberNT Explorer не намира '%1'. Проверете правописа и опитайте отново."
 END
 

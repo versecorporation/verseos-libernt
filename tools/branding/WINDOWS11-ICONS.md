@@ -14,7 +14,7 @@ redistributed with it.
   extracted set contains only `imageres` icons and has no Notepad, Paint, Calculator,
   Command Prompt, Task Manager, Device Manager, Disk Management, Services, capture
   tool or control panel applet artwork.
-- **Nothing is left on Fluent System Icons.** The VerseOS mark itself, the boot splash
+- **Nothing is left on Fluent System Icons.** The CompuVerse mark itself, the boot splash
   and the composed lockups are the project's own artwork, not icons.
 
 ## The two sources

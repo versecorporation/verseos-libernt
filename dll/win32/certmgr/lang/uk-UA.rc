@@ -4,7 +4,7 @@ STRINGTABLE
 BEGIN
     IDS_SNAPIN_NAME          "Сертифікати"
     IDS_SNAPIN_DESCRIPTION   "Перегляд сертифікатів, збережених для вашого облікового запису користувача."
-    IDS_SNAPIN_PROVIDER      "VerseOS"
+    IDS_SNAPIN_PROVIDER      "CompuVerse"
     IDS_ROOT_CURRENT_USER    "Сертифікати — поточний користувач"
     IDS_COLUMN_ISSUED_TO     "Кому видано"
     IDS_COLUMN_ISSUED_BY     "Ким видано"

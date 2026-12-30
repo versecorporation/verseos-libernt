@@ -81,7 +81,7 @@ BEGIN
     END
     POPUP "&Допомога", FCIDM_MENU_HELP
     BEGIN
-        MENUITEM "&Про VerseOS", IDM_HELP_ABOUT
+        MENUITEM "&Про CompuVerse", IDM_HELP_ABOUT
     END
 END
 
@@ -335,7 +335,7 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_PARSE_ADDR_ERR_TITLE "VerseOS Explorer"
+    IDS_PARSE_ADDR_ERR_TITLE "CompuVerse Explorer"
     IDS_PARSE_ADDR_ERR_TEXT "LiberNT Explorer не може знайти '%1'. Перевірте правильність написання та спробуйте ще раз."
 END
 

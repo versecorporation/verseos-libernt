@@ -21,7 +21,6 @@ enum SM2VIEW { SM2V_MAIN, SM2V_PROGRAMS, SM2V_SEARCH };
 enum SM2ROWTYPE
 {
     SM2R_RECENT,
-    SM2R_PROGRAM,
     SM2R_ALLPROGRAMS,
     SM2R_BACK,
     SM2R_TREE,
@@ -959,8 +958,6 @@ SM2ExecRightCmd(int nCmd)
 #ifdef REMOTE_ASSISTANCE
         case SM2C_ASSIST:    StartMenu2_Execute(NULL, L"netassist.exe"); break;
 #endif
-        case SM2C_DEFAULTS:  StartMenu2_Execute(NULL, L"control.exe"); break;
-        case SM2C_HELP:      StartMenu2_Execute(NULL, L"winhlp32.exe"); break;
     }
 }
 
@@ -972,16 +969,15 @@ struct SM2RIGHTDEF
 
 static const SM2RIGHTDEF g_SM2RightDefs[] =
 {
-    /* Windows 7 Places order, top to bottom. */
     { IDS_SM2_DOCUMENTS,       SM2C_DOCUMENTS },
     { IDS_SM2_PICTURES,        SM2C_PICTURES },
     { IDS_SM2_MUSIC,           SM2C_MUSIC },
+    { 0,                       SM2C_GAP },
     { IDS_SM2_GAMES,           SM2C_GAMES },
     { IDS_SM2_COMPUTER,        SM2C_COMPUTER },
+    { 0,                       SM2C_GAP },
     { IDS_SM2_SETTINGS,        SM2C_CONTROL },
     { IDS_SM2_DEVICES,         SM2C_PRINTERS },
-    { IDS_SM2_DEFAULTS,        SM2C_DEFAULTS },
-    { IDS_SM2_HELP,            SM2C_HELP },
 #ifdef REMOTE_ASSISTANCE
     { IDS_SM2_ASSIST,          SM2C_ASSIST },
 #endif
@@ -1378,11 +1374,7 @@ public:
 
     RECT m_rcLeft, m_rcRight, m_rcList, m_rcSearch, m_rcBottomRow;
     RECT m_rcShut, m_rcShutArrow, m_rcUser, m_rcSlide;
-    RECT m_rcRail, m_rcRailUser, m_rcRailPower, m_rcRailTools[3];
-    int m_RailW;
-    int m_iRailHot;
     RECT m_rcLock, m_rcRestart, m_rcCapApps, m_rcCapFiles, m_rcCapPlaces;
-    RECT m_rcPlaces;
     RECT m_rcScroll, m_rcThumb;
     BOOL m_bScrollVis, m_bDragScroll;
     int m_nDragOff;
@@ -1453,12 +1445,6 @@ public:
         ZeroMemory(&m_size, sizeof(m_size));
         ZeroMemory(&m_ptFinal, sizeof(m_ptFinal));
         ZeroMemory(&m_BufferSize, sizeof(m_BufferSize));
-        ZeroMemory(&m_rcRail, sizeof(m_rcRail));
-        ZeroMemory(&m_rcRailUser, sizeof(m_rcRailUser));
-        ZeroMemory(&m_rcRailPower, sizeof(m_rcRailPower));
-        ZeroMemory(m_rcRailTools, sizeof(m_rcRailTools));
-        m_RailW = 0;
-        m_iRailHot = -1;
         m_szUser[0] = 0;
     }
 
@@ -2357,17 +2343,12 @@ public:
         SIZE user = { 0, 0 };
         HDC hdc = GetDC();
 
-        /* Windows 7 arrangement: programs down the left with the search box under them, Places
-           down the right, the user at the top of that column and Shut down at the bottom right. */
-        int colSplit = Pad() + (w - 2 * Pad()) * 58 / 100;
-
         SetRect(&m_rcLeft, 1, 1, w - 1, h - 1);
         SetRect(&m_rcRight, 1, footerTop, w - 1, h - 1);
-        SetRect(&m_rcSearch, Pad(), footerTop - Sc(34), colSplit - Sc(12), footerTop - Sc(6));
-        SetRect(&m_rcSlide, 1, Sc(6), w - 1, footerTop);
-        SetRect(&m_rcBottomRow, Pad() - Sc(6), footerTop - Sc(38), colSplit - Sc(12), footerTop - Sc(8));
-        SetRect(&m_rcList, Pad() - Sc(6), Sc(6), colSplit - Sc(12), m_rcSearch.top - Sc(8));
-        SetRect(&m_rcPlaces, colSplit, Sc(6), w - Pad() + Sc(6), footerTop - Sc(10));
+        SetRect(&m_rcSearch, Pad(), Sc(20), w - Pad(), Sc(60));
+        SetRect(&m_rcSlide, 1, m_rcSearch.bottom + Sc(6), w - 1, footerTop);
+        SetRect(&m_rcBottomRow, Pad() - Sc(6), footerTop - Sc(38), w - Pad() + Sc(6), footerTop - Sc(8));
+        SetRect(&m_rcList, Pad() - Sc(6), m_rcSearch.bottom + Sc(12), w - Pad() + Sc(6), m_rcBottomRow.top - Sc(4));
 
         SetRect(&m_rcShutArrow, x - Sc(30), pillY, x, pillY + pillH);
         x = m_rcShutArrow.left - Sc(8);
@@ -2387,33 +2368,7 @@ public:
             SelectObject(hdc, hFontOld);
             ReleaseDC(hdc);
         }
-        SetRect(&m_rcUser, m_rcPlaces.left + Sc(4), m_rcPlaces.top, m_rcPlaces.right - Sc(4), m_rcPlaces.top + Sc(38));
-
-        /* The Windows 7 arrangement has no rail: the user sits at the top of the Places column and
-           the power control at the bottom right. */
-        m_RailW = 0;
-        SetRect(&m_rcRail, 1, 1, 1 + m_RailW, h - 1);
-        m_rcLeft.left += m_RailW;
-        m_rcSearch.left += m_RailW;
-        m_rcSearch.right += m_RailW;
-        m_rcSlide.left += m_RailW;
-        m_rcSlide.right += m_RailW;
-        m_rcBottomRow.left += m_RailW;
-        m_rcBottomRow.right += m_RailW;
-        m_rcList.left += m_RailW;
-        m_rcList.right += m_RailW;
-        {
-            int icon = Sc(22), pad = (m_RailW - icon) / 2, ry;
-
-            SetRect(&m_rcRailUser, 1 + pad, Sc(14), 1 + pad + icon, Sc(14) + icon);
-            SetRect(&m_rcRailPower, 1 + pad, h - 1 - Sc(14) - icon, 1 + pad + icon, h - 1 - Sc(14));
-            ry = m_rcRailPower.top - Sc(8);
-            for (int i = 2; i >= 0; i--)
-            {
-                SetRect(&m_rcRailTools[i], 1 + pad, ry - icon, 1 + pad + icon, ry);
-                ry -= icon + Sc(8);
-            }
-        }
+        SetRect(&m_rcUser, Pad() - Sc(6), pillY - Sc(3), x, pillY + pillH + Sc(3));
 
         if (m_hwndEdit)
         {
@@ -2499,56 +2454,55 @@ public:
         {
             case SM2V_MAIN:
             {
-                /* Windows 7 arrangement: one column of programs with All Programs under it on the
-                   left, the Places column down the right. */
-                int rowH = Sc(36), allH = Sc(30), n = (int)m_Recent.GetCount();
+                int columns = GridColumns(), cells = columns * GridRows();
+                int cellW = (m_rcList.right - m_rcList.left) / columns, cellH = Sc(84);
+                int gridTop = m_rcList.top + Sc(26);
+                int listTop = gridTop + GridRows() * cellH + Sc(34);
+                int split = m_rcList.left + (m_rcList.right - m_rcList.left) * 48 / 100;
+                int placeLeft = split + Sc(16), placeW = (m_rcList.right - placeLeft) / 2;
+                UINT place = 0;
 
-                SetRect(&m_rcCapApps, m_rcList.left + Sc(6), m_rcList.top, m_rcList.right - Sc(8), m_rcList.top + Sc(18));
-                for (int i = 0; i < n; i++)
+                SetRect(&m_rcCapApps, m_rcList.left + Sc(6), m_rcList.top, m_rcList.right - Sc(130), m_rcList.top + Sc(20));
+                SetRect(&m_rcCapFiles, m_rcList.left + Sc(6), listTop - Sc(24), split, listTop - Sc(4));
+                SetRect(&m_rcCapPlaces, placeLeft + Sc(8), listTop - Sc(24), m_rcList.right, listTop - Sc(4));
+                for (SIZE_T i = 0; i < m_Recent.GetCount() && i < (SIZE_T)cells; i++)
                 {
-                    int top = m_rcList.top + Sc(22) + i * rowH;
+                    int left = m_rcList.left + (int)(i % columns) * cellW;
+                    int top = gridTop + (int)(i / columns) * cellH;
+                    RECT rc = { left + Sc(2), top, left + cellW - Sc(2), top + cellH - Sc(4) };
 
-                    if (top + rowH > m_rcList.bottom - allH - Sc(6))
-                        break;
-                    {
-                        RECT rc = { m_rcList.left + Sc(2), top, m_rcList.right - Sc(10), top + rowH - Sc(2) };
-
-                        AddRow(rc, SM2R_PROGRAM, m_Recent[i], i);
-                    }
+                    AddRow(rc, SM2R_RECENT, m_Recent[i], (int)i);
                 }
                 {
-                    RECT rc = { m_rcList.left + Sc(2), m_rcList.bottom - allH,
-                                m_rcList.right - Sc(10), m_rcList.bottom };
+                    RECT rc = { m_rcList.right - Sc(126), m_rcList.top - Sc(3), m_rcList.right - Sc(2), m_rcList.top + Sc(21) };
 
                     AddRow(rc, SM2R_ALLPROGRAMS, NULL, 0);
                 }
-                SetRect(&m_rcCapPlaces, m_rcPlaces.left + Sc(8), m_rcUser.bottom + Sc(2),
-                        m_rcPlaces.right - Sc(8), m_rcUser.bottom + Sc(20));
+                for (SIZE_T i = 0; i < m_RecentFiles.GetCount(); i++)
                 {
-                    UINT place = 0;
+                    RECT rc = { m_rcList.left, listTop + (int)i * Sc(44), split, listTop + (int)i * Sc(44) + Sc(42) };
 
-                    for (UINT i = 0; i < _countof(g_SM2RightDefs); i++)
-                    {
-                        int top;
+                    AddRow(rc, SM2R_FILE, m_RecentFiles[i], (int)i);
+                }
+                for (UINT i = 0; i < _countof(g_SM2RightDefs); i++)
+                {
+                    int left, top;
 
-                        if (g_SM2RightDefs[i].nCmd == SM2C_GAP)
-                            continue;
+                    if (g_SM2RightDefs[i].nCmd == SM2C_GAP)
+                        continue;
 #ifdef REMOTE_ASSISTANCE
-                        if (g_SM2RightDefs[i].nCmd == SM2C_ASSIST && !SM2NetworkAssistanceEnabled())
-                            continue;
+                    if (g_SM2RightDefs[i].nCmd == SM2C_ASSIST && !SM2NetworkAssistanceEnabled())
+                        continue;
 #endif
-                        if (g_SM2RightDefs[i].nCmd == SM2C_RUN && (!m_szRun[0] || !SM2ShowRun()))
-                            continue;
-                        top = m_rcCapPlaces.bottom + Sc(4) + place * Sc(32);
-                        if (top + Sc(30) > m_rcPlaces.bottom)
-                            break;
-                        {
-                            RECT rc = { m_rcPlaces.left, top, m_rcPlaces.right, top + Sc(30) };
-
-                            AddRow(rc, SM2R_RIGHT, NULL, g_SM2RightDefs[i].nCmd);
-                        }
-                        place++;
-                    }
+                    if (g_SM2RightDefs[i].nCmd == SM2C_RUN && (!m_szRun[0] || !SM2ShowRun()))
+                        continue;
+                    if (place >= 2 * SM2_PLACE_ROWS)
+                        break;
+                    left = placeLeft + (int)(place / SM2_PLACE_ROWS) * placeW;
+                    top = listTop + (int)(place % SM2_PLACE_ROWS) * Sc(33);
+                    RECT rc = { left, top, left + placeW - Sc(4), top + Sc(31) };
+                    AddRow(rc, SM2R_RIGHT, NULL, g_SM2RightDefs[i].nCmd);
+                    place++;
                 }
                 break;
             }
@@ -3023,8 +2977,7 @@ public:
             DrawCaption(hdc, IDS_SM2_RECENTFILES, m_rcCapFiles);
             DrawCaption(hdc, IDS_SM2_PLACES, m_rcCapPlaces);
         }
-        if (m_nPass != SM2P_ACTIVE && m_nView == SM2V_MAIN && m_RecentFiles.GetCount() == 0 &&
-            !IsRectEmpty(&m_rcCapFiles))
+        if (m_nPass != SM2P_ACTIVE && m_nView == SM2V_MAIN && m_RecentFiles.GetCount() == 0)
         {
             RECT rcText = { m_rcCapFiles.left, m_rcCapFiles.bottom + Sc(8), m_rcCapFiles.right, m_rcCapFiles.bottom + Sc(32) };
 
@@ -3054,26 +3007,6 @@ public:
                     SetTextColor(hdc, SM2Mix(SM2_CLR_LEFT_TEXT, SM2_CLR_LEFT_HOT_TEXT, alpha));
                     DrawTextW(hdc, row.pItem->szName, -1, &rcText,
                               DT_WORDBREAK | DT_EDITCONTROL | DT_CENTER | DT_NOPREFIX | DT_END_ELLIPSIS);
-                    break;
-                }
-                case SM2R_PROGRAM:
-                {
-                    SM2ITEM *p = row.pItem;
-                    int cy = (rc.top + rc.bottom) / 2;
-
-                    DrawHighlight(hdc, rc, alpha, SM2_CLR_LEFT_BG, SM2_CLR_HOT_FILL, TRUE);
-                    if (!p->bSmallTried)
-                    {
-                        p->bSmallTried = TRUE;
-                        p->hSmallIcon = SM2LoadShellIcon(SM2GetTargetPath(p) ? p->szTargetPath : p->szPath, FALSE);
-                    }
-                    if (p->hSmallIcon)
-                        DrawIconEx(hdc, rc.left + Sc(10), cy - Sc(8), p->hSmallIcon, Sc(16), Sc(16), 0, NULL, DI_NORMAL);
-                    {
-                        RECT rcName = { rc.left + Sc(34), rc.top, rc.right - Sc(6), rc.bottom };
-
-                        DrawItemText(hdc, p->szName, rcName, SM2Mix(SM2_CLR_LEFT_TEXT, SM2_CLR_LEFT_HOT_TEXT, alpha));
-                    }
                     break;
                 }
                 case SM2R_FILE:
@@ -3334,76 +3267,6 @@ public:
         RestoreDC(hdc, -1);
     }
 
-    VOID DrawRail(HDC hdc)
-    {
-        static const PCWSTR Glyphs[3] = { L"folder_20_regular", L"image_20_regular", L"settings_20_regular" };
-        HBRUSH hbr;
-        int icon = Sc(22), i;
-        RECT rc;
-        COLORREF clrHot = SM2_CLR_RIGHT_TEXT;
-
-        if (m_bEarzu || m_RailW <= 0)
-            return;
-        hbr = CreateSolidBrush(SM2_CLR_LEFT_BG);
-        FillRect(hdc, &m_rcRail, hbr);
-        DeleteObject(hbr);
-        hbr = CreateSolidBrush(SM2_CLR_BORDER);
-        rc = m_rcRail;
-        rc.left = rc.right - 1;
-        FillRect(hdc, &rc, hbr);
-        DeleteObject(hbr);
-
-        for (i = 0; i < 5; i++)
-        {
-            const RECT *prc = i == 0 ? &m_rcRailUser : i == 4 ? &m_rcRailPower : &m_rcRailTools[i - 1];
-
-            if (m_iRailHot == i)
-            {
-                RECT rcHot = *prc;
-                InflateRect(&rcHot, Sc(4), Sc(4));
-                hbr = CreateSolidBrush(SM2_CLR_BORDER);
-                FillRect(hdc, &rcHot, hbr);
-                DeleteObject(hbr);
-            }
-        }
-        EzGlyph(hdc, L"person_20_regular", m_rcRailUser.left, m_rcRailUser.top, icon, clrHot);
-        for (i = 0; i < 3; i++)
-            EzGlyph(hdc, Glyphs[i], m_rcRailTools[i].left, m_rcRailTools[i].top, icon, clrHot);
-        EzGlyph(hdc, L"power_20_regular", m_rcRailPower.left, m_rcRailPower.top, icon, clrHot);
-    }
-
-    int RailHitTest(POINT pt) const
-    {
-        int i;
-
-        if (m_bEarzu || m_RailW <= 0 || !PtInRect(&m_rcRail, pt))
-            return -1;
-        if (PtInRect(&m_rcRailUser, pt))
-            return 0;
-        for (i = 0; i < 3; i++)
-        {
-            if (PtInRect(&m_rcRailTools[i], pt))
-                return i + 1;
-        }
-        if (PtInRect(&m_rcRailPower, pt))
-            return 4;
-        return -1;
-    }
-
-    VOID RailClick(int i)
-    {
-        switch (i)
-        {
-            case 0: SM2ExecRightCmd(SM2C_PROFILE); break;
-            case 1: SM2ExecRightCmd(SM2C_DOCUMENTS); break;
-            case 2: SM2ExecRightCmd(SM2C_PICTURES); break;
-            case 3: SM2ExecRightCmd(SM2C_CONTROL); break;
-            case 4: ShowFlyout(); return;
-            default: return;
-        }
-        Hide();
-    }
-
     VOID DrawLayers(HDC hdc, ULONGLONG now)
     {
         RECT rcAll = { 0, 0, m_size.cx, m_size.cy };
@@ -3419,10 +3282,7 @@ public:
         else
             DrawLeftPanel(hdc, now, FALSE);
         if (m_nPass != SM2P_ACTIVE)
-        {
             DrawSearchBox(hdc);
-            DrawRail(hdc);
-        }
         DrawRightPanel(hdc, now);
         if (m_nPass != SM2P_ACTIVE && m_bClassic)
         {
@@ -3659,11 +3519,8 @@ public:
                 m_dxSlide = Sc(16);
                 break;
             default:
-                /* Windows 7 placement: the panel opens directly above the Start button and sits on
-                   the top edge of the work area, so it never hangs off the screen corner. */
-                x = Align == LntPanelAlignCenter ? AlignedLeft(&mi.rcMonitor, Align, w, gap)
-                                                 : prcBtn->left;
-                y = mi.rcWork.bottom - h - gap;
+                x = AlignedLeft(&mi.rcMonitor, Align, w, gap);
+                y = rcTray.top - h - gap;
                 m_dySlide = Sc(16);
                 break;
         }
@@ -3890,7 +3747,6 @@ public:
         switch (row.nType)
         {
             case SM2R_RECENT:
-            case SM2R_PROGRAM:
             case SM2R_RESULT:
                 SM2LaunchItem(row.pItem);
                 Hide();
@@ -4620,15 +4476,6 @@ public:
             return 0;
         }
 
-        {
-            int rail = RailHitTest(pt);
-
-            if (rail != m_iRailHot)
-            {
-                m_iRailHot = rail;
-                InvalidateRect(&m_rcRail, FALSE);
-            }
-        }
         UpdateHot(HitTest(pt));
 
         if (!m_bTracking)
@@ -4685,16 +4532,6 @@ public:
             return 0;
         }
 
-        {
-            int rail = RailHitTest(pt);
-
-            if (rail >= 0)
-            {
-                RailClick(rail);
-                m_iPressed = -1;
-                return 0;
-            }
-        }
         int i = HitTest(pt);
         if (i >= 0 && i == m_iPressed)
             ActivateRow(i);
