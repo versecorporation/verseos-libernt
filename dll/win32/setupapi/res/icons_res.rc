@@ -1,3 +1,4 @@
+// VerseOS branding 2026-12-30: icon and logo resources rebuilt from Fluent System Icons and the VerseOS mark.
 IDI_SETUPAPI_DISP_ADAPT ICON "res/1.ico"
 IDI_SETUPAPI_MOUSE ICON "res/2.ico"
 IDI_SETUPAPI_KEYBOARD ICON "res/3.ico"

@@ -1021,7 +1021,7 @@ SendOutput(WL_RESOURCE *Output)
     if (Output->Version >= 4)
     {
         WlSend(Output, WL_OUTPUT_EVENT_NAME, "LiberNT-1");
-        WlSend(Output, WL_OUTPUT_EVENT_DESCRIPTION, "LiberNT desktop");
+        WlSend(Output, WL_OUTPUT_EVENT_DESCRIPTION, "VerseOS desktop");
     }
     if (Output->Version >= 2)
         WlSend(Output, WL_OUTPUT_EVENT_DONE);

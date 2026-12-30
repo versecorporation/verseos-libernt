@@ -71,7 +71,7 @@ NwifiDereferenceAdapter(
     ExReleaseRundownProtection(&Adapter->Rundown);
 }
 
-static const WCHAR NwifiFilterFriendlyName[] = L"LiberNT Native WiFi Filter";
+static const WCHAR NwifiFilterFriendlyName[] = L"VerseOS Native WiFi Filter";
 static const WCHAR NwifiFilterUniqueName[] = L"{DDB50DEB-F71C-464F-91D6-AC8825F5A2D9}";
 static const WCHAR NwifiFilterServiceName[] = L"Nwifi";
 

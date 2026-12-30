@@ -1488,7 +1488,7 @@ static void write_resources(struct emitter *emitter, struct buffer *out)
         buffer_put(out, sizes, sizeof(sizes) - 4);
         buffer_put_u32(out, 0);
     }
-    buffer_set_u32(out, 24, buffer_put_string(out, "LiberNT Shader Linker"));
+    buffer_set_u32(out, 24, buffer_put_string(out, "VerseOS Shader Linker"));
 
     table = out->size;
     buffer_set_u32(out, 12, table);

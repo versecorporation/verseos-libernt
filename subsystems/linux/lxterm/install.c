@@ -226,7 +226,7 @@ LxHttpGet(
     if (Buffer == NULL)
         return ERROR_NOT_ENOUGH_MEMORY;
 
-    Session = WinHttpOpen(L"LiberNT lxterm", WINHTTP_ACCESS_TYPE_DEFAULT_PROXY, WINHTTP_NO_PROXY_NAME,
+    Session = WinHttpOpen(L"VerseOS lxterm", WINHTTP_ACCESS_TYPE_DEFAULT_PROXY, WINHTTP_NO_PROXY_NAME,
                           WINHTTP_NO_PROXY_BYPASS, 0);
     if (Session != NULL)
         Connect = WinHttpConnect(Session, Host, Parts.nPort, 0);

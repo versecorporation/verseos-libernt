@@ -163,7 +163,7 @@ PkgqDestroy(
 /* The download cache the installers share: one folder per downloaded file, named after a hash of its URL,
  * under %SystemRoot%\Temp, open to SYSTEM and administrators only. A committed file is reused by any installer
  * that downloads the same URL; the installer still verifies it before use. */
-#define PKGQ_CACHE_FOLDER L"LiberNT Packages"
+#define PKGQ_CACHE_FOLDER L"VerseOS Packages"
 #define PKGQ_CACHE_KEEP_DAYS 14
 
 DWORD

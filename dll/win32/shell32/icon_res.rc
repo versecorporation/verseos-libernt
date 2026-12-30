@@ -1,3 +1,4 @@
+// VerseOS branding 2026-12-30: icon and logo resources rebuilt from Fluent System Icons and the VerseOS mark.
 IDI_SHELL_DOCUMENT ICON "res/icons/1.ico"
 IDI_SHELL_RICH_TEXT ICON "res/icons/2.ico"
 IDI_SHELL_EXE ICON "res/icons/3.ico"

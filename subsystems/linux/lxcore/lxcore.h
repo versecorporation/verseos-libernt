@@ -73,7 +73,7 @@
 #define LX_SYSCALL_NO_RESULT ((LONG64)0x7FFFFFFFFFFFFFFFLL)
 
 #define LX_KERNEL_RELEASE       "7.0.0-libernt"
-#define LX_KERNEL_UTS_VERSION   "#1 SMP PREEMPT_DYNAMIC LiberNT"
+#define LX_KERNEL_UTS_VERSION   "#1 SMP PREEMPT_DYNAMIC VerseOS"
 #define LX_KERNEL_VERSION       "Linux version " LX_KERNEL_RELEASE " (lxcore@libernt) " LX_KERNEL_UTS_VERSION
 
 #define LX_ALIGN_DOWN(v, a) ((v) & ~((ULONG64)(a) - 1))

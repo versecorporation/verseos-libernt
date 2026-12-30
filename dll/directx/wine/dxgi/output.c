@@ -892,6 +892,6 @@ HRESULT dxgi_output_create_wddm(struct dxgi_adapter *adapter, const WCHAR *devic
 #else
 
 /* Legacy non-WDDM output path omitted when REACTOS_DXGI_D3DKMT_ADAPTER_ORDER is active. */
-#error "REACTOS_DXGI_D3DKMT_ADAPTER_ORDER is required for LiberNT WDDM builds"
+#error "REACTOS_DXGI_D3DKMT_ADAPTER_ORDER is required for VerseOS WDDM builds"
 
 #endif

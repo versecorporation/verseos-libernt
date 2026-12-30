@@ -87,7 +87,7 @@ BOOLEAN KdNetStopped;
 
 static const CHAR KdpMagic[4] = {'L', 'K', 'D', 'N'};
 static const CHAR KdpProtocolName[] = "Noise_NNpsk0_25519_ChaChaPoly_SHA256";
-static const CHAR KdpPrologueLabel[] = "LiberNT KDNET 1";
+static const CHAR KdpPrologueLabel[] = "VerseOS KDNET 1";
 
 static UCHAR KdpPresharedKey[KDNET_KEY_SIZE];
 static UCHAR KdpHelloKey[KDNET_KEY_SIZE];
@@ -679,9 +679,9 @@ KdSessionAttached(
 VOID
 KdSessionInitialize(VOID)
 {
-    static const CHAR KeyLabel[] = "LiberNT KDNET v1 key";
-    static const CHAR HelloLabel[] = "LiberNT KDNET v1 hello";
-    static const CHAR RendezvousLabel[] = "LiberNT KDNET v1 rendezvous";
+    static const CHAR KeyLabel[] = "VerseOS KDNET v1 key";
+    static const CHAR HelloLabel[] = "VerseOS KDNET v1 hello";
+    static const CHAR RendezvousLabel[] = "VerseOS KDNET v1 rendezvous";
     UCHAR Hash[KDNET_HASH_SIZE];
     CHAR Normalized[KDNET_KEY_TEXT_SIZE];
     ULONG i, Length = 0;
