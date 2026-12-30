@@ -121,6 +121,174 @@ InbvGopSplashIsFullScreen(VOID)
     return g_SplashFullScreen;
 }
 
+static ULONG InbvMaskShift(ULONG Mask);
+static ULONG InbvMaskMax(ULONG Mask);
+static ULONG InbvPackColor(ULONG RedMask, ULONG GreenMask, ULONG BlueMask,
+                           ULONG RedShift, ULONG GreenShift, ULONG BlueShift,
+                           ULONG RedMax, ULONG GreenMax, ULONG BlueMax,
+                           UCHAR r, UCHAR g, UCHAR b);
+static BOOLEAN InbvGopQueryInfo(PLOADER_PARAMETER_FRAMEBUFFER FbInfo);
+
+/* CompuVerse: the splash is a still, so the one thing drawn over it is a thin ring that turns
+   below the mark while the system loads. The ring lives in a small patch that carries the same
+   flat background colour as the artwork, so the artwork itself is never painted on. */
+#define INBV_SPINNER_STEPS      32
+#define INBV_SPINNER_PATCH      56
+#define INBV_SPINNER_RADIUS     17
+#define INBV_SPINNER_CX         512
+#define INBV_SPINNER_CY         430
+#define INBV_SPINNER_FRAME_MS   70
+#define INBV_SPINNER_BG_RED     5
+#define INBV_SPINNER_BG_GREEN   10
+#define INBV_SPINNER_BG_BLUE    28
+
+static const SHORT InbvSpinnerCos[INBV_SPINNER_STEPS] =
+{
+     4096,  4017,  3784,  3406,  2896,  2276,  1567,   799,
+        0,  -799, -1567, -2276, -2896, -3406, -3784, -4017,
+    -4096, -4017, -3784, -3406, -2896, -2276, -1567,  -799,
+        0,   799,  1567,  2276,  2896,  3406,  3784,  4017,
+};
+
+static const SHORT InbvSpinnerSin[INBV_SPINNER_STEPS] =
+{
+        0,   799,  1567,  2276,  2896,  3406,  3784,  4017,
+     4096,  4017,  3784,  3406,  2896,  2276,  1567,   799,
+        0,  -799, -1567, -2276, -2896, -3406, -3784, -4017,
+    -4096, -4017, -3784, -3406, -2896, -2276, -1567,  -799,
+};
+
+static KEVENT  g_SpinnerStop;
+static KEVENT  g_SpinnerDone;
+static BOOLEAN g_SpinnerReady = FALSE;
+
+static VOID NTAPI
+InbvGopSpinnerThread(PVOID Context)
+{
+    LOADER_PARAMETER_FRAMEBUFFER FbInfo;
+    ULONG RedShift, GreenShift, BlueShift, RedMax, GreenMax, BlueMax;
+    ULONG Background, Colour;
+    ULONG Step, Head = 0, Distance, Level, X, Y, dx, dy;
+    PULONG Frame;
+    LARGE_INTEGER Delay;
+    const ULONG Half = INBV_SPINNER_PATCH / 2;
+
+    UNREFERENCED_PARAMETER(Context);
+
+    if (!InbvGopQueryInfo(&FbInfo))
+        return;
+
+    Frame = ExAllocatePoolWithTag(NonPagedPool,
+                                  (SIZE_T)INBV_SPINNER_PATCH * INBV_SPINNER_PATCH * sizeof(ULONG),
+                                  INBV_LOGO_POOL_TAG);
+    if (Frame == NULL)
+        return;
+
+    RedShift = InbvMaskShift(FbInfo.RedMask);
+    GreenShift = InbvMaskShift(FbInfo.GreenMask);
+    BlueShift = InbvMaskShift(FbInfo.BlueMask);
+    RedMax = InbvMaskMax(FbInfo.RedMask >> RedShift);
+    GreenMax = InbvMaskMax(FbInfo.GreenMask >> GreenShift);
+    BlueMax = InbvMaskMax(FbInfo.BlueMask >> BlueShift);
+
+    Background = InbvPackColor(FbInfo.RedMask, FbInfo.GreenMask, FbInfo.BlueMask,
+                               RedShift, GreenShift, BlueShift, RedMax, GreenMax, BlueMax,
+                               INBV_SPINNER_BG_RED, INBV_SPINNER_BG_GREEN, INBV_SPINNER_BG_BLUE);
+
+    for (;;)
+    {
+        for (Step = 0; Step < INBV_SPINNER_PATCH * INBV_SPINNER_PATCH; Step++)
+            Frame[Step] = Background;
+
+        /* A ring of thirty-two dots, with a tail that fades out behind the head */
+        for (Step = 0; Step < INBV_SPINNER_STEPS; Step++)
+        {
+            Distance = (Step + INBV_SPINNER_STEPS - Head) % INBV_SPINNER_STEPS;
+            if (Distance > INBV_SPINNER_STEPS / 2)
+                continue;
+
+            Level = 255 - (Distance * 235) / (INBV_SPINNER_STEPS / 2);
+            Colour = InbvPackColor(FbInfo.RedMask, FbInfo.GreenMask, FbInfo.BlueMask,
+                                   RedShift, GreenShift, BlueShift, RedMax, GreenMax, BlueMax,
+                                   (UCHAR)Level, (UCHAR)Level, (UCHAR)Level);
+
+            dx = Half + (INBV_SPINNER_RADIUS * InbvSpinnerCos[Step]) / 4096;
+            dy = Half + (INBV_SPINNER_RADIUS * InbvSpinnerSin[Step]) / 4096;
+
+            for (Y = 0; Y < 2; Y++)
+            {
+                if (dy + Y >= INBV_SPINNER_PATCH)
+                    continue;
+                for (X = 0; X < 2; X++)
+                {
+                    if (dx + X >= INBV_SPINNER_PATCH)
+                        continue;
+                    Frame[(dy + Y) * INBV_SPINNER_PATCH + dx + X] = Colour;
+                }
+            }
+        }
+
+        if (!InbvIsBootDriverInstalled() ||
+            InbvGetDisplayState() != INBV_DISPLAY_STATE_OWNED)
+        {
+            break;
+        }
+
+        InbvAcquireLock();
+        VidBufferToScreenBlt((PUCHAR)Frame,
+                             INBV_SPINNER_CX - Half,
+                             INBV_SPINNER_CY - Half,
+                             INBV_SPINNER_PATCH,
+                             INBV_SPINNER_PATCH,
+                             INBV_SPINNER_PATCH * sizeof(ULONG));
+        InbvReleaseLock();
+
+        Head = (Head + 1) % INBV_SPINNER_STEPS;
+
+        Delay.QuadPart = -(LONGLONG)INBV_SPINNER_FRAME_MS * 10000;
+        if (KeWaitForSingleObject(&g_SpinnerStop, Executive, KernelMode, FALSE, &Delay) != STATUS_TIMEOUT)
+            break;
+    }
+
+    ExFreePoolWithTag(Frame, INBV_LOGO_POOL_TAG);
+    g_SpinnerReady = FALSE;
+    KeSetEvent(&g_SpinnerDone, IO_NO_INCREMENT, FALSE);
+    PsTerminateSystemThread(STATUS_SUCCESS);
+}
+
+static VOID
+InbvGopSpinnerStart(VOID)
+{
+    HANDLE Thread;
+    OBJECT_ATTRIBUTES ObjAttr;
+
+    if (g_SpinnerReady)
+        return;
+
+    KeInitializeEvent(&g_SpinnerStop, NotificationEvent, FALSE);
+    KeInitializeEvent(&g_SpinnerDone, NotificationEvent, FALSE);
+    g_SpinnerReady = TRUE;
+
+    InitializeObjectAttributes(&ObjAttr, NULL, OBJ_KERNEL_HANDLE, NULL, NULL);
+    if (!NT_SUCCESS(PsCreateSystemThread(&Thread, 0, &ObjAttr, NULL, NULL, InbvGopSpinnerThread, NULL)))
+    {
+        g_SpinnerReady = FALSE;
+        return;
+    }
+    ZwClose(Thread);
+}
+
+static VOID
+InbvGopSpinnerStop(VOID)
+{
+    if (!g_SpinnerReady)
+        return;
+
+    KeSetEvent(&g_SpinnerStop, IO_NO_INCREMENT, FALSE);
+    KeWaitForSingleObject(&g_SpinnerDone, Executive, KernelMode, FALSE, NULL);
+    g_SpinnerReady = FALSE;
+}
+
 static VOID
 InbvGopFillStatusBand(VOID)
 {
@@ -781,6 +949,7 @@ VOID
 NTAPI
 InbvGopLogoComplete(VOID)
 {
+    InbvGopSpinnerStop();
     InterlockedExchange(&g_LogoTarget, INBV_LOGO_PROGRESS_MAX);
 }
 
@@ -788,6 +957,8 @@ VOID
 NTAPI
 InbvGopLogoStop(VOID)
 {
+    InbvGopSpinnerStop();
+
     if (!g_LogoReady)
         return;
 
@@ -1394,7 +1565,9 @@ InbvGopHandleBootBitmap(VOID)
     }
 
     WordmarkDrawn = InbvGopDrawWordmark(Width, Height, NULL);
-    if (!InbvGopSplashIsFullScreen())
+    if (InbvGopSplashIsFullScreen())
+        InbvGopSpinnerStart();
+    else
         InbvGopLogoStart(Width, Height);
 
     if (!WordmarkDrawn)
