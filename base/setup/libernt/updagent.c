@@ -35,7 +35,7 @@
 #define FILETIME_SECOND         10000000ULL
 /* VerseOS: updates come from our own repository. The manifest is a static file in the repo, in
    the flat shape this client already reads, so nothing has to fake a server. */
-#define DEFAULT_SERVER          L"https://raw.githubusercontent.com/versecorporation/verseos-libernt/master/update/"
+#define DEFAULT_SERVER          L"https://raw.githubusercontent.com/versecorporation/verseos-libernt/verseos-branding/update/"
 #define ALLOWED_PACKAGE_URL     L"https://github.com/versecorporation/verseos-libernt/releases/download/"
 #define BITS_POLL               500
 #define BITS_NO_PROGRESS        (120 * 1000)
