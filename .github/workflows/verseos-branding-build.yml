@@ -271,6 +271,9 @@ jobs:
         set -e
         . "$HOME/.local/opt/rosbe/rosbe-env.sh"
         OUT=${{steps.configure.outputs.outdir}}
+        # Absolute: the mkisofs command line starts by changing into the build's boot folder,
+        # so a relative output path there would point somewhere that does not exist.
+        OUT=$(cd "$OUT" && pwd)
         PAYLOAD="$RUNNER_TEMP/payload"
 
         # One record per runnable tool, taken from what is actually in the payload.
