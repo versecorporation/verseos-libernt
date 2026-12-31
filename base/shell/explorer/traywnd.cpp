@@ -452,7 +452,9 @@ public:
         COLORREF crMaterial = 0;
         BOOL bModernTaskbar = ShellGetTaskbarMaterial(&crMaterial);
         BOOL bThemeStyle = Engine && Engine->OpenActiveStyle(0, &ActiveStyle) == S_OK && ActiveStyle;
-        BOOL bWhiteLogo = bModernTaskbar && !bThemeStyle && !ShellColorIsLight(crMaterial);
+        /* CompuVerse: the button keeps the colour it is drawn in. Whitening it on a dark
+           taskbar turned the blue mark into a white one, and the mark is blue. */
+        BOOL bWhiteLogo = FALSE;
         BOOL bRebuildImages = (bModernTaskbar != m_bModernTaskbar || bWhiteLogo != m_bWhiteLogo || !m_ImageList);
         WCHAR szStartCaption[32];
 
