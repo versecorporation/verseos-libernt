@@ -331,7 +331,7 @@ jobs:
         TOOLSIMG="$RUNNER_TEMP/tools.img"
         rm -f "$TOOLSIMG"
         truncate -s "${MB}M" "$TOOLSIMG"
-        mkfs.vfat -F 32 -n COMPUVERSE_TOOLS -S 512 "$TOOLSIMG" > /dev/null
+        mkfs.vfat -F 32 -n CVTOOLS -S 512 "$TOOLSIMG" > /dev/null
 
         export MTOOLSRC="$RUNNER_TEMP/mtoolsrc"
         printf 'drive t: file="%s"\n' "$TOOLSIMG" > "$MTOOLSRC"
@@ -410,6 +410,7 @@ jobs:
 
             hdr_len = struct.unpack_from('<I', hdr, 12)[0]
             struct.pack_into('<Q', hdr, 24, total - 34)      # last usable LBA
+            struct.pack_into('<Q', hdr, 32, total - 1)       # where the backup header now lives
             struct.pack_into('<I', hdr, 88, entries_crc)
             struct.pack_into('<I', hdr, 16, 0)
             struct.pack_into('<I', hdr, 16, zlib.crc32(bytes(hdr[:hdr_len])) & 0xffffffff)
