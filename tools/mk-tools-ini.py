@@ -25,6 +25,7 @@ the manifest, so a person can check them against the disc.
 
 import argparse
 import os
+import re
 import struct
 import sys
 
@@ -158,6 +159,24 @@ def read_note(folder):
     return ""
 
 
+def helper_name(stem, folder_name):
+    """True when this program is a helper rather than the tool itself.
+
+    The words are matched as whole words, so WinNTSetup is a tool and Setup.exe is not:
+    a plain substring test threw the real program out of its own folder and left the tile
+    pointing at whatever else was in there.
+    """
+    wanted = norm(folder_name)
+    if norm(stem).startswith(wanted) or norm(stem) == wanted:
+        return False
+    words = re.split(r"[^a-z0-9]+", re.sub(r"(?<=[a-z0-9])(?=[A-Z])", " ", stem).lower())
+    if any(word in HELPER_WORDS for word in words if word):
+        return True
+    flat = norm(stem)
+    return any(flat.endswith(suffix) and flat != suffix
+               for suffix in ("reporter", "updater", "installer", "uninstaller"))
+
+
 def gui_executables(folder):
     """Every windowed program in the folder, biggest first, helpers skipped."""
     found = []
@@ -168,8 +187,7 @@ def gui_executables(folder):
         for name in files:
             if not name.lower().endswith(".exe"):
                 continue
-            low = name.lower()
-            if any(word in low for word in HELPER_WORDS):
+            if helper_name(os.path.splitext(name)[0], os.path.basename(folder.rstrip("\\/"))):
                 continue
             path = os.path.join(root, name)
             bits, subsystem = pe_info(path)
@@ -198,9 +216,12 @@ def pick_executable(folder):
     for size, path, bits in candidates:
         if norm(os.path.splitext(os.path.basename(path))[0]) == wanted:
             return path, bits, "name"
-    for size, path, bits in candidates:
-        if norm(os.path.splitext(os.path.basename(path))[0]).startswith(wanted):
-            return path, bits, "prefix"
+    prefixed = [(len(os.path.basename(path)), -size, path, bits) for size, path, bits in candidates
+                if norm(os.path.splitext(os.path.basename(path))[0]).startswith(wanted)]
+    if prefixed:
+        prefixed.sort()
+        _, _, path, bits = prefixed[0]
+        return path, bits, "prefix"
     size, path, bits = candidates[0]
     return path, bits, "largest"
 
