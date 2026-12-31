@@ -313,9 +313,16 @@ jobs:
         PAYLOAD="$RUNNER_TEMP/payload"
         MODE="${{ inputs.tools_payload }}"
 
+        # Most DLC tiles are .cmd launchers, and a .cmd has no icon of its own. Give each one the
+        # icon of the program it actually starts, read out of the archive DLC ships it in. A tool
+        # that cannot be resolved keeps no icon and the launcher draws the C.
+        python3 tools/dlc-icons.py --payload "$PAYLOAD" --out "$PAYLOAD/ICONS" \
+            || echo "no icons for this payload"
+
         # One record per runnable tool, taken from what is actually in the payload. A synthetic
         # test payload has no tools in it, and that is not an error for the test.
         python3 tools/mk-tools-ini.py --payload "$PAYLOAD" --out "$PAYLOAD/TOOLS.INI" \
+            --icons "$PAYLOAD/ICONS" \
             || echo "no tool manifest for this payload"
 
         # The tools go into their own FAT32 partition appended after the ISO 9660 volume, not
@@ -487,6 +494,12 @@ jobs:
             raise SystemExit('the tools partition does not look like FAT32')
         PYFAT
 
+        # The report files go with the run before the payload goes: the upload step runs after it.
+        mkdir -p "$RUNNER_TEMP/report"
+        for f in TOOLS.INI TOOLS.UNCERTAIN.txt ICONS/DLC-ICONS.txt; do
+            [ -f "$PAYLOAD/$f" ] && cp "$PAYLOAD/$f" "$RUNNER_TEMP/report/" || true
+        done
+        ls -l "$RUNNER_TEMP/report"
         rm -rf "$PAYLOAD"
         df -h / | tail -1
 
@@ -495,10 +508,8 @@ jobs:
       uses: actions/upload-artifact@v7
       with:
         name: tool-manifest
-        path: |
-          ${{ runner.temp }}/payload/TOOLS.INI
-          ${{ runner.temp }}/payload/TOOLS.UNCERTAIN.txt
-        if-no-files-found: warn
+        path: ${{ runner.temp }}/report
+        if-no-files-found: error
 
     - name: Collect the files to sign
       if: ${{ env.SIGNPATH == 'true' }}
