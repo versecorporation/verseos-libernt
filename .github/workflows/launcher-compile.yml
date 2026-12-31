@@ -1,0 +1,23 @@
+name: launcher-compile
+on:
+  push:
+    branches: [launcher-compile]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Toolchain
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq mingw-w64 cmake
+      - name: Configure
+        run: cmake -B build -DCMAKE_TOOLCHAIN_FILE=cmake/mingw-w64.cmake -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build build -j4
+      - name: Show
+        run: ls -l build/CompuVerseLauncher.exe
+      - uses: actions/upload-artifact@v4
+        with:
+          name: launcher-exe
+          path: build/CompuVerseLauncher.exe
+          if-no-files-found: error
