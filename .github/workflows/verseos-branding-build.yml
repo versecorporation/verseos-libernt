@@ -312,9 +312,12 @@ jobs:
         if pvd[1:6] != b'CD001':
             print('not an ISO 9660 image'); sys.exit(1)
         blocks = struct.unpack_from('<I', pvd, 80)[0]
-        if blocks * 2048 != size:
-            print('volume says %d bytes, file is %d' % (blocks * 2048, size)); sys.exit(1)
-        print('ISO 9660 volume: %d bytes, %d blocks' % (blocks * 2048, blocks))
+        volume = blocks * 2048
+        # A hybrid image carries a boot tail after the ISO 9660 volume, so the file is
+        # allowed to be larger; it must never be smaller, and the tail must stay small.
+        if size < volume or size - volume > 4 * 1024 * 1024:
+            print('volume says %d bytes, file is %d' % (volume, size)); sys.exit(1)
+        print('ISO 9660 volume: %d bytes, %d blocks, file %d bytes' % (volume, blocks, size))
         PYCHECK
 
         7z l "$OUT/CompuVerse-Tools.iso" | grep -E 'TOOLS.(TOOLS.INI|HIRENS|DLC)' | head -10
