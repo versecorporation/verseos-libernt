@@ -83,9 +83,11 @@ def has_icon(path):
                 return False
             magic = struct.unpack_from("<H", optional, 0)[0]
             directories = 112 if magic == 0x20B else 96
-            if len(optional) < directories + 8:
+            # The resource directory is the third entry in the data directory table.
+            resource_entry = directories + 2 * 8
+            if len(optional) < resource_entry + 8:
                 return False
-            rva, size = struct.unpack_from("<II", optional, directories)
+            rva, size = struct.unpack_from("<II", optional, resource_entry)
             if not rva or not size:
                 return False
             handle.seek(optional_start + optional_size)
