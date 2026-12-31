@@ -31,7 +31,9 @@ static const REQUIREDREGITEM g_RequiredItems[] =
 {
     { CLSID_MyComputer, "sysdm.cpl", REGITEMORDER_MYCOMPUTER },
     { CLSID_NetworkPlaces, "ncpa.cpl", REGITEMORDER_NETHOOD },
-    { CLSID_Internet, "inetcpl.cpl", REGITEMORDER_INTERNET },
+    /* CompuVerse: the browser on this image is Firefox, so the desktop does not carry
+       the shell's own browser icon. The list is built in, not read from a hive, which
+       is why unregistering the CLSID did not remove it. */
 };
 static const REGFOLDERINFO g_RegFolderInfo =
 {
