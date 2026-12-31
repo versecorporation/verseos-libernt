@@ -18,6 +18,8 @@
 
 #include "resource.h"
 
+static INT ShowCVMessage(HWND owner, LPCWSTR text, LPCWSTR caption);
+
 #define IDC_SEARCH  1001
 #define IDC_LIST    1002
 #define IDC_RUN     1003
