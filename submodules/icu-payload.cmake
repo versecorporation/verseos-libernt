@@ -34,7 +34,7 @@ else()
         return()
     endif()
     set(_payload_zip "${_payload_dir}/${_payload_name}")
-    libernt_download_payload(CompuVerse/CompuVerse "icu-${ICU_PAYLOAD_RELEASE}" "${_payload_name}"
+    libernt_download_payload(LiberNT/LiberNT "icu-${ICU_PAYLOAD_RELEASE}" "${_payload_name}"
         "${_payload_zip}" "${_payload_hash}" _payload_error)
     if(NOT _payload_error STREQUAL "")
         message(STATUS "ICU: downloading the payload failed (${_payload_error}); "
