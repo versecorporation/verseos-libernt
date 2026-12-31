@@ -5,15 +5,20 @@ LICENSE:     GPL-2.0-or-later
 PURPOSE:     Write TOOLS.INI for the disc from the payload that is actually there
 
 The disc carries the Hiren's BootCD PE and DLC Boot trees exactly as they ship.
-This walks those trees and writes one record per runnable tool, so the launcher
-lists what exists instead of a list someone typed by hand.
+This walks those trees and writes one record per *tool*, not per file: a tool is a
+folder, and the record points at the program a person would actually launch. A folder
+that holds only drivers, DLLs or setup helpers produces no record at all, and a console
+program is never chosen over a windowed one.
 
 Record format, one per line, fields separated by '|':
 
     TOOL|Category|Name|RelativePath|Notes|Bitness|Kind
 
-RelativePath is relative to the disc root and uses backslashes. Kind is "exe"
-or "cmd"; Bitness is 32, 64, or 0 when it cannot be read.
+RelativePath is relative to the disc root and uses backslashes. Kind is "exe" or
+"cmd"; Bitness is 32, 64, or 0 when it cannot be read.
+
+The picks that were not a plain name match are written to TOOLS.UNCERTAIN.txt next to
+the manifest, so a person can check them against the disc.
 """
 
 import argparse
@@ -23,23 +28,99 @@ import sys
 
 MAX_NOTE = 110
 
+# Names that are almost never the program itself: installers, uninstallers, updaters,
+# crash reporters, registration helpers. A folder holding only these gets no tile.
+HELPER_WORDS = ("setup", "install", "unins", "uninstall", "update", "updater", "upgrade",
+                "crash", "report", "helper", "regsvr", "register", "elevate", "readme",
+                "license", "licence", "remove", "repair")
 
-def pe_bits(path):
-    """Return 32 or 64 from a PE header, 0 when it is not a PE file."""
+
+def pe_info(path):
+    """Return (bits, subsystem) from a PE header, (0, 0) when it is not a PE file.
+
+    Subsystem 2 is a windowed program, 3 a console one. The launcher should never open
+    a console window when a windowed program exists in the same folder.
+    """
     try:
         with open(path, "rb") as handle:
             head = handle.read(0x40)
             if len(head) < 0x40 or head[:2] != b"MZ":
-                return 0
+                return 0, 0
             offset = struct.unpack_from("<I", head, 0x3C)[0]
             handle.seek(offset)
-            signature = handle.read(6)
-            if len(signature) < 6 or signature[:4] != b"PE\0\0":
-                return 0
+            signature = handle.read(0x60)
+            if len(signature) < 0x60 or signature[:4] != b"PE\0\0":
+                return 0, 0
             machine = struct.unpack_from("<H", signature, 4)[0]
-    except OSError:
-        return 0
-    return {0x014C: 32, 0x8664: 64, 0x01C0: 32, 0xAA64: 64}.get(machine, 0)
+            optional = 24  # after the 4-byte signature and the 20-byte file header
+            magic = struct.unpack_from("<H", signature, optional)[0]
+            subsystem_offset = optional + (0x44 if magic == 0x20B else 0x44)
+            subsystem = struct.unpack_from("<H", signature, subsystem_offset)[0]
+    except (OSError, struct.error):
+        return 0, 0
+    bits = {0x014C: 32, 0x8664: 64, 0x01C0: 32, 0xAA64: 64}.get(machine, 0)
+    return bits, subsystem
+
+
+def has_icon(path):
+    """True when the PE file carries an icon group the shell can extract."""
+    try:
+        with open(path, "rb") as handle:
+            head = handle.read(0x40)
+            if len(head) < 0x40 or head[:2] != b"MZ":
+                return False
+            pe = struct.unpack_from("<I", head, 0x3C)[0]
+            handle.seek(pe)
+            sig = handle.read(0x18)
+            if len(sig) < 0x18 or sig[:4] != b"PE\0\0":
+                return False
+            sections = struct.unpack_from("<H", sig, 6)[0]
+            optional_size = struct.unpack_from("<H", sig, 20)[0]
+            optional_start = pe + 24
+            handle.seek(optional_start)
+            optional = handle.read(optional_size)
+            if len(optional) < optional_size:
+                return False
+            magic = struct.unpack_from("<H", optional, 0)[0]
+            directories = 112 if magic == 0x20B else 96
+            if len(optional) < directories + 8:
+                return False
+            rva, size = struct.unpack_from("<II", optional, directories)
+            if not rva or not size:
+                return False
+            handle.seek(optional_start + optional_size)
+            table = handle.read(sections * 40)
+            for index in range(sections):
+                entry = table[index * 40:(index + 1) * 40]
+                if len(entry) < 40:
+                    break
+                virtual_size, virtual_address, raw_size, raw_pointer = struct.unpack_from("<IIII", entry, 8)
+                span = max(virtual_size, raw_size)
+                if virtual_address <= rva < virtual_address + span:
+                    handle.seek(raw_pointer + (rva - virtual_address))
+                    root = handle.read(16)
+                    if len(root) < 16:
+                        return False
+                    named, ids = struct.unpack_from("<HH", root, 12)
+                    for position in range(named + ids):
+                        handle.seek(raw_pointer + (rva - virtual_address) + 16 + position * 8)
+                        entry_bytes = handle.read(8)
+                        if len(entry_bytes) < 8:
+                            break
+                        name_field, _offset = struct.unpack("<II", entry_bytes)
+                        if name_field & 0x80000000:
+                            continue
+                        if name_field == 14:  # RT_GROUP_ICON
+                            return True
+                    return False
+    except (OSError, struct.error):
+        return False
+    return False
+
+
+def norm(text):
+    """A name reduced to letters and digits, so '7-Zip', '7zip' and '7_ZIP' compare."""
+    return "".join(ch for ch in text.lower() if ch.isalnum())
 
 
 def read_note(folder):
@@ -73,31 +154,51 @@ def read_note(folder):
     return ""
 
 
-def pick_executable(folder):
-    """The most likely program of a tool folder: same name as the folder first,
-    then the largest executable. Shared .exe/.dll payloads are skipped by only
-    looking at executables that are not inside a subfolder named Files."""
-    candidates = []
+def gui_executables(folder):
+    """Every windowed program in the folder, biggest first, helpers skipped."""
+    found = []
     for root, dirs, files in os.walk(folder):
         if os.path.basename(root).lower() in ("need", "icon"):
+            dirs[:] = []
             continue
         for name in files:
-            if name.lower().endswith(".exe"):
-                path = os.path.join(root, name)
-                try:
-                    size = os.path.getsize(path)
-                except OSError:
-                    continue
-                candidates.append((size, path))
-    if not candidates:
-        return None
+            if not name.lower().endswith(".exe"):
+                continue
+            low = name.lower()
+            if any(word in low for word in HELPER_WORDS):
+                continue
+            path = os.path.join(root, name)
+            bits, subsystem = pe_info(path)
+            if subsystem != 2:
+                continue
+            try:
+                size = os.path.getsize(path)
+            except OSError:
+                size = 0
+            found.append((size, path, bits))
+    found.sort(reverse=True)
+    return found
 
-    wanted = os.path.basename(folder.rstrip("\\/")).lower()
-    for size, path in candidates:
-        if os.path.splitext(os.path.basename(path))[0].lower() == wanted:
-            return path
-    candidates.sort(key=lambda item: item[0], reverse=True)
-    return candidates[0][1]
+
+def pick_executable(folder):
+    """The one program a person would launch from this tool folder.
+
+    Returns (path, bits, how) where how is "name", "prefix", "largest" or None.
+    Name matches win, then a name that starts with the folder's name, then the largest
+    windowed program. A folder with no windowed program gets no tile at all.
+    """
+    candidates = gui_executables(folder)
+    if not candidates:
+        return None, 0, None
+    wanted = norm(os.path.basename(folder.rstrip("\\/")))
+    for size, path, bits in candidates:
+        if norm(os.path.splitext(os.path.basename(path))[0]) == wanted:
+            return path, bits, "name"
+    for size, path, bits in candidates:
+        if norm(os.path.splitext(os.path.basename(path))[0]).startswith(wanted):
+            return path, bits, "prefix"
+    size, path, bits = candidates[0]
+    return path, bits, "largest"
 
 
 def rel(disc_prefix, path):
@@ -125,53 +226,60 @@ def payload_dir(payload, name):
     return direct
 
 
-def scan_hirens(records, payload, disc_prefix):
+def scan_hirens(records, uncertain, no_icon, payload, disc_prefix):
     root = payload_dir(payload, "HIRENS")
     if not os.path.isdir(root):
         return 0
 
+    category = "Hiren's BootCD PE"
     count = 0
     programs = os.path.join(root, "Programs")
     if os.path.isdir(programs):
-        for category in sorted(os.listdir(programs), key=str.lower):
-            category_path = os.path.join(programs, category)
-            if not os.path.isdir(category_path):
-                continue
-            for entry in sorted(os.listdir(category_path), key=str.lower):
-                entry_path = os.path.join(category_path, entry)
-                if os.path.isdir(entry_path):
-                    exe = pick_executable(entry_path)
-                    if not exe:
-                        continue
-                    add(records, category, entry, rel(disc_prefix, os.path.relpath(exe, payload)),
-                        read_note(entry_path) or category, pe_bits(exe), "exe")
-                    count += 1
-                elif entry.lower().endswith(".exe"):
-                    add(records, category, os.path.splitext(entry)[0],
-                        rel(disc_prefix, os.path.relpath(entry_path, payload)),
-                        category, pe_bits(entry_path), "exe")
-                    count += 1
+        for entry in sorted(os.listdir(programs), key=str.lower):
+            entry_path = os.path.join(programs, entry)
+            if os.path.isdir(entry_path):
+                # One folder is one tool.
+                exe, bits, how = pick_executable(entry_path)
+                if not exe:
+                    continue
+                add(records, category, entry, rel(disc_prefix, os.path.relpath(exe, payload)),
+                    read_note(entry_path) or category, bits, "exe")
+                if how != "name":
+                    uncertain.append((entry, os.path.basename(exe), how))
+                if not has_icon(exe):
+                    no_icon.append("%s\\%s" % (entry, os.path.basename(exe)))
+                count += 1
+            elif entry.lower().endswith(".exe"):
+                bits, subsystem = pe_info(entry_path)
+                if subsystem != 2:
+                    continue
+                add(records, category, os.path.splitext(entry)[0],
+                    rel(disc_prefix, os.path.relpath(entry_path, payload)), category, bits, "exe")
+                count += 1
 
     # The helpers that sit at the top of the Hiren's tree rather than under Programs.
     for entry in sorted(os.listdir(root), key=str.lower):
         entry_path = os.path.join(root, entry)
         if entry.lower() == "programs" or not os.path.isdir(entry_path):
             continue
-        exe = pick_executable(entry_path)
+        exe, bits, how = pick_executable(entry_path)
         if not exe:
             continue
-        add(records, "Hiren's BootCD PE", entry, rel(disc_prefix, os.path.relpath(exe, payload)),
-            read_note(entry_path) or "Hiren's BootCD PE", pe_bits(exe), "exe")
+        add(records, category, entry, rel(disc_prefix, os.path.relpath(exe, payload)),
+            read_note(entry_path) or category, bits, "exe")
+        if how != "name":
+            uncertain.append((entry, os.path.basename(exe), how))
         count += 1
 
     return count
 
 
-def scan_dlc(records, payload, disc_prefix):
+def scan_dlc(records, uncertain, no_icon, payload, disc_prefix):
     root = payload_dir(payload, "DLC")
     if not os.path.isdir(root):
         return 0
 
+    category = "DLC Boot"
     count = 0
     launchers = os.path.join(root, "Programs", "Windows")
     if os.path.isdir(launchers):
@@ -180,7 +288,7 @@ def scan_dlc(records, payload, disc_prefix):
                 continue
             entry_path = os.path.join(launchers, entry)
             name = os.path.splitext(entry)[0]
-            add(records, "DLC Boot", name, rel(disc_prefix, os.path.relpath(entry_path, payload)),
+            add(records, category, name, rel(disc_prefix, os.path.relpath(entry_path, payload)),
                 read_note(launchers), 0, "cmd")
             count += 1
 
@@ -189,17 +297,24 @@ def scan_dlc(records, payload, disc_prefix):
         for entry in sorted(os.listdir(tools), key=str.lower):
             entry_path = os.path.join(tools, entry)
             if os.path.isdir(entry_path):
-                exe = pick_executable(entry_path)
+                exe, bits, how = pick_executable(entry_path)
                 if not exe:
                     continue
-                add(records, "DLC Boot tools", entry, rel(disc_prefix, os.path.relpath(exe, payload)),
-                    read_note(entry_path) or "DLC Boot tools", pe_bits(exe), "exe")
+                add(records, category, entry, rel(disc_prefix, os.path.relpath(exe, payload)),
+                    read_note(entry_path) or category, bits, "exe")
+                if how != "name":
+                    uncertain.append((entry, os.path.basename(exe), how))
                 count += 1
             elif entry.lower().endswith((".exe", ".cmd")):
-                kind = "cmd" if entry.lower().endswith(".cmd") else "exe"
-                add(records, "DLC Boot tools", os.path.splitext(entry)[0],
-                    rel(disc_prefix, os.path.relpath(entry_path, payload)),
-                    "DLC Boot tools", pe_bits(entry_path) if kind == "exe" else 0, kind)
+                if entry.lower().endswith(".exe"):
+                    bits, subsystem = pe_info(entry_path)
+                    if subsystem != 2:
+                        continue
+                    kind = "exe"
+                else:
+                    bits, kind = 0, "cmd"
+                add(records, category, os.path.splitext(entry)[0],
+                    rel(disc_prefix, os.path.relpath(entry_path, payload)), category, bits, kind)
                 count += 1
 
     return count
@@ -213,8 +328,10 @@ def main():
     args = parser.parse_args()
 
     records = []
-    hirens = scan_hirens(records, args.payload, args.disc_prefix)
-    dlc = scan_dlc(records, args.payload, args.disc_prefix)
+    uncertain = []
+    no_icon = []
+    hirens = scan_hirens(records, uncertain, no_icon, args.payload, args.disc_prefix)
+    dlc = scan_dlc(records, uncertain, no_icon, args.payload, args.disc_prefix)
     records.sort(key=lambda item: (item[0].lower(), item[1].lower()))
 
     with open(args.out, "w", encoding="utf-8", newline="\r\n") as handle:
@@ -225,9 +342,20 @@ def main():
         for category, name, path, note, bits, kind in records:
             handle.write("TOOL|%s|%s|%s|%s|%d|%s\n" % (category, name, path, note, bits, kind))
 
+    report = os.path.join(os.path.dirname(os.path.abspath(args.out)), "TOOLS.UNCERTAIN.txt")
+    with open(report, "w", encoding="utf-8", newline="\r\n") as handle:
+        handle.write("# %d tiles, %d of them with no icon in the file (the launcher draws the C)\n"
+                     % (len(records), len(no_icon)))
+        handle.write("# Tool folders where the program was not an exact name match.\n")
+        handle.write("# folder|chosen exe|how it was chosen\n")
+        for folder, exe, how in sorted(uncertain, key=lambda item: item[0].lower()):
+            handle.write("%s|%s|%s\r\n" % (folder, exe, how))
+
     categories = sorted({item[0] for item in records}, key=str.lower)
     print("TOOLS.INI: %d tools from %d categories (%d from Hiren's, %d from DLC) -> %s"
           % (len(records), len(categories), hirens, dlc, args.out))
+    print("TOOLS.UNCERTAIN.txt: %d folders chosen without an exact name match, %d tiles with no icon"
+          % (len(uncertain), len(no_icon)))
     if not records:
         print("ERROR: no tools found in %s" % args.payload, file=sys.stderr)
         return 1
