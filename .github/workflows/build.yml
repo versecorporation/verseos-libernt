@@ -231,14 +231,18 @@ jobs:
         OUT=${{steps.configure.outputs.outdir}}
         PAYLOAD="$RUNNER_TEMP/payload"
 
+        # The launcher scripts have no icon of their own, so give each one the icon of the
+        # program it actually starts. A tool we cannot resolve keeps no icon and draws the C.
+        python3 tools/dlc-icons.py --payload "$PAYLOAD" --out "$PAYLOAD/ICONS"
+
         # One record per runnable tool, taken from what is actually in the payload.
-        python3 tools/mk-tools-ini.py --payload "$PAYLOAD" --out "$PAYLOAD/TOOLS.INI"
+        python3 tools/mk-tools-ini.py --payload "$PAYLOAD" --out "$PAYLOAD/TOOLS.INI" --icons "$PAYLOAD/ICONS"
 
         # The disc is the system image mkisofs already produced, plus the payload, plus the manifest.
         LIST="$RUNNER_TEMP/bootcd-with-tools.lst"
         cp "$OUT/image/bootcd.effective.lst" "$LIST"
         printf 'TOOLS/TOOLS.INI=%s\n' "$PAYLOAD/TOOLS.INI" >> "$LIST"
-        ( cd "$PAYLOAD" && find HIRENS DLC -type f -print0 ) | \
+        ( cd "$PAYLOAD" && find HIRENS DLC ICONS -type f -print0 ) | \
             while IFS= read -r -d '' f; do printf 'TOOLS/%s=%s\n' "$f" "$PAYLOAD/$f" >> "$LIST"; done
         echo "path list entries: $(wc -l < "$LIST")"
 
@@ -277,8 +281,22 @@ jobs:
         echo "entries listed: HIRENS=$HIRENS DLC=$DLC"
         [ "$HIRENS" -gt 100 ] && [ "$DLC" -gt 100 ] || { echo "the payload is not in the image"; exit 1; }
 
+        # Keep the report files for the artifact upload, then let the payload go.
+        mkdir -p "$RUNNER_TEMP/report"
+        cp "$PAYLOAD/TOOLS.INI" "$PAYLOAD/TOOLS.UNCERTAIN.txt" "$RUNNER_TEMP/report/" 2>/dev/null || true
+        cp "$PAYLOAD/ICONS/DLC-ICONS.txt" "$RUNNER_TEMP/report/" 2>/dev/null || true
+        ls -l "$RUNNER_TEMP/report"
         rm -rf "$PAYLOAD"
         df -h / | tail -1
+
+    - name: Upload the tool manifest and the icon report
+      if: ${{ inputs.with_tools && matrix.compiler == 'clang' && matrix.arch == 'amd64' && matrix.build == 'release' }}
+      uses: actions/upload-artifact@v4
+      with:
+        name: tool-manifest
+        path: ${{runner.temp}}/report
+        if-no-files-found: error
+        retention-days: 14
 
     - name: Collect the files to sign
       if: ${{ env.SIGNPATH == 'true' }}

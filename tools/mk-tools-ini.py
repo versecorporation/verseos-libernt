@@ -12,10 +12,12 @@ program is never chosen over a windowed one.
 
 Record format, one per line, fields separated by '|':
 
-    TOOL|Category|Name|RelativePath|Notes|Bitness|Kind
+    TOOL|Category|Name|RelativePath|Notes|Bitness|Kind|Icon
 
 RelativePath is relative to the disc root and uses backslashes. Kind is "exe" or
-"cmd"; Bitness is 32, 64, or 0 when it cannot be read.
+"cmd"; Bitness is 32, 64, or 0 when it cannot be read. Icon is the .ico to draw on the
+tile, relative to the disc root, and is empty when the tool has no icon of its own: the
+launcher then draws the CompuVerse C rather than a guess.
 
 The picks that were not a plain name match are written to TOOLS.UNCERTAIN.txt next to
 the manifest, so a person can check them against the disc.
@@ -327,6 +329,7 @@ def main():
     parser.add_argument("--payload", required=True, help="directory holding the HIRENS and DLC trees")
     parser.add_argument("--out", required=True, help="TOOLS.INI to write")
     parser.add_argument("--disc-prefix", default="TOOLS", help="folder on the disc that holds the payload")
+    parser.add_argument("--icons", default="", help="folder of .ico files written for the tools that need one")
     args = parser.parse_args()
 
     records = []
@@ -336,13 +339,23 @@ def main():
     dlc = scan_dlc(records, uncertain, no_icon, args.payload, args.disc_prefix)
     records.sort(key=lambda item: (item[0].lower(), item[1].lower()))
 
+    # Icons extracted for the launcher scripts, one file named for its tool.
+    icons = {}
+    if args.icons and os.path.isdir(args.icons):
+        for entry in sorted(os.listdir(args.icons)):
+            if entry.lower().endswith(".ico"):
+                icons[os.path.splitext(entry)[0].lower()] = entry
+
     with open(args.out, "w", encoding="utf-8", newline="\r\n") as handle:
         handle.write("# CompuVerse Recovery CD tools manifest\n")
         handle.write("# Generated at build time from the payload on the disc. Do not edit by hand.\n")
-        handle.write("# TOOL|Category|Name|RelativePath|Notes|Bitness|Kind\n")
+        handle.write("# TOOL|Category|Name|RelativePath|Notes|Bitness|Kind|Icon\n")
         handle.write("VERSION|1\n")
         for category, name, path, note, bits, kind in records:
-            handle.write("TOOL|%s|%s|%s|%s|%d|%s\n" % (category, name, path, note, bits, kind))
+            icon = icons.get(name.lower(), "")
+            icon_path = rel(args.disc_prefix, "ICONS/" + icon) if icon else ""
+            handle.write("TOOL|%s|%s|%s|%s|%d|%s|%s\n"
+                         % (category, name, path, note, bits, kind, icon_path))
 
     report = os.path.join(os.path.dirname(os.path.abspath(args.out)), "TOOLS.UNCERTAIN.txt")
     with open(report, "w", encoding="utf-8", newline="\r\n") as handle:
@@ -356,8 +369,10 @@ def main():
     categories = sorted({item[0] for item in records}, key=str.lower)
     print("TOOLS.INI: %d tools from %d categories (%d from Hiren's, %d from DLC) -> %s"
           % (len(records), len(categories), hirens, dlc, args.out))
+    with_icon = sum(1 for r in records if r[1].lower() in icons)
     print("TOOLS.UNCERTAIN.txt: %d folders chosen without an exact name match, %d tiles with no icon"
           % (len(uncertain), len(no_icon)))
+    print("tile icons: %d of %d records carry an .ico of their own" % (with_icon, len(records)))
     if not records:
         print("ERROR: no tools found in %s" % args.payload, file=sys.stderr)
         return 1
