@@ -33,7 +33,7 @@ _Run the same test binary in every column; "before" must show the bug. Write eac
 
 ## CompuVerse CI
 
-_Tick "Run the CompuVerse CI tests" to have the CompuVerse CI test the images GitHub Actions builds for this pull request, before its next scheduled build. Tick the architectures to test; with none ticked, it tests the architectures of its scheduled builds. Name categories such as `core:exceptions, kernel` to test only those. The results, compared with master, are published at https://libernt.com/tests/._
+_Tick "Run the LiberNT CI tests" to have the LiberNT CI test the images GitHub Actions builds for this pull request, before its next scheduled build. Tick the architectures to test; with none ticked, it tests the architectures of its scheduled builds. Name categories such as `core:exceptions, kernel` to test only those. The results, compared with master, are published at https://libernt.com/tests/._
 
 - [ ] Run the CompuVerse CI tests
 - [ ] amd64

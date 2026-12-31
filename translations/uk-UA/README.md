@@ -158,7 +158,7 @@ CompuVerse збирається за допомогою крос-інструм�
 Вам знадобляться Git, CMake, Ninja та компілятор C/C++ для вашої поточної системи. RosBE додає компілятори, які збирають CompuVerse.
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/CompuVerse/libernt-build-toolchain/main/rosbe-unix-bootstrap.sh | sh
+curl -fsSL https://raw.githubusercontent.com/LiberNT/libernt-build-toolchain/main/rosbe-unix-bootstrap.sh | sh
 ```
 
 > [!TIP]
@@ -236,7 +236,7 @@ ninja liberntimg
 | **macOS** Intel / Apple Silicon | Clang | RosBE не має збірки GCC для macOS |
 | **Windows** | Clang та GCC | Через WSL2, дотримуючись кроків для Linux |
 
-На будь-якій системі встановіть Git, CMake, Ninja, Flex та Bison за допомогою вашого пакетного менеджера. RosBE надає лише крос-компілятори. Попередньо зібрані інструментарії знаходяться в [CompuVerse/libernt-build-toolchain](https://github.com/CompuVerse/libernt-build-toolchain).
+На будь-якій системі встановіть Git, CMake, Ninja, Flex та Bison за допомогою вашого пакетного менеджера. RosBE надає лише крос-компілятори. Попередньо зібрані інструментарії знаходяться в [LiberNT/libernt-build-toolchain](https://github.com/LiberNT/libernt-build-toolchain).
 
 ---
 
@@ -304,7 +304,7 @@ CompuVerse — це незалежний проєкт. Він не пов'яза
 
 ## Про проєкт
 
-CompuVerse створюється **авторами CompuVerse**. Проєкт започаткував [Ahmed Arif](https://github.com/ahmedarif193), а підтримують його [Ahmed Arif](https://github.com/ahmedarif193), [Ostap Brehin](https://github.com/osbre) та [Vivyy](https://github.com/enginelesscc).
+LiberNT створюється **авторами LiberNT**. Проєкт започаткував [Ahmed Arif](https://github.com/ahmedarif193), а підтримують його [Ahmed Arif](https://github.com/ahmedarif193), [Ostap Brehin](https://github.com/osbre) та [Vivyy](https://github.com/enginelesscc).
 
 - [Організація CompuVerse на GitHub](https://github.com/CompuVerse)
 - [Вебсайт](https://libernt.com)

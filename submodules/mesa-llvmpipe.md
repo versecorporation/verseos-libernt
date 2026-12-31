@@ -4,7 +4,7 @@
 # BasicRender software graphics in CompuVerse
 
 [EARZU CHAN](https://github.com/EarzuChan) led the
-[BasicDisplay and BasicRender split and the move to a Direct3D-only DWM](https://github.com/CompuVerse/CompuVerse/pull/2043).
+[BasicDisplay and BasicRender split and the move to a Direct3D-only DWM](https://github.com/LiberNT/LiberNT/pull/2043).
 BasicDisplay handles scanout. BasicRender exposes the software drivers.
 Sharing `mesa_swcore.dll` across the four graphics APIs does not merge
 the two adapters or change which one an application selects.
@@ -30,7 +30,7 @@ the Mesa feed for Vulkan headers and skips building LLVM for BasicRender.
 On Windows, install Git for Windows so `configure.cmd` can fetch missing
 headers, or run `scripts/feeds update mesa` from a POSIX shell first.
 
-CMake downloads the [BasicRender 26.2.2-2 archives](https://github.com/CompuVerse/CompuVerse/releases/tag/basicrender-26.2.2-2)
+CMake downloads the [BasicRender 26.2.2-2 archives](https://github.com/LiberNT/LiberNT/releases/tag/basicrender-26.2.2-2)
 and checks the SHA-256 values pinned in `mesa-llvmpipe-payload.cmake`.
 Each ABI has one `mesa_swcore.dll` shared by four drivers.
 

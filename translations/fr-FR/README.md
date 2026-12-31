@@ -158,7 +158,7 @@ CompuVerse se compile avec RosBE, une chaîne de compilation croisée. Les étap
 Il vous faut Git, CMake, Ninja et un compilateur C/C++ pour votre propre machine. RosBE ajoute les compilateurs qui compilent CompuVerse.
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/CompuVerse/libernt-build-toolchain/main/rosbe-unix-bootstrap.sh | sh
+curl -fsSL https://raw.githubusercontent.com/LiberNT/libernt-build-toolchain/main/rosbe-unix-bootstrap.sh | sh
 ```
 
 > [!TIP]
@@ -236,7 +236,7 @@ Chaque cible compile d'abord tout ce dont elle a besoin, et les fichiers sont é
 | **macOS** Intel / Apple Silicon | Clang | RosBE n'a pas de version GCC pour macOS |
 | **Windows** | Clang et GCC | Via WSL2, en suivant les étapes Linux |
 
-Sur chaque système, installez Git, CMake, Ninja, Flex et Bison avec votre gestionnaire de paquets. RosBE ne fournit que les compilateurs croisés. Les chaînes de compilation précompilées se trouvent dans [CompuVerse/libernt-build-toolchain](https://github.com/CompuVerse/libernt-build-toolchain).
+Sur chaque système, installez Git, CMake, Ninja, Flex et Bison avec votre gestionnaire de paquets. RosBE ne fournit que les compilateurs croisés. Les chaînes de compilation précompilées se trouvent dans [LiberNT/libernt-build-toolchain](https://github.com/LiberNT/libernt-build-toolchain).
 
 ---
 
@@ -304,7 +304,7 @@ CompuVerse est un projet indépendant. Il n'est ni affilié à Microsoft, ni app
 
 ## À propos
 
-CompuVerse est développé par les **contributeurs de CompuVerse** ; il a été lancé par [Ahmed Arif](https://github.com/ahmedarif193) et est maintenu par [Ahmed Arif](https://github.com/ahmedarif193), [Ostap Brehin](https://github.com/osbre) et [Vivyy](https://github.com/enginelesscc).
+LiberNT est développé par les **contributeurs de LiberNT** ; il a été lancé par [Ahmed Arif](https://github.com/ahmedarif193) et est maintenu par [Ahmed Arif](https://github.com/ahmedarif193), [Ostap Brehin](https://github.com/osbre) et [Vivyy](https://github.com/enginelesscc).
 
 - [Visiter l'organisation CompuVerse](https://github.com/CompuVerse)
 - [Site web](https://libernt.com)

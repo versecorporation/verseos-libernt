@@ -160,7 +160,7 @@ CompuVerse 使用 RosBE 交叉编译工具链构建。下面的步骤适用于 L
 本机需要 Git、CMake、Ninja 和一套 C/C++ 编译器；构建 CompuVerse 所需的交叉编译器由 RosBE 提供。
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/CompuVerse/libernt-build-toolchain/main/rosbe-unix-bootstrap.sh | sh
+curl -fsSL https://raw.githubusercontent.com/LiberNT/libernt-build-toolchain/main/rosbe-unix-bootstrap.sh | sh
 ```
 
 > [!TIP]
@@ -238,7 +238,7 @@ ninja liberntimg
 | **macOS** Intel / Apple Silicon | Clang | macOS 版 RosBE 不含 GCC |
 | **Windows** | Clang 与 GCC | 通过 WSL2，按 Linux 步骤操作 |
 
-无论在哪种主机上，都先用系统包管理器安装 Git、CMake、Ninja、Flex 和 Bison。RosBE 只提供交叉编译器。预编译好的工具链位于 [CompuVerse/libernt-build-toolchain](https://github.com/CompuVerse/libernt-build-toolchain)。
+无论在哪种主机上，都先用系统包管理器安装 Git、CMake、Ninja、Flex 和 Bison。RosBE 只提供交叉编译器。预编译好的工具链位于 [LiberNT/libernt-build-toolchain](https://github.com/LiberNT/libernt-build-toolchain)。
 
 ---
 
@@ -306,7 +306,7 @@ CompuVerse 是独立项目，与 Microsoft 没有隶属、认可或赞助关系�
 
 ## 关于
 
-CompuVerse 由 **CompuVerse 贡献者**共同构建，由 [Ahmed Arif](https://github.com/ahmedarif193) 发起，由 [Ahmed Arif](https://github.com/ahmedarif193)、[Ostap Brehin](https://github.com/osbre) 和 [Vivyy](https://github.com/enginelesscc) 维护。
+LiberNT 由 **LiberNT 贡献者**共同构建，由 [Ahmed Arif](https://github.com/ahmedarif193) 发起，由 [Ahmed Arif](https://github.com/ahmedarif193)、[Ostap Brehin](https://github.com/osbre) 和 [Vivyy](https://github.com/enginelesscc) 维护。
 
 - [访问 CompuVerse 组织](https://github.com/CompuVerse)
 - [官网](https://libernt.com)
