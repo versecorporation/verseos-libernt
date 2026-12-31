@@ -21,7 +21,7 @@ on:
         type: boolean
         default: false
       tools_payload:
-        description: Which payload to graft when with_tools is set - all, or hirens only to keep the image under 4 GB
+        description: "What to graft when with_tools is set - all, hirens (under 4 GB), bigfile (one 5 GB file) or manyfiles (8,400 small files)"
         type: string
         default: all
 
@@ -237,6 +237,26 @@ jobs:
         mkdir -p "$RUNNER_TEMP/payload"
         cd "$RUNNER_TEMP"
         echo "free space before the payload:"; df -h / | tail -1
+        MODE="${{ inputs.tools_payload }}"
+
+        # Two synthetic payloads, so the two variables can be tested without the real 12 GB:
+        # bigfile isolates the volume size, manyfiles isolates the number of files and directories.
+        if [ "$MODE" = "bigfile" ]; then
+            mkdir -p "$RUNNER_TEMP/payload/BIG"
+            dd if=/dev/zero of="$RUNNER_TEMP/payload/BIG/dummy.bin" bs=1M count=5120 status=none
+            echo "synthetic payload: one 5 GB file"
+            du -sh "$RUNNER_TEMP/payload"; df -h / | tail -1
+            exit 0
+        fi
+        if [ "$MODE" = "manyfiles" ]; then
+            for d in $(seq 1 700); do
+                mkdir -p "$RUNNER_TEMP/payload/MANY/d$d"
+                for f in $(seq 1 12); do printf 'x' > "$RUNNER_TEMP/payload/MANY/d$d/f$f.bin"; done
+            done
+            echo "synthetic payload: 8400 files in 700 directories"
+            du -sh "$RUNNER_TEMP/payload"; df -h / | tail -1
+            exit 0
+        fi
 
         # archive.org gives a single connection about 4 MB/s, which makes this step an hour
         # long; aria2 opens eight and finishes it in minutes. curl stays as the fallback, and
@@ -304,8 +324,11 @@ jobs:
         ( cd "$PAYLOAD" && find . -mindepth 1 -maxdepth 1 -type d -print0 | xargs -0 -I{} find {} -type f -print0 ) | \
             while IFS= read -r -d '' f; do printf 'TOOLS/%s=%s\n' "$f" "$PAYLOAD/$f" >> "$LIST"; done
         echo "path list entries: $(wc -l < "$LIST")"
+        # The chain is mkisofs followed by mkdiskimg, which writes the hybrid MBR into the image
+        # so it can be written to a USB stick raw. Both have to be pointed at the tools image.
         CMD=$(printf '%s' "$CMD" | sed \
             -e "s#-o [^ ]*CompuVerse\.iso#-o $OUT/CompuVerse-Tools.iso#" \
+            -e "s#-cd [^ ]*CompuVerse\.iso#-cd $OUT/CompuVerse-Tools.iso#" \
             -e "s#-path-list [^ ]*#-path-list $LIST#")
         echo "tools command: $CMD"
         rm -f "$OUT/CompuVerse-Tools.iso"
@@ -331,11 +354,26 @@ jobs:
         print('ISO 9660 volume: %d bytes, %d blocks, file %d bytes' % (volume, blocks, size))
         PYCHECK
 
+        # The first sector has to carry the hybrid boot code and the 0xAA55 signature, or the
+        # image boots from an optical drive but not from a USB stick written raw.
+        python3 - "$OUT/CompuVerse-Tools.iso" <<'PYMBR'
+        import struct, sys
+        with open(sys.argv[1], 'rb') as handle:
+            sector = handle.read(512)
+        if sector[510:512] != b'\x55\xaa' or sector[:3] == b'\x00\x00\x00':
+            print('the image has no bootable MBR in its first sector'); sys.exit(1)
+        print('boot MBR present: first bytes %s' % sector[:4].hex())
+        PYMBR
+
         7z l "$OUT/CompuVerse-Tools.iso" | grep -E 'TOOLS.(TOOLS.INI|HIRENS|DLC)' | head -10
         HIRENS=$(7z l "$OUT/CompuVerse-Tools.iso" | grep -c 'TOOLS.HIRENS' || true)
         DLC=$(7z l "$OUT/CompuVerse-Tools.iso" | grep -c 'TOOLS.DLC' || true)
-        echo "entries listed: HIRENS=$HIRENS DLC=$DLC"
-        [ "$HIRENS" -gt 100 ] && [ "$DLC" -gt 100 ] || { echo "the payload is not in the image"; exit 1; }
+        TOTAL=$(7z l "$OUT/CompuVerse-Tools.iso" | grep -c 'TOOLS.' || true)
+        echo "entries listed: HIRENS=$HIRENS DLC=$DLC total under TOOLS=$TOTAL"
+        [ "$TOTAL" -gt 100 ] || { echo "the payload is not in the image"; exit 1; }
+        if [ "$MODE" = "all" ]; then
+            [ "$HIRENS" -gt 100 ] && [ "$DLC" -gt 100 ] || { echo "both suites must be in the image"; exit 1; }
+        fi
 
         rm -rf "$PAYLOAD"
         df -h / | tail -1
