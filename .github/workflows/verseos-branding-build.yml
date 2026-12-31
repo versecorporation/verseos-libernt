@@ -414,10 +414,13 @@ jobs:
         ln -f "$IMAGE" "LiberNT-${{steps.images.outputs.tag}}.iso"
         ls -l "LiberNT-${{steps.images.outputs.tag}}.iso"
 
+    # One artifact per run: the amd64 image is uploaded by the step below, which also runs
+    # for a cache-seeding dispatch when it carries the tools payload.
     - name: Upload the CD image
-      if: ${{ env.LIVE_CD == 'true' && env.BUILD_TYPE != 'debug' && env.CCACHE_SEED != 'true' }}
+      if: ${{ env.LIVE_CD == 'true' && env.BUILD_TYPE != 'debug' && env.CCACHE_SEED != 'true' && matrix.arch != 'amd64' }}
       uses: actions/upload-artifact@v7
       with:
+        name: cd-image-${{steps.images.outputs.tag}}
         path: ${{steps.configure.outputs.outdir}}/LiberNT-${{steps.images.outputs.tag}}.iso
         archive: false
 
