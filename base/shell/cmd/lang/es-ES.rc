@@ -312,9 +312,9 @@ comandos superiores.\n"
     WCMD_VOLUMEPROMPT, "¿Etiqueta del volumen (11 caracteres, <Return> para ninguno)?"
     WCMD_ANYKEY, "Pulse cualquier tecla para continuar... "
     WCMD_CONSTITLE, "Símbolo del sistema de Wine"
-    WCMD_VERSION, "Microsoft Windows [Versión %1!S!]\n"
-    WCMD_BANNER, "CompuVerse [Versión %1!S! %2!S!]\n\
-(C) Copyright %3!S! El equipo de LiberNT.\n"
+    WCMD_VERSION, "CompuVerse Recovery 1.0\n"
+    WCMD_BANNER, "CompuVerse Recovery 1.0\n\
+(C) Copyright %3!S! CompuVerse.\n"
     WCMD_MOREPROMPT, "¿Más? "
     WCMD_LINETOOLONG, "La línea de entrada es demasiado larga.\n"
     WCMD_VOLUMELABEL, "El volumen en la unidad %1!c! es %2\n"

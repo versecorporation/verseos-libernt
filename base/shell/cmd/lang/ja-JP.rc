@@ -288,9 +288,9 @@ EXIT\t\tCMD を終了\n\
     WCMD_VOLUMEPROMPT, "ボリューム ラベル(半角11文字、<Enter>で無指定)?"
     WCMD_ANYKEY, "続けるには何かキーを押して下さい... "
     WCMD_CONSTITLE, "Wine コマンド プロンプト"
-    WCMD_VERSION, "Microsoft Windows [Version %1!S!]\n"
-    WCMD_BANNER, "CompuVerse [Version %1!S! %2!S!]\n\
-(C) Copyright %3!S! LiberNT Team.\n"
+    WCMD_VERSION, "CompuVerse Recovery 1.0\n"
+    WCMD_BANNER, "CompuVerse Recovery 1.0\n\
+(C) Copyright %3!S! CompuVerse.\n"
     WCMD_MOREPROMPT, "続行? "
     WCMD_LINETOOLONG, "入力行が長すぎます。\n"
     WCMD_VOLUMELABEL, "ドライブ %1!c! のボリューム ラベルは %2 です\n"

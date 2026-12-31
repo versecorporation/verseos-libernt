@@ -278,9 +278,9 @@ EXIT\t\tإغلاق CMD\n\
     WCMD_VOLUMEPROMPT, "تسمية وحدة التخزين (11 حرفًا، <Enter> لتركها فارغة)؟"
     WCMD_ANYKEY, "اضغط أي مفتاح للاستمرار... "
     WCMD_CONSTITLE, "سطر أوامر واين"
-    WCMD_VERSION, "Microsoft Windows [Version %1!S!]\n"
-    WCMD_BANNER, "CompuVerse [الإصدار %1!S! %2!S!]\n\
-(C) حقوق النشر %3!S! فريق CompuVerse.\n"
+    WCMD_VERSION, "CompuVerse Recovery 1.0\n"
+    WCMD_BANNER, "CompuVerse Recovery 1.0\n\
+(C) Copyright %3!S! CompuVerse.\n"
     WCMD_MOREPROMPT, "المزيد؟ "
     WCMD_LINETOOLONG, "سطر الإدخال طويل جدًا.\n"
     WCMD_VOLUMELABEL, "وحدة التخزين في المحرك %1!c! هي %2\n"
