@@ -234,19 +234,30 @@ jobs:
         cd "$RUNNER_TEMP"
         echo "free space before the payload:"; df -h / | tail -1
 
-        curl -fL --retry 3 --retry-delay 10 --retry-all-errors -o hbcd.iso \
-            https://www.hirensbootcd.org/files/HBCD_PE_x64_v2.0.3.iso
-        HBCD=$(stat -c%s hbcd.iso)
-        echo "Hiren's BootCD PE image: $HBCD bytes"
-        [ "$HBCD" = "4728356864" ] || { echo "Hiren's image is not the size the payload was built from"; exit 1; }
-        7z x -y -o"$RUNNER_TEMP/payload/hirens" hbcd.iso -xr'!sources' -xr'!efi' -xr'!boot' > /dev/null
+        # archive.org gives a single connection about 4 MB/s, which makes this step an hour
+        # long; aria2 opens eight and finishes it in minutes. curl stays as the fallback, and
+        # both abort a stalled transfer instead of waiting for the job timeout.
+        sudo apt-get install -y aria2 > /dev/null 2>&1 || true
+        fetch() {
+            url="$1"; out="$2"; want="$3"
+            if command -v aria2c > /dev/null; then
+                aria2c -x 8 -s 8 -k 1M --max-tries=6 --retry-wait=10 --timeout=60 \
+                    --summary-interval=60 --console-log-level=warn -d "$RUNNER_TEMP" -o "$out" "$url" || true
+            fi
+            if [ ! -f "$RUNNER_TEMP/$out" ] || [ "$(stat -c%s "$RUNNER_TEMP/$out" 2>/dev/null || echo 0)" != "$want" ]; then
+                curl -fL --retry 5 --retry-delay 10 --retry-all-errors -C - \
+                    --speed-time 90 --speed-limit 1024 -o "$RUNNER_TEMP/$out" "$url"
+            fi
+            got=$(stat -c%s "$RUNNER_TEMP/$out")
+            echo "$out: $got bytes (expected $want)"
+            [ "$got" = "$want" ] || { echo "$out is not the size the payload was built from"; exit 1; }
+        }
+
+        fetch https://www.hirensbootcd.org/files/HBCD_PE_x64_v2.0.3.iso hbcd.iso 4728356864
+        7z x -y -o"$RUNNER_TEMP/payload/HIRENS" hbcd.iso -xr'!sources' -xr'!efi' -xr'!boot' > /dev/null
         rm -f hbcd.iso
 
-        curl -fL --retry 3 --retry-delay 10 --retry-all-errors -o dlc.iso \
-            https://archive.org/download/dlc-boot-2025/DLC_BOOT_2025.iso
-        DLC=$(stat -c%s dlc.iso)
-        echo "DLC Boot image: $DLC bytes"
-        [ "$DLC" = "7392368640" ] || { echo "DLC image is not the size the payload was built from"; exit 1; }
+        fetch https://archive.org/download/dlc-boot-2025/DLC_BOOT_2025.iso dlc.iso 7392368640
         mkdir -p "$RUNNER_TEMP/dlcx"
         7z x -y -o"$RUNNER_TEMP/dlcx" dlc.iso 'DLC1/Programs/Windows/*' 'DLC1/Tools/*' > /dev/null
         rm -f dlc.iso
@@ -265,17 +276,23 @@ jobs:
         # One record per runnable tool, taken from what is actually in the payload.
         python3 tools/mk-tools-ini.py --payload "$PAYLOAD" --out "$PAYLOAD/TOOLS.INI"
 
+        # Take the mkisofs command line the build itself uses: it names both the image and the
+        # path list, so neither is guessed here.
+        CMD=$(ninja -C "$OUT" -t commands liberntiso | grep -F 'mkisofs' | grep -F -- '-path-list' | tail -1)
+        echo "base command: $CMD"
+        [ -n "$CMD" ] || { echo "no mkisofs command found for liberntiso"; exit 1; }
+        LIST_SRC=$(printf '%s' "$CMD" | sed -n 's#.*-path-list \([^ ]*\).*#\1#p')
+        [ -f "$LIST_SRC" ] || LIST_SRC="$OUT/$LIST_SRC"
+        [ -f "$LIST_SRC" ] || { echo "the build's path list is missing"; exit 1; }
+        echo "build path list: $LIST_SRC ($(wc -l < "$LIST_SRC") entries)"
+
         # The disc is the image mkisofs already produced, plus the payload, plus the manifest.
         LIST="$RUNNER_TEMP/bootcd-with-tools.lst"
-        cp "$OUT/image/bootcd.effective.lst" "$LIST"
+        cp "$LIST_SRC" "$LIST"
         printf 'TOOLS/TOOLS.INI=%s\n' "$PAYLOAD/TOOLS.INI" >> "$LIST"
         ( cd "$PAYLOAD" && find HIRENS DLC -type f -print0 ) | \
             while IFS= read -r -d '' f; do printf 'TOOLS/%s=%s\n' "$f" "$PAYLOAD/$f" >> "$LIST"; done
         echo "path list entries: $(wc -l < "$LIST")"
-
-        # Take the mkisofs command line the build itself uses, and point it at the bigger list.
-        CMD=$(ninja -C "$OUT" -t commands liberntiso | grep -F 'mkisofs' | grep -F -- '-path-list' | tail -1)
-        echo "base command: $CMD"
         CMD=$(printf '%s' "$CMD" | sed \
             -e "s#-o [^ ]*CompuVerse\.iso#-o $OUT/CompuVerse-Tools.iso#" \
             -e "s#-path-list [^ ]*#-path-list $LIST#")
