@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The first desktop of a session switches the sources of its displays on, whatever the session before left off
  * COPYRIGHT:   Copyright 2026 LiberNT

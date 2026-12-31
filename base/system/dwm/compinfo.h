@@ -6,7 +6,7 @@
  */
 #pragma once
 
-#define DWM_COMPOSITION_PARENT_KEY L"Software\\CompuVerse\\DWM"
+#define DWM_COMPOSITION_PARENT_KEY L"Software\\LiberNT\\DWM"
 #define DWM_COMPOSITION_INFO_KEY DWM_COMPOSITION_PARENT_KEY L"\\Composition"
 
 #ifdef __cplusplus

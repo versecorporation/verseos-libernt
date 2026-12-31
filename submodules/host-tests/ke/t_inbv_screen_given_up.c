@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Once the memory of the firmware's screen has another owner, the boot video driver never draws there again
  * COPYRIGHT:   Copyright 2026 LiberNT

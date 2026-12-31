@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Pin that NSI LUID-to-index lookups query one interface without building a full NDIS row
  * COPYRIGHT:   Copyright 2026 Michael Burch <me@michaelburch.net>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     NDIS takes an NDIS 6 miniport down when the system sleeps and back to D0 when it wakes, in the order of Windows 11
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

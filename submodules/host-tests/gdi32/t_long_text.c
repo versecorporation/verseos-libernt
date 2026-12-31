@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The work and the memory to split a text grow no faster than the text, and missing memory does no harm
  * COPYRIGHT:   Copyright 2026 LiberNT

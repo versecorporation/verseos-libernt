@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Showing the compositor's output window leaves the boot screen up; a window shown for the user ends it
  * COPYRIGHT:   Copyright 2026 LiberNT

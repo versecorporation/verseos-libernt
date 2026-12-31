@@ -33,9 +33,9 @@
 #define UPDATE_SERVER      L"10.42.0.1"
 #define UPDATE_URL_CHARS   256
 #define LOAD_OPTIONS_CHARS 512
-#define UPDATE_KEY         L"SOFTWARE\\CompuVerse\\BootLoader"
+#define UPDATE_KEY         L"SOFTWARE\\LiberNT\\BootLoader"
 #define UPDATE_VALUE       L"NetworkUpdateServer"
-#define SELFTEST_KEY       L"SOFTWARE\\CompuVerse\\BootLoaderSelfTest"
+#define SELFTEST_KEY       L"SOFTWARE\\LiberNT\\BootLoaderSelfTest"
 #define SELFTEST_TOKEN     L"BLSELFTEST"
 
 extern "C" LONG NTAPI NtDeleteKey(HANDLE KeyHandle);

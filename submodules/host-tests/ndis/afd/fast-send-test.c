@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-3.0-or-later
  * PURPOSE:     Exercise AFD fast send dispatch, ownership and fallback
  * COPYRIGHT:   Copyright 2026 LiberNT

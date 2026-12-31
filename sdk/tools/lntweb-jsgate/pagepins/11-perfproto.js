@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of the members on the prototypes of the performance objects in document mode 11 (Wine's
  *              es5 perf toJSON): a data member read on the prototype itself is of the type unknown and raises when

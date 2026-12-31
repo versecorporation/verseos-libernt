@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of three methods of HTMLElement as measured on Windows 11 on 2026-12-13: clearAttributes
  *              keeps the id alone, getAdjacentText reads the text next to an element, and replaceAdjacentText

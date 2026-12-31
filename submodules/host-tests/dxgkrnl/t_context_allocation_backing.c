@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A context allocation whose backing is already write-combined pages asks for no contiguous memory
  * COPYRIGHT:   Copyright 2026 LiberNT

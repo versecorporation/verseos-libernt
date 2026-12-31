@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     A new medium sets the verify bit, and a closed handle drops its disable count, by atomic updates
  * COPYRIGHT:   Copyright 2026 LiberNT

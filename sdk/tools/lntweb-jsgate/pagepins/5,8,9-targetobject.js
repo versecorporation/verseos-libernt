@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     below mode 10 the target origin of postMessage is a string, not an object that has toString (documentmode.js postMessage)
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

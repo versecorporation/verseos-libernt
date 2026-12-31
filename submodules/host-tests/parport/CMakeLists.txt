@@ -1,4 +1,4 @@
-# PROJECT:     CompuVerse host-native tests
+# PROJECT:     LiberNT host-native tests
 # LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
 # PURPOSE:     Parallel port driver host regression tests
 # COPYRIGHT:   Copyright 2026 LiberNT

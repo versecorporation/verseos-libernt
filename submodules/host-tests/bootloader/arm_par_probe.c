@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     FwArmWritable of the ARMv7 loader, built for Cortex-A9 for bootloader.arm_par_access
  * COPYRIGHT:   Copyright 2026 LiberNT

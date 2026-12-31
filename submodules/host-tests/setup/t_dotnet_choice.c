@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Setup installs one .NET runtime at most: choosing, replacing and falling back between the two it offers
  * COPYRIGHT:   Copyright 2026 LiberNT

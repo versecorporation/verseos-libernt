@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-only
 # SPDX-FileCopyrightText: 2026 Ahmed ARIF
 #
-# Full ICU icu.dll of a CompuVerse release. The image keeps the stub icu.dll; the
+# Full ICU icu.dll of a LiberNT release. The image keeps the stub icu.dll; the
 # second stage installs libernt-icu-<release>-<arch>.msi over it. The build
 # only catalogs the payload icu.dll so code integrity accepts the installed one.
 # sdk/tools/icu_payload.py builds the payload.

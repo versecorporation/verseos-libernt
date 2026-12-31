@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     A hive is written with hard errors off, as the registry lock is held and nobody may have to answer
  * COPYRIGHT:   Copyright 2026 LiberNT

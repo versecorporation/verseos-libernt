@@ -1,4 +1,4 @@
-# PROJECT:     CompuVerse verification kit
+# PROJECT:     LiberNT verification kit
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Fail media flushes between the two DismountFlushRetry writes on a private QEMU disk
 # COPYRIGHT:   Copyright 2026 LiberNT

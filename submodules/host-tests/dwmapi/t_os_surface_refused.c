@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     An adapter whose miniport refuses the OS redirection surface is reported as having none
  * COPYRIGHT:   Copyright 2026 LiberNT

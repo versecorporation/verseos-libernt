@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Pin where the ARMv7 kernel draws its boot milestones and which framebuffers it refuses
  * COPYRIGHT:   Copyright 2026 LiberNT

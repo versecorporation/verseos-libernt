@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     postMessage takes a target origin with a host only, and / as the page itself from mode 9 on (documentmode.js postMessage targetOrigin)
  * COPYRIGHT:   Copyright 2016 Jacek Caban for CodeWeavers (the checks taken from Wine's mshtml tests)

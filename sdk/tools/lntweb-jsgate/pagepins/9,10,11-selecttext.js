@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of createTextRange of a button, an input and a textarea and of select of an input and a
  *              textarea: the text of the range is the button's text or the value (measured on Windows 11 on

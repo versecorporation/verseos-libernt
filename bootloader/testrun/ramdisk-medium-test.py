@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# PROJECT:     CompuVerse boot loader tests
+# PROJECT:     LiberNT boot loader tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Keep the files outside boot.wim in the boot RAM disk when the firmware reads the WIM
 # COPYRIGHT:   Copyright 2026 larperdev <cracanak@gmail.com>

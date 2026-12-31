@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The cells that hold the values of a key are checked, read, copied and freed as a whole
  * COPYRIGHT:   Copyright 2026 LiberNT

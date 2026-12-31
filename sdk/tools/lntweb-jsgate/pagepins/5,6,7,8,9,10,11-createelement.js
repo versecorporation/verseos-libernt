@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of createElement without a tag (Windows 11, measured in the modes 5, 7, 8 and 11):
  *              below document mode 9 it gives an element whose tagName is null, also when apply has no argument

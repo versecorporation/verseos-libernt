@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native network tests
+ * PROJECT:     LiberNT host-native network tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Check send-window replacement and retention of pending data
  * COPYRIGHT:   Copyright 2026 Igor Zateryukin <xor2003@users.noreply.github.com>

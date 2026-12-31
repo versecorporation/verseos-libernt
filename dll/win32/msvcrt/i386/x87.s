@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse msvcrt.dll
+ * PROJECT:     LiberNT msvcrt.dll
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     fabs, _fpclass and the _hypot core of the 32-bit msvcrt.dll
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

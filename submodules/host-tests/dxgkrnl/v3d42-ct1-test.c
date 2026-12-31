@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse graphics host tests
+ * PROJECT:     LiberNT graphics host tests
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Exercise native CT1 residency, prefetch, overflow and copy queues
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

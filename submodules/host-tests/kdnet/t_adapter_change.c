@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The network debugger moves to a USB adapter the system offers, gives it back, takes any adapter after a crash,
  *              and has its adapter working again after a system sleep

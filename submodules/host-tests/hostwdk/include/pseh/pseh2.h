@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Host stand-in for pseh2.h: a guarded block takes a sigsetjmp, and a fault, ExRaiseStatus or a failed
  *              probe jumps to the innermost live one

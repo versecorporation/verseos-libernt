@@ -1,4 +1,4 @@
-# PROJECT:     CompuVerse host-native tests
+# PROJECT:     LiberNT host-native tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Check incremental SDK library exports after removing the export directory
 # COPYRIGHT:   Copyright 2026 LiberNT

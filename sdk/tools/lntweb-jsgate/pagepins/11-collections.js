@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of Map, Set and WeakMap made without new or asked with another object, and of a WeakMap
  *              key that is not an object of the script (Wine's documentmode set_obj, map_obj and weakmap_obj,

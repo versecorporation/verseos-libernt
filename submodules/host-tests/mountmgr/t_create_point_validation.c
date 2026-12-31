@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     IOCTL_MOUNTMGR_CREATE_POINT input validation accepts exactly what Windows 11 accepts
  * COPYRIGHT:   Copyright 2026 LiberNT

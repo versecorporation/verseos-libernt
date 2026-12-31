@@ -1,4 +1,4 @@
-# PROJECT:     CompuVerse verification kit
+# PROJECT:     LiberNT verification kit
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Shared QEMU process and guest result handling
 # COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,4 +1,4 @@
-; Modified by Verse Corporation, 2026-12-30: product name changed from CompuVerse to VerseOS.
+; Modified by Verse Corporation, 2026-12-30: product name changed from LiberNT to VerseOS.
 ; LiberNT is Copyright 2026 Ahmed ARIF and contributors, licensed GPL-3.0-or-later (see COPYING).
 [Version]
 Signature = "$Windows NT$"
@@ -527,7 +527,7 @@ HKCU,"Keyboard Layout\Preload"
 ; copy upgraded in place: a whole key, or one value when a value name is given.
 [HiveInfs.Upgrade.Remove]
 HKLM,"SYSTEM\CurrentControlSet\Services\DiagData"
-HKLM,"SOFTWARE\CompuVerse\DiagnosticData"
+HKLM,"SOFTWARE\LiberNT\DiagnosticData"
 HKLM,"SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\DataCollection","AllowTelemetry"
 
 ; Files and directories of such a component, named relative to the system root.

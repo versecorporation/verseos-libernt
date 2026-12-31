@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# PROJECT:     CompuVerse verification kit
+# PROJECT:     LiberNT verification kit
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Produce a Windows 11 qcow2 overlay with UAC token filtering disabled
 # COPYRIGHT:   Copyright 2026 xor2003 <1642627+xor2003@users.noreply.github.com>

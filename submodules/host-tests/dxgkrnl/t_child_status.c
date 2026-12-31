@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Initial child connection is queried for polled and interruptible outputs even when the miniport reports connection changes
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

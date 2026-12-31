@@ -1,4 +1,4 @@
-# CompuVerse third-party reference: the Apple silicon graphics firmware interface
+# LiberNT third-party reference: the Apple silicon graphics firmware interface
 # Update this file if more of this interface is taken, or if any of it is replaced.
 
 The Apple graphics processor is driven by a firmware the machine's boot chain loads, and that
@@ -6,7 +6,7 @@ firmware has a private interface: structure layouts, a layout magic, register se
 windows and operating-point selections. Apple publishes none of it, and no hardware specification
 for it exists.
 
-CompuVerse's description of that interface is taken from the Apple graphics driver of
+LiberNT's description of that interface is taken from the Apple graphics driver of
 aurora-silicon/linux, at drivers/gpu/drm/asahi, which offers it under either of two licences:
 
     Copyright (C) 2026 Eryk Wieliczko
@@ -16,9 +16,9 @@ aurora-silicon/linux, at drivers/gpu/drm/asahi, which offers it under either of 
     Repository:   https://github.com/aurora-silicon/linux
     Read at:      git commit c880586efacb808b1cf5406d6079b76bf07d8722 (2026-11-10)
 
-CompuVerse takes the MIT option. MIT asks only that the notice travel with the material, which is
+LiberNT takes the MIT option. MIT asks only that the notice travel with the material, which is
 why the files below carry it in their own headers as well as being listed here. The GPL-2.0-only
-option was equally available and would also be compatible should CompuVerse ever move to
+option was equally available and would also be compatible should LiberNT ever move to
 GPL-2.0-or-later; nothing here depends on which arm is chosen, and taking MIT keeps the material
 usable under both.
 
@@ -75,11 +75,11 @@ were taken from the dual-licensed files named above instead.
 
 What was NOT taken, deliberately: that driver also carries generated board data - the hardware,
 globals and power images of one firmware build, captured from a running system rather than
-derived. CompuVerse does not use it. Those objects of the initial data are therefore left empty, and
+derived. LiberNT does not use it. Those objects of the initial data are therefore left empty, and
 the firmware is expected to object to that; what it says is the evidence the next work is built
 from.
 
-No code was taken. The implementation in CompuVerse was written for CompuVerse, in C, to NT's
+No code was taken. The implementation in LiberNT was written for LiberNT, in C, to NT's
 conventions, with its own structures and error handling. Where the machine itself can answer
 instead of the reference, it does: the graphics regions, the loaded firmware segments and the
 performance states are read from the Apple device tree the boot loader exports, and thirteen of

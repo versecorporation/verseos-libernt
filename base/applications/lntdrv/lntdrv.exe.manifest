@@ -3,11 +3,11 @@
   xmlns="urn:schemas-microsoft-com:asm.v1"
   manifestVersion="1.0">
 <assemblyIdentity
-    name="CompuVerse.lntdrv"
+    name="LiberNT.lntdrv"
     processorArchitecture="*"
     version="1.0.0.0"
     type="win32"/>
-<description>CompuVerse Driver Installer</description>
+<description>LiberNT Driver Installer</description>
 <dependency>
     <dependentAssembly>
         <assemblyIdentity

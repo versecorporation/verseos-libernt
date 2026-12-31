@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin: from the mode 9 on a property of a style that a page's script sets (style.width = "5px")
  *              is written into the style attribute and the text of the style, and asks for a drawing; a member that

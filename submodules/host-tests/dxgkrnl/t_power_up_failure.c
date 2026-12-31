@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A failed adapter power-up is reported to PnP and keeps the adapter closed until it restarts
  * COPYRIGHT:   Copyright 2026 LiberNT

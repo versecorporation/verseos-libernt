@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of for-in over a Proxy: a key deleted while enumerating is not visited and a key
  *              the proxy reports only after the visit point is; a plain object is unchanged

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# PROJECT:     CompuVerse GitHub automation
+# PROJECT:     LiberNT GitHub automation
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Tests of the pull request rules
 # COPYRIGHT:   Copyright 2026 LiberNT
@@ -15,7 +15,7 @@ import pr_rules
 HERE = os.path.dirname(os.path.abspath(__file__))
 CONFIG = pr_rules.load_config(pr_rules.CONFIG)
 TEMPLATE = open(os.path.join(HERE, "..", "PULL_REQUEST_TEMPLATE.md"), encoding="utf-8").read()
-TABLE = """| Test | Windows 11 | CompuVerse before | CompuVerse after |
+TABLE = """| Test | Windows 11 | LiberNT before | LiberNT after |
 |---|---|---|---|
 | `ntdll_apitest RtlFoo` | 12 / 0 | 12 / 3 | 12 / 0 |
 """
@@ -85,7 +85,7 @@ class Ai(unittest.TestCase):
         self.assertEqual(ai("Fix.\n\n```\nAI-assisted with Claude.\n```\n"), ("missing", None))
 
     def test_ci_section_is_skipped(self):
-        body = "Fix.\n\nAI-assisted with Claude.\n\n## CompuVerse CI\n\n" + "\n".join(f"- [ ] {a}" for a in range(9))
+        body = "Fix.\n\nAI-assisted with Claude.\n\n## LiberNT CI\n\n" + "\n".join(f"- [ ] {a}" for a in range(9))
         self.assertEqual(ai(body), ("ok", "Claude"))
 
     def test_template_hints_do_not_count(self):
@@ -95,7 +95,7 @@ class Ai(unittest.TestCase):
 
 class Table(unittest.TestCase):
     def test_complete(self):
-        self.assertEqual(table(TABLE), ([], ("table_ok", "Windows 11, CompuVerse before, CompuVerse after")))
+        self.assertEqual(table(TABLE), ([], ("table_ok", "Windows 11, LiberNT before, LiberNT after")))
 
     def test_missing(self):
         self.assertEqual(table("Fix."), ([("table_missing", None)], None))
@@ -110,7 +110,7 @@ class Table(unittest.TestCase):
                          ([], ("table_exempt", "the change only removes a driver.")))
 
     def test_no_windows_column(self):
-        body = "| Test | CompuVerse before | CompuVerse after |\n|---|---|---|\n| t | 3 / 1 | 3 / 0 |\n"
+        body = "| Test | LiberNT before | LiberNT after |\n|---|---|---|\n| t | 3 / 1 | 3 / 0 |\n"
         self.assertEqual(table(body)[0], [("table_no_windows", None)])
         self.assertEqual(table(body + "\nWindows 11 is not applicable: the test is a host test.\n")[0],
                          [("table_no_windows", None)])
@@ -127,11 +127,11 @@ class Table(unittest.TestCase):
                              [("table_windows_empty", "ntdll_apitest RtlFoo")])
 
     def test_table_needs_a_row(self):
-        body = "| Test | Windows 11 | CompuVerse before | CompuVerse after |\n|---|---|---|---|\n"
+        body = "| Test | Windows 11 | LiberNT before | LiberNT after |\n|---|---|---|---|\n"
         self.assertEqual(table(body)[0], [("table_no_rows", None)])
 
     def test_before_and_after_are_two_columns(self):
-        body = "| Test | Windows 11 | CompuVerse before / after |\n|---|---|---|\n| t | 3 / 0 | 3 / 2 |\n"
+        body = "| Test | Windows 11 | LiberNT before / after |\n|---|---|---|\n| t | 3 / 0 | 3 / 2 |\n"
         self.assertEqual(table(body), ([("table_columns", None)], None))
 
     def test_row_needs_a_test_name(self):
@@ -141,17 +141,17 @@ class Table(unittest.TestCase):
         for bare in ("n/a", "N/A", "na", "n/a.", "none", "skipped", "not applicable"):
             self.assertEqual(table(TABLE.replace("| 12 / 0 | 12 / 3", "| %s | 12 / 3" % bare))[0],
                              [("table_windows_reason", "ntdll_apitest RtlFoo")])
-        for reason in ("n/a (host-native)", "n/a: compiles CompuVerse's own driver", "skipped: visual styles are off"):
+        for reason in ("n/a (host-native)", "n/a: compiles LiberNT's own driver", "skipped: visual styles are off"):
             self.assertEqual(table(TABLE.replace("| 12 / 0 | 12 / 3", "| %s | 12 / 3" % reason))[0], [])
 
     def test_template_row_reports_only_the_placeholders(self):
-        body = ("| Test | Windows 11 | CompuVerse before | CompuVerse after |\n|---|---|---|---|\n"
+        body = ("| Test | Windows 11 | LiberNT before | LiberNT after |\n|---|---|---|---|\n"
                 "| | checks / failures | checks / failures | checks / failures |\n")
         self.assertEqual(table(body)[0], [("table_placeholder", "checks / failures")])
 
     def test_windows_cell_gives_the_reason(self):
-        body = ("| Test | Windows 11 | CompuVerse before | CompuVerse after |\n|---|---|---|---|\n"
-                "| host test | n/a: compiles CompuVerse's own driver | 3 / 1 | 3 / 0 |\n")
+        body = ("| Test | Windows 11 | LiberNT before | LiberNT after |\n|---|---|---|---|\n"
+                "| host test | n/a: compiles LiberNT's own driver | 3 / 1 | 3 / 0 |\n")
         self.assertEqual(table(body)[0], [])
 
     def test_not_run(self):
@@ -162,11 +162,11 @@ class Table(unittest.TestCase):
         self.assertEqual(table(TEMPLATE)[0], [("table_placeholder", "checks / failures")])
 
     def test_synonyms(self):
-        body = "| Test | Windows 11 | CompuVerse master | With the fix |\n|---|---|---|---|\n| t | 3 / 0 | 3 / 1 | 3 / 0 |\n"
+        body = "| Test | Windows 11 | LiberNT master | With the fix |\n|---|---|---|---|\n| t | 3 / 0 | 3 / 1 | 3 / 0 |\n"
         self.assertEqual(table(body)[0], [])
 
     def test_no_before_after_columns(self):
-        body = "| Test | Windows 11 | CompuVerse |\n|---|---|---|\n| t | 3 / 0 | 3 / 0 |\n"
+        body = "| Test | Windows 11 | LiberNT |\n|---|---|---|\n| t | 3 / 0 | 3 / 0 |\n"
         self.assertEqual(table(body)[0], [("table_columns", None)])
 
     def test_other_tables_are_skipped(self):
@@ -345,7 +345,7 @@ class Comment(unittest.TestCase):
         self.assertTrue(text.startswith(pr_rules.MARKER + "\nThanks for the PR, @someone!"))
         self.assertIn("discord.gg", text)
         self.assertIn("matrix.to", text)
-        self.assertLess(text.index("Once that's sorted"), text.index("Welcome to CompuVerse!"))
+        self.assertLess(text.index("Once that's sorted"), text.index("Welcome to LiberNT!"))
 
     def test_contributor_gets_thanks_only(self):
         text = pr_rules.render(self.pr("CONTRIBUTOR"), self.result(TABLE), CONFIG)
@@ -376,7 +376,7 @@ class Comment(unittest.TestCase):
         lines = text.splitlines()
         at = lines.index("- :x: Test table")
         self.assertTrue(lines[at + 1].startswith("  - This change adds code"))
-        self.assertIn("    | Test | Windows 11 | CompuVerse before | CompuVerse after |", lines)
+        self.assertIn("    | Test | Windows 11 | LiberNT before | LiberNT after |", lines)
         end = next(i for i in range(at + 1, len(lines)) if lines[i].startswith("- "))
         self.assertTrue(lines[end].startswith("- :white_check_mark: Commit messages follow"))
         self.assertTrue(all(line.startswith("  ") for line in lines[at + 1:end]))

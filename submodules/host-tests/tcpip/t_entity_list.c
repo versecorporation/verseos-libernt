@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Exercise the provider limit and instance reuse in the transport entity list
  * COPYRIGHT:   Copyright 2026 Michael Burch <me@michaelburch.net>

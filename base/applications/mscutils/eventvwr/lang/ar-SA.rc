@@ -176,7 +176,7 @@ END
 STRINGTABLE
 BEGIN
 /* Please note that explicit TAB characters '\t' are used to fix the alignment of the message in the MessageBox */
-    IDS_USAGE "عارض أحداث CompuVerse\n\
+    IDS_USAGE "عارض أحداث LiberNT\n\
 \n\
 EventVwr [اسم الكمبيوتر] [/L:<ملف سجل الأحداث>] [/?]\n\
 \n\

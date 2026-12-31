@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A start sent to a running USB host controller stops it before the bus driver takes the new resources
  * COPYRIGHT:   Copyright 2026 LiberNT

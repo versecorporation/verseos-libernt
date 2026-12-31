@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The brightness of the display miniport is used when it reports two defaults and 101 levels
  * COPYRIGHT:   Copyright 2026 Rivaldo Freitas de Carvalho

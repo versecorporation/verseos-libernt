@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     usbstor answers a control request only when the reply fits the output buffer, with every byte set
  * COPYRIGHT:   Copyright 2026 LiberNT

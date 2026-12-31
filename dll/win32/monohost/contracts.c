@@ -323,7 +323,7 @@ static BOOL get_contract_directory(const WCHAR *mono_path, WCHAR *directory, DWO
 
     length = GetSystemWindowsDirectoryW(system, ARRAY_SIZE(system));
     if (!length || length >= ARRAY_SIZE(system) ||
-        FAILED(StringCchCatW(system, ARRAY_SIZE(system), L"\\Microsoft.NET\\CompuVerse")) ||
+        FAILED(StringCchCatW(system, ARRAY_SIZE(system), L"\\Microsoft.NET\\LiberNT")) ||
         FAILED(StringCchPrintfW(source_directory, ARRAY_SIZE(source_directory), L"%s\\Source", system)) ||
         !get_source_hash(source_directory, &hash))
         return FALSE;
@@ -341,7 +341,7 @@ static BOOL get_contract_directory(const WCHAR *mono_path, WCHAR *directory, DWO
     else
     {
         if (FAILED(SHGetFolderPathW(NULL, CSIDL_LOCAL_APPDATA | CSIDL_FLAG_CREATE, NULL, 0, base)) ||
-            FAILED(StringCchCatW(base, ARRAY_SIZE(base), L"\\CompuVerse\\Contracts")) ||
+            FAILED(StringCchCatW(base, ARRAY_SIZE(base), L"\\LiberNT\\Contracts")) ||
             FAILED(StringCchPrintfW(directory, count, L"%s\\%016I64x", base, hash)))
             return FALSE;
         if (is_built(directory))

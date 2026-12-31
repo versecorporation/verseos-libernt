@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Table that device_check.asl loads at run time, shaped like the Surface RT's WDSA
  * COPYRIGHT:   Copyright 2026 LiberNT

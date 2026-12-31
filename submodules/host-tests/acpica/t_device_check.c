@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Device Check, Bus Check and table unloads add and remove the devices that come and go at run time
  * COPYRIGHT:   Copyright 2026 LiberNT

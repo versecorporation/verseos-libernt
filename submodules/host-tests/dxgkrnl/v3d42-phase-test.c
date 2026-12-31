@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse graphics host tests
+ * PROJECT:     LiberNT graphics host tests
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Drive the Pi 4 worker/ISR/DPC through deterministic interleavings
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

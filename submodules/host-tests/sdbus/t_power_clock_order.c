@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The SD bus driver powers the bus before it enables the SD clock, sets the controller up again after a system sleep before it runs the requests that waited,
  *              keeps a late interrupt off the next transfer and blames no command for the one before it

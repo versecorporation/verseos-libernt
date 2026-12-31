@@ -74,9 +74,9 @@ WmiRepoPaths(WCHAR *Data, WCHAR *Lock, WCHAR *Temporary)
         return FALSE;
     wcscat(Directory, L"\\wbem\\Repository");
     CreateDirectoryW(Directory, NULL);
-    swprintf(Data, MAX_PATH, L"%ls\\CompuVerse.repository", Directory);
-    swprintf(Lock, MAX_PATH, L"%ls\\CompuVerse.repository.lock", Directory);
-    swprintf(Temporary, MAX_PATH, L"%ls\\CompuVerse.repository.new", Directory);
+    swprintf(Data, MAX_PATH, L"%ls\\LiberNT.repository", Directory);
+    swprintf(Lock, MAX_PATH, L"%ls\\LiberNT.repository.lock", Directory);
+    swprintf(Temporary, MAX_PATH, L"%ls\\LiberNT.repository.new", Directory);
     return TRUE;
 }
 

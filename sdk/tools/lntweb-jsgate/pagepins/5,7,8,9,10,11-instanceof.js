@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of instanceof with null on the right (Wine's documentmode nullDisp): it throws
  *              "Function expected" (0x800a138a) in every document mode, and instanceof with a constructor

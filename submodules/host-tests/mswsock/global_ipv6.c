@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Test the global IPv6 check that decides AAAA queries in the name service provider
  * COPYRIGHT:   Copyright 2026 Michael Burch <me@michaelburch.net>

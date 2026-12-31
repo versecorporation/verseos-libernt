@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The desktop goes on in memory, and the screen is left alone, once its memory has another owner
  * COPYRIGHT:   Copyright 2026 LiberNT

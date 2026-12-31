@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Verifies the ARMv7 secondary processor's temporary root wherever RAM is (ARM ARM B3.2.4, B3.5)
  * COPYRIGHT:   Copyright 2026 LiberNT

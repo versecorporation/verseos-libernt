@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     No processor can reach the boot display while the PCI driver sizes the registers that decode it
  * COPYRIGHT:   Copyright 2026 Piery Garot <piery@garot.net>

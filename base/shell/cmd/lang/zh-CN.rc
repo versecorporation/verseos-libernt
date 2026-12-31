@@ -260,9 +260,9 @@ EXIT\t\t退出 CMD\n\
     WCMD_VOLUMEPROMPT, "卷标 (11 个字符，直接按 <回车> 以留空)?"
     WCMD_ANYKEY, "请按任意键继续..."
     WCMD_CONSTITLE, "Wine 命令提示符"
-    WCMD_VERSION, "CompuVerse Recovery 1.0\n"
-    WCMD_BANNER, "CompuVerse Recovery 1.0\n\
-(C) Copyright %3!S! CompuVerse.\n"
+    WCMD_VERSION, "Microsoft Windows [版本 %1!S!]\n"
+    WCMD_BANNER, "CompuVerse [版本 %1!S! %2!S!]\n\
+(C) 版权所有 %3!S! CompuVerse 团队。\n"
     WCMD_MOREPROMPT, "更多?"
     WCMD_LINETOOLONG, "输入过长。\n"
     WCMD_VOLUMELABEL, "驱动器 %1!c! 的卷标为 %2\n"

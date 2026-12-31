@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The explicit device access check unlocks the subject context when the restricted token cannot be made
  * COPYRIGHT:   Copyright 2026 LiberNT

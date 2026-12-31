@@ -74,7 +74,7 @@ static BOOL AddressAdded;
 
 #define SERVICE_NAME "CompuVerseRDPServer"
 #define SERVICE_PARAMETERS_KEY "SYSTEM\\CurrentControlSet\\Services\\" SERVICE_NAME "\\Parameters"
-#define SERVICE_STOP_EVENT "Global\\CompuVerse-RDPServer-Stop"
+#define SERVICE_STOP_EVENT "Global\\LiberNT-RDPServer-Stop"
 #define TERMINAL_SERVER_KEY "SYSTEM\\CurrentControlSet\\Control\\Terminal Server"
 #define WINSTATIONS_KEY TERMINAL_SERVER_KEY "\\WinStations"
 #define CERTIFICATE_DAYS 183
@@ -1703,7 +1703,7 @@ int main(int argc, char **argv)
     if (!ControllerEnabled(config))
     { Log("A server started by hand needs a controller configuration"); return 2; }
     if (ReadControllerConfig(config)) return 2;
-    singleton = CreateMutexA(NULL, FALSE, "Local\\CompuVerse-RDPServer-Console");
+    singleton = CreateMutexA(NULL, FALSE, "Local\\LiberNT-RDPServer-Console");
     if (!singleton || GetLastError() == ERROR_ALREADY_EXISTS) { if (singleton) CloseHandle(singleton); return 1; }
     code = StartServer(config);
     if (code) return code;

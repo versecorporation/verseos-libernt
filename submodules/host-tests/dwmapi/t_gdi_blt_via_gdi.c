@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A GDI redirection surface in system memory is answered with DWM_S_GDI_REDIRECTION_SURFACE_BLT_VIA_GDI
  * COPYRIGHT:   Copyright 2026 LiberNT

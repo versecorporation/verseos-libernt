@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Two calls on one TLS session never run inside mbed TLS at once, calls on two sessions may
  * COPYRIGHT:   Copyright 2026 LiberNT

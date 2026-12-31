@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-# PROJECT:     CompuVerse verification kit
+# PROJECT:     LiberNT verification kit
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
-# PURPOSE:     Execute one verification-kit job in a CompuVerse QEMU guest
+# PURPOSE:     Execute one verification-kit job in a LiberNT QEMU guest
 # COPYRIGHT:   Copyright 2026 LiberNT contributors
-"""Run a verification-kit CMD job inside a disposable CompuVerse QEMU guest.
+"""Run a verification-kit CMD job inside a disposable LiberNT QEMU guest.
 
 Wire contract:
   python3 machines/valpipe.py --job FILE.cmd --kit DIR --results DIR \
       --timeout SECS [--image PATH] [--workdir DIR]
 
 The kit directory is copied to the root of a partitioned FAT32 payload image.
-The job is also placed at that root. CompuVerse applaunch, enabled through the
+The job is also placed at that root. LiberNT applaunch, enabled through the
 libernt.applaunch SMBIOS OEM string, finds launcher.cmd on the payload drive at
 logon. The generated launcher calls the job, captures stdout and stderr in
 RESULTS, writes job.exitcode, job.status and DONE.TXT, then requests shutdown.
@@ -30,7 +30,7 @@ run that gets far enough to allocate that directory. The default firmware is
 the OVMF UEFI lane used by the validation pipeline because it is the NT10-like
 lane and avoids SeaBIOS x86-emulator noise. Set VALPIPE_FIRMWARE=seabios to use
 QEMU's PC/AT BIOS lane instead. Set VALPIPE_LANE_DIR
-to override the host lane-lock directory used on CompuVerse validation hosts.
+to override the host lane-lock directory used on LiberNT validation hosts.
 """
 
 import argparse

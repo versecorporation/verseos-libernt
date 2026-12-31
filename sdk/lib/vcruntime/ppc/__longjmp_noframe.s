@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse vcruntime library
+ * PROJECT:     LiberNT vcruntime library
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF
  * PURPOSE:     Windows NT PowerPC longjmp helper

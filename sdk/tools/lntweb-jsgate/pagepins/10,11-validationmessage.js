@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of validationMessage and willValidate as measured on Windows 11 on 2026-12-13 (modes 10
  *              and 11): the text of the first flag that fails, empty when nothing fails or the text was not given

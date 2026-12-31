@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A chunked SD transfer over a null-VA master MDL must not perform null-base pointer arithmetic
  * COPYRIGHT:   Copyright 2026 LiberNT

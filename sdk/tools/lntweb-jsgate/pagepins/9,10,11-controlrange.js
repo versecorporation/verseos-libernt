@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of createControlRange as measured on Windows 11 on 2026-12-13: HTMLElement.prototype owns it
  *              from the mode 9 on; an element in the document answers an object with no own member whose prototype is

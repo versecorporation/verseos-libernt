@@ -1,5 +1,5 @@
 #!/bin/sh
-# PROJECT:     CompuVerse host-native tests
+# PROJECT:     LiberNT host-native tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Make the signatures t_timestamp_chain.c reads
 # COPYRIGHT:   Copyright 2026 LiberNT
@@ -19,7 +19,7 @@ certificate()
     shift 3
     printf '%s\n' "$@" > "$Name.ext"
     openssl genrsa -out "$Name.key" 2048
-    openssl req -new -key "$Name.key" -subj "/CN=CompuVerse test $Name" -out "$Name.csr"
+    openssl req -new -key "$Name.key" -subj "/CN=LiberNT test $Name" -out "$Name.csr"
     if [ "$Issuer" = self ]; then set -- -signkey "$Name.key"; else set -- -CA "$Issuer.crt" -CAkey "$Issuer.key"; fi
     openssl x509 -req -in "$Name.csr" "$@" -set_serial "$Serial" -sha256 -extfile "$Name.ext" \
         -not_before 20200101000000Z -not_after 20491231235959Z -out "$Name.crt"

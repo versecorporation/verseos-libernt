@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of the tags of the three style objects as Wine's documentmode reads them from the mode 9
  *              on: a style is MSStyleCSSProperties, a currentStyle is MSCurrentStyleCSSProperties and a computed

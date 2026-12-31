@@ -1,11 +1,11 @@
-# PROJECT:     CompuVerse PowerShell modules
+# PROJECT:     LiberNT PowerShell modules
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Resolve-DnsName of the DnsClient module
 # COPYRIGHT:   Copyright 2026 LiberNT
 
 Set-StrictMode -Version 2
 
-if (-not ('Microsoft.DnsClient.Commands.CompuVerseDnsQuery' -as [type]))
+if (-not ('Microsoft.DnsClient.Commands.LiberNTDnsQuery' -as [type]))
 {
     $DnsTypes = Add-Type -PassThru -TypeDefinition @'
 using System;
@@ -64,7 +64,7 @@ namespace Microsoft.DnsClient.Commands
         public uint DefaultTTL;
     }
 
-    public static class CompuVerseDnsQuery
+    public static class LiberNTDnsQuery
     {
         [DllImport("dnsapi.dll", CharSet = CharSet.Unicode, ExactSpelling = true)]
         private static extern int DnsQuery_W(string Name, ushort Type, uint Options, IntPtr Extra, out IntPtr Results, IntPtr Reserved);
@@ -322,7 +322,7 @@ namespace Microsoft.DnsClient.Commands
             }
             foreach (ushort Each in Types)
             {
-                int Status = CompuVerseDnsQuery.Query(Query, Each, Options, Server, Records);
+                int Status = LiberNTDnsQuery.Query(Query, Each, Options, Server, Records);
                 if (Status != 0 && Failure == 0)
                 {
                     Failure = Status;
@@ -351,7 +351,7 @@ namespace Microsoft.DnsClient.Commands
 }
 else
 {
-    $DnsTypes = @([Microsoft.DnsClient.Commands.CompuVerseDnsQuery])
+    $DnsTypes = @([Microsoft.DnsClient.Commands.LiberNTDnsQuery])
 }
 Import-Module -Assembly $DnsTypes[0].Assembly
 Export-ModuleMember -Cmdlet Resolve-DnsName

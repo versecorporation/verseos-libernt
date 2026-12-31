@@ -1,9 +1,9 @@
-# PROJECT:     CompuVerse host-native tests
+# PROJECT:     LiberNT host-native tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Check the serial enumerator registration in the COM port filter sections
 # COPYRIGHT:   Copyright 2026 LiberNT
 
-"""Follow the model and AddFilter references in the CompuVerse port INF."""
+"""Follow the model and AddFilter references in the LiberNT port INF."""
 
 import csv
 import sys

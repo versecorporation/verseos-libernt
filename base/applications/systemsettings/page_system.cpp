@@ -248,7 +248,7 @@ ListsSize(const std::wstring &name, DWORD width, DWORD height)
     return false;
 }
 
-static const WCHAR ExtendedDisplaysKey[] = L"Software\\CompuVerse\\SystemSettings\\ExtendedDisplays";
+static const WCHAR ExtendedDisplaysKey[] = L"Software\\LiberNT\\SystemSettings\\ExtendedDisplays";
 
 static void
 RememberExtendedLayout(const std::vector<ConnectedDisplay> &displays)
@@ -1668,7 +1668,7 @@ BuildMultitasking(PageBuilder &page)
                  SPI_SETDRAGFULLWINDOWS, false);
 }
 
-#define RDP_SERVICE_KEY L"SYSTEM\\CurrentControlSet\\Services\\CompuVerseRDPServer"
+#define RDP_SERVICE_KEY L"SYSTEM\\CurrentControlSet\\Services\\LiberNTRDPServer"
 
 bool
 RemoteDesktopAvailable()

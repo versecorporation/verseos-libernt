@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The Tegra I2C driver drives the packet-mode FIFOs, clock divisor and reset as the Tegra 3 TRM describes
  * COPYRIGHT:   Copyright 2026 LiberNT

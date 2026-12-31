@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Environment for compiling the HAL CMOS routines against a fake CMOS
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

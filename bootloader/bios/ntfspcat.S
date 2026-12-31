@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse Boot Loader
+ * PROJECT:     LiberNT Boot Loader
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     NTFS volume boot record that loads \BOOTPCAT, run by \bootmgr when a standard boot record started it
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

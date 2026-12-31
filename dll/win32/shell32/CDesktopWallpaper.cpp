@@ -8,7 +8,7 @@
 #include "precomp.h"
 
 #define DESKTOP_KEY L"Control Panel\\Desktop"
-#define PERSONALIZATION_KEY L"Software\\CompuVerse\\Personalization"
+#define PERSONALIZATION_KEY L"Software\\LiberNT\\Personalization"
 #define SLIDESHOW_KEY L"Control Panel\\Personalization\\Desktop Slideshow"
 #define SLIDESHOW_TICK_DEFAULT (30 * 60 * 1000)
 

@@ -1,4 +1,4 @@
-# PROJECT:     CompuVerse PowerShell modules
+# PROJECT:     LiberNT PowerShell modules
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Test-NetConnection and Get-NetIPConfiguration of the NetTCPIP module
 # COPYRIGHT:   Copyright 2026 LiberNT

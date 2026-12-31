@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A compositor's flip for the mode before a mode set stays from the driver, and a lost flip ends with its claim
  * COPYRIGHT:   Copyright 2026 LiberNT

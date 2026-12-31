@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     LZX chunks ending in an odd uncompressed block decode, and E8 calls in the last 10 bytes stay as stored
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

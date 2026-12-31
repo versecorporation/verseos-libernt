@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of the chain of a td as Wine's documentmode reads it in the mode 11: a td leads to the
  *              prototype of a HTMLTableDataCellElement, which leads to the one of a HTMLTableCellElement, which leads

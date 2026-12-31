@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     An alert by thread ID sent while the thread changes another of its flags is kept
  * COPYRIGHT:   Copyright 2026 LiberNT

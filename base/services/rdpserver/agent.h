@@ -10,7 +10,7 @@
 #include <windows.h>
 #include <drivers/directx/rdpvdd.h>
 
-#define AGENT_PIPE_FORMAT L"\\\\.\\pipe\\CompuVerse-RDPServer-%lu-%ls"
+#define AGENT_PIPE_FORMAT L"\\\\.\\pipe\\LiberNT-RDPServer-%lu-%ls"
 #define AGENT_PIPE_KEY_CHARS 32
 
 #define AGENT_ATTACH  1

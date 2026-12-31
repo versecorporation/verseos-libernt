@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The XInput filter marks the identifier of a Bluetooth gamepad and leaves every other request alone
  * COPYRIGHT:   Copyright 2026 LiberNT

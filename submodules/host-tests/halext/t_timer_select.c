@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Pin how the ARM HAL picks its system timer: a registered one, else the generic timer, else a named bugcheck
  * COPYRIGHT:   Copyright 2026 LiberNT

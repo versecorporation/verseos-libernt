@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of the JSON object of the window by document mode (Wine's documentmode JS objs):
  *              no JSON below document mode 8, JSON from mode 8 on, in document modes 5, 6, 7 and 8

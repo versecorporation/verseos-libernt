@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     JS gate pin of the members of the test host that Wine's es5 reads and the stub of external
  *              ported from script.c (testVars, objWithMethod, testHostContext): each is there, and each

@@ -1,4 +1,4 @@
-# PROJECT:     CompuVerse host-native tests
+# PROJECT:     LiberNT host-native tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Copy the ARMv7 exception vector code of trap.S, without its SEH directives, for a bare-metal harness
 # COPYRIGHT:   Copyright 2026 LiberNT

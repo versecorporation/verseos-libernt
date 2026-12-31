@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# PROJECT:     CompuVerse build tools
+# PROJECT:     LiberNT build tools
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Run the Clang static analyzer and aggregate SARIF reports
 # COPYRIGHT:   Copyright 2026 xor2003 <1642627+xor2003@users.noreply.github.com>

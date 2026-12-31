@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     The boot loader's NTFS reader on sound, unusual and hostile volumes
  * COPYRIGHT:   Copyright 2026 LiberNT

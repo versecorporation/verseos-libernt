@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of the connection points of the host in the document modes 5 to 8 (the guest, Wine's
  *              events suite: doccp_onclick, invoke_onclick and the like): __lntSinkListen adds the listener

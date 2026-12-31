@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     First-boot decoupled language, physical keyboard and TSF TIP planning tests
  * COPYRIGHT:   Copyright 2026 mikuta0407 <mikuta0407@mikuta0407.net>
@@ -186,14 +186,14 @@ main(void)
         };
         SETUP_CHOICE ZhAndPhysical[3] =
         {
-            { ZH_TIP, L"Chinese (Simplified) - CompuVerse Pinyin" },
+            { ZH_TIP, L"Chinese (Simplified) - LiberNT Pinyin" },
             { L"00000409", L"US" },
             { L"00000407", L"German" },
         };
         SETUP_CHOICE ZhJaAndPhysical[3] =
         {
-            { ZH_TIP, L"Chinese (Simplified) - CompuVerse Pinyin" },
-            { JA_TIP, L"Japanese - CompuVerse Kana" },
+            { ZH_TIP, L"Chinese (Simplified) - LiberNT Pinyin" },
+            { JA_TIP, L"Japanese - LiberNT Kana" },
             { L"00000409", L"US" },
         };
 

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The compiler intrinsics the WDK headers use, as host functions: weak defaults in hostrt.c a test can replace
  * COPYRIGHT:   Copyright 2026 LiberNT

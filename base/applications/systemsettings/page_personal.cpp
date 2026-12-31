@@ -21,7 +21,7 @@ extern "C"
 #define EXPLORER_KEY L"Software\\Microsoft\\Windows\\CurrentVersion\\Explorer"
 #define ADVANCED_KEY L"Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced"
 #define DESKTOP_KEY L"Control Panel\\Desktop"
-#define PERSONALIZATION_KEY L"Software\\CompuVerse\\Personalization"
+#define PERSONALIZATION_KEY L"Software\\LiberNT\\Personalization"
 
 static void
 NotifyCompositor()
@@ -325,7 +325,7 @@ AddThemeChoice(PageBuilder &page, ThemeList Themes)
     int Selected = IsThemeActive() ? 0 : 1;
 
     std::stable_partition(Themes.begin(), Themes.end(), [](const std::pair<std::wstring, std::wstring> &Theme) {
-        return lstrcmpiW(Theme.first.c_str(), L"org.compuverse.default") != 0;
+        return lstrcmpiW(Theme.first.c_str(), L"org.libernt.default") != 0;
     });
     Options.push_back(Str(IDS_THEME_LIBERNT));
     Options.push_back(Str(IDS_THEME_CLASSIC));

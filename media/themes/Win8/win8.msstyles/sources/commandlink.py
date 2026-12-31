@@ -1,4 +1,4 @@
-# PROJECT:     CompuVerse Win8 visual style
+# PROJECT:     LiberNT Win8 visual style
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Generate the command link background and Fluent arrow glyph bitmaps
 # COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

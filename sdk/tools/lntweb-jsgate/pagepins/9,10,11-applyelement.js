@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of applyElement of HTMLElement as measured on Windows 11 on 2026-12-13: outside puts the
  *              element inside the given one at its own place, inside puts the given one inside it with its content

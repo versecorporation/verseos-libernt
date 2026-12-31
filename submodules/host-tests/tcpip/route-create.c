@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Adding an IPv4 route the interface already has fails with STATUS_DUPLICATE_OBJECTID
  * COPYRIGHT:   Copyright 2026 LiberNT

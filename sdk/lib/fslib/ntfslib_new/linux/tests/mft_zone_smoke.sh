@@ -1,6 +1,6 @@
 #!/bin/sh
 #
-# PROJECT:     CompuVerse NTFS library tests
+# PROJECT:     LiberNT NTFS library tests
 # LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 # PURPOSE:     Keep $MFT growth contiguous in the MFT zone while file data fills the volume
 # COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

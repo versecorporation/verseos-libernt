@@ -1,4 +1,4 @@
-# PROJECT:     CompuVerse host-native tests
+# PROJECT:     LiberNT host-native tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Serial IO I2C to Resource Hub to I2C-HID chain host regression tests
 # COPYRIGHT:   Copyright 2026 LiberNT

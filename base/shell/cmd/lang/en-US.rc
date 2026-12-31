@@ -287,9 +287,9 @@ Enter HELP <command> for further information on any of the above commands.\n"
     WCMD_VOLUMEPROMPT, "Volume label (11 characters, <Enter> for none)?"
     WCMD_ANYKEY, "Press any key to continue... "
     WCMD_CONSTITLE, "Wine Command Prompt"
-    WCMD_VERSION, "CompuVerse Recovery 1.0\n"
-    WCMD_BANNER, "CompuVerse Recovery 1.0\n\
-(C) Copyright %3!S! CompuVerse.\n"
+    WCMD_VERSION, "Microsoft Windows [Version %1!S!]\n"
+    WCMD_BANNER, "CompuVerse [Version %1!S! %2!S!]\n\
+(C) Copyright %3!S! LiberNT Team.\n"
     WCMD_MOREPROMPT, "More? "
     WCMD_LINETOOLONG, "The input line is too long.\n"
     WCMD_VOLUMELABEL, "Volume in drive %1!c! is %2\n"

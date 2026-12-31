@@ -18,8 +18,6 @@
 
 #include "resource.h"
 
-static INT ShowCVMessage(HWND owner, LPCWSTR text, LPCWSTR caption);
-
 #define IDC_SEARCH  1001
 #define IDC_LIST    1002
 #define IDC_RUN     1003
@@ -322,7 +320,7 @@ static VOID RunTool(const TOOL *tool)
         WCHAR message[MAX_PATH + 128];
 
         wsprintfW(message, L"%s is not on this disc.", tool->Name);
-        ShowCVMessage(NULL, message, L"CompuVerse Tools");
+        MessageBoxW(NULL, message, L"CompuVerse Tools", MB_ICONWARNING | MB_OK);
         return;
     }
 
@@ -349,7 +347,7 @@ static VOID RunTool(const TOOL *tool)
 
         if (!CreateProcessW(NULL, commandLine, NULL, NULL, FALSE, 0, NULL, workDir, &startup, &process))
         {
-            ShowCVMessage(NULL, L"Windows could not start this tool.", L"CompuVerse Tools");
+            MessageBoxW(NULL, L"Windows could not start this tool.", L"CompuVerse Tools", MB_ICONERROR | MB_OK);
             return;
         }
     }
@@ -359,7 +357,7 @@ static VOID RunTool(const TOOL *tool)
 
         if (!CreateProcessW(NULL, commandLine, NULL, NULL, FALSE, 0, NULL, workDir, &startup, &process))
         {
-            ShowCVMessage(NULL, L"Windows could not start this tool.", L"CompuVerse Tools");
+            MessageBoxW(NULL, L"Windows could not start this tool.", L"CompuVerse Tools", MB_ICONERROR | MB_OK);
             return;
         }
     }
@@ -471,11 +469,11 @@ static VOID CreateControls(HWND hWnd)
     {
         /* An empty window tells the user nothing. Say it out loud once, when the window is
            first built, and leave the status line for the rescans that follow. */
-        ShowCVMessage(hWnd,
+        MessageBoxW(hWnd,
                     L"The tools are not on this disc.\r\n\r\n"
                     L"This launcher looks for TOOLS\\TOOLS.INI on every drive. Insert the "
                     L"CompuVerse Recovery disc, or plug the tools stick in, then press Rescan.",
-                    L"CompuVerse Tools");
+                    L"CompuVerse Tools", MB_ICONWARNING | MB_OK);
     }
 
     FillList();
@@ -565,24 +563,6 @@ static LRESULT CALLBACK WndProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM l
     }
 
     return DefWindowProcW(hWnd, message, wParam, lParam);
-}
-
-/* MessageBoxW puts a stock warning triangle on our dialogs. Show the launcher's own
-   icon instead, so every box this program opens carries the product mark. */
-static INT ShowCVMessage(HWND owner, LPCWSTR text, LPCWSTR caption)
-{
-    MSGBOXPARAMSW params;
-
-    ZeroMemory(&params, sizeof(params));
-    params.cbSize = sizeof(params);
-    params.hwndOwner = owner;
-    params.hInstance = GetModuleHandleW(NULL);
-    params.lpszText = text;
-    params.lpszCaption = caption;
-    params.dwStyle = MB_OK | MB_USERICON;
-    params.lpszIcon = MAKEINTRESOURCEW(IDI_CVTOOLS);
-
-    return MessageBoxIndirectW(&params);
 }
 
 int WINAPI wWinMain(HINSTANCE instance, HINSTANCE previous, LPWSTR commandLine, int showCommand)

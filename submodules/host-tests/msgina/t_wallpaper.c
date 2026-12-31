@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Exercise the lock screen wallpaper query through the real RegGetValueW
  * COPYRIGHT:   Copyright 2026 LiberNT
@@ -57,7 +57,7 @@ LONG RegOpenKeyExW(HKEY Key, PCWSTR SubKey, DWORD Options, DWORD Access, PHKEY R
     assert(!Options && Access == KEY_QUERY_VALUE);
     if (Key == HKEY_USERS && !wcscmp(SubKey, L".DEFAULT"))
         *Result = &DefaultKey;
-    else if (!wcscmp(SubKey, L"Control Panel\\Desktop") || !wcscmp(SubKey, L"Software\\CompuVerse\\Personalization"))
+    else if (!wcscmp(SubKey, L"Control Panel\\Desktop") || !wcscmp(SubKey, L"Software\\LiberNT\\Personalization"))
         *Result = Key;
     else
         return ERROR_FILE_NOT_FOUND;

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse Wine Mono payload
+ * PROJECT:     LiberNT Wine Mono payload
  * LICENSE:     MIT (https://spdx.org/licenses/MIT)
  * PURPOSE:     Calls into Windows Runtime classes, shared by the projection assemblies
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     JS gate pin of ProgressEvent.initProgressEvent in document mode 11 (Wine's es5
  *              initProgressEvent): it sets whether the length is computable and the loaded and total

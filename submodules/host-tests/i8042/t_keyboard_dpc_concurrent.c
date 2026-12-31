@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     A keyboard DPC that runs while another delivers hands its key over and each key is delivered once
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

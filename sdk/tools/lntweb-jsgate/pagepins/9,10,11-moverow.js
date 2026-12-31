@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of moveRow of a table and of its section as measured on Windows 11 on 2026-12-13: the
  *              moved row is answered, -1 is the last row, an index out of range throws and changes nothing

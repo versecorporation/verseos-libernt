@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A display that cannot join the desktop leaves no trace on its device or its driver, and one that takes the desktop gets its mode set.
  *              The last use of a removed device asks for the update that frees it

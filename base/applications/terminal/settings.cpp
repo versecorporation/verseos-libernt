@@ -438,7 +438,7 @@ FilePath()
         DWORD length = GetEnvironmentVariableW(L"LOCALAPPDATA", buffer, MAX_PATH);
         path = length && length < MAX_PATH ? buffer : L".";
     }
-    return path + L"\\CompuVerse\\Terminal\\settings.json";
+    return path + L"\\LiberNT\\Terminal\\settings.json";
 }
 
 std::vector<std::wstring>

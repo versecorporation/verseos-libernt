@@ -28,7 +28,7 @@ LxInstallationFlags(PCWSTR Root)
     LONG Error;
     PCHAR Data;
 
-    Error = RegGetValueW(HKEY_CURRENT_USER, L"Software\\CompuVerse\\Linux\\DistributionFlags", Root,
+    Error = RegGetValueW(HKEY_CURRENT_USER, L"Software\\LiberNT\\Linux\\DistributionFlags", Root,
                          RRF_RT_REG_DWORD, NULL, &Flags, &Size);
     if (Error != ERROR_SUCCESS && Error != ERROR_FILE_NOT_FOUND && Error != ERROR_PATH_NOT_FOUND)
         return 0;

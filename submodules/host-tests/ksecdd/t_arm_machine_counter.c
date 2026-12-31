@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Pin that the ARMv7 ksecdd entropy counter reads CNTVCT only on processors with the generic timer
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse Kernel
+ * PROJECT:     LiberNT Kernel
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later),
  *              with portions under MIT (https://spdx.org/licenses/MIT)
  * PURPOSE:     Move the boot processor onto its kernel boot stack

@@ -1,5 +1,5 @@
 [Unit]
-Description=CompuVerse Wayland compositor
+Description=LiberNT Wayland compositor
 ConditionPathExists=/dev/lxwin
 
 [Service]

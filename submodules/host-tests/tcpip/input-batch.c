@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-3.0-or-later
  * PURPOSE:     Drive the real TCP/IP worker with a finite mailbox
  */

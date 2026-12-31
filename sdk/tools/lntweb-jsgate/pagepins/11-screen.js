@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of the screen object in document mode 11 (Wine's es5 screen): width is an accessor
  *              of Screen.prototype, enumerable and configurable, without a setter, and not an own member of

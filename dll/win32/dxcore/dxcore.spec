@@ -191,5 +191,5 @@
 232 stdcall -noname -private D3DKMTConnectDoorbell(ptr) win32u.NtDxgkConnectDoorbell
 233 stdcall -noname -private D3DKMTDestroyDoorbell(ptr) win32u.NtDxgkDestroyDoorbell
 234 stdcall -noname -private D3DKMTNotifyWorkSubmission(ptr) win32u.NtDxgkNotifyWorkSubmission
-# TODO: ordinals 90-94, 97-99, 172-181, 191, 199-201, 203-204, 207-210, 212-213, 215-216, 220-226, 228 forward to win32u services CompuVerse does not export yet
-# TODO: ordinals 95, 96, 135, 136 and 218 are DXCore code CompuVerse does not implement yet
+# TODO: ordinals 90-94, 97-99, 172-181, 191, 199-201, 203-204, 207-210, 212-213, 215-216, 220-226, 228 forward to win32u services LiberNT does not export yet
+# TODO: ordinals 95, 96, 135, 136 and 218 are DXCore code LiberNT does not implement yet

@@ -25,17 +25,17 @@ _Say what you booted or ran, and on which architecture._
 - [ ] Builds on amd64, i386 and arm64
 - [ ] Boot or test run:
 
-| Test | Windows 11 | CompuVerse before | CompuVerse after |
+| Test | Windows 11 | LiberNT before | LiberNT after |
 |---|---|---|---|
 | | checks / failures | checks / failures | checks / failures |
 
 _Run the same test binary in every column; "before" must show the bug. Write each result as `checks / failures`, for example `3 / 2`. Keep the Windows 11 column even when a test cannot run there, and write why in its cell, for example `n/a (host-native)`. When no test applies, replace the table with a line `No test table:` followed by the reason._
 
-## CompuVerse CI
+## LiberNT CI
 
 _Tick "Run the LiberNT CI tests" to have the LiberNT CI test the images GitHub Actions builds for this pull request, before its next scheduled build. Tick the architectures to test; with none ticked, it tests the architectures of its scheduled builds. Name categories such as `core:exceptions, kernel` to test only those. The results, compared with master, are published at https://libernt.com/tests/._
 
-- [ ] Run the CompuVerse CI tests
+- [ ] Run the LiberNT CI tests
 - [ ] amd64
 - [ ] arm64
 - [ ] riscv64

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Pin that the ARM HAL powers off and restarts through UEFI ResetSystem when the firmware has no PSCI
  * COPYRIGHT:   Copyright 2026 LiberNT

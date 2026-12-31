@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# PROJECT:     CompuVerse verification kit
+# PROJECT:     LiberNT verification kit
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Execute one verification-kit job in a Windows 11 reverse-xshell guest
 # COPYRIGHT:   Copyright 2026 LiberNT contributors

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin: in the mode 9 document.namespaces leads to MSNamespaceInfoCollection.prototype, which
  *              leads to Object.prototype (Wine's documentmode prototypes), and keeps its name and its length

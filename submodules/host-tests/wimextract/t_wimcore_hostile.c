@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     The WIM reader rejects hostile resource sizes, directory entries and integrity tables
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

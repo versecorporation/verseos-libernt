@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host tests
+ * PROJECT:     LiberNT host tests
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Exercise the production HDMI0 resource builder and rollback
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

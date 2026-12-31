@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     CYW43455 miniport OID_DOT11_RESET_REQUEST method request
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -96,7 +96,7 @@ ForegroundNormal=255,255,255
 ForegroundPositive=110,216,137
 ForegroundVisited=200,161,255
 
-[CompuVerse:Shell]
+[LiberNT:Shell]
 Window=32,32,32
 Text=255,255,255
 TextSecondary=204,204,204
@@ -130,8 +130,8 @@ CaptionGlass=true
 AccentFromSystem=true
 
 [General]
-ColorScheme=CompuVerse
-Name=CompuVerse
+ColorScheme=LiberNT
+Name=LiberNT
 shadeSortColumn=true
 
 [KDE]

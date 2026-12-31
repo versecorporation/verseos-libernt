@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Setting a token checks the caller's privilege, which locks the caller's token, before it locks the token it changes
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     A HID report request is resubmitted, cancelled and restarted without being lost or run twice, whatever a stop races with
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

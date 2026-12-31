@@ -7,7 +7,7 @@
 
 #include "private.h"
 
-static const WCHAR store_root[] = L"Software\\CompuVerse\\Notifications";
+static const WCHAR store_root[] = L"Software\\LiberNT\\Notifications";
 static LONG store_counter;
 
 INT64 store_now(void)

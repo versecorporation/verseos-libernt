@@ -50,7 +50,7 @@ struct reactos_software_volume
     struct shared_software_volume *shared;
 };
 
-static const WCHAR software_volume_key[] = L"Software\\CompuVerse\\CoreAudio\\EndpointVolume";
+static const WCHAR software_volume_key[] = L"Software\\LiberNT\\CoreAudio\\EndpointVolume";
 
 static BOOL lock_software_volume(const struct reactos_software_volume *volume)
 {

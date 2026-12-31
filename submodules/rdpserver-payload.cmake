@@ -1,4 +1,4 @@
-# PROJECT:     CompuVerse Build System
+# PROJECT:     LiberNT Build System
 # LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 # PURPOSE:     Import the prebuilt OpenSSL, FreeRDP and bzip2 libraries of the RDP server payload
 # COPYRIGHT:   Copyright 2026 mikuta0407 <mikuta0407@mikuta0407.net>

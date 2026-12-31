@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     A virtual disk controller changes the number of SCSI ports only by an atomic update
  * COPYRIGHT:   Copyright 2026 LiberNT

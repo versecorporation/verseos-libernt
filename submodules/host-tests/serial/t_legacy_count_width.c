@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Legacy serial mouse enumeration stores the read count in a pointer-sized object
  * COPYRIGHT:   Copyright 2026 LiberNT

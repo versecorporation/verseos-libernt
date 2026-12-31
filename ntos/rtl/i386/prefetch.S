@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse Kernel
+ * PROJECT:     LiberNT Kernel
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     i386 prefetch routine patched in when the processor has SSE
  * COPYRIGHT:   Copyright Alex Ionescu <alex.ionescu@reactos.org>

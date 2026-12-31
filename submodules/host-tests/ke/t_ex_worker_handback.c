@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     A system worker runs the routine an item was queued with and reports it even after the routine reused the item
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

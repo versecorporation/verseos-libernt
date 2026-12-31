@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A write-through write of a cached file whose flush fails, or meets another write or a cut in front of the flush
  * COPYRIGHT:   Copyright 2026 LiberNT

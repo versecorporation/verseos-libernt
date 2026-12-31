@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# PROJECT:     CompuVerse HTML document
+# PROJECT:     LiberNT HTML document
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Write the two JS parts of a Wine mshtml page run for the JS gate: pre2.js (the host object stub
 #              and every *.js of the Wine mshtml tests) and run2.js (load the page, run its scripts, fire timers)

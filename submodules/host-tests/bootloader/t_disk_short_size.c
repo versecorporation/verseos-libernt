@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     A boot partition that ends past the size the firmware reports for the disk is found and read
  * COPYRIGHT:   Copyright 2026 Piery Garot <piery@garot.net>

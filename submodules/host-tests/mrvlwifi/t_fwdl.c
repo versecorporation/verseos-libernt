@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The Marvell firmware download against a model of the 88W8797 SDIO function 1 register interface
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: 2026 Ahmed ARIF <arif.ing@outlook.com>
 #
-# Builds the LGPL FFmpeg payload of a CompuVerse release from a build directory
+# Builds the LGPL FFmpeg payload of a LiberNT release from a build directory
 # configured with -DENABLE_FFMPEG=ON -DFFMPEG_FROM_SOURCE=ON:
 #   libernt-ffmpeg-<release>-<arch>.zip  headers for the build, system32 DLLs, licenses
 #   libernt-ffmpeg-<release>-<arch>.msi  the DLLs the second stage installs

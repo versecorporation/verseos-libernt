@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of XMLHttpRequest.create as Wine's documentmode reads it from the mode 9 on: a function
  *              without an own toString that still answers the native text, which makes an XMLHttpRequest with or

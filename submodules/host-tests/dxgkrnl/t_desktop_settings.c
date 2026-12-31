@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Exercise the registry defaults used when a display adapter starts
  * COPYRIGHT:   Copyright 2026 Vivyy <21315274+enginelesscc@users.noreply.github.com>

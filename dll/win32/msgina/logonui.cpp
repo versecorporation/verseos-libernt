@@ -241,7 +241,7 @@ LockScreenUsesWallpaper(PGINA_CONTEXT Context)
 
     if (RegOpenLoggedOnHKCU(Context->UserToken, KEY_QUERY_VALUE, &Root) != ERROR_SUCCESS)
         return TRUE;
-    RegGetValueW(Root, L"Software\\CompuVerse\\Personalization", L"LockScreenUsesWallpaper", RRF_RT_REG_DWORD, NULL,
+    RegGetValueW(Root, L"Software\\LiberNT\\Personalization", L"LockScreenUsesWallpaper", RRF_RT_REG_DWORD, NULL,
                  &Value, &Size);
     RegCloseKey(Root);
     return Value != 0;

@@ -30,7 +30,7 @@ namespace Paint
 {
 
 static const wchar_t ClassName[] = L"CompuVersePaint";
-static const wchar_t SettingsKey[] = L"Software\\CompuVerse\\Paint";
+static const wchar_t SettingsKey[] = L"Software\\LiberNT\\Paint";
 static const int MinWidth = 960, MinHeight = 640, LayerMenu = 3;
 static const UINT_PTR BlinkTimer = 1, RecoveryTimer = 2;
 

@@ -1,15 +1,15 @@
-# PROJECT:     CompuVerse cppcheck addon
+# PROJECT:     LiberNT cppcheck addon
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Check NT lifetimes, wait intervals and byte-copy direction
 # COPYRIGHT:   Copyright 2026 xor2003 <1642627+xor2003@users.noreply.github.com>
 #
 # Checks over the cppcheck dump interface for the cleanup idioms of NT code:
 #  uninitGotoCleanup - local read behind a cleanup label a forward goto
-#      reaches before any write (CompuVerse PR #2349 seclogon ProfileInfo)
+#      reaches before any write (LiberNT PR #2349 seclogon ProfileInfo)
 #  danglingOutParam  - allocation stored through *out is freed inside the
-#      function without *out being reset (CompuVerse PR #2344 nfsd acl.c)
+#      function without *out being reset (LiberNT PR #2344 nfsd acl.c)
 #  loopIteratorUaf   - loop iterator deallocated in the body and read in the
-#      increment (CompuVerse PR #2349 input CPL list deletion)
+#      increment (LiberNT PR #2349 input CPL list deletion)
 # Run as a cppcheck addon: cppcheck --addon=libernt_checks.py ...
 
 import os

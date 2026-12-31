@@ -16,9 +16,9 @@
 
 #define WINDOWS_NT_KEY L"SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion"
 #define ADVANCED_KEY L"Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced"
-#define UPDATE_KEY L"SOFTWARE\\CompuVerse\\Update"
+#define UPDATE_KEY L"SOFTWARE\\LiberNT\\Update"
 #define UPDATE_REQUEST L"\\$CompuVerse.~BT\\upgrade.ini"
-#define UPDATE_INVENTORY L"\\servicing\\CompuVerse.files"
+#define UPDATE_INVENTORY L"\\servicing\\LiberNT.files"
 
 static std::wstring
 DriverValue(HKEY key, LPCWSTR name)
@@ -371,7 +371,7 @@ AddMouseKeys(PageBuilder &page)
 
 #define APPEARANCE_SCHEMES_KEY L"Control Panel\\Appearance\\New Schemes"
 #define SYSTEM_COLORS_KEY L"Control Panel\\Colors"
-#define LIBERNT_SETTINGS_KEY L"Software\\CompuVerse\\Settings"
+#define LIBERNT_SETTINGS_KEY L"Software\\LiberNT\\Settings"
 #define CONTRAST_PALETTE_KEY LIBERNT_SETTINGS_KEY L"\\ContrastPalette"
 #define THEME_MANAGER_KEY L"Software\\Microsoft\\Windows\\CurrentVersion\\ThemeManager"
 

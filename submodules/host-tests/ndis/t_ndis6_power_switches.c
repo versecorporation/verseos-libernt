@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The power switches of an NDIS 6 adapter: which exist, what they answer, what they change
  * COPYRIGHT:   Copyright 2026 LiberNT

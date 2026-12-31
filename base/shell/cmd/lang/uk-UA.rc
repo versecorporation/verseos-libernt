@@ -283,9 +283,9 @@ EXIT\t\tЗакриття CMD\n\
     WCMD_VOLUMEPROMPT, "Мітка тому (11 символів, <Enter> — без мітки)?"
     WCMD_ANYKEY, "Натисніть будь-яку клавішу для продовження... "
     WCMD_CONSTITLE, "Командний рядок Wine"
-    WCMD_VERSION, "CompuVerse Recovery 1.0\n"
-    WCMD_BANNER, "CompuVerse Recovery 1.0\n\
-(C) Copyright %3!S! CompuVerse.\n"
+    WCMD_VERSION, "Microsoft Windows [Version %1!S!]\n"
+    WCMD_BANNER, "CompuVerse [Версія %1!S! %2!S!]\n\
+(C) Авторські права %3!S! CompuVerse Team.\n"
     WCMD_MOREPROMPT, "Далі? "
     WCMD_LINETOOLONG, "Введений рядок занадто довгий.\n"
     WCMD_VOLUMELABEL, "Том на диску %1!c! має мітку %2\n"

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of two objects of the mode 9 as Wine's documentmode reads them: the namespaces of a
  *              document are an MSNamespaceInfoCollection and an event object of createEventObject is an MSEventObj,

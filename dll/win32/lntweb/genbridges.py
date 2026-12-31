@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# PROJECT:     CompuVerse HTML document
+# PROJECT:     LiberNT HTML document
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Generate the script bridges and the interface layout of the mshtml dual interfaces
 # COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

@@ -150,7 +150,7 @@ The preinstalled disk also carries CompuVerse Setup. Run `C:\<architecture>\libe
 See [INSTALL.md](INSTALL.md) for the full installation guide.
 
 If an Optional Components installer fails, its verified download is kept in
-`%TEMP%\CompuVerse Components` for troubleshooting. The downloaded package is removed
+`%TEMP%\LiberNT Components` for troubleshooting. The downloaded package is removed
 after a successful installation or failed verification.
 
 Optional Components recognizes installed Visual C++ runtimes using each

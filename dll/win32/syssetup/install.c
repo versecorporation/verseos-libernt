@@ -1329,7 +1329,7 @@ CreateSystemIdSeed(
     LONG Error;
 
     Error = RegCreateKeyExW(HKEY_LOCAL_MACHINE,
-                            L"SOFTWARE\\CompuVerse\\SystemIdentification",
+                            L"SOFTWARE\\LiberNT\\SystemIdentification",
                             0,
                             NULL,
                             0,

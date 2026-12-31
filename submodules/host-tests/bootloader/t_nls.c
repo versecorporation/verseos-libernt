@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse boot loader host tests
+ * PROJECT:     LiberNT boot loader host tests
  * LICENSE:     GPL-3.0 (https://spdx.org/licenses/GPL-3.0)
  * PURPOSE:     Check loader NLS page contents and failure cleanup before user mapping
  * COPYRIGHT:   Copyright 2026 LiberNT

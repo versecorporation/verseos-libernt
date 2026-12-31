@@ -1,4 +1,4 @@
-# PROJECT:     CompuVerse host-native tests
+# PROJECT:     LiberNT host-native tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Modules take the in-tree __chkstk, which probes no deeper than the frame, ahead of the compiler runtime's
 # COPYRIGHT:   Copyright 2026 LiberNT

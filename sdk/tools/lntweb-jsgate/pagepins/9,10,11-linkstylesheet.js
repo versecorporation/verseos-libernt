@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of link.styleSheet as measured on Windows 11 on 2026-12-13: below the mode 11 a link
  *              answers a style sheet, also for a file that does not exist, and HTMLLinkElement.prototype owns the

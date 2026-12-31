@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     d3dkmt_apitest gpuva_update never waits for a fence value that nothing will signal, whatever call fails
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>
@@ -61,7 +61,7 @@ IsReserved(const FAKE_UPDATE *Update)
 
 /*
  * The updates of a context run in order: one that waits holds up those behind it.
- * With DropFreed, one whose range is gone ends without its signal, like before CompuVerse ignored only what was freed.
+ * With DropFreed, one whose range is gone ends without its signal, like before LiberNT ignored only what was freed.
  */
 static VOID
 RunUpdates(VOID)

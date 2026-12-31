@@ -1,19 +1,20 @@
-The three `reactos-start-*.svg` files are the supplied Start button artwork:
-`color` for normal, `hover` for hot, and `pressed` while clicked or the menu is open.
+The three PNGs are the Start button artwork: `default` for normal, `hover` for hot,
+and `pressed` while clicked or the menu is open. Explorer uses all three, and reuses
+`default` for disabled and keyboard-focused, so every state has to carry the same
+mark.
 
-`render.js` produces the transparent PNG resources consumed by Explorer's WIC
-renderer. All states use the same `-4 -4 40 40` canvas, including the normal SVG,
-so the logo keeps its position and scale while leaving room for the glow.
-Explorer retains its existing 36-pixel image size, DPI scaling, and button margins.
-Disabled and keyboard-focused buttons reuse the normal artwork.
+They are generated from the CompuVerse C in `image/data/icon.ico` - the same mark the
+launcher and the disc icon use. The red arrow that sits under the C in the icon is
+left out, because at the size the taskbar draws the button it collapses into a red
+smudge, and the C on its own stays readable at 16 and 20 pixels.
 
-The PNGs were generated with `@resvg/resvg-js` 2.6.2. To regenerate them from the
-repository root using a temporary dependency directory:
+All three share one 640x640 canvas and one box, so the mark keeps its position and
+scale between states and the button keeps its size and margins.
+
+To regenerate from the repository root (needs Pillow and numpy):
 
 ```sh
-orb_tools_dir=$(mktemp -d)
-npm install --prefix "$orb_tools_dir" --no-audit --no-fund @resvg/resvg-js@2.6.2
-NODE_PATH="$orb_tools_dir/node_modules" node media/graphics/start-button/render.js
+python3 tools/branding/make-start-button.py
 ```
 
-Normal ReactOS builds use the checked-in PNGs and do not require Node.js or resvg.
+Normal ReactOS builds use the checked-in PNGs and do not need Python.

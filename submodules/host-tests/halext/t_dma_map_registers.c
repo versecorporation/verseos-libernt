@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Map register pool of the x86 HAL: growth, parked requests and their adapters
  * COPYRIGHT:   Copyright 2026 LiberNT

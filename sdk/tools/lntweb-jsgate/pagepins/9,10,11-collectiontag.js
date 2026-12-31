@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of an element collection as Wine's documentmode reads it from the mode 9 on: what
  *              getElementsByTagName answers is an HTMLCollection by its own toString and by Object.prototype.toString

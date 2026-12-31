@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Setup draws its body text in Tahoma and keeps the system message font for titles and other languages
  * COPYRIGHT:   Copyright 2026 LiberNT

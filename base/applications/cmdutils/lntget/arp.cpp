@@ -28,7 +28,7 @@ namespace
 
 constexpr const wchar_t *UninstallKey = ArpUninstallKey;
 constexpr wchar_t MachineEnvironmentKey[] = L"SYSTEM\\CurrentControlSet\\Control\\Session Manager\\Environment";
-constexpr wchar_t TrackingKey[] = L"Software\\CompuVerse\\lntget\\Installed";
+constexpr wchar_t TrackingKey[] = L"Software\\LiberNT\\lntget\\Installed";
 constexpr DWORD UninstallRegistrationTimeoutMs = 120000;
 constexpr DWORD UninstallRegistrationRecheckMs = 1000;
 

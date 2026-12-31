@@ -1,6 +1,6 @@
 #!/bin/sh
 #
-# PROJECT:     CompuVerse NTFS tests
+# PROJECT:     LiberNT NTFS tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Run the reserved units test on a fresh volume
 # COPYRIGHT:   Copyright 2026 LiberNT

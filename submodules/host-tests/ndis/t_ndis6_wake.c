@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     NDIS chooses the sleep state of an adapter and arms it to wake the system like Windows 11
  * COPYRIGHT:   Copyright 2026 LiberNT

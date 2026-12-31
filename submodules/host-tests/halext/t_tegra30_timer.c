@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Pin the Tegra 3 counter's 64-bit extension of TIMERUS and the clock's trigger value
  * COPYRIGHT:   Copyright 2026 LiberNT

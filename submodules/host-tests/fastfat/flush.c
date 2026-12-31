@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Preserve flush failures, retry allocation writes and gate clean volume transitions
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

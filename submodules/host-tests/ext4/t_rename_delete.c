@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/gpl-2.0-or-later)
  * PURPOSE:     A delete pending through a handle opened before a rename removes the link the file
  *              is reachable by, not the stale open-time name of the requesting handle

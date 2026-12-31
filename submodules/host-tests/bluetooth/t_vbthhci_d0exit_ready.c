@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The virtual HCI radio leaves D0 while a write still moves a reply to the ready queue
  * COPYRIGHT:   Copyright 2026 LiberNT

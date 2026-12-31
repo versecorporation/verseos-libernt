@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 #
-# PROJECT:     CompuVerse build tests
+# PROJECT:     LiberNT build tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Run the profiler symbol packing script as the image build does
 # COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

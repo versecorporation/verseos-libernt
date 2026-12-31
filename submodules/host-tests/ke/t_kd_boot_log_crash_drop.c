@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The crash-time boot log gives up on a disk that failed once and says so, so the debugger stays usable
  * COPYRIGHT:   Copyright 2026 LiberNT

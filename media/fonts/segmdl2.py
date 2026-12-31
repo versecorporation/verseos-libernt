@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# PROJECT:     CompuVerse fonts
+# PROJECT:     LiberNT fonts
 # LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 # PURPOSE:     Build segmdl2.ttf from the caption symbols and the Fluent UI System Icons
 # COPYRIGHT:   Copyright 2026 LiberNT

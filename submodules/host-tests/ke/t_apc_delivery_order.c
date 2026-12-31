@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Check that a kernel APC queued while its thread runs the delivery loop is delivered or stays pending
  * COPYRIGHT:   Copyright 2026 LiberNT

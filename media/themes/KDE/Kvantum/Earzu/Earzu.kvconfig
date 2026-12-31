@@ -1,6 +1,6 @@
 [%General]
 author=Ahmed ARIF
-comment=Earzu: CompuVerse design language by Earzu Chan
+comment=Earzu: LiberNT design language by Earzu Chan
 scroll_width=14
 scroll_min_extent=36
 scroll_arrows=false
@@ -65,7 +65,7 @@ text.margin.right=10
 min_height=32
 min_width=192
 
-[CompuVerse:Menu]
+[LiberNT:Menu]
 icon-gap=12
 item-radius=4
 
@@ -73,7 +73,7 @@ item-radius=4
 indicator.element=arrow
 indicator.size=16
 
-[CompuVerse:Accent]
+[LiberNT:Accent]
 Follow=true
 Light=0.56,0.19,255
 Dark=0.78,0.1368,255

@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 <!-- SPDX-FileCopyrightText: 2026 Ahmed ARIF -->
 
-# BasicRender software graphics in CompuVerse
+# BasicRender software graphics in LiberNT
 
 [EARZU CHAN](https://github.com/EarzuChan) led the
 [BasicDisplay and BasicRender split and the move to a Direct3D-only DWM](https://github.com/LiberNT/LiberNT/pull/2043).
@@ -41,7 +41,7 @@ Each ABI has one `mesa_swcore.dll` shared by four drivers.
 | `mesa_llvmpipe.dll` | Desktop OpenGL and WGL |
 | `vulkan_lvp.dll` | Vulkan via Lavapipe |
 
-The archive also supplies `lvp_icd.json` and licenses. CompuVerse builds
+The archive also supplies `lvp_icd.json` and licenses. LiberNT builds
 `vulkan-1.dll`. WoW64 images use the same release's i386 archive in
 SysWOW64, with independent validation, registration and code integrity
 catalogue entries. The arm64 archive contains ARM64X drivers for native
@@ -51,7 +51,7 @@ required `swcore-v1` layout.
 ### Testing another release
 
 Use Mesa's `softgpu_prefab` target with a single `MESA_PREFAB_RELEASE`
-for every ABI. The `basicrender-<release>` tag in `CompuVerse/CompuVerse` holds
+for every ABI. The `basicrender-<release>` tag in `LiberNT/LiberNT` holds
 `libernt-basicrender-<release>-<arch>.zip` for each architecture.
 
 To override the pins, pass `-DBASICRENDER_RELEASE=<release>` and
@@ -79,7 +79,7 @@ i386 package in SysWOW64. Neither ZIP supplies the Vulkan loader.
 ### Installed systems with older payloads
 
 The old MSI and the new ZIP are not an upgrade pair. For pre-release systems
-with a legacy CompuVerse LLVMpipe MSI, back up user data and perform a clean
+with a legacy LiberNT LLVMpipe MSI, back up user data and perform a clean
 installation. An in-place upgrade can leave Windows Installer able to repair
 or remove files and registry values now owned by the system. Do not repair
 or uninstall the old package on top of the new drivers.

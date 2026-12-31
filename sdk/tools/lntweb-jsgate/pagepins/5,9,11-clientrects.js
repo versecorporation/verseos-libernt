@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of IHTMLElement2::getClientRects through the bridge: a collection with a length
  *              and item(), every rect carrying top, left, right, bottom, width and height

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     _CLS objects shaped like the Surface RT's (Integer) and the ACPI specification's (Package)
  * COPYRIGHT:   Copyright 2026 LiberNT

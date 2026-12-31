@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     A hive value or subkey index that claims more than its cell holds fails validation and is never read past the cell
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

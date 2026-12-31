@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host tests
+ * PROJECT:     LiberNT host tests
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Exercise production Pi 4 PWM firmware clock ownership and rollback
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

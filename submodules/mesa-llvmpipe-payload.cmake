@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: 2026 Ahmed ARIF <arif.ing@outlook.com>
-# Prebuilt LLVMpipe OpenGL and Lavapipe Vulkan ICDs and the Basic Render Direct3D drivers from the CompuVerse release
+# Prebuilt LLVMpipe OpenGL and Lavapipe Vulkan ICDs and the Basic Render Direct3D drivers from the LiberNT release
 # payload.
 # A shared-core release is installed as one unit, never in parts from the MSI.
 

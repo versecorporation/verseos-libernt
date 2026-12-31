@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Check that powering a device on does not read a power resource's GPIO pin before its _ON writes it
  * COPYRIGHT:   Copyright 2026 LiberNT

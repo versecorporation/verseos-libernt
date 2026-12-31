@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# PROJECT:     CompuVerse GitHub automation
+# PROJECT:     LiberNT GitHub automation
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Label pull requests by the paths they change
 # COPYRIGHT:   Copyright 2026 LiberNT

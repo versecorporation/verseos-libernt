@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     The flags of an xHCI transfer keep what another processor changes once the transfer is on its endpoint
  * COPYRIGHT:   Copyright 2026 LiberNT

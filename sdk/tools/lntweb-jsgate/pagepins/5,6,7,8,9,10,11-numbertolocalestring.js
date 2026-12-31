@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of Number.prototype.toLocaleString as Windows 11 gives it, in the document modes 5 to
  *              11: the shortest decimal form rounded half up to two decimals in the modes before 11 and to three

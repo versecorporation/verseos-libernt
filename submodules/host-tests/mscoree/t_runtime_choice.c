@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     mscoree.dll starts the installed .NET Framework, and Wine Mono only when that is not installed
  * COPYRIGHT:   Copyright 2026 LiberNT

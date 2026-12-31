@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# PROJECT:     CompuVerse HTML document
+# PROJECT:     LiberNT HTML document
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     JS gate of lntweb: Wine's documentmode, es5, jstest and events pages run against the tree's
 #              bootstrap.js and linkedom with native stubs, the engine pins of jspins/ and the page pins of

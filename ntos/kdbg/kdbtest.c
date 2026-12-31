@@ -479,11 +479,11 @@ KdbpTestMemory(VOID)
     KdbpTestFormat(Line, "dq 0x%p 1", Bytes);
     KdbpTestCommand(Line, "171615145aa51110", NULL);
     KdbpTestFormat(Line, "da 0x%p", &Bytes[32]);
-    KdbpTestCommand(Line, "\"CompuVerse\"", NULL);
+    KdbpTestCommand(Line, "\"LiberNT\"", NULL);
     KdbpTestFormat(Line, "da 0x%p 3", &Bytes[32]);
     KdbpTestCommand(Line, "\"Lib\"", "CompuVerse");
     KdbpTestFormat(Line, "du 0x%p", KdbpTestWide);
-    KdbpTestCommand(Line, "\"CompuVerse\"", NULL);
+    KdbpTestCommand(Line, "\"LiberNT\"", NULL);
     KdbpTestFormat(Line, "dps 0x%p 1", KdbpTestPointers);
     KdbpTestCommand(Line, "KdbpCmdSelfTest", NULL);
     KdbpTestCommand("db 1", "??", NULL);

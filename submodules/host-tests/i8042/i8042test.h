@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Interrupt lock stand-ins shared by the PS/2 tests: the lock is a flag the tests can check
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

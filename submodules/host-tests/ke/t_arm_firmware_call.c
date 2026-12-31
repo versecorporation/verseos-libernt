@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Pin that an ARMv7 kernel abort inside a UEFI runtime call returns to the caller instead of stopping
  * COPYRIGHT:   Copyright 2026 LiberNT

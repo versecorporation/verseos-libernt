@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of crypto as measured on Windows 11 on 2026-12-13: no crypto on the window, msCrypto from
  *              the mode 11 on as a Crypto with getRandomValues and subtle, SubtleCrypto with its members as shape

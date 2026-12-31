@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     A stale mouse reset timeout does not mark an initialized mouse absent
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

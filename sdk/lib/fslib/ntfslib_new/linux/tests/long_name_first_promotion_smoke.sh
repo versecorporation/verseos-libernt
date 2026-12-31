@@ -1,6 +1,6 @@
 #!/bin/sh
 #
-# PROJECT:     CompuVerse NTFS library tests
+# PROJECT:     LiberNT NTFS library tests
 # LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 # PURPOSE:     Create children in a directory whose long name fills its base record
 # COPYRIGHT:   Copyright 2026 xor2003 <xor2003@users.noreply.github.com>

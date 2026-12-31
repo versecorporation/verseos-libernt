@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse Kernel
+ * PROJECT:     LiberNT Kernel
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     amd64 trap, interrupt and system call entry and exit
  * COPYRIGHT:   Copyright Timo Kreuzer <timo.kreuzer@reactos.org>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The Tegra GPIO driver takes the controller from ACPI resources that split it into windows per bank
  * COPYRIGHT:   Copyright 2026 LiberNT

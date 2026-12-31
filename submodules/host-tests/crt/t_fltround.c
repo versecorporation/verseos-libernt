@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     floorf and ceilf against the host libm for every float
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

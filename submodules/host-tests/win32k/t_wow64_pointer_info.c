@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The pointer information of a 32-bit program is converted, and a failed allocation changes nothing
  * COPYRIGHT:   Copyright 2026 LiberNT

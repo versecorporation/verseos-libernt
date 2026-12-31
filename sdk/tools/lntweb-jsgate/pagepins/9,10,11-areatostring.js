@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse HTML document
+ * PROJECT:     LiberNT HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of the toString of an area as Wine's documentmode reads it from the mode 9 on: on an area
  *              it answers the href, on an element of another kind it fails with 0x8000ffff

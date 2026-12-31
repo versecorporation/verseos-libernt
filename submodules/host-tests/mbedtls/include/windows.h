@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Mock Windows processor-feature and secure-zeroing calls
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

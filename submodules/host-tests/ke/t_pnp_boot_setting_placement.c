@@ -1,5 +1,5 @@
 /*
- * PROJECT:     CompuVerse host-native tests
+ * PROJECT:     LiberNT host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A boot setting only keeps a conflicting address when its requirement has one legal placement
  * COPYRIGHT:   Copyright 2026 LiberNT
