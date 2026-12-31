@@ -248,7 +248,7 @@ ListsSize(const std::wstring &name, DWORD width, DWORD height)
     return false;
 }
 
-static const WCHAR ExtendedDisplaysKey[] = L"Software\\LiberNT\\SystemSettings\\ExtendedDisplays";
+static const WCHAR ExtendedDisplaysKey[] = L"Software\\CompuVerse\\SystemSettings\\ExtendedDisplays";
 
 static void
 RememberExtendedLayout(const std::vector<ConnectedDisplay> &displays)

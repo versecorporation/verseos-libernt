@@ -19,7 +19,7 @@ extern "C"
 using namespace ShellFrame;
 
 #define CALC_CLASS L"CompuVerseCalculator"
-#define CALC_SETTINGS_KEY L"Software\\LiberNT\\Calculator"
+#define CALC_SETTINGS_KEY L"Software\\CompuVerse\\Calculator"
 #define MAX_CONTROLS 96
 #define MAX_HISTORY 64
 #define FLASH_TIMER 1

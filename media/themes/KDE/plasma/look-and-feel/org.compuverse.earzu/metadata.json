@@ -9,9 +9,9 @@
         ],
         "Category": "",
         "Description": "CompuVerse design language by Earzu Chan",
-        "Id": "org.libernt.earzudark",
+        "Id": "org.compuverse.earzu",
         "License": "GPL-2.0-or-later",
-        "Name": "Earzu Dark",
+        "Name": "Earzu",
         "Version": "26.11",
         "Website": "https://liber.earzuchan.me/spec"
     },

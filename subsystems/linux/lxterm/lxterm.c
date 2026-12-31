@@ -58,7 +58,7 @@ LxDefaultRoot(
     _Out_writes_(MAX_PATH) PWCHAR Root)
 {
     if (FAILED(SHGetFolderPathW(NULL, CSIDL_LOCAL_APPDATA | CSIDL_FLAG_CREATE, NULL, 0, Root)) ||
-        (wcslen(Root) + wcslen(L"\\LiberNT\\Ubuntu") >= MAX_PATH))
+        (wcslen(Root) + wcslen(L"\\CompuVerse\\Ubuntu") >= MAX_PATH))
     {
         return FALSE;
     }

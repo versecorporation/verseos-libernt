@@ -57,7 +57,7 @@ LONG RegOpenKeyExW(HKEY Key, PCWSTR SubKey, DWORD Options, DWORD Access, PHKEY R
     assert(!Options && Access == KEY_QUERY_VALUE);
     if (Key == HKEY_USERS && !wcscmp(SubKey, L".DEFAULT"))
         *Result = &DefaultKey;
-    else if (!wcscmp(SubKey, L"Control Panel\\Desktop") || !wcscmp(SubKey, L"Software\\LiberNT\\Personalization"))
+    else if (!wcscmp(SubKey, L"Control Panel\\Desktop") || !wcscmp(SubKey, L"Software\\CompuVerse\\Personalization"))
         *Result = Key;
     else
         return ERROR_FILE_NOT_FOUND;

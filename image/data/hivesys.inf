@@ -3642,7 +3642,7 @@ HKLM,"SYSTEM\CurrentControlSet\Control\PriorityControl","Win32PrioritySeparation
 HKLM,"SYSTEM\CurrentControlSet\Control\FontAssoc\Associated Charset","ANSI(00)",0x00000000,"NO"
 ; CompuVerse: the update agent checks our own repository (see DEFAULT_SERVER in
 ; base/setup/libernt/updagent.c) and only installs packages from our releases path.
-HKLM,"SOFTWARE\LiberNT\Update","Enabled",0x00010003,0x00000001
+HKLM,"SOFTWARE\CompuVerse\Update","Enabled",0x00010003,0x00000001
 HKLM,"SYSTEM\CurrentControlSet\Control\FontAssoc\Associated Charset","OEM(FF)",0x00000000,"NO"
 HKLM,"SYSTEM\CurrentControlSet\Control\FontAssoc\Associated Charset","SYMBOL(02)",0x00000000,"NO"
 HKLM,"SYSTEM\CurrentControlSet\Control\FontAssoc\Associated DefaultFonts","AssocSystemFont",0x00000000,"NotoSansJP-Regular.otf"

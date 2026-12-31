@@ -23,7 +23,7 @@
 #include "../include/lxappid.h"
 #include "lxwinhost.h"
 
-#define LX_CACHE_KEY            L"Software\\LiberNT\\Linux\\IconCache"
+#define LX_CACHE_KEY            L"Software\\CompuVerse\\Linux\\IconCache"
 #define LX_CACHE_MUTEX          L"Local\\LiberNT.Linux.IconCache"
 #define LX_CACHE_MAX_ENTRIES    512
 #define LX_CACHE_MAX_FILE       (4 * 1024 * 1024)
@@ -806,7 +806,7 @@ LxIconCacheInitialize(
     {
         return;
     }
-    _snwprintf(LxCacheDirectory, ARRAYSIZE(LxCacheDirectory), L"%s\\LiberNT\\Linux\\IconCache", LocalAppData);
+    _snwprintf(LxCacheDirectory, ARRAYSIZE(LxCacheDirectory), L"%s\\CompuVerse\\Linux\\IconCache", LocalAppData);
     LxCacheDirectory[ARRAYSIZE(LxCacheDirectory) - 1] = UNICODE_NULL;
     if ((SHCreateDirectoryExW(NULL, LxCacheDirectory, NULL) != ERROR_SUCCESS) &&
         (GetFileAttributesW(LxCacheDirectory) == INVALID_FILE_ATTRIBUTES))

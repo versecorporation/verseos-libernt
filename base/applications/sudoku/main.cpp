@@ -21,7 +21,7 @@ namespace Sudoku
 {
 
 static const wchar_t ClassName[] = L"CompuVerseSudoku";
-static const wchar_t SettingsKey[] = L"Software\\LiberNT\\Sudoku";
+static const wchar_t SettingsKey[] = L"Software\\CompuVerse\\Sudoku";
 static const float MinCell = 40, FirstCell = CellSide;
 static const UINT_PTR ClockTimer = 1, MotionTimer = 2;
 

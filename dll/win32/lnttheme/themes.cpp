@@ -1810,7 +1810,7 @@ LntThemeOpenLayoutStyle(DWORD Flags, HLNTSTYLE *Style)
     try
     {
         if (!ActiveLayoutPackage(Id, Script))
-            Id = DwmSettingsReadColorScheme() == DWM_COLOR_SCHEME_DARK ? L"org.libernt.earzudark" : L"org.libernt.default";
+            Id = DwmSettingsReadColorScheme() == DWM_COLOR_SCHEME_DARK ? L"org.compuverse.earzudark" : L"org.compuverse.default";
         if (!FindPackage(L"plasma\\look-and-feel\\" + Id, Package) ||
             !Defaults.LoadFile(Package + L"\\contents\\defaults"))
             return S_FALSE;

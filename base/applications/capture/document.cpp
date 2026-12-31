@@ -66,7 +66,7 @@ bool Document::StorePath(wchar_t *path) const
         hash = (hash ^ (ULONGLONG)towlower(*c)) * 1099511628211ULL;
     hash = (hash ^ data.nFileSizeLow) * 1099511628211ULL;
     hash = (hash ^ data.ftLastWriteTime.dwLowDateTime) * 1099511628211ULL;
-    hr = StringCchPrintfW(path, MAX_PATH, L"%s\\LiberNT\\Capture", folder);
+    hr = StringCchPrintfW(path, MAX_PATH, L"%s\\CompuVerse\\Capture", folder);
     CoTaskMemFree(folder);
     if (FAILED(hr))
         return false;

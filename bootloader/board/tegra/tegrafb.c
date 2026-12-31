@@ -12,7 +12,7 @@
 #define TEGRA_CAR_CLK_OUT_ENB_L         0x010
 #define TEGRA_CAR_DISP1                 (1u << 27)
 
-#define TEGRAFB_MANAGER_PATH L"\\EFI\\LiberNT\\Boot\\bootmgfw.efi"
+#define TEGRAFB_MANAGER_PATH L"\\EFI\\CompuVerse\\Boot\\bootmgfw.efi"
 
 static EFI_GUID TegraFbAcpi20Guid = EFI_ACPI_20_TABLE_GUID;
 static EFI_GUID TegraFbGopGuid = EFI_GRAPHICS_OUTPUT_PROTOCOL_GUID;

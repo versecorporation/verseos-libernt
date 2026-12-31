@@ -835,7 +835,7 @@ VOID
 SmpLoadBootConfigurationStore(
     _In_ PUNICODE_STRING SystemPartition)
 {
-    static const PCWSTR StorePaths[] = { L"\\EFI\\LiberNT\\Boot\\BCD", L"\\Boot\\BCD" };
+    static const PCWSTR StorePaths[] = { L"\\EFI\\CompuVerse\\Boot\\BCD", L"\\Boot\\BCD" };
     static BOOLEAN Attempted;
     SYSTEM_BOOT_ENVIRONMENT_INFORMATION BootEnvironment;
     UNICODE_STRING KeyName = RTL_CONSTANT_STRING(L"\\Registry\\Machine\\BCD00000000");

@@ -12,7 +12,7 @@
 #define NDEBUG
 #include <debug.h>
 
-#define SCM_BOOT_STATE      L"EFI\\LiberNT\\Boot\\boot.state"
+#define SCM_BOOT_STATE      L"EFI\\CompuVerse\\Boot\\boot.state"
 #define SCM_BOOT_STATE_GOOD "Starts=0\r\n"
 
 static LONG ScmBootAccepted;

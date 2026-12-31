@@ -527,7 +527,7 @@ HKCU,"Keyboard Layout\Preload"
 ; copy upgraded in place: a whole key, or one value when a value name is given.
 [HiveInfs.Upgrade.Remove]
 HKLM,"SYSTEM\CurrentControlSet\Services\DiagData"
-HKLM,"SOFTWARE\LiberNT\DiagnosticData"
+HKLM,"SOFTWARE\CompuVerse\DiagnosticData"
 HKLM,"SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\DataCollection","AllowTelemetry"
 
 ; Files and directories of such a component, named relative to the system root.

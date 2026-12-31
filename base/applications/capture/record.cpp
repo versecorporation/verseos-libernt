@@ -29,7 +29,7 @@ NTSYSAPI LONG NTAPI RtlCompressBuffer(USHORT format, PUCHAR data, ULONG size, PU
 namespace Capture
 {
 
-static const wchar_t SettingsKey[] = L"Software\\LiberNT\\Capture";
+static const wchar_t SettingsKey[] = L"Software\\CompuVerse\\Capture";
 Settings Options;
 
 void Settings::Load()

@@ -2041,10 +2041,10 @@ static UINT DesktopSlideshowTick()
 {
     DWORD type = REG_NONE, size = 0, enabled = 1, interval = 30 * 60 * 1000, length = sizeof(DWORD);
 
-    if (RegGetValueW(HKEY_CURRENT_USER, L"Software\\LiberNT\\Personalization", L"Slideshow", RRF_RT_REG_MULTI_SZ, &type,
+    if (RegGetValueW(HKEY_CURRENT_USER, L"Software\\CompuVerse\\Personalization", L"Slideshow", RRF_RT_REG_MULTI_SZ, &type,
                      NULL, &size) != ERROR_SUCCESS || size < 2 * sizeof(WCHAR))
         return 0;
-    RegGetValueW(HKEY_CURRENT_USER, L"Software\\LiberNT\\Personalization", L"SlideshowEnabled", RRF_RT_REG_DWORD, NULL,
+    RegGetValueW(HKEY_CURRENT_USER, L"Software\\CompuVerse\\Personalization", L"SlideshowEnabled", RRF_RT_REG_DWORD, NULL,
                  &enabled, &length);
     length = sizeof(DWORD);
     RegGetValueW(HKEY_CURRENT_USER, L"Control Panel\\Personalization\\Desktop Slideshow", L"Interval", RRF_RT_REG_DWORD,

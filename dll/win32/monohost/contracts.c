@@ -341,7 +341,7 @@ static BOOL get_contract_directory(const WCHAR *mono_path, WCHAR *directory, DWO
     else
     {
         if (FAILED(SHGetFolderPathW(NULL, CSIDL_LOCAL_APPDATA | CSIDL_FLAG_CREATE, NULL, 0, base)) ||
-            FAILED(StringCchCatW(base, ARRAY_SIZE(base), L"\\LiberNT\\Contracts")) ||
+            FAILED(StringCchCatW(base, ARRAY_SIZE(base), L"\\CompuVerse\\Contracts")) ||
             FAILED(StringCchPrintfW(directory, count, L"%s\\%016I64x", base, hash)))
             return FALSE;
         if (is_built(directory))

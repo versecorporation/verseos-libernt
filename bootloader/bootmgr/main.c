@@ -19,11 +19,11 @@
 #define BM_LIBERNT_ENTRY   L"{354fa6e5-5e45-49af-91bf-1fd2754e470a}"
 #define BM_INSTALL_IMAGE_OPTION L"INSTALLIMAGE="
 #define BM_SYNC_URL_OPTION L"HTTPSYNCURL="
-#define BM_UPDATE_STATE    L"\\EFI\\LiberNT\\Boot\\update.state"
+#define BM_UPDATE_STATE    L"\\EFI\\CompuVerse\\Boot\\update.state"
 #define BM_UPDATE_STARTS   3
 #define BM_UPDATE_UNDO_STARTS (BM_UPDATE_STARTS * 2)
 #define BM_UPDATE_STATE_CHARS 160
-#define BM_BOOT_STATE      L"\\EFI\\LiberNT\\Boot\\boot.state"
+#define BM_BOOT_STATE      L"\\EFI\\CompuVerse\\Boot\\boot.state"
 #define BM_BOOT_STATE_TEXT "Starts=0\r\n"
 #define BM_BOOT_STATE_MAX  9
 #define BM_FAILED_STARTS   2
@@ -42,7 +42,7 @@ typedef enum _BM_FOUND_SYSTEM
 
 static const PCWSTR BmStorePaths[] =
 {
-    L"\\EFI\\LiberNT\\Boot\\BCD",
+    L"\\EFI\\CompuVerse\\Boot\\BCD",
     L"\\Boot\\BCD",
 };
 
