@@ -2411,7 +2411,7 @@ static int
 SysStoreCommand(
     _In_ PCWSTR Device)
 {
-    static const PCWSTR StorePaths[] = { L"\\EFI\\CompuVerse\\Boot\\BCD", L"\\Boot\\BCD" };
+    static const PCWSTR StorePaths[] = { L"\\EFI\\LiberNT\\Boot\\BCD", L"\\Boot\\BCD" };
     WCHAR Volume[MAX_PATH], File[MAX_PATH];
     BCDDEV_PARTITION Partition;
     DWORD Error = ERROR_INVALID_PARAMETER;

@@ -14,4 +14,4 @@ for libernt_dev in 0 1 2 3 4 5 6 7; do
 		bootefi ${kernel_addr_r} ${libernt_fdt}
 	fi
 done
-echo "CompuVerse: no USB disk holds efi/boot/bootriscv64.efi"
+echo "LiberNT: no USB disk holds efi/boot/bootriscv64.efi"

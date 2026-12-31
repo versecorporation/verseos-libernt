@@ -19,7 +19,7 @@
 #include "volume.h"
 
 #define DEFRAG_HISTORY_KEY L"SOFTWARE\\CompuVerse\\Defrag\\"
-#define DEFRAG_SECTION_PREFIX L"Global\\CompuVerse.Defrag."
+#define DEFRAG_SECTION_PREFIX L"Global\\LiberNT.Defrag."
 
 static DWORD
 DefragLastError(VOID)

@@ -32,7 +32,7 @@ PVOID UefiServiceStack;
 
 static const PCWSTR OslStorePaths[] =
 {
-    L"\\EFI\\CompuVerse\\Boot\\BCD",
+    L"\\EFI\\LiberNT\\Boot\\BCD",
     L"\\EFI\\Microsoft\\Boot\\BCD",
     L"\\Boot\\BCD",
 };

@@ -67,9 +67,9 @@ def build_efisys(work, bcd, wim):
     run(tools / "fatten", efisys, "-format", "16384", "EFIBOOT",
         "-mkdir", "EFI", "-mkdir", "EFI/BOOT",
         "-add", loader / "bootmgfw.efi", "EFI/BOOT/bootx64.efi",
-        "-mkdir", "EFI/CompuVerse", "-mkdir", "EFI/CompuVerse/Boot",
-        "-add", loader / "winload.efi", "EFI/CompuVerse/Boot/winload.efi",
-        "-add", bcd, "EFI/CompuVerse/Boot/BCD",
+        "-mkdir", "EFI/LiberNT", "-mkdir", "EFI/LiberNT/Boot",
+        "-add", loader / "winload.efi", "EFI/LiberNT/Boot/winload.efi",
+        "-add", bcd, "EFI/LiberNT/Boot/BCD",
         "-add", wim, "boot.wim")
     return efisys
 
@@ -78,13 +78,13 @@ def build_iso(work, efisys, bcd):
     tree = work / "iso"
     (tree / "loader").mkdir(parents=True)
     (tree / "efi/boot").mkdir(parents=True)
-    (tree / "efi/CompuVerse/Boot").mkdir(parents=True)
+    (tree / "efi/LiberNT/Boot").mkdir(parents=True)
     (tree / "medium").mkdir()
     (tree / "loader/efisys.bin").write_bytes(efisys.read_bytes())
     (tree / "loader/media.bcd").write_bytes(bcd.read_bytes())
     (tree / "efi/boot/bootx64.efi").write_bytes((loader / "bootmgfw.efi").read_bytes())
-    (tree / "efi/CompuVerse/Boot/winload.efi").write_bytes((loader / "winload.efi").read_bytes())
-    (tree / "efi/CompuVerse/Boot/BCD").write_bytes(bcd.read_bytes())
+    (tree / "efi/LiberNT/Boot/winload.efi").write_bytes((loader / "winload.efi").read_bytes())
+    (tree / "efi/LiberNT/Boot/BCD").write_bytes(bcd.read_bytes())
     (tree / "medium/sentinel.bin").write_bytes(bytes(2 * 1024 * 1024))
     iso = work / "ramdisk-medium.iso"
     run(tools / "mkisofs", "-quiet", "-o", iso, "-iso-level", "4", "-relaxed-filenames",

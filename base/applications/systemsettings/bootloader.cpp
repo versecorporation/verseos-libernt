@@ -376,7 +376,7 @@ Commit(HKEY root, DWORD error)
 static DWORD
 OpenStore(HKEY *root)
 {
-    static const LPCWSTR StorePaths[] = { L"\\EFI\\CompuVerse\\Boot\\BCD", L"\\Boot\\BCD" };
+    static const LPCWSTR StorePaths[] = { L"\\EFI\\LiberNT\\Boot\\BCD", L"\\Boot\\BCD" };
     std::wstring partition, file;
     LSTATUS error;
 

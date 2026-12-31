@@ -78,7 +78,7 @@ static ULONG OfwMapCount;
 
 static const PCWSTR OfwStorePaths[] =
 {
-    L"\\EFI\\CompuVerse\\Boot\\BCD",
+    L"\\EFI\\LiberNT\\Boot\\BCD",
     L"\\Boot\\BCD",
 };
 
@@ -937,7 +937,7 @@ FwGetVolumeLabel(
 }
 
 #define FW_WINDOWS_MANAGER L"\\EFI\\Microsoft\\Boot\\bootmgfw.efi"
-#define FW_LIBERNT_MANAGER L"\\EFI\\CompuVerse\\Boot\\bootmgfw.efi"
+#define FW_LIBERNT_MANAGER L"\\EFI\\LiberNT\\Boot\\bootmgfw.efi"
 
 PCWSTR
 FwGetSystemManagerPath(
@@ -950,7 +950,7 @@ PCWSTR
 FwGetSystemStorePath(
     _In_ BOOLEAN Windows)
 {
-    return Windows ? L"\\EFI\\Microsoft\\Boot\\BCD" : L"\\EFI\\CompuVerse\\Boot\\BCD";
+    return Windows ? L"\\EFI\\Microsoft\\Boot\\BCD" : L"\\EFI\\LiberNT\\Boot\\BCD";
 }
 
 BOOLEAN
