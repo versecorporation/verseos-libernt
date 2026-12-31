@@ -20,6 +20,10 @@ on:
         description: Build the full-size CompuVerse Recovery CD with the Hiren's and DLC tools payload on it
         type: boolean
         default: false
+      tools_payload:
+        description: Which payload to graft when with_tools is set - all, or hirens only to keep the image under 4 GB
+        type: string
+        default: all
 
 # Every master push has its own group: a shared one refuses a push once 100 runs wait in it
 concurrency:
@@ -263,6 +267,10 @@ jobs:
         rm -f dlc.iso
         mv "$RUNNER_TEMP/dlcx/DLC1" "$RUNNER_TEMP/payload/DLC"
 
+        if [ "${{ inputs.tools_payload }}" = "hirens" ]; then
+            echo "keeping Hiren's only, to keep the image under 4 GB"
+            rm -rf "$RUNNER_TEMP/payload/DLC"
+        fi
         echo "payload on disk:"; du -sh "$RUNNER_TEMP/payload"/*; df -h / | tail -1
 
     - name: Put the tools payload on the disc
@@ -293,7 +301,7 @@ jobs:
         LIST="$RUNNER_TEMP/bootcd-with-tools.lst"
         cp "$LIST_SRC" "$LIST"
         printf 'TOOLS/TOOLS.INI=%s\n' "$PAYLOAD/TOOLS.INI" >> "$LIST"
-        ( cd "$PAYLOAD" && find HIRENS DLC -type f -print0 ) | \
+        ( cd "$PAYLOAD" && find . -mindepth 1 -maxdepth 1 -type d -print0 | xargs -0 -I{} find {} -type f -print0 ) | \
             while IFS= read -r -d '' f; do printf 'TOOLS/%s=%s\n' "$f" "$PAYLOAD/$f" >> "$LIST"; done
         echo "path list entries: $(wc -l < "$LIST")"
         CMD=$(printf '%s' "$CMD" | sed \
