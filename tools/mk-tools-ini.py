@@ -111,8 +111,22 @@ def add(records, category, name, path, note, bits, kind):
     records.append((category, name, path, " ".join(note.split())[:MAX_NOTE], bits, kind))
 
 
+def payload_dir(payload, name):
+    """The extracted tree, whatever case the unpacker wrote it in."""
+    direct = os.path.join(payload, name)
+    if os.path.isdir(direct):
+        return direct
+    try:
+        for entry in os.listdir(payload):
+            if entry.lower() == name.lower() and os.path.isdir(os.path.join(payload, entry)):
+                return os.path.join(payload, entry)
+    except OSError:
+        pass
+    return direct
+
+
 def scan_hirens(records, payload, disc_prefix):
-    root = os.path.join(payload, "HIRENS")
+    root = payload_dir(payload, "HIRENS")
     if not os.path.isdir(root):
         return 0
 
@@ -154,7 +168,7 @@ def scan_hirens(records, payload, disc_prefix):
 
 
 def scan_dlc(records, payload, disc_prefix):
-    root = os.path.join(payload, "DLC")
+    root = payload_dir(payload, "DLC")
     if not os.path.isdir(root):
         return 0
 
