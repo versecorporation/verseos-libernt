@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     A request to an empty SD slot sets the verify bit of the device only by an atomic update
  * COPYRIGHT:   Copyright 2026 LiberNT

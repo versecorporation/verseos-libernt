@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT audio tests
+ * PROJECT:     CompuVerse audio tests
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Exercise WaveRT producer handoff, partial refills and cancellation
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     An ALPC message whose reply is being written is left to its replier, which alone frees it
  * COPYRIGHT:   Copyright 2026 LiberNT

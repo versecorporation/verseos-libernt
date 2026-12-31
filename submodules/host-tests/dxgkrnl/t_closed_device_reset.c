@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Work an engine reset aborts stops being watched for a timeout whatever the state of its device
  * COPYRIGHT:   Copyright 2026 LiberNT

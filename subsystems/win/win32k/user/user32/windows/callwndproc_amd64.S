@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT user32.dll
+ * PROJECT:     CompuVerse user32.dll
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Calls a window procedure that may not preserve the nonvolatile registers
  * COPYRIGHT:   Copyright 2026 LiberNT

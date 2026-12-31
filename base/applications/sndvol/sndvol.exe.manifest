@@ -3,11 +3,11 @@
   xmlns="urn:schemas-microsoft-com:asm.v1"
   manifestVersion="1.0">
 <assemblyIdentity
-    name="LiberNT.SndVol"
+    name="CompuVerse.SndVol"
     processorArchitecture="*"
     version="1.0.0.0"
     type="win32"/>
-<description>LiberNT Volume Mixer</description>
+<description>CompuVerse Volume Mixer</description>
 <dependency>
     <dependentAssembly>
         <assemblyIdentity

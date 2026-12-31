@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-or-later
  * PURPOSE:     The working-set watch query copies to the caller's buffer without its lock and keeps the records when
  *              the copy fails

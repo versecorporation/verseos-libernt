@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Exercise the pure LiberPy core state machine with mock and built-in dictionaries
  * COPYRIGHT:   Copyright 2026 LiberNT

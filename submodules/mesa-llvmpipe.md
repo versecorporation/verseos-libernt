@@ -1,10 +1,10 @@
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 <!-- SPDX-FileCopyrightText: 2026 Ahmed ARIF -->
 
-# BasicRender software graphics in LiberNT
+# BasicRender software graphics in CompuVerse
 
 [EARZU CHAN](https://github.com/EarzuChan) led the
-[BasicDisplay and BasicRender split and the move to a Direct3D-only DWM](https://github.com/LiberNT/LiberNT/pull/2043).
+[BasicDisplay and BasicRender split and the move to a Direct3D-only DWM](https://github.com/CompuVerse/CompuVerse/pull/2043).
 BasicDisplay handles scanout. BasicRender exposes the software drivers.
 Sharing `mesa_swcore.dll` across the four graphics APIs does not merge
 the two adapters or change which one an application selects.
@@ -30,7 +30,7 @@ the Mesa feed for Vulkan headers and skips building LLVM for BasicRender.
 On Windows, install Git for Windows so `configure.cmd` can fetch missing
 headers, or run `scripts/feeds update mesa` from a POSIX shell first.
 
-CMake downloads the [BasicRender 26.2.2-2 archives](https://github.com/LiberNT/LiberNT/releases/tag/basicrender-26.2.2-2)
+CMake downloads the [BasicRender 26.2.2-2 archives](https://github.com/CompuVerse/CompuVerse/releases/tag/basicrender-26.2.2-2)
 and checks the SHA-256 values pinned in `mesa-llvmpipe-payload.cmake`.
 Each ABI has one `mesa_swcore.dll` shared by four drivers.
 
@@ -41,7 +41,7 @@ Each ABI has one `mesa_swcore.dll` shared by four drivers.
 | `mesa_llvmpipe.dll` | Desktop OpenGL and WGL |
 | `vulkan_lvp.dll` | Vulkan via Lavapipe |
 
-The archive also supplies `lvp_icd.json` and licenses. LiberNT builds
+The archive also supplies `lvp_icd.json` and licenses. CompuVerse builds
 `vulkan-1.dll`. WoW64 images use the same release's i386 archive in
 SysWOW64, with independent validation, registration and code integrity
 catalogue entries. The arm64 archive contains ARM64X drivers for native
@@ -51,7 +51,7 @@ required `swcore-v1` layout.
 ### Testing another release
 
 Use Mesa's `softgpu_prefab` target with a single `MESA_PREFAB_RELEASE`
-for every ABI. The `basicrender-<release>` tag in `LiberNT/LiberNT` holds
+for every ABI. The `basicrender-<release>` tag in `CompuVerse/CompuVerse` holds
 `libernt-basicrender-<release>-<arch>.zip` for each architecture.
 
 To override the pins, pass `-DBASICRENDER_RELEASE=<release>` and
@@ -79,7 +79,7 @@ i386 package in SysWOW64. Neither ZIP supplies the Vulkan loader.
 ### Installed systems with older payloads
 
 The old MSI and the new ZIP are not an upgrade pair. For pre-release systems
-with a legacy LiberNT LLVMpipe MSI, back up user data and perform a clean
+with a legacy CompuVerse LLVMpipe MSI, back up user data and perform a clean
 installation. An in-place upgrade can leave Windows Installer able to repair
 or remove files and registry values now owned by the system. Do not repair
 or uninstall the old package on top of the new drivers.

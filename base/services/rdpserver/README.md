@@ -54,7 +54,7 @@ agent shows the session on a remote display adapter, signs the user in through
 Winlogon with the NLA credentials, copies each changed region of the display
 to a section it shares with the service, reads the pointer and injects the
 client's keyboard and mouse input with `SendInput`. The service and the agent
-talk over the pipe `\\.\pipe\LiberNT-RDPServer-<session>`, which only SYSTEM
+talk over the pipe `\\.\pipe\CompuVerse-RDPServer-<session>`, which only SYSTEM
 can open; each side checks that the other end is the process it expects. A new
 connection of the same user replaces the one already connected; the agent
 leaves the display when the last connection of its session ends. A session the

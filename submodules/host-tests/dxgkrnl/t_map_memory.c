@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Kernel-mode MapMemory accepts ranges outside adapter resources while user-mode mappings still require an assigned range
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

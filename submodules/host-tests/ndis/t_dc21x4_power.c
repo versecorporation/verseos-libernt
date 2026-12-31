@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A DC21x4 adapter ends a power request when its work is done, and asks only for the wake-up events it was told
  * COPYRIGHT:   Copyright 2026 LiberNT

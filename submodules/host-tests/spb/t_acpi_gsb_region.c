@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The ACPI driver serves GenericSerialBus field accesses as I2C transfers on the controller's connection
  * COPYRIGHT:   Copyright 2026 LiberNT

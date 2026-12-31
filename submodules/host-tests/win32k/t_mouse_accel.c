@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Mouse acceleration of negative deltas stays defined behavior (built with -fsanitize=undefined)
  * COPYRIGHT:   Copyright 2026 LiberNT

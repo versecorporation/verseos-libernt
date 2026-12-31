@@ -691,7 +691,7 @@ WmiRegistrar_Register(IWbemDecoupledBasicEventProvider *Iface, LONG Flags, IWbem
     }
     if (SUCCEEDED(hr) && Registrar->Provider)
     {
-        swprintf(Registrar->PipeName, ARRAYSIZE(Registrar->PipeName), L"\\\\.\\pipe\\LiberNT.Wmi.%lu.%p", ProcessId,
+        swprintf(Registrar->PipeName, ARRAYSIZE(Registrar->PipeName), L"\\\\.\\pipe\\CompuVerse.Wmi.%lu.%p", ProcessId,
                  Registrar);
         ResetEvent(Registrar->Stop);
         ResetEvent(Registrar->Ready);

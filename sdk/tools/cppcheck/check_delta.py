@@ -1,6 +1,6 @@
-# PROJECT:     LiberNT build tools
+# PROJECT:     CompuVerse build tools
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
-# PURPOSE:     Run local LiberNT lifetime checks
+# PURPOSE:     Run local CompuVerse lifetime checks
 # COPYRIGHT:   Copyright 2026 LiberNT
 
 """Check a local C/C++ PR delta or audit the tracked source tree."""

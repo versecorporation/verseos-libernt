@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 #
-# PROJECT:     LiberNT build tools
+# PROJECT:     CompuVerse build tools
 # LICENSE:     MIT (https://spdx.org/licenses/MIT)
 # PURPOSE:     Signs the unsigned PE files that an image file list takes from the build tree
 # COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -43,7 +43,7 @@ def needs_signature(path):
 def sign(args, path):
     temp = '%s.%d.signing' % (path, os.getpid())
     result = subprocess.run([args.osslsigncode, 'sign', '-certs', args.cert, '-key', args.key,
-                             '-n', 'LiberNT', '-h', 'sha256', '-in', path, '-out', temp],
+                             '-n', 'CompuVerse', '-h', 'sha256', '-in', path, '-out', temp],
                             capture_output=True, text=True)
     if result.returncode != 0:
         if os.path.exists(temp):

@@ -27,17 +27,17 @@ PaddingTop=0
 PaddingRight=0
 PaddingBottom=0
 
-[LiberNT:Glass]
+[CompuVerse:Glass]
 blur=90
 saturation=1.7
 tint=238,245,254
 opacity=0.819608
 
-[LiberNT:ChromeBar]
+[CompuVerse:ChromeBar]
 BarHeight=48
 ButtonHeight=32
 
-[LiberNT:Accent]
+[CompuVerse:Accent]
 Follow=true
 Light=0.56,0.19,255
 Dark=0.78,0.1368,255

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of Array.prototype.toString on a host node below document mode 9 (Wine's
  *              documentmode builtin_obj): it throws "Array object expected" (0x800a13a7) for the body,

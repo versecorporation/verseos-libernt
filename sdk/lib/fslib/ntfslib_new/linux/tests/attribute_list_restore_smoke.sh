@@ -1,6 +1,6 @@
 #!/bin/sh
 #
-# PROJECT:     LiberNT NTFS library tests
+# PROJECT:     CompuVerse NTFS library tests
 # LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 # PURPOSE:     Repair keeps an extension record listed when its attribute list entry went stale
 # COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

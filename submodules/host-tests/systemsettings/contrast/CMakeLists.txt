@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT host-native tests
+# PROJECT:     CompuVerse host-native tests
 # LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
 # PURPOSE:     System Settings contrast theme visual style restore tests
 # COPYRIGHT:   Copyright 2026 LiberNT

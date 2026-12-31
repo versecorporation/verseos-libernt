@@ -53,10 +53,10 @@ configure.sh: no RosBE installation found.
 Install one of:
 
   - Local RosBE (compiles run on the host):
-      curl -fsSL https://raw.githubusercontent.com/LiberNT/libernt-build-toolchain/main/rosbe-unix-bootstrap.sh | sh
+      curl -fsSL https://raw.githubusercontent.com/CompuVerse/libernt-build-toolchain/main/rosbe-unix-bootstrap.sh | sh
 
   - Docker RosBE (compiles run in a rootless container):
-      curl -fsSL https://raw.githubusercontent.com/LiberNT/libernt-build-toolchain/main/rosbe-linux-docker-bootstrap.sh | sh
+      curl -fsSL https://raw.githubusercontent.com/CompuVerse/libernt-build-toolchain/main/rosbe-linux-docker-bootstrap.sh | sh
       # then open a new shell and:
       rosbe enable
 

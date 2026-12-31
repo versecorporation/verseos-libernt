@@ -1668,7 +1668,7 @@ BuildMultitasking(PageBuilder &page)
                  SPI_SETDRAGFULLWINDOWS, false);
 }
 
-#define RDP_SERVICE_KEY L"SYSTEM\\CurrentControlSet\\Services\\LiberNTRDPServer"
+#define RDP_SERVICE_KEY L"SYSTEM\\CurrentControlSet\\Services\\CompuVerseRDPServer"
 
 bool
 RemoteDesktopAvailable()

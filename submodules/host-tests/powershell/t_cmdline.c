@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Windows PowerShell 5.1 command lines that the launcher hands to PowerShell 7
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Verifies that an ARMv7 kernel stack overflow bugchecks instead of looping in the abort entry
  * COPYRIGHT:   Copyright 2026 LiberNT

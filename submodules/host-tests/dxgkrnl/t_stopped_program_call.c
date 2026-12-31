@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A program stopped in the middle of a display driver call never blocks the monitors' power-down
  * COPYRIGHT:   Copyright 2026 LiberNT

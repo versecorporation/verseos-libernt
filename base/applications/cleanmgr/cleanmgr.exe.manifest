@@ -3,11 +3,11 @@
   xmlns="urn:schemas-microsoft-com:asm.v1"
   manifestVersion="1.0">
 <assemblyIdentity
-    name="LiberNT.cleanmgr"
+    name="CompuVerse.cleanmgr"
     processorArchitecture="*"
     version="1.0.0.0"
     type="win32"/>
-<description>LiberNT Disk Cleanup</description>
+<description>CompuVerse Disk Cleanup</description>
 <dependency>
     <dependentAssembly>
         <assemblyIdentity

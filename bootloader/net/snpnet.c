@@ -1457,7 +1457,7 @@ SnpHttpTransfer(
                                        sizeof(Request),
                                        "GET %s HTTP/1.1\r\n"
                                        "Host: %s\r\n"
-                                       "User-Agent: LiberNT\r\n"
+                                       "User-Agent: CompuVerse\r\n"
                                        "Accept: */*\r\n"
                                        "Connection: close\r\n"
                                        "%s\r\n",

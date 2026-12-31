@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Adjusting a token writes to the caller without the token lock, as a fault there may wait for a file system that wants it
  * COPYRIGHT:   Copyright 2026 LiberNT

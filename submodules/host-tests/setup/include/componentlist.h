@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The component list Setup reads and the files it detects, for tests that include apps.c and define Inf
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     GPIO-signaled ACPI events: the ACPI driver connects each _AEI pin and runs its _Exx, _Lxx or _EVT method
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     _STM is evaluated at PASSIVE_LEVEL, before the controller lock is taken for the transfer timings
  * COPYRIGHT:   Copyright 2026 LiberNT

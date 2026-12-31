@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Verify AES fallback and acceleration selection against FIPS 197 vectors
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

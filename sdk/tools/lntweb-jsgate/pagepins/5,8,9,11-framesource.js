@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A frame follows an address and gives one window when it is used while the host still makes it (Wine's navigation.js nav_parent_test)
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

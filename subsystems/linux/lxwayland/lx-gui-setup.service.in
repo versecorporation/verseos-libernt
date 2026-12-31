@@ -1,5 +1,5 @@
 [Unit]
-Description=LiberNT GUI package setup
+Description=CompuVerse GUI package setup
 ConditionPathExists=!/var/lib/libernt/gui-setup-done
 
 [Service]

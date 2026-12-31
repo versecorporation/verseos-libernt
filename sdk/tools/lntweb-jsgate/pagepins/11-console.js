@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of the console object in document mode 11 (Wine's es5 console): it has clear and
  *              dirxml, which raise nothing, and it has no table, countReset or timeLog, which raise when

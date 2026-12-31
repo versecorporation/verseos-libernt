@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of the members the page set-up installs from the layout table alone (no compat
  *              entry): their values in document modes 9, 10 and 11, as they are on the tree before the set-up

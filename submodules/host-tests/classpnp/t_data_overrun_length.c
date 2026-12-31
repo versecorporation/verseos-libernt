@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Data-overrun recovery reads big-endian SCSI allocation lengths in the right direction
  * COPYRIGHT:   Copyright 2026 LiberNT

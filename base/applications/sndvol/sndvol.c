@@ -16,7 +16,7 @@
 #include "resource.h"
 
 #define INSTANCE_CLASS  L"Windows Volume App Window"
-#define INSTANCE_MUTEX  L"Local\\LiberNT.VolumeMixer"
+#define INSTANCE_MUTEX  L"Local\\CompuVerse.VolumeMixer"
 #define WM_APP_ACTIVATE (WM_APP + 1)
 
 #define TIMER_METER     1

@@ -18,7 +18,7 @@
 #define ADVANCED_KEY L"Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced"
 #define UPDATE_KEY L"SOFTWARE\\CompuVerse\\Update"
 #define UPDATE_REQUEST L"\\$CompuVerse.~BT\\upgrade.ini"
-#define UPDATE_INVENTORY L"\\servicing\\LiberNT.files"
+#define UPDATE_INVENTORY L"\\servicing\\CompuVerse.files"
 
 static std::wstring
 DriverValue(HKEY key, LPCWSTR name)

@@ -30,7 +30,7 @@
 #define OSL_INSTALL_COMPUTER   32
 #define OSL_INSTALL_FIELDS     3
 #define OSL_INSTALL_INF_MAX    (4 * 1024 * 1024)
-#define OSL_INSTALL_INVENTORY  "servicing\\LiberNT.files"
+#define OSL_INSTALL_INVENTORY  "servicing\\CompuVerse.files"
 #define OSL_INSTALL_SETUP_INF  "txtsetup.sif"
 #define OSL_INSTALL_PACKED     "boot.wim"
 #define OSL_INSTALL_IMAGE_LINE "; Image "

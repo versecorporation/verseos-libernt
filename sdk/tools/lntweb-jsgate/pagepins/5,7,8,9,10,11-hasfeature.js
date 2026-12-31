@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of document.implementation.hasFeature (Wine's es5 builtin_func for the shape of
  *              the function, and the Windows 11 measurement measure_IE5, measure_IE8, measure_IE9,

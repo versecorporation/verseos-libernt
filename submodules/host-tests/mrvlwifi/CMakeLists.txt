@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT host-native tests
+# PROJECT:     CompuVerse host-native tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Marvell Native 802.11 miniport host regression tests
 # COPYRIGHT:   Copyright 2026 LiberNT

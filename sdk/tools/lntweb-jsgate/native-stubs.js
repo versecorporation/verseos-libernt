@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The native stubs of the JS gate: the __lnt host object of bootstrap.js as plain JS; the
  *              natives qrun.c provides are looked up on the global object

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Direct3D 11 runtime
+ * PROJECT:     CompuVerse Direct3D 11 runtime
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Direct3D 10.0 / 10.1 DDI adapters for 11-on-10 user-mode drivers
  * COPYRIGHT:   Copyright 2026 LiberNT WDDM Team

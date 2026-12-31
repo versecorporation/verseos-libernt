@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of the members of IE that Wine's documentmode lists and lntweb had nowhere, with the
  *              values measured on Windows 11 on 2026-12-13: the entities and notations of a doctype, Script of a

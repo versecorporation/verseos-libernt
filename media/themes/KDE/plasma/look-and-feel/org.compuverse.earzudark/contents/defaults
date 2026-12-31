@@ -16,5 +16,5 @@ name=earzu-dark
 library=org.kde.kwin.aurorae
 theme=__aurorae__svg__earzu-dark
 
-[LiberNT:Accent]
+[CompuVerse:Accent]
 Dark=121,186,255

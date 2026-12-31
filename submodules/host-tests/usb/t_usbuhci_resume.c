@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A UHCI controller that lost its registers in a sleep is not started again as if it had kept them
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The start request of an NDIS 6.30 adapter is pended while its miniport initializes
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of three members of IE that lntweb had nowhere, as Wine's documentmode reads them
  *              from the mode 9 on: getAttributeNodeNS of an element, getSelection of a document and the

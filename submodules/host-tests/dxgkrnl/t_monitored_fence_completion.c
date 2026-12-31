@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A DMA completion releases a CPU wait on a monitored fence from WDDM 2.0 on
  * COPYRIGHT:   Copyright 2026 Rivaldo Freitas de Carvalho <rivaldo.freitas.106@gmail.com>

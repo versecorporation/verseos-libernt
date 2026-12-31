@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A rundown that was waited for stays closed, can be waited for again, and opens only when it is initialized anew
  * COPYRIGHT:   Copyright 2026 LiberNT

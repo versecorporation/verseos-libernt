@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: 2026 Ahmed ARIF <arif.ing@outlook.com>
 #
-# Builds the ICU payload of a LiberNT release in a Docker container:
+# Builds the ICU payload of a CompuVerse release in a Docker container:
 #   libernt-icu-<release>-<arch>.zip  system32\icu.dll and the license, cataloged by the build
 #   libernt-icu-<release>-<arch>.msi  what the second stage installs over the stub icu.dll
 # icu.dll is ICU4C with the data built in, the unversioned C API exported and a 72.1 file

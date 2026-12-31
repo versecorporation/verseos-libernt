@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Direct3D 11 runtime
+ * PROJECT:     CompuVerse Direct3D 11 runtime
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Direct3D 11 video decoding and processing through the 11.1 video DDI
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

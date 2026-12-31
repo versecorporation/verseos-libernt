@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Pin how the ARMv7 HAL starts a processor through the ACPI parking protocol mailbox
  * COPYRIGHT:   Copyright 2026 LiberNT

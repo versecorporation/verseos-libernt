@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT build system
+# PROJECT:     CompuVerse build system
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Unpack an LLVMpipe archive at configure time or after a source build
 # COPYRIGHT:   Copyright 2026 LiberNT

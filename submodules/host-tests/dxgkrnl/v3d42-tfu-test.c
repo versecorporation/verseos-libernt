@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT graphics host tests
+ * PROJECT:     CompuVerse graphics host tests
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Exercise the V3D 4.2 TFU job runner against a register model
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

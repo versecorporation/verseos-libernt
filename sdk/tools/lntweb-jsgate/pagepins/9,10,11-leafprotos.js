@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of the leaf prototypes as Wine's documentmode reads them from the mode 9 on: the
  *              members outside the lists of IE are no own members of them, while the chain of the prototypes, the

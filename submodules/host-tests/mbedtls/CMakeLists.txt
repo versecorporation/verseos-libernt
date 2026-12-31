@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT host-native tests
+# PROJECT:     CompuVerse host-native tests
 # LICENSE:     See COPYING in the top-level directory
 # PURPOSE:     Exercise Windows ARM AES dispatch with production AES code
 # COPYRIGHT:   Copyright 2026 LiberNT contributors

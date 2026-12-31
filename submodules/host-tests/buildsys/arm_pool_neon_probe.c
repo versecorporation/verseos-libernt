@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     ProcessIoCounters shaped copy out of an over-aligned EPROCESS, compiled for ARM32
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -12,5 +12,5 @@ setenv k1_board ${product_name}
 setexpr k1_board sub "^k1-?x?_" "k1-x_" "${product_name}"
 run k1_stop_watchdogs
 setenv k1_boot_fdt
-if load ${devtype} ${devnum}:${distro_bootpart} ${k1_fdt} dtb/${k1_board}.dtb && fdt addr ${k1_fdt} && fdt resize 0x10000 && run k1_fixup_fdt; then setenv k1_boot_fdt ${k1_fdt}; elif test "${k1_board}" = "x1_orangepi-rv2"; then echo "LiberNT: cannot prepare dtb/x1_orangepi-rv2.dtb; refusing to boot with the firmware device tree"; setenv scan_dev_for_efi; else setenv k1_boot_fdt ${fdtcontroladdr}; fi
+if load ${devtype} ${devnum}:${distro_bootpart} ${k1_fdt} dtb/${k1_board}.dtb && fdt addr ${k1_fdt} && fdt resize 0x10000 && run k1_fixup_fdt; then setenv k1_boot_fdt ${k1_fdt}; elif test "${k1_board}" = "x1_orangepi-rv2"; then echo "CompuVerse: cannot prepare dtb/x1_orangepi-rv2.dtb; refusing to boot with the firmware device tree"; setenv scan_dev_for_efi; else setenv k1_boot_fdt ${fdtcontroladdr}; fi
 if test -n "${k1_boot_fdt}"; then load ${devtype} ${devnum}:${distro_bootpart} 0x10000000 EFI/BOOT/BOOTRISCV64.EFI && bootefi 0x10000000 ${k1_boot_fdt}; fi

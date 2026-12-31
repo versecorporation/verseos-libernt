@@ -10,7 +10,7 @@ config PROFILE_RISCV64
     help
       Generic builds the architecture-independent RISC-V target.
 
-      SpacemiT K1 (Banana Pi BPI-F3, Orange Pi RV2) builds LiberNT.img as an SD
+      SpacemiT K1 (Banana Pi BPI-F3, Orange Pi RV2) builds CompuVerse.img as an SD
       card the K1 boot ROM starts: U-Boot SPL, OpenSBI and U-Boot, which runs
       FreeLoader from the FAT boot partition. The RV2's Ky X1 is the SpacemiT
       K1; boot.scr starts the same image from the board's own U-Boot.
@@ -18,7 +18,7 @@ config PROFILE_RISCV64
       misaligned scalar accesses, which the K1's X60 harts perform in
       hardware, and binds msvcrt to its vector (V) string routines.
 
-      StarFive JH7110 (Orange Pi RV) builds LiberNT.img for a USB disk the
+      StarFive JH7110 (Orange Pi RV) builds CompuVerse.img for a USB disk the
       firmware starts through UEFI, and JH7110-SD.img, an SD card that holds
       only U-Boot SPL, OpenSBI and U-Boot with a script that runs FreeLoader
       from the USB disk.

@@ -323,7 +323,7 @@ static BOOL get_contract_directory(const WCHAR *mono_path, WCHAR *directory, DWO
 
     length = GetSystemWindowsDirectoryW(system, ARRAY_SIZE(system));
     if (!length || length >= ARRAY_SIZE(system) ||
-        FAILED(StringCchCatW(system, ARRAY_SIZE(system), L"\\Microsoft.NET\\LiberNT")) ||
+        FAILED(StringCchCatW(system, ARRAY_SIZE(system), L"\\Microsoft.NET\\CompuVerse")) ||
         FAILED(StringCchPrintfW(source_directory, ARRAY_SIZE(source_directory), L"%s\\Source", system)) ||
         !get_source_hash(source_directory, &hash))
         return FALSE;

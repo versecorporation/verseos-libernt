@@ -96,7 +96,7 @@ ForegroundNormal=246,246,246
 ForegroundPositive=110,216,137
 ForegroundVisited=200,161,255
 
-[LiberNT:Shell]
+[CompuVerse:Shell]
 Window=17,22,30
 Text=246,246,246
 TextSecondary=189,190,192
@@ -131,7 +131,7 @@ GlassTextContrast=3
 InputGlassFill=255,255,255,17
 InputGlassStroke=255,255,255,19
 
-[LiberNT:Accent]
+[CompuVerse:Accent]
 Follow=true
 Light=0.56,0.19,255
 Dark=0.78,0.1368,255

@@ -4,7 +4,7 @@
  * Copyright (c) 2006 Stephane E. Potvin <sepotvin@videotron.ca>
  * Copyright (c) 2006 Ariff Abdullah <ariff@FreeBSD.org>
  * Copyright (c) 2008-2012 Alexander Motin <mav@FreeBSD.org>
- * Copyright (c) 2026 LiberNT
+ * Copyright (c) 2026 CompuVerse
  * All rights reserved.
  *
  * Redistribution and use in source and binary forms, with or without

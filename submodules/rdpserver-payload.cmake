@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT Build System
+# PROJECT:     CompuVerse Build System
 # LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 # PURPOSE:     Import the prebuilt OpenSSL, FreeRDP and bzip2 libraries of the RDP server payload
 # COPYRIGHT:   Copyright 2026 mikuta0407 <mikuta0407@mikuta0407.net>
@@ -35,7 +35,7 @@ else()
         return()
     endif()
     set(_payload_zip "${_payload_dir}/${_payload_name}")
-    libernt_download_payload(LiberNT/LiberNT "rdpserver-${RDPSERVER_PAYLOAD_RELEASE}" "${_payload_name}"
+    libernt_download_payload(CompuVerse/CompuVerse "rdpserver-${RDPSERVER_PAYLOAD_RELEASE}" "${_payload_name}"
         "${_payload_zip}" "${_payload_hash}" _payload_error)
     if(NOT _payload_error STREQUAL "")
         message(STATUS "RDP server: downloading the payload failed (${_payload_error}); building without the server.")

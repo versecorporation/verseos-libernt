@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Test that the TDI interface walk fetches the entity list and each address table once
  * COPYRIGHT:   Copyright 2026 Michael Burch <me@michaelburch.net>

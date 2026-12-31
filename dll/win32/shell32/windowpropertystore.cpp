@@ -77,7 +77,7 @@ public:
             return HRESULT_FROM_WIN32(ERROR_INVALID_WINDOW_HANDLE);
         m_window = window;
         WCHAR name[96];
-        StringCchPrintfW(name, _countof(name), L"Local\\LiberNT.WindowPropertyStore.%lu.%08lx",
+        StringCchPrintfW(name, _countof(name), L"Local\\CompuVerse.WindowPropertyStore.%lu.%08lx",
                          m_process, HandleToUlong(window));
         m_mutex = CreateMutexW(NULL, FALSE, name);
         return m_mutex ? S_OK : HRESULT_FROM_WIN32(GetLastError());

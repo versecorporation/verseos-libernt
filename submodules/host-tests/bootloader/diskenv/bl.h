@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     The part of the boot library environment the partition lookup uses, on the host
  * COPYRIGHT:   Copyright 2026 Piery Garot <piery@garot.net>

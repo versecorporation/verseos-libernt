@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     A PS/2 device is published as connected only after its extension is ready, under the PnP mutex
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

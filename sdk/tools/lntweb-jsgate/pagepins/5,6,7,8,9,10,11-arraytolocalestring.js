@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of Array.prototype.toLocaleString as Windows 11 gives it, the same in the document
  *              modes 5 to 11: the parts joined by the list separator and a space; an object asked by its own

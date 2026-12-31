@@ -1,6 +1,6 @@
 #!/bin/sh
 #
-# PROJECT:     LiberNT NTFS library tests
+# PROJECT:     CompuVerse NTFS library tests
 # LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 # PURPOSE:     Promote a fresh stream whose fragmented mapping needs extension records
 # COPYRIGHT:   Copyright 2026 xor2003 <xor2003@users.noreply.github.com>

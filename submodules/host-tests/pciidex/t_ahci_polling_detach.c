@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A detached AHCI channel has no polling timer or DPC left, even when its DPC was about to re-arm it
  * COPYRIGHT:   Copyright 2026 LiberNT

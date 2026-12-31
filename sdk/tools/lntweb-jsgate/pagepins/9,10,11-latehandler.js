@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of a handler attribute that arrives after the load, as measured on Windows 11 on 2026-12-14:
  *              set with innerHTML, with insertAdjacentHTML or by createElement with setAttribute, onclick is a function,

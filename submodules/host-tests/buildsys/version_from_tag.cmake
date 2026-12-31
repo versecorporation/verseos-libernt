@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT host-native tests
+# PROJECT:     CompuVerse host-native tests
 # LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
 # PURPOSE:     Check that the version is the number of the latest release tag
 # COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT image tools
+ * PROJECT:     CompuVerse image tools
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Check for legacy LLVMpipe MSI registrations before upgrading
  * COPYRIGHT:   Copyright 2026 LiberNT
@@ -17,11 +17,11 @@ function checkLegacyGraphics()
     {
         if (installer.RelatedProducts(codes[i]).Count > 0)
         {
-            WScript.Echo("Legacy LiberNT LLVMpipe MSI detected. Back up your files and perform a clean installation instead of upgrading.");
+            WScript.Echo("Legacy CompuVerse LLVMpipe MSI detected. Back up your files and perform a clean installation instead of upgrading.");
             return 2;
         }
     }
-    WScript.Echo("Windows Installer reported no known LiberNT LLVMpipe MSI.");
+    WScript.Echo("Windows Installer reported no known CompuVerse LLVMpipe MSI.");
     return 0;
 }
 

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A cyclic device plays what a shared client writes in the next period, whatever it was silent for
  * COPYRIGHT:   Copyright 2026 LiberNT

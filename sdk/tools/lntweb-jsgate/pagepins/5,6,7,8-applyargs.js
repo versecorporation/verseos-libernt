@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of the argument array of Function.prototype.apply below document mode 9 (Wine's
  *              documentmode builtin_obj): it takes an array, an arguments object and a host object that has

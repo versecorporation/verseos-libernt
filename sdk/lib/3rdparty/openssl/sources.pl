@@ -1,5 +1,5 @@
 #!/usr/bin/env perl
-# PROJECT:     LiberNT Build System
+# PROJECT:     CompuVerse Build System
 # LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 # PURPOSE:     List the C sources of OpenSSL libraries, or its generated files, in a configured build directory
 # COPYRIGHT:   Copyright 2026 mikuta0407 <mikuta0407@mikuta0407.net>

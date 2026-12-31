@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host tests
+ * PROJECT:     CompuVerse host tests
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     HDMI clock recovery and Pi 4 DMA peripheral translation
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

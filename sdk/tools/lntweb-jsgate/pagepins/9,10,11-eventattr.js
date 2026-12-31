@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     JS gate pin: a handler set as an attribute is a function from the mode 9 on and runs on click (in
  *              the mode 11 too); a string assigned to the property answers null and runs nothing; after a setAttribute

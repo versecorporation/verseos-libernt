@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 #
-# PROJECT:     LiberNT Simplified Chinese Pinyin IME
+# PROJECT:     CompuVerse Simplified Chinese Pinyin IME
 # LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
 # PURPOSE:     Generate compact binary Pinyin dictionary (liberpy.dat)
 # COPYRIGHT:   Copyright 2026 Chenghao Liu <linkmecry@gmail.com>

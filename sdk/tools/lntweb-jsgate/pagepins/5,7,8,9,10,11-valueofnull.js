@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of Object.prototype.valueOf called on null (Wine's documentmode nullDisp): below
  *              document mode 10 it hands null back, from mode 10 on it throws "Object expected" (0x800a138f),

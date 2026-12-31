@@ -1,6 +1,6 @@
 #!/bin/sh
 #
-# PROJECT:     LiberNT NTFS tests
+# PROJECT:     CompuVerse NTFS tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Check on-disk allocation when changing compression fails
 # COPYRIGHT:   Copyright 2026 LiberNT

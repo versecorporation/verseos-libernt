@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT Boot Loader
+ * PROJECT:     CompuVerse Boot Loader
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     BOOTMGR startup stub: real-mode entry, boot application mapping and the BIOS call gate
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -101,7 +101,7 @@ BiosMessageA20:
 BiosMessageCpu:
     .asciz "BOOTMGR: this processor does not run 64-bit code.\r\n"
 BiosMessageLoader:
-    .asciz "BOOTMGR: not started by a LiberNT boot sector.\r\n"
+    .asciz "BOOTMGR: not started by a CompuVerse boot sector.\r\n"
 BiosMessageDisk:
     .asciz "BOOTMGR: started from a boot drive that is not a hard disk.\r\n"
 BiosMessageBootSector:
@@ -218,7 +218,7 @@ RealNoLoader:
     movw $BIOS_VBR_FAT32_CODE, %bx
     movw $(BIOS_VBR_BASE + BIOS_VBR_FAT32_DRIVE), %di
 
-/* SI = LiberNT boot record in this file, BP = its size, BX = where its code starts past the BPB, DI = its drive byte. */
+/* SI = CompuVerse boot record in this file, BP = its size, BX = where its code starts past the BPB, DI = its drive byte. */
 RealChainVbr:
     cmpw $0xAA55, BIOS_VBR_STAGE2_OFFSET - 2(%si)
     jne RealNoLoaderCopy

@@ -24,7 +24,7 @@ static inline LONG64 *dxgi_scanout_generation(LUID adapter, UINT source, HANDLE 
     HANDLE section;
     LONG64 *generation;
 
-    wsprintfW(name, L"Local\\LiberNT.DXGI.%08x%08x.%08x", adapter.HighPart, adapter.LowPart, source);
+    wsprintfW(name, L"Local\\CompuVerse.DXGI.%08x%08x.%08x", adapter.HighPart, adapter.LowPart, source);
     section = CreateFileMappingW(INVALID_HANDLE_VALUE, NULL, PAGE_READWRITE, 0, sizeof(*generation), name);
     if (!section) return NULL;
     generation = (LONG64 *)MapViewOfFile(section, FILE_MAP_WRITE, 0, 0, sizeof(*generation));
@@ -36,7 +36,7 @@ static inline void dxgi_scanout_name(WCHAR *name, LUID adapter, UINT source, LON
 {
     ULARGE_INTEGER id;
     id.QuadPart = generation;
-    wsprintfW(name, L"Local\\LiberNT.DXGI.%08x%08x.%08x.%08x%08x.%c",
+    wsprintfW(name, L"Local\\CompuVerse.DXGI.%08x%08x.%08x.%08x%08x.%c",
             adapter.HighPart, adapter.LowPart, source, id.HighPart, id.LowPart, kind);
 }
 

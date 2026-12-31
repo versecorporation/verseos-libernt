@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     MCFG ECAM offsets are absolute from bus 0, including allocations whose first bus is not 0
  * COPYRIGHT:   Copyright 2026 LiberNT

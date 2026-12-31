@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT host-native tests
+# PROJECT:     CompuVerse host-native tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Mirror the SDK headers that use the C type long, with long made 32-bit as Windows has it
 # COPYRIGHT:   Copyright 2026 LiberNT

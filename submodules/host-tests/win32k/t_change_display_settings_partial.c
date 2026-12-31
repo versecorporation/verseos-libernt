@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     ChangeDisplaySettingsEx accepts partial DEVMODEW requests (such as refresh rate alone) matching Windows 11
  * COPYRIGHT:   Copyright 2026 LiberNT

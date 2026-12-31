@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A method the object does not have is error 438, a value that is no function 5002, a member of undefined 5007 (jscript api.js, E_NO_PROPERTY, E_NOT_FUNC, E_OBJECT_EXPECTED)
  * COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

@@ -158,7 +158,7 @@ CompuVerse se compila con RosBE, una cadena de herramientas de compilación cruz
 Necesitas Git, CMake, Ninja y un compilador de C/C++ para tu propio equipo. RosBE añade los compiladores que compilan CompuVerse.
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/LiberNT/libernt-build-toolchain/main/rosbe-unix-bootstrap.sh | sh
+curl -fsSL https://raw.githubusercontent.com/CompuVerse/libernt-build-toolchain/main/rosbe-unix-bootstrap.sh | sh
 ```
 
 > [!TIP]
@@ -236,7 +236,7 @@ Cada destino compila primero todo lo que necesita, y los archivos se escriben en
 | **macOS** Intel / Apple Silicon | Clang | RosBE no tiene compilación de GCC para macOS |
 | **Windows** | Clang y GCC | A través de WSL2, siguiendo los pasos de Linux |
 
-En todos los sistemas, instala Git, CMake, Ninja, Flex y Bison con tu gestor de paquetes. RosBE solo proporciona los compiladores cruzados. Las cadenas de herramientas precompiladas están en [LiberNT/libernt-build-toolchain](https://github.com/LiberNT/libernt-build-toolchain).
+En todos los sistemas, instala Git, CMake, Ninja, Flex y Bison con tu gestor de paquetes. RosBE solo proporciona los compiladores cruzados. Las cadenas de herramientas precompiladas están en [CompuVerse/libernt-build-toolchain](https://github.com/CompuVerse/libernt-build-toolchain).
 
 ---
 
@@ -304,7 +304,7 @@ CompuVerse es un proyecto independiente. No está afiliado a Microsoft, ni respa
 
 ## Acerca de
 
-LiberNT lo construyen los **colaboradores de LiberNT**; lo inició [Ahmed Arif](https://github.com/ahmedarif193) y lo mantienen [Ahmed Arif](https://github.com/ahmedarif193), [Ostap Brehin](https://github.com/osbre) y [Vivyy](https://github.com/enginelesscc).
+CompuVerse lo construyen los **colaboradores de CompuVerse**; lo inició [Ahmed Arif](https://github.com/ahmedarif193) y lo mantienen [Ahmed Arif](https://github.com/ahmedarif193), [Ostap Brehin](https://github.com/osbre) y [Vivyy](https://github.com/enginelesscc).
 
 - [Visita la organización CompuVerse](https://github.com/CompuVerse)
 - [Sitio web](https://libernt.com)

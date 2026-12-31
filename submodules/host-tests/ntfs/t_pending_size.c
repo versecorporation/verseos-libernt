@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Two uncached reads and a size query meet while the size of a grown file goes into its record
  * COPYRIGHT:   Copyright 2026 LiberNT

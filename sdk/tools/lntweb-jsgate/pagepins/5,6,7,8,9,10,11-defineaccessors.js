@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of __defineGetter__ and __defineSetter__ by document mode (Wine's documentmode
  *              __defineGetter__ and __defineSetter__): neither is a member of an object below document mode 11,

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# PROJECT:     LiberNT GitHub automation
+# PROJECT:     CompuVerse GitHub automation
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Check pull requests against the contribution rules and greet their authors
 # COPYRIGHT:   Copyright 2026 LiberNT

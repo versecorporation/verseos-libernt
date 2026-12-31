@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A device arrival records a link only after its creation, redirection or lookup of the intended target
  * COPYRIGHT:   Copyright 2026 LiberNT

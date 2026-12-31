@@ -42,7 +42,7 @@
 #define MOUNTED_DEVICES_KEY         L"SYSTEM\\MountedDevices"
 #define MOUNTED_DEVICES_WAIT_MS     5000
 #define MBR_UNIQUE_ID_SIZE          12
-#define STORAGE_LOCK_NAME           L"Global\\LiberNTExpandStorage"
+#define STORAGE_LOCK_NAME           L"Global\\CompuVerseExpandStorage"
 
 typedef struct _DISK_CONTEXT
 {

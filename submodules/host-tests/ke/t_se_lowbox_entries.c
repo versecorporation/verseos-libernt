@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Low box numbers and shared handles: who shares an entry, when it goes, and what a failed allocation leaves
  * COPYRIGHT:   Copyright 2026 LiberNT

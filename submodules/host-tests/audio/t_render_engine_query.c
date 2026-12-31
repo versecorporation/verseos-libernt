@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Shared-mode padding and position queries answer without the endpoint lock the mixer waits on
  * COPYRIGHT:   Copyright 2026 LiberNT

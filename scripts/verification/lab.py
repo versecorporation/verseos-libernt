@@ -1,4 +1,4 @@
-"""Generate dependency-free Windows/LiberNT test jobs and coordinate lab runs."""
+"""Generate dependency-free Windows/CompuVerse test jobs and coordinate lab runs."""
 
 import argparse
 import difflib
@@ -219,10 +219,10 @@ def commands(a):
         exe_ref = extra_path if extra_path else f"%KIT%{target}"
         lines = []
         if extra.get("treecopy"):
-            # the FAT payload drive carries the full LiberNT system32 tree
+            # the FAT payload drive carries the full CompuVerse system32 tree
             # (454 MiB class — far beyond reverse-xshell upload budget). The
             # guest copies it at block speed; verifier then resolves maximum
-            # LiberNT DLLs next to the target executable, per campaign scope.
+            # CompuVerse DLLs next to the target executable, per campaign scope.
             lines += [
                 'set "TREE="',
                 # quoted set: the plain form captures the whitespace before the
@@ -464,7 +464,7 @@ def _driver_reboot_job(lines, a, steps, folder):
 
         "verifier.exe /querysettings >armed-querysettings.txt 2>&1",
         "echo querysettings-rc-%errorlevel%>>armed-querysettings.txt",
-        ('echo LiberNT verifier smoke>NUL' if a.target.lower() == "null.sys"
+        ('echo CompuVerse verifier smoke>NUL' if a.target.lower() == "null.sys"
          else f'cmd.exe /d /c call "{root}\\exercise.cmd" >exercise.log 2>&1'),
         ">exercise-rc.txt echo %errorlevel%",
         "verifier.exe /query >armed-query.txt 2>&1",

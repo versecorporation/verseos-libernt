@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A request keeps the NDIS 6 miniport from halting until it is completed, and none reaches a halted miniport
  * COPYRIGHT:   Copyright 2026 LiberNT

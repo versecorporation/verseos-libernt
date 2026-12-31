@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT host-native tests
+# PROJECT:     CompuVerse host-native tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     List view label geometry when the text metrics are unavailable
 # COPYRIGHT:   Copyright 2026 Erkin Alp Güney <erkinalp9035@gmail.com>

@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT PowerShell modules
+# PROJECT:     CompuVerse PowerShell modules
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Manifest of the NetAdapter module
 # COPYRIGHT:   Copyright 2026 LiberNT
@@ -8,8 +8,8 @@
     ModuleVersion = '2.0.0.0'
     CompatiblePSEditions = @('Desktop', 'Core')
     PowerShellVersion = '3.0'
-    Author = 'LiberNT'
-    CompanyName = 'LiberNT'
+    Author = 'CompuVerse'
+    CompanyName = 'CompuVerse'
     Copyright = 'Copyright 2026 LiberNT'
     NestedModules = @('MSFT_NetAdapter.cdxml')
     TypesToProcess = @('NetAdapter.Types.ps1xml')

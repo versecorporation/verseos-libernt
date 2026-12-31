@@ -7,8 +7,8 @@
 
 #pragma once
 
-#define BTH_VOLUME_SET_CALLBACK     L"\\Callback\\LiberNTBthAbsoluteVolumeSet"
-#define BTH_VOLUME_STATE_CALLBACK   L"\\Callback\\LiberNTBthAbsoluteVolumeState"
+#define BTH_VOLUME_SET_CALLBACK     L"\\Callback\\CompuVerseBthAbsoluteVolumeSet"
+#define BTH_VOLUME_STATE_CALLBACK   L"\\Callback\\CompuVerseBthAbsoluteVolumeState"
 #define BTH_VOLUME_MAXIMUM_LEVEL    0x7F
 
 typedef struct _BTH_ABSOLUTE_VOLUME

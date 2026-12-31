@@ -22,7 +22,7 @@ static BOOL host_mutex_name(WCHAR *name, DWORD size)
     if (GetTokenInformation(token, TokenUser, user, sizeof(buffer), &length) &&
         ConvertSidToStringSidW(user->User.Sid, &sid))
     {
-        swprintf(name, size, L"Local\\LiberNT.NotificationHost.%ls", sid);
+        swprintf(name, size, L"Local\\CompuVerse.NotificationHost.%ls", sid);
         LocalFree(sid);
         result = TRUE;
     }

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The debugger writes no file request on a serial terminal that nobody has answered from
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

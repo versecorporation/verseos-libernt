@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     An output without its streaming filter, as HDMI without a monitor, stays in the list as unplugged
  * COPYRIGHT:   Copyright 2026 LiberNT

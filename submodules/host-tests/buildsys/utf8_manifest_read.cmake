@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT host-native tests
+# PROJECT:     CompuVerse host-native tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Verify CMake image manifest scripts preserve UTF-8 non-ASCII paths, semicolons, and CRLF
 # COPYRIGHT:   Copyright 2026 LiberNT
@@ -116,7 +116,7 @@ execute_process(
         "-DNTFSIMG=${MockBin}"
         "-DLIST=${RamManifest}"
         "-DPARTITION=${RamPart}"
-        -DHIDDEN_SECTORS=2048 -DSECTORS_PER_CLUSTER=8 -DFREE_MB=10 -DLABEL=LiberNT
+        -DHIDDEN_SECTORS=2048 -DSECTORS_PER_CLUSTER=8 -DFREE_MB=10 -DLABEL=CompuVerse
         -P "${FORMAT_SCRIPT}"
     RESULT_VARIABLE FmtRes OUTPUT_VARIABLE FmtOut ERROR_VARIABLE FmtErr)
 check_eq("format_ram_partition exit" "${FmtRes}" "0" "rc=${FmtRes}: ${FmtErr}${FmtOut}")
@@ -165,7 +165,7 @@ execute_process(
         "-DNTFSIMG=${MockBin}"
         "-DLIST=${EmptyList}"
         "-DPARTITION=${EmptyPart}"
-        -DHIDDEN_SECTORS=2048 -DSECTORS_PER_CLUSTER=8 -DFREE_MB=10 -DLABEL=LiberNT
+        -DHIDDEN_SECTORS=2048 -DSECTORS_PER_CLUSTER=8 -DFREE_MB=10 -DLABEL=CompuVerse
         -P "${FORMAT_SCRIPT}"
     RESULT_VARIABLE EmptyFmtRes OUTPUT_VARIABLE EmptyFmtOut ERROR_VARIABLE EmptyFmtErr)
 check_eq("format_ram_partition empty manifest exit" "${EmptyFmtRes}" "0" "rc=${EmptyFmtRes}: ${EmptyFmtErr}")

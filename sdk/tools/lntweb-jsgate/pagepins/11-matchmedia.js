@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of matchMedia in document mode 11 (Wine's es5 matchMedia, and Windows 11 at a view of
  *              784 by 561, read here at 800 by 600): the text of a query as it is written back, the answer by the

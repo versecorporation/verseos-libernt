@@ -162,7 +162,7 @@ CompuVerse نظام تشغيل NT حر. والاسم يدل على ذلك: كل�
 <div dir="ltr">
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/LiberNT/libernt-build-toolchain/main/rosbe-unix-bootstrap.sh | sh
+curl -fsSL https://raw.githubusercontent.com/CompuVerse/libernt-build-toolchain/main/rosbe-unix-bootstrap.sh | sh
 ```
 
 </div>
@@ -262,7 +262,7 @@ ninja liberntimg
 | **macOS** Intel / Apple Silicon | Clang | لا يوفر RosBE نسخة GCC لـ macOS |
 | **Windows** | Clang وGCC | عبر WSL2، باتباع خطوات Linux |
 
-على كل نظام، ثبّت Git وCMake وNinja وFlex وBison من مدير الحزم لديك. لا يوفر RosBE إلا المترجمات المتقاطعة. توجد سلاسل الأدوات الجاهزة في [LiberNT/libernt-build-toolchain](https://github.com/LiberNT/libernt-build-toolchain).
+على كل نظام، ثبّت Git وCMake وNinja وFlex وBison من مدير الحزم لديك. لا يوفر RosBE إلا المترجمات المتقاطعة. توجد سلاسل الأدوات الجاهزة في [CompuVerse/libernt-build-toolchain](https://github.com/CompuVerse/libernt-build-toolchain).
 
 ---
 
@@ -334,7 +334,7 @@ CompuVerse مشروع مستقل. وهو غير تابع لشركة Microsoft، 
 
 ## حول المشروع
 
-يبني LiberNT **مساهمو LiberNT**، وقد بدأه [Ahmed Arif](https://github.com/ahmedarif193) ويتولى صيانته [Ahmed Arif](https://github.com/ahmedarif193) و[Ostap Brehin](https://github.com/osbre) و[Vivyy](https://github.com/enginelesscc).
+يبني CompuVerse **مساهمو CompuVerse**، وقد بدأه [Ahmed Arif](https://github.com/ahmedarif193) ويتولى صيانته [Ahmed Arif](https://github.com/ahmedarif193) و[Ostap Brehin](https://github.com/osbre) و[Vivyy](https://github.com/enginelesscc).
 
 - [زُر منظمة CompuVerse](https://github.com/CompuVerse)
 - [الموقع الإلكتروني](https://libernt.com)

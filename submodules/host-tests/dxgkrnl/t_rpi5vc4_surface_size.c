@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The Raspberry Pi 5 driver sizes the standard surfaces it is asked for without a size
  * COPYRIGHT:   Copyright 2026 LiberNT

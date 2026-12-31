@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Two threads use the cookies and the GUID atoms of msctf while one of them changes the table
  * COPYRIGHT:   Copyright 2026 LiberNT

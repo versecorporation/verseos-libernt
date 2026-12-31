@@ -1,5 +1,5 @@
 #!/bin/sh
-# PROJECT:     LiberNT host-native tests
+# PROJECT:     CompuVerse host-native tests
 # LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 # PURPOSE:     Formats an image with mkfs.ext4, runs the dosattrib round-trip pinning test on it and checks the volume with e2fsck
 # usage: dosattrib.sh TOOL

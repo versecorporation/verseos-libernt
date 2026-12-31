@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A contended remote database wait is ready to wait seven minutes instead of ending at once
  * COPYRIGHT:   Copyright 2026 LiberNT

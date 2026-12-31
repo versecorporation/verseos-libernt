@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Pin that a repeated TDI entity-list fetch sizes its buffer from the previous result
  * COPYRIGHT:   Copyright 2026 Michael Burch <me@michaelburch.net>

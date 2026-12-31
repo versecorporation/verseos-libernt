@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Verify DWM prunes closed, resized, and DX-promoted GDI redirection views on the frame they leave
  * COPYRIGHT:   Copyright 2026 LiberNT

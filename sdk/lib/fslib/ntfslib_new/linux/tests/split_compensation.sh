@@ -1,6 +1,6 @@
 #!/bin/sh
 #
-# PROJECT:     LiberNT NTFS tests
+# PROJECT:     CompuVerse NTFS tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Verify that a failed deep directory-index split preserves the existing namespace
 # COPYRIGHT:   Copyright 2026 LiberNT

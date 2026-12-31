@@ -2,7 +2,7 @@
 # SPDX-FileCopyrightText: 2026 Ahmed ARIF <arif.ing@outlook.com>
 # GPU renderer of the Linux subsystem: lxgpu.exe with virglrenderer (OpenGL and the venus Vulkan renderer)
 # and libepoxy, MIT, from pinned upstream release sources with the Windows patch below, built with the
-# LiberNT SDK and packaged next to lxwinhost.exe, which starts it.
+# CompuVerse SDK and packaged next to lxwinhost.exe, which starts it.
 
 if(ARM64EC_RUNTIME)
     return()
@@ -13,7 +13,7 @@ if(NOT CMAKE_C_COMPILER_ID STREQUAL "Clang" OR MSVC)
     return()
 endif()
 
-set(_lxgpu_mirror "https://github.com/LiberNT/LiberNT/releases/download/lxgpu-sources-1")
+set(_lxgpu_mirror "https://github.com/CompuVerse/CompuVerse/releases/download/lxgpu-sources-1")
 set(LXGPU_VIRGLRENDERER_ARCHIVE
     "https://gitlab.freedesktop.org/virgl/virglrenderer/-/archive/1.1.1/virglrenderer-1.1.1.tar.gz;${_lxgpu_mirror}/virglrenderer-1.1.1.tar.gz"
     CACHE STRING "virglrenderer 1.1.1 source archive (URLs tried in order, or a local file)")

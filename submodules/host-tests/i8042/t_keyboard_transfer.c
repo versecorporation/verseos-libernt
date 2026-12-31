@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Keyboard input handed to the class driver stays within the queue, however the callback reports and interleaves
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

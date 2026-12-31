@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A storage event gives empty strings for the values that are missing, and from mode 10 on a message keeps the type of
  *              its data, before it is a string (Wine's documentmode.js, storage events and postMessage)

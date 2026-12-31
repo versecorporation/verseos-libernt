@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT NVS host tests
+ * PROJECT:     CompuVerse NVS host tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Test SEC_IMAGE_NO_EXECUTE image views: read-only pages, trim and refault, failure rollback
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     An adapter starts with the SRB extensions that fit in memory and keeps some for its own requests
  * COPYRIGHT:   Copyright 2026 LiberNT

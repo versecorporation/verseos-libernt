@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Overwriting an exFAT file keeps the size that a write through another handle sets, and fails for a mapped image
  * COPYRIGHT:   Copyright 2026 LiberNT

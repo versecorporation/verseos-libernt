@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The thread that closes the last key of an application hive unloads it, unless it may not wait
  * COPYRIGHT:   Copyright 2026 LiberNT

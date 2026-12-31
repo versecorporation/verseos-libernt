@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT
+# PROJECT:     CompuVerse
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Build the package deployment service host tests
 # COPYRIGHT:   Copyright 2026 LiberNT

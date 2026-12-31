@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     GPIO-signaled ACPI events: a GPIO controller's _AEI and its _Exx, _Lxx and _EVT methods
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -3,10 +3,10 @@
 <assemblyIdentity
     version="1.0.0.0"
     processorArchitecture="*"
-    name="LiberNT.Explorer"
+    name="CompuVerse.Explorer"
     type="win32"
 />
-<description>This is LiberNT Explorer</description>
+<description>This is CompuVerse Explorer</description>
 <dependency>
     <dependentAssembly>
         <assemblyIdentity

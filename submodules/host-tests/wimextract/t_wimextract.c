@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Extracts one image of a WIM through WimBootExtract into a directory
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

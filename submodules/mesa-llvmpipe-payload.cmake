@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # SPDX-FileCopyrightText: 2026 Ahmed ARIF <arif.ing@outlook.com>
-# Prebuilt LLVMpipe OpenGL and Lavapipe Vulkan ICDs and the Basic Render Direct3D drivers from the LiberNT release
+# Prebuilt LLVMpipe OpenGL and Lavapipe Vulkan ICDs and the Basic Render Direct3D drivers from the CompuVerse release
 # payload.
 # A shared-core release is installed as one unit, never in parts from the MSI.
 
@@ -35,7 +35,7 @@ function(_basicrender_download arch output)
     endif()
     set(tag "basicrender-${BASICRENDER_RELEASE}")
     set(name "libernt-${tag}-${arch}.zip")
-    libernt_download_payload(LiberNT/LiberNT "${tag}" "${name}" "${_payload_dir}/${name}" "${hash}" error)
+    libernt_download_payload(CompuVerse/CompuVerse "${tag}" "${name}" "${_payload_dir}/${name}" "${hash}" error)
     if(error)
         message(FATAL_ERROR "Downloading ${name} failed: ${error}")
     endif()

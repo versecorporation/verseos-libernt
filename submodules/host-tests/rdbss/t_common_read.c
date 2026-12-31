@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     An RDBSS read that cannot map its buffer fails, and a read that is posted gives the FCB back
  * COPYRIGHT:   Copyright 2026 LiberNT

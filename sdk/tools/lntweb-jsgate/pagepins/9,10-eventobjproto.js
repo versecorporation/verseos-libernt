@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin: in the modes 9 and 10 the object of document.createEventObject() leads to
  *              MSEventObj.prototype (Wine's documentmode prototypes), reads [object MSEventObj], has the fields of

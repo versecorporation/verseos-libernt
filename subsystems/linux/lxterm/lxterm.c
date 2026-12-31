@@ -35,7 +35,7 @@ LxUsage(VOID)
              L"  -y             Install the Linux system without asking when the root holds none\n"
              L"  -u source      Install from this URL or file (.tar, .tar.gz or .tar.xz) instead of Ubuntu 26.04 LTS\n"
              L"  -r rootdir     Windows directory used as the Linux root\n"
-             L"                 (default: LiberNT\\Ubuntu in the local application data folder)\n");
+             L"                 (default: CompuVerse\\Ubuntu in the local application data folder)\n");
 }
 
 static
@@ -62,7 +62,7 @@ LxDefaultRoot(
     {
         return FALSE;
     }
-    wcscat(Root, L"\\LiberNT");
+    wcscat(Root, L"\\CompuVerse");
     CreateDirectoryW(Root, NULL);
     wcscat(Root, L"\\Ubuntu");
     return TRUE;

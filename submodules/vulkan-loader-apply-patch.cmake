@@ -8,7 +8,7 @@ foreach(_required PATCH_EXECUTABLE SOURCE_DIR PATCH_FILE)
 endforeach()
 
 file(READ "${SOURCE_DIR}/loader/loader_windows.c" _loader_windows)
-string(FIND "${_loader_windows}" "LiberNT adapter manifest expansion" _patch_marker)
+string(FIND "${_loader_windows}" "CompuVerse adapter manifest expansion" _patch_marker)
 if(NOT _patch_marker EQUAL -1)
     return()
 endif()

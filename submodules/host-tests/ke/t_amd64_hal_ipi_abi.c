@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     The AMD64 HAL's legacy affinity-mask calls reach the processor-set routines with group 0 and the mask
  * COPYRIGHT:   Copyright 2026 LiberNT

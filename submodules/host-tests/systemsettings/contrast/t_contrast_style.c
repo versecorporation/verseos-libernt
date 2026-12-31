@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     Verify Contrast theme visual style restoration expands REG_EXPAND_SZ
  *              paths, falls back to default Aero on failure, and propagates errors

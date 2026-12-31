@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The USER handle table hands out, frees and sweeps every entry the low word of a handle can address
  * COPYRIGHT:   Copyright 2026 Rivaldo Freitas de Carvalho

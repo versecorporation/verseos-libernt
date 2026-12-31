@@ -143,7 +143,7 @@ F86cInitialize(VOID)
     Value.MaximumLength = sizeof(Buffer);
     if (!NT_SUCCESS(RtlQueryEnvironmentVariable_U(NULL, &Name, &Value)))
         return FALSE;
-    if (!NT_SUCCESS(RtlStringCbPrintfW(Path, sizeof(Path), L"%wZ\\LiberNT", &Value)))
+    if (!NT_SUCCESS(RtlStringCbPrintfW(Path, sizeof(Path), L"%wZ\\CompuVerse", &Value)))
         return FALSE;
     RtlInitUnicodeString(&DosPath, Path);
     if (!RtlDosPathNameToNtPathName_U(DosPath.Buffer, &NtPath, NULL, NULL))

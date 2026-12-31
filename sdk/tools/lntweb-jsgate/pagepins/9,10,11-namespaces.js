@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of document.namespaces as measured on Windows 11 on 2026-12-14: in the mode 9 one collection
  *              on MSNamespaceInfoCollection.prototype whose members are length, add and item; add answers an

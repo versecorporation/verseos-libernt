@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-or-later
  * PURPOSE:     Processor indices map to the right bit of their group, whatever the group size
  * COPYRIGHT:   Copyright 2026 LiberNT

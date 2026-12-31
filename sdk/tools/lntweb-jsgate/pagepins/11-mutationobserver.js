@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of MutationObserver in document mode 11 (Wine's documentmode MutationObserver): it is
  *              made with new or, given a function, without; without a function "Argument not optional"

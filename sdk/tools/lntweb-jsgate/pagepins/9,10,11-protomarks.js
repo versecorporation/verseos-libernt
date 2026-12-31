@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of the prototypes of the elements and of the document as Wine's documentmode reads
  *              them from the mode 9 on: the set-up of the images, inputs, links and the document leaves no

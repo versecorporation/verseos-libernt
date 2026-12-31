@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The AML connection properties the hub holds, mapped onto an Intel Serial IO I2C transfer request
  * COPYRIGHT:   Copyright 2026 LiberNT

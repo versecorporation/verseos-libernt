@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The dump file on the boot volume is closed while that volume is locked and armed again afterwards
  * COPYRIGHT:   Copyright 2026 LiberNT

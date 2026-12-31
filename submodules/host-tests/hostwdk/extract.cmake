@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT host-native tests
+# PROJECT:     CompuVerse host-native tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Copy C functions and blocks of lines out of a real source, for a test that cannot include the whole file
 # COPYRIGHT:   Copyright 2026 LiberNT

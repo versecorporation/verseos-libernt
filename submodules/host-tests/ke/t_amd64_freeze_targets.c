@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     AMD64 freeze marks, signals, waits for and thaws the same processors
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Port data of a hub whose descriptor is read, cannot be read, or reports other ports after a restart
  * COPYRIGHT:   Copyright 2026 LiberNT

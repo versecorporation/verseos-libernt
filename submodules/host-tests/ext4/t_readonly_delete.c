@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Delete-pending on a read-only file fails with STATUS_CANNOT_DELETE unless the caller
  *              passes FILE_DISPOSITION_IGNORE_READONLY_ATTRIBUTE, as the NTFS driver enforces

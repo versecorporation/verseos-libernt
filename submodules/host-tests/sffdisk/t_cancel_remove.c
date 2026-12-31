@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     An SD storage driver succeeds a cancelled remove even when its bus interface cannot be reopened
  * COPYRIGHT:   Copyright 2026 LiberNT

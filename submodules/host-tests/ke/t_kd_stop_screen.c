@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A debugger stop shows its text on a display driver's screen and has the driver put its picture back when the machine goes on
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-or-later
  * PURPOSE:     Exercise bulk TDI transfers with scaled TCP windows
  */

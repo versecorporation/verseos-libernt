@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The boot manager keeps starting a system in network update mode normally after unfinished starts
  * COPYRIGHT:   Copyright 2026 LiberNT
@@ -62,7 +62,7 @@ StartProfile(const WCHAR *Options)
     RtlZeroMemory(&Startup, sizeof(Startup));
     wcsncpy(Entry.Id, BM_LIBERNT_ENTRY, RTL_NUMBER_OF(Entry.Id) - 1);
     LoadOptions = Options;
-    Chosen = BmCountLiberNTStart(&Entry, &Startup, &Recovery);
+    Chosen = BmCountCompuVerseStart(&Entry, &Startup, &Recovery);
     CHECK(Chosen->LastStartFailed);
     return Chosen->Profile;
 }

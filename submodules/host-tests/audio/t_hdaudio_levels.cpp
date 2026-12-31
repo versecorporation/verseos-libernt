@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A level change that runs while another one reaches the codec keeps codec, endpoint and saved levels the same
  * COPYRIGHT:   Copyright 2026 LiberNT

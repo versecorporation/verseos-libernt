@@ -1,5 +1,5 @@
 #[=[
-PROJECT:     LiberNT host tests
+PROJECT:     CompuVerse host tests
 LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 PURPOSE:     KERNEL32 host tests
 COPYRIGHT:   Copyright 2026 Eitan Hadar <eitanhadar4@gmail.com>

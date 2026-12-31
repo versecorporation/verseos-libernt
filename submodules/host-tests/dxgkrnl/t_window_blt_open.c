@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A window Blt opens the window surface on the presenting device with the sizes OpenResource requires
  * COPYRIGHT:   Copyright 2026 LiberNT

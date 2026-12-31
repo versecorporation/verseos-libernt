@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT host-native tests
+# PROJECT:     CompuVerse host-native tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Boot bare-metal ARMv7 harness images in QEMU and pass when each exits through semihosting with PASS
 # COPYRIGHT:   Copyright 2026 LiberNT

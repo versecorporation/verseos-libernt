@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Push lock exclusion, wake-ups and spin hand-off under concurrent load, and the priority of the threads that
  *              hold a resource, a fast mutex or a guarded mutex

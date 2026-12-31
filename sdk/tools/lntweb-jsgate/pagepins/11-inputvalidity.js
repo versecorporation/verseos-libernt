@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of the validity of an input by its minimum and maximum in document mode 11 (Wine's
  *              es5 input validation, and the constraint validation of the HTML standard): a number input

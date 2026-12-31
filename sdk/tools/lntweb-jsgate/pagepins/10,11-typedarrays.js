@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of the typed arrays as Wine's documentmode reads them from the mode 10 on: a constructor
  *              leads to Function.prototype and its prototype to Object.prototype, which holds the members of IE,

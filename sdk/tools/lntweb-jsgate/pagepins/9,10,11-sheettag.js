@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of the style sheet of an element as measured on Windows 11 on 2026-12-14: the sheet of a
  *              style element and of a link without a file is an instance of CSSStyleSheet and StyleSheet whose

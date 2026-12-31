@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Marvell miniport card interrupt: callback, drain before acknowledge, enable and teardown order
  * COPYRIGHT:   Copyright 2026 LiberNT

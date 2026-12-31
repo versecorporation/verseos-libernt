@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Pins the trusted.libernt.dosattrib round-trip on a real ext4 image: the NTFS-persisted
  *              attribute bits survive E4SetAttr/E4GetAttr and an unmount/remount cycle, on files and

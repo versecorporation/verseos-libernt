@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT graphics host tests
+ * PROJECT:     CompuVerse graphics host tests
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     Exercise the firmware scanout transaction without a display device
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

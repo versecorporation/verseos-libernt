@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The launcher's settings file and PowerShell 7 process when the launcher is interrupted or ended
  * COPYRIGHT:   Copyright 2026 LiberNT

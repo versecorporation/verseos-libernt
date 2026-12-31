@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     An OHCI endpoint halted in a split transfer resumes at the first descriptor after the whole transfer
  * COPYRIGHT:   Copyright 2026 LiberNT

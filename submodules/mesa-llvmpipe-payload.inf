@@ -1,5 +1,5 @@
 ; SPDX-License-Identifier: GPL-3.0-or-later
-; SPDX-FileCopyrightText: 2026 LiberNT Team
+; SPDX-FileCopyrightText: 2026 CompuVerse Team
 
 [AddReg]
 HKLM,"SOFTWARE\Microsoft\Windows NT\CurrentVersion\OpenGLDrivers\MSOGL","DLL",0x00000000,"mesa_llvmpipe.dll"

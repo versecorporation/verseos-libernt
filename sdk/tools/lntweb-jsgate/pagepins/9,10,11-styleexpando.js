@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     LGPL-2.1-or-later (https://spdx.org/licenses/LGPL-2.1-or-later)
  * PURPOSE:     JS gate pin of the style attribute as Wine's documentmode reads it from the mode 9 on: a member
  *              of a style object that is no property of the style is the page's own; removeAttribute leaves it

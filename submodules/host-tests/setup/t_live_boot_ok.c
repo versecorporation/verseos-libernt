@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Winlogon accepts a live boot once its setup started the shell, and no other setup run
  * COPYRIGHT:   Copyright 2026 LiberNT

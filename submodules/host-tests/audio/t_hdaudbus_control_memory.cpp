@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The HD Audio bus keeps its position buffer, CORB/RIRB page and BDLs in non-cached memory
  * COPYRIGHT:   Copyright 2026 LiberNT

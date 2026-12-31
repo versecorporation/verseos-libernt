@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Verifies that the ARMv7 abort handler decodes short-descriptor DFSR/IFSR values (ARM ARM B3.13.3)
  * COPYRIGHT:   Copyright 2026 LiberNT

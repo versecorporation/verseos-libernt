@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The last PCI bus is the last one a bridge leads to, not the last number the root bridge may give out
  * COPYRIGHT:   Copyright 2026 LiberNT

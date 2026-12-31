@@ -29,9 +29,9 @@
 //
 #ifndef VER_PRODUCTNAME_STR
 #ifdef RC_INVOKED
-#define VER_PRODUCTNAME_STR L"LiberNT Operating System"
+#define VER_PRODUCTNAME_STR L"CompuVerse Operating System"
 #else
-#define VER_PRODUCTNAME_STR "LiberNT Operating System"
+#define VER_PRODUCTNAME_STR "CompuVerse Operating System"
 #endif
 #endif
 

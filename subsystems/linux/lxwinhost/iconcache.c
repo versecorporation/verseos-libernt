@@ -24,7 +24,7 @@
 #include "lxwinhost.h"
 
 #define LX_CACHE_KEY            L"Software\\CompuVerse\\Linux\\IconCache"
-#define LX_CACHE_MUTEX          L"Local\\LiberNT.Linux.IconCache"
+#define LX_CACHE_MUTEX          L"Local\\CompuVerse.Linux.IconCache"
 #define LX_CACHE_MAX_ENTRIES    512
 #define LX_CACHE_MAX_FILE       (4 * 1024 * 1024)
 #define LX_FILETIME_HOUR        (3600ULL * 10000000ULL)

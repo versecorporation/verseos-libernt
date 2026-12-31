@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of members Wine's documentmode reads from the mode 9 on (domimpl_props, doctype,
  *              window_props, elem_props): DOMImplementation has createDocument and createDocumentType, the

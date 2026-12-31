@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     New allocation backing is zeroed and flushed only where the memory manager and a snooping GPU leave it to VidMm
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

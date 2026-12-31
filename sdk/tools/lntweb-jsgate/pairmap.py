@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# PROJECT:     LiberNT HTML document
+# PROJECT:     CompuVerse HTML document
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Compares the failing checks of two JS gate outputs: a failure whose message changed must pair
 #              with exactly one old failure of the same check, so that renamed failures are not new ones

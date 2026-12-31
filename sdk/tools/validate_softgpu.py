@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# PROJECT:     LiberNT image tools
+# PROJECT:     CompuVerse image tools
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Check the native BasicRender prefab before staging its DLLs
 # COPYRIGHT:   Copyright 2026 LiberNT

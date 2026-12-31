@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     A mouse DPC that runs while another delivers hands its packet over and each packet is delivered once
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

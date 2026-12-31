@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A debugging choice of the boot menu replaces the network debugger mode the boot entry carries
  * COPYRIGHT:   Copyright 2026 LiberNT

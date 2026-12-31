@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     AMD64 freeze waits end in the watchdog stop, or in a return for the processor that owns the stop
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

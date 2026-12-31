@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     ARM32 kernel-mode and UEFI code never carries a NEON alignment hint above what pool memory guarantees
  * COPYRIGHT:   Copyright 2026 LiberNT

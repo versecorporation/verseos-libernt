@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     The connection settings of a WiFiCx driver carry every documented field, those of a WDI miniport the older ones, and an older WiFiCx driver gets the form it accepts
  * COPYRIGHT:   Copyright 2026 LiberNT

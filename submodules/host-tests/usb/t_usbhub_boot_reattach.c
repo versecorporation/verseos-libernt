@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     A device in the boot or paging path that leaves its port in a reset is held for 60 seconds
  * COPYRIGHT:   Copyright 2026 LiberNT

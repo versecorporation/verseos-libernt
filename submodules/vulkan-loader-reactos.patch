@@ -6,7 +6,7 @@
      for (char *curr_filename = json_path; curr_filename[0] != '\0'; curr_filename += strlen(curr_filename) + 1) {
 +        const char *resolved_filename = curr_filename;
 +#ifdef __LIBERNT__
-+        /* LiberNT adapter manifest expansion */
++        /* CompuVerse adapter manifest expansion */
 +        char expanded_filename[2048];
 +        if (strchr(curr_filename, '%') != NULL) {
 +            DWORD expanded_size = ExpandEnvironmentStringsA(curr_filename, expanded_filename, sizeof(expanded_filename));

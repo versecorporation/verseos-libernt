@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of the responseXML of a request, as Wine's xhr.js reads it: a host object without a
  *              prototype that owns its members in the mode 9, a document of the page named after its MIME type after

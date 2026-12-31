@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of a host method below document mode 9 (Wine's documentmode builtin_obj and the
  *              Windows 11 measurement inst_IE5, inst_IE7, inst_IE8): it is a host object, not a function

@@ -12,7 +12,7 @@
 extern "C" {
 #endif
 
-#define OPENH264_PARAMETERS_KEY L"SYSTEM\\CurrentControlSet\\Services\\LiberNTRDPServer\\Parameters"
+#define OPENH264_PARAMETERS_KEY L"SYSTEM\\CurrentControlSet\\Services\\CompuVerseRDPServer\\Parameters"
 #define OPENH264_VALUE L"OpenH264"
 #define OPENH264_MAX_PACKED (8u * 1024 * 1024)
 #define OPENH264_MAX_UNPACKED (16u * 1024 * 1024)

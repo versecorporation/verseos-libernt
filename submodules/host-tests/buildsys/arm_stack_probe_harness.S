@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Bare-metal ARMv7 start, data abort vector and __chkstk call for the stack probe harness
  * COPYRIGHT:   Copyright 2026 LiberNT

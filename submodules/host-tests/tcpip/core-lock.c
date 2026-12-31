@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     Run the owner and the waiters of the TCP/IP core lock beside busy threads on one modelled processor
  * COPYRIGHT:   Copyright 2026 LiberNT

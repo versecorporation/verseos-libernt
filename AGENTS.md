@@ -187,7 +187,7 @@ On an AMD64, i386 or ARM64 image built with the integrated debugger, edit the bo
 | `DEBUG DEBUGGER=WINDBG DEBUGPORT=COM1 BAUDRATE=115200` | `windbg -k com:port=COM3,baud=115200`, using the actual host COM port |
 | `DEBUG DEBUGGER=WINDBG DEBUGPORT=NET HOST_IP=<host-ipv4> HOST_PORT=50000 ENCRYPTION_KEY=<key>` | `windbg -k net:port=50000,key=<key>` |
 
-Select one transport per WinDbg session. Serial works from early kernel initialization. Network debugging starts when the kernel initializes the debugger NIC and obtains a DHCP lease. Supply the host's reachable IPv4 address and the same private four-part base-36 KDNET key on both ends. The WinDbg connection uses authenticated KDNET v4. For a VM with a serial named pipe on the Windows host, use `windbg -k com:pipe,port=\\.\pipe\LiberNTKD,resets=0,reconnect`.
+Select one transport per WinDbg session. Serial works from early kernel initialization. Network debugging starts when the kernel initializes the debugger NIC and obtains a DHCP lease. Supply the host's reachable IPv4 address and the same private four-part base-36 KDNET key on both ends. The WinDbg connection uses authenticated KDNET v4. For a VM with a serial named pipe on the Windows host, use `windbg -k com:pipe,port=\\.\pipe\CompuVerseKD,resets=0,reconnect`.
 
 ## Debugging a real machine over a cable
 

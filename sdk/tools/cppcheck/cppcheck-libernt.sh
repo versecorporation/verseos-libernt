@@ -1,7 +1,7 @@
 #!/bin/sh
-# PROJECT:     LiberNT cppcheck hardening
+# PROJECT:     CompuVerse cppcheck hardening
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
-# PURPOSE:     Run the documented per-diff cppcheck hardening with the LiberNT library and addon
+# PURPOSE:     Run the documented per-diff cppcheck hardening with the CompuVerse library and addon
 # COPYRIGHT:   Copyright 2026 xor2003 <1642627+xor2003@users.noreply.github.com>
 #
 set -eu

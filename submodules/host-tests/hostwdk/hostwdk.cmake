@@ -1,6 +1,6 @@
-# PROJECT:     LiberNT host-native tests
+# PROJECT:     CompuVerse host-native tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
-# PURPOSE:     Build host C tests that include real LiberNT sources, against the real SDK, DDK and NDK headers
+# PURPOSE:     Build host C tests that include real CompuVerse sources, against the real SDK, DDK and NDK headers
 # COPYRIGHT:   Copyright 2026 LiberNT
 #
 # The headers come from the source tree and from the target build (REACTOS_BINARY_DIR), which generates wdm.h,

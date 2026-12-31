@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of DOMParser called without new in document mode 11 (Wine's es5 DOMParser): it
  *              makes a parser as new does, each call another one, and it parses as before

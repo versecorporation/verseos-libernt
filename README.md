@@ -150,7 +150,7 @@ The preinstalled disk also carries CompuVerse Setup. Run `C:\<architecture>\libe
 See [INSTALL.md](INSTALL.md) for the full installation guide.
 
 If an Optional Components installer fails, its verified download is kept in
-`%TEMP%\LiberNT Components` for troubleshooting. The downloaded package is removed
+`%TEMP%\CompuVerse Components` for troubleshooting. The downloaded package is removed
 after a successful installation or failed verification.
 
 Optional Components recognizes installed Visual C++ runtimes using each
@@ -169,7 +169,7 @@ CompuVerse builds with RosBE, a cross-build toolchain. The steps below work on L
 You need Git, CMake, Ninja and a C/C++ compiler for your own machine. RosBE adds the compilers that build CompuVerse.
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/LiberNT/libernt-build-toolchain/main/rosbe-unix-bootstrap.sh | sh
+curl -fsSL https://raw.githubusercontent.com/CompuVerse/libernt-build-toolchain/main/rosbe-unix-bootstrap.sh | sh
 ```
 
 > [!TIP]
@@ -256,7 +256,7 @@ Each target builds everything it needs first, and the files are written to the o
 | **macOS** Intel / Apple Silicon | Clang | RosBE has no GCC build for macOS |
 | **Windows** | Clang and GCC | Through WSL2, following the Linux steps |
 
-On every host, install Git, CMake, Ninja, Flex and Bison from your package manager. RosBE provides only the cross compilers. Prebuilt toolchains live in [LiberNT/libernt-build-toolchain](https://github.com/LiberNT/libernt-build-toolchain).
+On every host, install Git, CMake, Ninja, Flex and Bison from your package manager. RosBE provides only the cross compilers. Prebuilt toolchains live in [CompuVerse/libernt-build-toolchain](https://github.com/CompuVerse/libernt-build-toolchain).
 
 ---
 
@@ -326,7 +326,7 @@ CompuVerse is an independent project. It is not affiliated with, endorsed by or 
 
 ## About
 
-LiberNT is built by the **LiberNT contributors**. It was started by [Ahmed Arif](https://github.com/ahmedarif193) and is maintained by [Ahmed Arif](https://github.com/ahmedarif193), [Ostap Brehin](https://github.com/osbre), [Vivyy](https://github.com/enginelesscc) and [mikuta0407](https://github.com/mikuta0407).
+CompuVerse is built by the **CompuVerse contributors**. It was started by [Ahmed Arif](https://github.com/ahmedarif193) and is maintained by [Ahmed Arif](https://github.com/ahmedarif193), [Ostap Brehin](https://github.com/osbre), [Vivyy](https://github.com/enginelesscc) and [mikuta0407](https://github.com/mikuta0407).
 
 - [Visit the CompuVerse organization](https://github.com/CompuVerse)
 - [Website](https://libernt.com)

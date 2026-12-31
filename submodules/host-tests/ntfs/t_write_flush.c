@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     An uncached write first flushes the part of the file that it covers, with the gap in front of it, and no more
  * COPYRIGHT:   Copyright 2026 LiberNT

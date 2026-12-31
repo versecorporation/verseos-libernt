@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     An internal request to a PS/2 device that is not connected yet is refused and completed once
  * COPYRIGHT:   Copyright 2026 LiberNT contributors

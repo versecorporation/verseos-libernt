@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     ACPI PDOs of departed devices are reported missing, then deleted on IRP_MN_REMOVE_DEVICE
  * COPYRIGHT:   Copyright 2026 LiberNT

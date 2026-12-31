@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-only (https://spdx.org/licenses/GPL-3.0-only)
  * PURPOSE:     A failed request of a thread that turned hard errors off is completed without asking anybody
  * COPYRIGHT:   Copyright 2026 LiberNT

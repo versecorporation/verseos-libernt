@@ -1,5 +1,5 @@
 #!/bin/sh
-# PROJECT:     LiberNT host-native tests
+# PROJECT:     CompuVerse host-native tests
 # LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
 # PURPOSE:     A boot RAM volume grown over its write space stays a consistent NTFS volume that uses the new space
 # COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>
@@ -10,7 +10,7 @@ ntfsimg=$2
 work=$(mktemp -d "${TMPDIR:-/tmp}/rdscratch.XXXXXX")
 trap 'rm -rf "$work"' EXIT HUP INT TERM
 
-"$ntfsimg" --format "$work/volume.ntfs" 32768 2048 8 LiberNT >/dev/null
+"$ntfsimg" --format "$work/volume.ntfs" 32768 2048 8 CompuVerse >/dev/null
 head -c 300000 /dev/urandom >"$work/before.bin"
 "$ntfsimg" --create-file "$work/volume.ntfs" /before.bin >/dev/null
 "$ntfsimg" --write "$work/volume.ntfs" /before.bin 0 "$work/before.bin"

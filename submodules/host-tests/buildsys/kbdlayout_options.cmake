@@ -1,4 +1,4 @@
-# PROJECT:     LiberNT host-native tests
+# PROJECT:     CompuVerse host-native tests
 # LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
 # PURPOSE:     Write the linker options dll/keyboard/CMakeLists.txt gives an ARM32 Clang keyboard layout as a response file
 # COPYRIGHT:   Copyright 2026 LiberNT

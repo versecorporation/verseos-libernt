@@ -158,7 +158,7 @@ CompuVerse は、クロスビルド用ツールチェーンの RosBE でビル�
 自分のマシン用の Git、CMake、Ninja、C/C++ コンパイラーが必要です。RosBE は CompuVerse をビルドするコンパイラーを追加します。
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/LiberNT/libernt-build-toolchain/main/rosbe-unix-bootstrap.sh | sh
+curl -fsSL https://raw.githubusercontent.com/CompuVerse/libernt-build-toolchain/main/rosbe-unix-bootstrap.sh | sh
 ```
 
 > [!TIP]
@@ -236,7 +236,7 @@ ninja liberntimg
 | **macOS** Intel / Apple Silicon | Clang | RosBE には macOS 用の GCC ビルドがありません |
 | **Windows** | Clang と GCC | WSL2 経由で、Linux の手順に従います |
 
-どのホストでも、Git、CMake、Ninja、Flex、Bison をパッケージマネージャーでインストールしてください。RosBE が提供するのはクロスコンパイラーだけです。ビルド済みのツールチェーンは [LiberNT/libernt-build-toolchain](https://github.com/LiberNT/libernt-build-toolchain) にあります。
+どのホストでも、Git、CMake、Ninja、Flex、Bison をパッケージマネージャーでインストールしてください。RosBE が提供するのはクロスコンパイラーだけです。ビルド済みのツールチェーンは [CompuVerse/libernt-build-toolchain](https://github.com/CompuVerse/libernt-build-toolchain) にあります。
 
 ---
 
@@ -296,7 +296,7 @@ AI は、ドキュメントを読む、定義を抽出する、バグを修正�
 
 CompuVerse は [GNU GPL 3.0](../../COPYING) でライセンスされています。ほかのプロジェクトから引き継いだコードは、ファイルのヘッダーに記載されたライセンスを維持しており、その多くは GPL 2.0 以降です。これらのファイルが参照する GPL 2.0、LGPL 2.1、BSD のライセンス文は [COPYING2](../../COPYING2)、[COPYING.LIB](../../COPYING.LIB)、[COPYING.ARM](../../COPYING.ARM) にあります。
 
-LiberNT で加えられた変更の著作権は Copyright © 2026 LiberNT コントリビューターに帰属します。引き継いだコードやサードパーティのコードは、作者の著作権表示を維持します。[CREDITS.md](../../CREDITS.md) を参照してください。
+CompuVerse で加えられた変更の著作権は Copyright © 2026 CompuVerse コントリビューターに帰属します。引き継いだコードやサードパーティのコードは、作者の著作権表示を維持します。[CREDITS.md](../../CREDITS.md) を参照してください。
 
 CompuVerse は独立したプロジェクトです。Microsoft との提携はなく、Microsoft による承認や後援も受けていません。Windows® は Microsoft Corporation の登録商標です。
 
@@ -304,7 +304,7 @@ CompuVerse は独立したプロジェクトです。Microsoft との提携は�
 
 ## このプロジェクトについて
 
-LiberNT は **LiberNT コントリビューター**によって開発されており、[Ahmed Arif](https://github.com/ahmedarif193) が立ち上げ、[Ahmed Arif](https://github.com/ahmedarif193)、[Ostap Brehin](https://github.com/osbre)、[Vivyy](https://github.com/enginelesscc) がメンテナンスしています。
+CompuVerse は **CompuVerse コントリビューター**によって開発されており、[Ahmed Arif](https://github.com/ahmedarif193) が立ち上げ、[Ahmed Arif](https://github.com/ahmedarif193)、[Ostap Brehin](https://github.com/osbre)、[Vivyy](https://github.com/enginelesscc) がメンテナンスしています。
 
 - [CompuVerse オーガニゼーションを見る](https://github.com/CompuVerse)
 - [ウェブサイト](https://libernt.com)

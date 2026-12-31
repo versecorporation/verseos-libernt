@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     See COPYING in the top-level directory
  * PURPOSE:     The drivers of a device stack are referenced under the device tree lock into nonpaged storage
  * COPYRIGHT:   Copyright 2026 Ahmed ARIF <arif.ing@outlook.com>

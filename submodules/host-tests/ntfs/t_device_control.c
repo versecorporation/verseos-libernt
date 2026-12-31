@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     NtfsFsdDeviceControl fails a request that is not a volume open instead of dereferencing the NULL device extension of the file system control device
  * COPYRIGHT:   Copyright 2026 LiberNT

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT HTML document
+ * PROJECT:     CompuVerse HTML document
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     JS gate pin of the selectors of a comment element in document mode 8 (Wine's documentmode
  *              elem_props, and the Windows 11 measurement qs_IE8.txt): the comment has querySelectorAll and

@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-2.0-or-later (https://spdx.org/licenses/GPL-2.0-or-later)
  * PURPOSE:     AMD eMMC ACPI host controllers (AMDI0040/AMDI0041) attach as embedded 8-bit slots without 64-bit DMA
  * COPYRIGHT:   Copyright 2026 LiberNT

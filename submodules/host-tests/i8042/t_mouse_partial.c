@@ -1,5 +1,5 @@
 /*
- * PROJECT:     LiberNT host-native tests
+ * PROJECT:     CompuVerse host-native tests
  * LICENSE:     GPL-3.0-or-later (https://spdx.org/licenses/GPL-3.0-or-later)
  * PURPOSE:     Partial mouse packets and partial transfers to the class driver keep the queue in bounds and in order
  * COPYRIGHT:   Copyright 2026 LiberNT contributors
