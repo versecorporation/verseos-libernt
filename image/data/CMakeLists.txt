@@ -262,8 +262,15 @@ add_livecd_shortcut("Notepad"
 # TOOLS folder by looking for TOOLS.INI on every drive, so no drive letter is
 # baked into this shortcut and the same image works from a USB stick or a drive
 # mounted under any letter.
+# CompuVerse Launcher: the tool grid this disc opens into. It is built and tested in
+# its own project and shipped here as a binary, so the disc build only has to place it
+# and point the shortcut at it.
+add_cd_file(FILE "${CMAKE_CURRENT_SOURCE_DIR}/CompuVerseLauncher.exe"
+            DESTINATION reactos/system32
+            FOR livecd)
+
 add_livecd_shortcut("CompuVerse Tools"
-    "shell:system\\cvtools.exe" ICON_INDEX 0
+    "shell:system\\CompuVerseLauncher.exe" ICON_INDEX 0
     WORKDIR "${envvar_homedrive}${envvar_homepath}"
     DESTINATION "${dir_allusers_desktop}" "${dir_startmenu_programs}")
 
