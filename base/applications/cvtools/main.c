@@ -462,7 +462,19 @@ static VOID CreateControls(HWND hWnd)
     }
 
     if (FindManifest(manifest, ARRAYSIZE(manifest)))
+    {
         LoadManifest(manifest);
+    }
+    else
+    {
+        /* An empty window tells the user nothing. Say it out loud once, when the window is
+           first built, and leave the status line for the rescans that follow. */
+        MessageBoxW(hWnd,
+                    L"The tools are not on this disc.\r\n\r\n"
+                    L"This launcher looks for TOOLS\\TOOLS.INI on every drive. Insert the "
+                    L"CompuVerse Recovery disc, or plug the tools stick in, then press Rescan.",
+                    L"CompuVerse Tools", MB_ICONWARNING | MB_OK);
+    }
 
     FillList();
 }
