@@ -177,6 +177,14 @@ add_livecd_shortcut("Command Prompt"
     "shell:system\\cmd.exe" ICON_INDEX 0
     WORKDIR "${envvar_homedrive}${envvar_homepath}"
     DESTINATION "${dir_startmenu_accessories}")
+# The terminal shortcut that used to come from the shortcut inf file is named here
+# explicitly, so the Start menu entry and the .lnk it points at are made by the same
+# place and cannot drift apart.
+add_livecd_shortcut("CompuVerse Terminal"
+    "shell:system\\terminal.exe" ICON_INDEX 0
+    CMDLINE_ARGS "-p Ubuntu"
+    WORKDIR "${envvar_homedrive}${envvar_homepath}"
+    DESTINATION "${dir_startmenu_programs}" "${dir_quicklaunch}")
 add_livecd_shortcut("Defragment and Optimize Drives"
     "shell:system\\dfrgui.exe" ICON_INDEX 0
     DESTINATION "${dir_startmenu_admintools}")
