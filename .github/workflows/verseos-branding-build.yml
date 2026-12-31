@@ -589,8 +589,10 @@ jobs:
         IMAGE=CompuVerse.iso
         [ -f CompuVerse-Tools.iso ] && IMAGE=CompuVerse-Tools.iso
         echo "CD image: $IMAGE"
-        ln -f "$IMAGE" "LiberNT-${{steps.images.outputs.tag}}.iso"
-        ls -l "LiberNT-${{steps.images.outputs.tag}}.iso"
+        # The product name, not the internal build tag: this file name is what a customer
+        # sees when the artifact lands on their machine.
+        ln -f "$IMAGE" "CompuVerse-Recovery-1.0-${{matrix.arch}}.iso"
+        ls -l "CompuVerse-Recovery-1.0-${{matrix.arch}}.iso"
 
     # One artifact per run: the amd64 image is uploaded by the step below, which also runs
     # for a cache-seeding dispatch when it carries the tools payload.
@@ -598,8 +600,8 @@ jobs:
       if: ${{ env.LIVE_CD == 'true' && env.BUILD_TYPE != 'debug' && env.CCACHE_SEED != 'true' && matrix.arch != 'amd64' }}
       uses: actions/upload-artifact@v7
       with:
-        name: cd-image-${{steps.images.outputs.tag}}
-        path: ${{steps.configure.outputs.outdir}}/LiberNT-${{steps.images.outputs.tag}}.iso
+        name: CompuVerse-Recovery-1.0-${{matrix.arch}}.iso
+        path: ${{steps.configure.outputs.outdir}}/CompuVerse-Recovery-1.0-${{matrix.arch}}.iso
         archive: false
 
     # The image carries third-party icon artwork that may not be redistributed, so it is
@@ -609,8 +611,8 @@ jobs:
       if: ${{ matrix.arch == 'amd64' && env.LIVE_CD == 'true' && env.BUILD_TYPE != 'debug' && (env.CCACHE_SEED != 'true' || inputs.with_tools) }}
       uses: actions/upload-artifact@v7
       with:
-        name: verseos-iso-${{ steps.images.outputs.tag }}
-        path: ${{ steps.configure.outputs.outdir }}/LiberNT-${{ steps.images.outputs.tag }}.iso
+        name: CompuVerse-Recovery-1.0-${{ matrix.arch }}.iso
+        path: ${{ steps.configure.outputs.outdir }}/CompuVerse-Recovery-1.0-${{ matrix.arch }}.iso
         archive: false
 
     # The CI server tests the Debug disk image of every architecture; the website's browser demo runs the i386 Release one
