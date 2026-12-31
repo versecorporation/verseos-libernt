@@ -340,6 +340,9 @@ jobs:
               mcopy -s -Q -i "$TOOLSIMG" "$d" "t:/TOOLS/"
           done )
         [ -f "$PAYLOAD/TOOLS.INI" ] && mcopy -Q -i "$TOOLSIMG" "$PAYLOAD/TOOLS.INI" t:/TOOLS/TOOLS.INI
+        # The list of folders whose program was not an exact name match travels with the disc,
+        # so the picks can be checked against the payload without rebuilding it.
+        [ -f "$PAYLOAD/TOOLS.UNCERTAIN.txt" ] && mcopy -Q -i "$TOOLSIMG" "$PAYLOAD/TOOLS.UNCERTAIN.txt" t:/TOOLS/TOOLS.UNCERTAIN.txt
         COUNT=$(mdir -/ -b -i "$TOOLSIMG" t:/TOOLS | wc -l)
         echo "entries in the tools partition: $COUNT"
         mdir -i "$TOOLSIMG" t:/TOOLS | head -12
@@ -486,6 +489,16 @@ jobs:
 
         rm -rf "$PAYLOAD"
         df -h / | tail -1
+
+    - name: Upload the tool manifest and the uncertain picks
+      if: ${{ inputs.with_tools && matrix.compiler == 'clang' && matrix.arch == 'amd64' && matrix.build == 'release' }}
+      uses: actions/upload-artifact@v7
+      with:
+        name: tool-manifest
+        path: |
+          ${{ runner.temp }}/payload/TOOLS.INI
+          ${{ runner.temp }}/payload/TOOLS.UNCERTAIN.txt
+        if-no-files-found: warn
 
     - name: Collect the files to sign
       if: ${{ env.SIGNPATH == 'true' }}
