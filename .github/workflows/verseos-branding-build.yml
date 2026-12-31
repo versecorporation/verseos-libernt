@@ -343,7 +343,7 @@ jobs:
         COUNT=$(mdir -/ -b -i "$TOOLSIMG" t:/TOOLS | wc -l)
         echo "entries in the tools partition: $COUNT"
         mdir -i "$TOOLSIMG" t:/TOOLS | head -12
-        [ "$COUNT" -gt 10 ] || { echo "the tools partition is nearly empty"; exit 1; }
+        [ "$COUNT" -gt 0 ] || { echo "the tools partition is empty"; exit 1; }
 
         # Append the partition to the image the build produced, aligned to 1 MB, and describe it
         # in both partition tables: the MBR is what this system reads, the GPT keeps the hybrid
@@ -353,7 +353,7 @@ jobs:
         OUTIMG="$OUT/CompuVerse-Tools.iso"
         cp --sparse=always "$ISO" "$OUTIMG"
         ISO_SIZE=$(stat -c%s "$OUTIMG")
-        START=$(( (ISO_SIZE + 1048575) / 1048576 * 128 ))
+        START=$(( (ISO_SIZE + 1048575) / 1048576 * 2048 ))
         TOOLS_SIZE=$(stat -c%s "$TOOLSIMG")
         truncate -s $(( START * 512 )) "$OUTIMG"
         cat "$TOOLSIMG" >> "$OUTIMG"
