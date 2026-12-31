@@ -38,6 +38,32 @@ HELPER_WORDS = ("setup", "install", "unins", "uninstall", "update", "updater", "
                 "license", "licence", "remove", "repair")
 
 
+# A folder that holds more than one genuinely separate program: each one gets its own
+# tile, named for itself, with its own icon. Helpers, updaters, uninstallers and console
+# slaves are still not listed here, and never get a tile of their own.
+EXTRA_TILES = {
+    "testdisk": [("PhotoRec", "qphotorec_win.exe")],
+    "sysinternals suite": [("Process Explorer", "procexp64.exe"),
+                           ("Process Monitor", "Procmon64.exe")],
+    "softmaker freeoffice": [("PlanMaker", "PlanMaker.exe"),
+                             ("Presentations", "Presentations.exe")],
+    "aomei partition assistant": [("WinToGo", "WinToGo.exe"),
+                                  ("BitLocker Tool", "BitlockerTool.exe")],
+    "diskgenius": [("DiskGenius File Viewer", "DGFileViewer.exe")],
+    "veracrypt": [("VeraCrypt Format", "VeraCrypt Format-x64.exe"),
+                  ("VeraCrypt Expander", "VeraCryptExpander-x64.exe")],
+    "macrium": [("Macrium diskrestore", "diskrestore.exe")],
+    "lazesoft recovery suite": [("Lazesoft Data Recovery", "DataRecoveryApp.exe")],
+}
+
+# A folder that is a pile of scripts and helpers rather than a program: no tile at all.
+NO_TILE_FOLDERS = {"make_boot"}
+
+# A folder that is a suite with no launcher of its own: the tiles come from EXTRA_TILES
+# alone, and no tile is made for the folder name.
+NO_MAIN_TILE = {"sysinternals suite"}
+
+
 def pe_info(path):
     """Return (bits, subsystem) from a PE header, (0, 0) when it is not a PE file.
 
@@ -177,8 +203,12 @@ def helper_name(stem, folder_name):
                for suffix in ("reporter", "updater", "installer", "uninstaller"))
 
 
-def gui_executables(folder):
-    """Every windowed program in the folder, biggest first, helpers skipped."""
+def executables(folder):
+    """Every program in the folder, biggest first, helpers skipped.
+
+    Console programs are kept: TestDisk is a console tool and it is still the program
+    the folder is named for. They are only ever chosen when the folder is named for them.
+    """
     found = []
     for root, dirs, files in os.walk(folder):
         if os.path.basename(root).lower() in ("need", "icon"):
@@ -191,13 +221,11 @@ def gui_executables(folder):
                 continue
             path = os.path.join(root, name)
             bits, subsystem = pe_info(path)
-            if subsystem != 2:
-                continue
             try:
                 size = os.path.getsize(path)
             except OSError:
                 size = 0
-            found.append((size, path, bits))
+            found.append((size, path, bits, subsystem))
     found.sort(reverse=True)
     return found
 
@@ -206,23 +234,29 @@ def pick_executable(folder):
     """The one program a person would launch from this tool folder.
 
     Returns (path, bits, how) where how is "name", "prefix", "largest" or None.
-    Name matches win, then a name that starts with the folder's name, then the largest
-    windowed program. A folder with no windowed program gets no tile at all.
+    The program the folder is named for wins even when it is a console program, because a
+    tile that opens something else is worse than a console window. A windowed program is
+    preferred among equals, and a folder with nothing but helpers gets no tile at all.
     """
-    candidates = gui_executables(folder)
+    candidates = executables(folder)
     if not candidates:
         return None, 0, None
     wanted = norm(os.path.basename(folder.rstrip("\\/")))
-    for size, path, bits in candidates:
-        if norm(os.path.splitext(os.path.basename(path))[0]) == wanted:
-            return path, bits, "name"
-    prefixed = [(len(os.path.basename(path)), -size, path, bits) for size, path, bits in candidates
-                if norm(os.path.splitext(os.path.basename(path))[0]).startswith(wanted)]
-    if prefixed:
-        prefixed.sort()
-        _, _, path, bits = prefixed[0]
-        return path, bits, "prefix"
-    size, path, bits = candidates[0]
+    for subsystem in (2, 3):
+        for size, path, bits, sub in candidates:
+            if sub == subsystem and norm(os.path.splitext(os.path.basename(path))[0]) == wanted:
+                return path, bits, "name"
+    for subsystem in (2, 3):
+        prefixed = [(len(os.path.basename(path)), -size, path, bits) for size, path, bits, sub in candidates
+                    if sub == subsystem and norm(os.path.splitext(os.path.basename(path))[0]).startswith(wanted)]
+        if prefixed:
+            prefixed.sort()
+            _, _, path, bits = prefixed[0]
+            return path, bits, "prefix"
+    windowed = [(size, path, bits) for size, path, bits, sub in candidates if sub == 2]
+    if not windowed:
+        return None, 0, None
+    size, path, bits = windowed[0]
     return path, bits, "largest"
 
 
@@ -263,17 +297,28 @@ def scan_hirens(records, uncertain, no_icon, payload, disc_prefix):
         for entry in sorted(os.listdir(programs), key=str.lower):
             entry_path = os.path.join(programs, entry)
             if os.path.isdir(entry_path):
-                # One folder is one tool.
-                exe, bits, how = pick_executable(entry_path)
-                if not exe:
+                # One folder is one tool, unless the folder holds several separate programs.
+                key = entry.lower()
+                if key in NO_TILE_FOLDERS:
                     continue
-                add(records, category, entry, rel(disc_prefix, os.path.relpath(exe, payload)),
-                    read_note(entry_path) or category, bits, "exe")
-                if how != "name":
-                    uncertain.append((entry, os.path.basename(exe), how))
-                if not has_icon(exe):
-                    no_icon.append("%s\\%s" % (entry, os.path.basename(exe)))
-                count += 1
+                if key not in NO_MAIN_TILE:
+                    exe, bits, how = pick_executable(entry_path)
+                    if exe:
+                        add(records, category, entry, rel(disc_prefix, os.path.relpath(exe, payload)),
+                            read_note(entry_path) or category, bits, "exe")
+                        if how != "name":
+                            uncertain.append((entry, os.path.basename(exe), how))
+                        if not has_icon(exe):
+                            no_icon.append("%s\\%s" % (entry, os.path.basename(exe)))
+                        count += 1
+                for display, member in EXTRA_TILES.get(key, []):
+                    extra = os.path.join(entry_path, member.replace("/", os.sep))
+                    if not os.path.isfile(extra):
+                        continue
+                    bits, _sub = pe_info(extra)
+                    add(records, category, display, rel(disc_prefix, os.path.relpath(extra, payload)),
+                        category, bits, "exe")
+                    count += 1
             elif entry.lower().endswith(".exe"):
                 bits, subsystem = pe_info(entry_path)
                 if subsystem != 2:
@@ -322,6 +367,8 @@ def scan_dlc(records, uncertain, no_icon, payload, disc_prefix):
         for entry in sorted(os.listdir(tools), key=str.lower):
             entry_path = os.path.join(tools, entry)
             if os.path.isdir(entry_path):
+                if entry.lower() in NO_TILE_FOLDERS:
+                    continue
                 exe, bits, how = pick_executable(entry_path)
                 if not exe:
                     continue
@@ -354,11 +401,30 @@ def main():
     args = parser.parse_args()
 
     records = []
+    duplicates = []
     uncertain = []
     no_icon = []
     hirens = scan_hirens(records, uncertain, no_icon, args.payload, args.disc_prefix)
     dlc = scan_dlc(records, uncertain, no_icon, args.payload, args.disc_prefix)
     records.sort(key=lambda item: (item[0].lower(), item[1].lower()))
+
+    # The two packs ship some of the same tools. One tool is one tile: keep the record that
+    # points straight at a program, and drop the script launcher that duplicates it.
+    collapsed = []
+    by_name = {}
+    for record in records:
+        key = norm(record[1])
+        if key in by_name:
+            position = by_name[key]
+            if collapsed[position][5] == "cmd" and record[5] == "exe":
+                duplicates.append((record[1], record[0], collapsed[position][0]))
+                collapsed[position] = record
+            else:
+                duplicates.append((collapsed[position][1], collapsed[position][0], record[0]))
+            continue
+        by_name[key] = len(collapsed)
+        collapsed.append(record)
+    records = collapsed
 
     # Icons extracted for the launcher scripts, one file named for its tool.
     icons = {}
@@ -386,6 +452,9 @@ def main():
         handle.write("# folder|chosen exe|how it was chosen\n")
         for folder, exe, how in sorted(uncertain, key=lambda item: item[0].lower()):
             handle.write("%s|%s|%s\r\n" % (folder, exe, how))
+        handle.write("\r\n# One tool shipped by both packs, now one tile: name|kept from|dropped from\r\n")
+        for name, kept_cat, dropped_cat in sorted(duplicates, key=lambda item: item[0].lower()):
+            handle.write("%s|%s|%s\r\n" % (name, kept_cat, dropped_cat))
 
     categories = sorted({item[0] for item in records}, key=str.lower)
     print("TOOLS.INI: %d tools from %d categories (%d from Hiren's, %d from DLC) -> %s"
@@ -394,6 +463,7 @@ def main():
     print("TOOLS.UNCERTAIN.txt: %d folders chosen without an exact name match, %d tiles with no icon"
           % (len(uncertain), len(no_icon)))
     print("tile icons: %d of %d records carry an .ico of their own" % (with_icon, len(records)))
+    print("duplicate tools collapsed to one tile: %d" % len(duplicates))
     if not records:
         print("ERROR: no tools found in %s" % args.payload, file=sys.stderr)
         return 1
