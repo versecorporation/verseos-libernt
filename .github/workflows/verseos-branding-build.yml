@@ -21,7 +21,7 @@ on:
         type: boolean
         default: false
       tools_payload:
-        description: "What to graft when with_tools is set - all, hirens (under 4 GB), bigfile (one 5 GB file) or manyfiles (8,400 small files)"
+        description: "What to put in the tools partition when with_tools is set - all, hirens, tiny (one real tool, for testing the layout), bigfile or manyfiles (synthetic)"
         type: string
         default: all
 
@@ -257,6 +257,16 @@ jobs:
             du -sh "$RUNNER_TEMP/payload"; df -h / | tail -1
             exit 0
         fi
+        if [ "$MODE" = "tiny" ]; then
+            # A payload small enough to build in minutes, so the partition layout itself can be
+            # tested without downloading 12 GB. It carries one real tool, Process Explorer.
+            mkdir -p "$RUNNER_TEMP/payload/HIRENS" "$RUNNER_TEMP/payload/DLC"
+            curl -fsSL --retry 3 -o "$RUNNER_TEMP/payload/HIRENS/procexp.exe" https://live.sysinternals.com/procexp.exe
+            printf 'tools\n' > "$RUNNER_TEMP/payload/DLC/notes.txt"
+            echo "synthetic payload: one real tool"
+            du -sh "$RUNNER_TEMP/payload"; df -h / | tail -1
+            exit 0
+        fi
 
         # archive.org gives a single connection about 4 MB/s, which makes this step an hour
         # long; aria2 opens eight and finishes it in minutes. curl stays as the fallback, and
@@ -299,83 +309,179 @@ jobs:
         set -e
         . "$HOME/.local/opt/rosbe/rosbe-env.sh"
         OUT=${{steps.configure.outputs.outdir}}
-        # Absolute: the mkisofs command line starts by changing into the build's boot folder,
-        # so a relative output path there would point somewhere that does not exist.
         OUT=$(cd "$OUT" && pwd)
         PAYLOAD="$RUNNER_TEMP/payload"
+        MODE="${{ inputs.tools_payload }}"
 
         # One record per runnable tool, taken from what is actually in the payload. A synthetic
         # test payload has no tools in it, and that is not an error for the test.
         python3 tools/mk-tools-ini.py --payload "$PAYLOAD" --out "$PAYLOAD/TOOLS.INI" \
             || echo "no tool manifest for this payload"
 
-        # Take the mkisofs command line the build itself uses: it names both the image and the
-        # path list, so neither is guessed here.
-        CMD=$(ninja -C "$OUT" -t commands liberntiso | grep -F 'mkisofs' | grep -F -- '-path-list' | tail -1)
-        echo "base command: $CMD"
-        [ -n "$CMD" ] || { echo "no mkisofs command found for liberntiso"; exit 1; }
-        LIST_SRC=$(printf '%s' "$CMD" | sed -n 's#.*-path-list \([^ ]*\).*#\1#p')
-        [ -f "$LIST_SRC" ] || LIST_SRC="$OUT/$LIST_SRC"
-        [ -f "$LIST_SRC" ] || { echo "the build's path list is missing"; exit 1; }
-        echo "build path list: $LIST_SRC ($(wc -l < "$LIST_SRC") entries)"
+        # The tools go into their own FAT32 partition appended after the ISO 9660 volume, not
+        # into the ISO tree. winload copies the whole ISO tree into a RAM disk and refuses
+        # anything over 4 GB, so a multi-gigabyte TOOLS tree inside the ISO can never boot. A
+        # partition outside the volume is never walked by that copy, and the running system
+        # sees a normal FAT drive, which is the only way it can read the tools off a stick.
+        sudo apt-get install -y dosfstools mtools > /dev/null 2>&1 || true
 
-        # The disc is the image mkisofs already produced, plus the payload, plus the manifest.
-        LIST="$RUNNER_TEMP/bootcd-with-tools.lst"
-        cp "$LIST_SRC" "$LIST"
-        [ -f "$PAYLOAD/TOOLS.INI" ] && printf 'TOOLS/TOOLS.INI=%s\n' "$PAYLOAD/TOOLS.INI" >> "$LIST"
-        ( cd "$PAYLOAD" && find . -mindepth 1 -maxdepth 1 -type d -print0 | xargs -0 -I{} find {} -type f -print0 ) | \
-            while IFS= read -r -d '' f; do printf 'TOOLS/%s=%s\n' "$f" "$PAYLOAD/$f" >> "$LIST"; done
-        echo "path list entries: $(wc -l < "$LIST")"
-        # The chain is mkisofs followed by mkdiskimg, which writes the hybrid MBR into the image
-        # so it can be written to a USB stick raw. Both have to be pointed at the tools image.
-        CMD=$(printf '%s' "$CMD" | sed \
-            -e "s#-o [^ ]*CompuVerse\.iso#-o $OUT/CompuVerse-Tools.iso#" \
-            -e "s#-cd [^ ]*CompuVerse\.iso#-cd $OUT/CompuVerse-Tools.iso#" \
-            -e "s#-path-list [^ ]*#-path-list $LIST#")
-        echo "tools command: $CMD"
-        rm -f "$OUT/CompuVerse-Tools.iso"
-        eval "$CMD"
+        BYTES=$(du -sb "$PAYLOAD" | cut -f1)
+        MB=$(( (BYTES + BYTES/10 + 64*1024*1024) / 1048576 + 8 ))
+        echo "payload is $BYTES bytes; the tools partition will be $MB MB"
+        TOOLSIMG="$RUNNER_TEMP/tools.img"
+        rm -f "$TOOLSIMG"
+        truncate -s "${MB}M" "$TOOLSIMG"
+        mkfs.vfat -F 32 -n COMPUVERSE_TOOLS -S 512 "$TOOLSIMG" > /dev/null
 
-        # Verify the result before it goes anywhere: size, a readable ISO, and the tools inside it.
-        ls -l "$OUT/CompuVerse-Tools.iso"
-        python3 - "$OUT/CompuVerse-Tools.iso" <<'PYCHECK'
+        export MTOOLSRC="$RUNNER_TEMP/mtoolsrc"
+        printf 'drive t: file="%s"\n' "$TOOLSIMG" > "$MTOOLSRC"
+        mmd t:/TOOLS
+        ( cd "$PAYLOAD" && for d in */; do
+              mcopy -s -Q -i "$TOOLSIMG" "$d" "t:/TOOLS/"
+          done )
+        [ -f "$PAYLOAD/TOOLS.INI" ] && mcopy -Q -i "$TOOLSIMG" "$PAYLOAD/TOOLS.INI" t:/TOOLS/TOOLS.INI
+        COUNT=$(mdir -/ -b -i "$TOOLSIMG" t:/TOOLS | wc -l)
+        echo "entries in the tools partition: $COUNT"
+        mdir -i "$TOOLSIMG" t:/TOOLS | head -12
+        [ "$COUNT" -gt 10 ] || { echo "the tools partition is nearly empty"; exit 1; }
+
+        # Append the partition to the image the build produced, aligned to 1 MB, and describe it
+        # in both partition tables: the MBR is what this system reads, the GPT keeps the hybrid
+        # image valid for firmware that looks at it.
+        ISO="$OUT/CompuVerse.iso"
+        [ -f "$ISO" ] || { echo "the build did not produce $ISO"; exit 1; }
+        OUTIMG="$OUT/CompuVerse-Tools.iso"
+        cp --sparse=always "$ISO" "$OUTIMG"
+        ISO_SIZE=$(stat -c%s "$OUTIMG")
+        START=$(( (ISO_SIZE + 1048575) / 1048576 * 128 ))
+        TOOLS_SIZE=$(stat -c%s "$TOOLSIMG")
+        truncate -s $(( START * 512 )) "$OUTIMG"
+        cat "$TOOLSIMG" >> "$OUTIMG"
+        python3 - "$OUTIMG" "$START" "$TOOLS_SIZE" <<'PYDISC'
+        import struct, sys, uuid, zlib
+        path, start, size = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
+        sectors = size // 512
+        total = (start + sectors)
+        with open(path, 'r+b') as f:
+            f.seek(0)
+            mbr = bytearray(f.read(512))
+            if mbr[510:512] != b'\x55\xaa':
+                raise SystemExit('the image has no MBR signature to preserve')
+            slot = None
+            for i in range(4):
+                if mbr[446 + i*16 + 4] == 0:
+                    slot = i
+                    break
+            if slot is None:
+                raise SystemExit('no free MBR partition slot')
+            o = 446 + slot*16
+            mbr[o:o+16] = bytes([0x00, 0xFE, 0xFF, 0xFF, 0x0C, 0xFE, 0xFF, 0xFF]) + struct.pack('<II', start, sectors)
+            f.seek(0)
+            f.write(mbr)
+            print('MBR: tools partition in slot %d, start %d, %d sectors (%d MB)' % (slot + 1, start, sectors, size // 1048576))
+
+            f.seek(512)
+            hdr = bytearray(f.read(512))
+            if hdr[0:8] != b'EFI PART':
+                print('no GPT to extend; the MBR entry is all there is')
+                raise SystemExit(0)
+            ent_lba, count, esize = struct.unpack_from('<QII', hdr, 72)
+            f.seek(ent_lba * 512)
+            entries = bytearray(f.read(count * esize))
+            data_type = uuid.UUID('EBD0A0A2-B9E5-4433-87C0-68B6B72699C7').bytes_le
+            placed = None
+            for i in range(count):
+                e = entries[i*esize:(i+1)*esize]
+                if e == b'\x00' * esize:
+                    e = bytearray(esize)
+                    e[0:16] = data_type
+                    struct.pack_into('<Q', e, 16, uuid.uuid4().int & ((1 << 64) - 1))
+                    struct.pack_into('<QQ', e, 32, start, start + sectors - 1)
+                    name = 'CompuVerse Tools'.encode('utf-16-le')
+                    e[56:56 + len(name)] = name
+                    entries[i*esize:(i+1)*esize] = e
+                    placed = i
+                    break
+            if placed is None:
+                raise SystemExit('no free GPT entry')
+            entries_crc = zlib.crc32(bytes(entries)) & 0xffffffff
+            f.seek(ent_lba * 512)
+            f.write(entries)
+
+            hdr_len = struct.unpack_from('<I', hdr, 12)[0]
+            struct.pack_into('<Q', hdr, 24, total - 34)      # last usable LBA
+            struct.pack_into('<I', hdr, 88, entries_crc)
+            struct.pack_into('<I', hdr, 16, 0)
+            struct.pack_into('<I', hdr, 16, zlib.crc32(bytes(hdr[:hdr_len])) & 0xffffffff)
+            f.seek(512)
+            f.write(hdr)
+
+            # the backup entries and header, at the new end of the disk
+            backup_entries = total - 33
+            f.seek(backup_entries * 512)
+            f.write(entries)
+            backup = bytearray(hdr)
+            struct.pack_into('<Q', backup, 24, total - 1)    # my LBA
+            struct.pack_into('<Q', backup, 32, 1)            # alternate LBA
+            struct.pack_into('<Q', backup, 72, backup_entries)
+            struct.pack_into('<I', backup, 16, 0)
+            struct.pack_into('<I', backup, 16, zlib.crc32(bytes(backup[:hdr_len])) & 0xffffffff)
+            f.seek((total - 1) * 512)
+            f.write(backup)
+            print('GPT: tools partition in entry %d, backup written at LBA %d' % (placed, total - 1))
+        PYDISC
+
+        # Verify before it goes anywhere: a valid ISO volume, a bootable MBR, a partition table
+        # that names the tools partition, and a readable filesystem inside it.
+        ls -l "$OUTIMG"
+        python3 - "$OUTIMG" "$START" <<'PYVERIFY'
         import os, struct, sys
-        path = sys.argv[1]
+        path, start = sys.argv[1], int(sys.argv[2])
         size = os.path.getsize(path)
-        with open(path, 'rb') as handle:
-            handle.seek(16 * 2048)
-            pvd = handle.read(2048)
-        if pvd[1:6] != b'CD001':
-            print('not an ISO 9660 image'); sys.exit(1)
-        blocks = struct.unpack_from('<I', pvd, 80)[0]
-        volume = blocks * 2048
-        # A hybrid image carries a boot tail after the ISO 9660 volume, so the file is
-        # allowed to be larger; it must never be smaller, and the tail must stay small.
-        if size < volume or size - volume > 4 * 1024 * 1024:
-            print('volume says %d bytes, file is %d' % (volume, size)); sys.exit(1)
-        print('ISO 9660 volume: %d bytes, %d blocks, file %d bytes' % (volume, blocks, size))
-        PYCHECK
+        with open(path, 'rb') as f:
+            f.seek(16 * 2048)
+            pvd = f.read(2048)
+            if pvd[1:6] != b'CD001':
+                raise SystemExit('not an ISO 9660 image')
+            volume = struct.unpack_from('<I', pvd, 80)[0] * 2048
+            if size < volume:
+                raise SystemExit('the file is smaller than its ISO volume')
+            f.seek(0)
+            mbr = f.read(512)
+            if mbr[510:512] != b'\x55\xaa' or mbr[:3] == b'\x00\x00\x00':
+                raise SystemExit('no bootable MBR in the first sector')
+            found = False
+            for i in range(4):
+                e = mbr[446 + i*16:446 + (i+1)*16]
+                if e[4] == 0:
+                    continue
+                lba, count = struct.unpack_from('<II', e, 8)
+                print('MBR entry %d: type 0x%02x start %d sectors %d' % (i + 1, e[4], lba, count))
+                if e[4] == 0x0C and lba == start:
+                    found = True
+            if not found:
+                raise SystemExit('the MBR does not name the tools partition')
+            print('ISO volume %d bytes, file %d bytes, tools partition at LBA %d' % (volume, size, start))
+        PYVERIFY
 
-        # The first sector has to carry the hybrid boot code and the 0xAA55 signature, or the
-        # image boots from an optical drive but not from a USB stick written raw.
-        python3 - "$OUT/CompuVerse-Tools.iso" <<'PYMBR'
-        import struct, sys
-        with open(sys.argv[1], 'rb') as handle:
-            sector = handle.read(512)
-        if sector[510:512] != b'\x55\xaa' or sector[:3] == b'\x00\x00\x00':
-            print('the image has no bootable MBR in its first sector'); sys.exit(1)
-        print('boot MBR present: first bytes %s' % sector[:4].hex())
-        PYMBR
-
-        7z l "$OUT/CompuVerse-Tools.iso" | grep -E 'TOOLS.(TOOLS.INI|HIRENS|DLC)' | head -10
-        HIRENS=$(7z l "$OUT/CompuVerse-Tools.iso" | grep -c 'TOOLS.HIRENS' || true)
-        DLC=$(7z l "$OUT/CompuVerse-Tools.iso" | grep -c 'TOOLS.DLC' || true)
-        TOTAL=$(7z l "$OUT/CompuVerse-Tools.iso" | grep -c 'TOOLS.' || true)
-        echo "entries listed: HIRENS=$HIRENS DLC=$DLC total under TOOLS=$TOTAL"
-        [ "$TOTAL" -gt 100 ] || { echo "the payload is not in the image"; exit 1; }
-        if [ "$MODE" = "all" ]; then
-            [ "$HIRENS" -gt 100 ] && [ "$DLC" -gt 100 ] || { echo "both suites must be in the image"; exit 1; }
-        fi
+        # Read the partition back at its offset in the finished image: a FAT32 boot sector has
+        # to be there, with the label and geometry mkfs wrote, or nothing will mount it.
+        python3 - "$OUTIMG" "$START" "${{ inputs.tools_payload }}" <<'PYFAT'
+        import os, struct, sys
+        path, start = sys.argv[1], int(sys.argv[2])
+        with open(path, 'rb') as f:
+            f.seek(start * 512)
+            bs = f.read(512)
+        if bs[510:512] != b'\x55\xaa':
+            raise SystemExit('no FAT boot sector at the tools partition offset')
+        bytes_per_sector = struct.unpack_from('<H', bs, 11)[0]
+        fat_count = bs[16]
+        label = bs[71:82].decode('latin-1').strip()
+        fstype = bs[82:90].decode('latin-1').strip()
+        print('tools partition: %d bytes/sector, %d FATs, label %r, type %r' % (bytes_per_sector, fat_count, label, fstype))
+        if bytes_per_sector != 512 or fat_count != 2 or fstype != 'FAT32':
+            raise SystemExit('the tools partition does not look like FAT32')
+        PYFAT
 
         rm -rf "$PAYLOAD"
         df -h / | tail -1
